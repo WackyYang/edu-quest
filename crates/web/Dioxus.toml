@@ -10,6 +10,10 @@ base_path = "edu-quest"
 style = []
 script = ["https://cdn.tailwindcss.com/3.4.17"]
 
+[web.resource.dev]
+style = []
+script = ["https://cdn.tailwindcss.com/3.4.17"]
+
 [web.watcher]
 reload_html = true
 watch_path = ["src", "../../assets"]
