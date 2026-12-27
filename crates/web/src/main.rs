@@ -54,7 +54,7 @@ fn App() -> Element {
     let mut word_order = use_signal(Vec::<usize>::new);
     let mut math_choice = use_signal(|| Option::<i32>::None);
 
-    let reset_inputs = move || {
+    let mut reset_inputs = move || {
         selected_choice.set(None);
         pinyin_init.set(None);
         pinyin_final.set(None);
