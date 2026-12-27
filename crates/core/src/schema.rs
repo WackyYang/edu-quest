@@ -1,0 +1,148 @@
+use serde::{Deserialize, Serialize};
+
+#[derive(Debug, Clone, Copy, PartialEq, Eq, Hash, Serialize, Deserialize)]
+#[serde(rename_all = "snake_case")]
+pub enum Subject {
+    Pinyin,
+    Chinese,
+    English,
+    Math,
+}
+
+impl Subject {
+    pub fn display_name(self) -> &'static str {
+        match self {
+            Subject::Pinyin => "拼音",
+            Subject::Chinese => "语文",
+            Subject::English => "英语",
+            Subject::Math => "数学",
+        }
+    }
+
+    pub fn icon(self) -> &'static str {
+        match self {
+            Subject::Pinyin => "拼",
+            Subject::Chinese => "文",
+            Subject::English => "A",
+            Subject::Math => "÷",
+        }
+    }
+}
+
+#[derive(Debug, Clone, PartialEq, Eq, Serialize, Deserialize)]
+pub struct MathVisual {
+    #[serde(rename = "leftEmoji")]
+    pub left_emoji: String,
+    #[serde(rename = "leftCount")]
+    pub left_count: usize,
+    pub op: String,
+    #[serde(rename = "rightEmoji")]
+    pub right_emoji: String,
+    #[serde(rename = "rightCount")]
+    pub right_count: usize,
+}
+
+#[derive(Debug, Clone, PartialEq, Eq, Serialize, Deserialize)]
+#[serde(tag = "kind", rename_all = "snake_case")]
+pub enum QuestionPayload {
+    MultipleChoice {
+        prompt: String,
+        #[serde(default)]
+        hint_emoji: Option<String>,
+        options: Vec<String>,
+        correct_index: usize,
+    },
+    PinyinBuild {
+        prompt: String,
+        target_syllable: String,
+        #[serde(default)]
+        hint_emoji: Option<String>,
+        initials: Vec<String>,
+        finals: Vec<String>,
+        tones: Vec<u8>,
+        answer_initial: String,
+        answer_final: String,
+        answer_tone: u8,
+    },
+    WordOrder {
+        prompt: String,
+        tokens: Vec<String>,
+        correct_order: Vec<usize>,
+    },
+    MathInput {
+        prompt: String,
+        #[serde(default)]
+        hint_visual: Option<MathVisual>,
+        choices: Vec<i32>,
+        answer: i32,
+    },
+}
+
+impl QuestionPayload {
+    pub fn prompt(&self) -> &str {
+        match self {
+            QuestionPayload::MultipleChoice { prompt, .. }
+            | QuestionPayload::PinyinBuild { prompt, .. }
+            | QuestionPayload::WordOrder { prompt, .. }
+            | QuestionPayload::MathInput { prompt, .. } => prompt,
+        }
+    }
+}
+
+#[derive(Debug, Clone, PartialEq, Eq, Serialize, Deserialize)]
+pub struct Question {
+    pub id: String,
+    pub node_id: String,
+    #[serde(default)]
+    pub speak_text: Option<String>,
+    #[serde(default = "default_lang")]
+    pub speak_lang: String,
+    #[serde(default)]
+    pub phonetic: Option<String>,
+    #[serde(default)]
+    pub audio_key: Option<String>,
+    pub payload: QuestionPayload,
+    pub explanation: String,
+}
+
+fn default_lang() -> String {
+    "zh-CN".to_string()
+}
+
+#[derive(Debug, Clone, PartialEq, Eq, Serialize, Deserialize)]
+pub struct Lesson {
+    pub id: String,
+    pub subject: Subject,
+    pub grade: u8,
+    pub semester: u8,
+    pub title: String,
+    pub subtitle: String,
+    pub xp: u32,
+    pub questions: Vec<Question>,
+}
+
+/// 合成带声调的拼音展示文本，例如 ("b", "a", 1) -> "bā"
+pub fn compose_pinyin(initial: Option<&str>, final_vowel: Option<&str>, tone: Option<u8>) -> String {
+    if initial.is_none() && final_vowel.is_none() {
+        return "___".to_string();
+    }
+    let marked = match (final_vowel, tone) {
+        (Some(f), Some(t @ 1..=4)) => apply_tone(f, t),
+        (Some(f), _) => f.to_string(),
+        (None, _) => "_".to_string(),
+    };
+    format!("{}{}", initial.unwrap_or("_"), marked)
+}
+
+fn apply_tone(vowel: &str, tone: u8) -> String {
+    let idx = tone as usize;
+    let table = match vowel {
+        "a" => ["a", "ā", "á", "ǎ", "à"],
+        "o" => ["o", "ō", "ó", "ǒ", "ò"],
+        "e" => ["e", "ē", "é", "ě", "è"],
+        "i" => ["i", "ī", "í", "ǐ", "ì"],
+        "u" => ["u", "ū", "ú", "ǔ", "ù"],
+        other => return other.to_string(),
+    };
+    table.get(idx).copied().unwrap_or(vowel).to_string()
+}
