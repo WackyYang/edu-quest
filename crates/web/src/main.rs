@@ -287,7 +287,7 @@ fn App() -> Element {
                                                                 let selected = pinyin_init.read().as_deref() == Some(v.as_str());
                                                                 rsx! {
                                                                     button {
-                                                                        key: "init-{v}",
+                                                                        key: "init-{init}",,
                                                                         class: if selected { "py-2.5 rounded-xl border-2 border-[#1cb0f6] bg-sky-50 font-extrabold" } else { "py-2.5 rounded-xl border-2 border-slate-200 bg-white font-extrabold" },
                                                                         onclick: move |_| pinyin_init.set(Some(v.clone())),
                                                                         "{init}"
@@ -303,7 +303,7 @@ fn App() -> Element {
                                                                 let selected = pinyin_final.read().as_deref() == Some(v.as_str());
                                                                 rsx! {
                                                                     button {
-                                                                        key: "fin-{v}",
+                                                                        key: "fin-{fin}",,
                                                                         class: if selected { "py-2.5 rounded-xl border-2 border-[#1cb0f6] bg-sky-50 font-extrabold" } else { "py-2.5 rounded-xl border-2 border-slate-200 bg-white font-extrabold" },
                                                                         onclick: move |_| pinyin_final.set(Some(v.clone())),
                                                                         "{fin}"
