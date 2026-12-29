@@ -295,6 +295,62 @@ impl Validator {
                         .push(format!("题目 `{}` 的数学选项有重复", q.id));
                 }
             }
+            QuestionPayload::ListeningChoice {
+                options,
+                correct_index,
+                ..
+            } => {
+                if !q.audio_only {
+                    self.errors.push(format!(
+                        "听力选择题 `{}` 必须设置 audio_only = true，否则作答前不会播放题目音频",
+                        q.id
+                    ));
+                }
+                if options.len() < 2 {
+                    self.errors
+                        .push(format!("题目 `{}` 的听力选择题至少需要 2 个选项", q.id));
+                }
+                if *correct_index >= options.len() {
+                    self.errors
+                        .push(format!("题目 `{}` 的 correct_index 越界", q.id));
+                }
+                if has_duplicates(options) {
+                    self.errors
+                        .push(format!("题目 `{}` 的选项有重复", q.id));
+                }
+                if options.iter().any(|o| o.trim().is_empty()) {
+                    self.errors
+                        .push(format!("题目 `{}` 存在空选项", q.id));
+                }
+            }
+            QuestionPayload::ReadAloud {
+                target_text,
+                min_score,
+                ..
+            } => {
+                if target_text.trim().is_empty() {
+                    self.errors
+                        .push(format!("跟读题 `{}` 缺少 target_text", q.id));
+                }
+                if q.speak_text.as_deref().map(str::trim) != Some(target_text.trim()) {
+                    self.errors.push(format!(
+                        "跟读题 `{}` 的 speak_text 必须与 target_text 一致",
+                        q.id
+                    ));
+                }
+                if !(1..=100).contains(min_score) {
+                    self.errors.push(format!(
+                        "跟读题 `{}` 的 min_score ({}) 必须在 1–100 之间",
+                        q.id, min_score
+                    ));
+                }
+                if q.audio_only {
+                    self.errors.push(format!(
+                        "跟读题 `{}` 的音频是示范朗读，不是题目本身，audio_only 应为 false",
+                        q.id
+                    ));
+                }
+            }
         }
     }
 }
@@ -553,6 +609,8 @@ mod tests {
             speak_lang: "zh-CN".to_string(),
             phonetic: Some("提示".to_string()),
             audio_key: Some(format!("audio/{}.mp3", id)),
+            audio_only: false,
+            hint_after_answer: true,
             payload,
             explanation: "解析".to_string(),
         }

@@ -14,6 +14,7 @@ pub enum Answer {
     },
     WordOrder(Vec<usize>),
     Math(i32),
+    ReadAloud { transcript: String },
 }
 
 #[derive(Debug, Clone, Serialize, Deserialize)]
@@ -135,9 +136,19 @@ impl LessonSession {
     pub fn check_answer(&mut self, answer: &Answer) -> Option<bool> {
         let current = self.queue.front()?;
         let is_correct = match (&current.question.payload, answer) {
-            (QuestionPayload::MultipleChoice { correct_index, .. }, Answer::Choice(idx)) => {
-                idx == correct_index
-            }
+            (
+                QuestionPayload::MultipleChoice { correct_index, .. }
+                | QuestionPayload::ListeningChoice { correct_index, .. },
+                Answer::Choice(idx),
+            ) => idx == correct_index,
+            (
+                QuestionPayload::ReadAloud {
+                    target_text,
+                    min_score,
+                    ..
+                },
+                Answer::ReadAloud { transcript },
+            ) => speech_score(transcript, target_text) >= *min_score,
             (
                 QuestionPayload::PinyinBuild {
                     answer_initial,
@@ -199,4 +210,39 @@ impl LessonSession {
             mistakes_conquered: self.mistake_count,
         }
     }
+}
+
+
+/// 语音跟读评分（0–100）：把识别文本与目标文本规范化后计算字符级编辑距离相似度。
+pub fn speech_score(recognized: &str, target: &str) -> u8 {
+    let a: Vec<char> = normalize_speech(recognized).chars().collect();
+    let b: Vec<char> = normalize_speech(target).chars().collect();
+    if a.is_empty() || b.is_empty() {
+        return 0;
+    }
+    let max_len = a.len().max(b.len());
+    let dist = levenshtein(&a, &b);
+    let score = ((max_len - dist.min(max_len)) * 100) / max_len;
+    score.min(100) as u8
+}
+
+fn normalize_speech(text: &str) -> String {
+    text.chars()
+        .flat_map(|c| c.to_lowercase())
+        .filter(|c| c.is_alphanumeric())
+        .collect()
+}
+
+fn levenshtein(a: &[char], b: &[char]) -> usize {
+    let mut prev: Vec<usize> = (0..=b.len()).collect();
+    let mut cur = vec![0usize; b.len() + 1];
+    for (i, ca) in a.iter().enumerate() {
+        cur[0] = i + 1;
+        for (j, cb) in b.iter().enumerate() {
+            let cost = usize::from(ca != cb);
+            cur[j + 1] = (prev[j] + cost).min(prev[j + 1] + 1).min(cur[j] + 1);
+        }
+        std::mem::swap(&mut prev, &mut cur);
+    }
+    prev[b.len()]
 }

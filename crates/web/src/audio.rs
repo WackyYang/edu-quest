@@ -208,6 +208,22 @@ audio_table! {
     "audio/g2s2_ma_10.mp3" => "../../../assets/audio/g2s2_ma_10.mp3",
     "audio/g2s2_ma_11.mp3" => "../../../assets/audio/g2s2_ma_11.mp3",
     "audio/g2s2_ma_12.mp3" => "../../../assets/audio/g2s2_ma_12.mp3",
+    "audio/en_13.mp3" => "../../../assets/audio/en_13.mp3",
+    "audio/en_14.mp3" => "../../../assets/audio/en_14.mp3",
+    "audio/en_15.mp3" => "../../../assets/audio/en_15.mp3",
+    "audio/en_16.mp3" => "../../../assets/audio/en_16.mp3",
+    "audio/g1s2_en_13.mp3" => "../../../assets/audio/g1s2_en_13.mp3",
+    "audio/g1s2_en_14.mp3" => "../../../assets/audio/g1s2_en_14.mp3",
+    "audio/g1s2_en_15.mp3" => "../../../assets/audio/g1s2_en_15.mp3",
+    "audio/g1s2_en_16.mp3" => "../../../assets/audio/g1s2_en_16.mp3",
+    "audio/g2s1_en_13.mp3" => "../../../assets/audio/g2s1_en_13.mp3",
+    "audio/g2s1_en_14.mp3" => "../../../assets/audio/g2s1_en_14.mp3",
+    "audio/g2s1_en_15.mp3" => "../../../assets/audio/g2s1_en_15.mp3",
+    "audio/g2s1_en_16.mp3" => "../../../assets/audio/g2s1_en_16.mp3",
+    "audio/g2s2_en_13.mp3" => "../../../assets/audio/g2s2_en_13.mp3",
+    "audio/g2s2_en_14.mp3" => "../../../assets/audio/g2s2_en_14.mp3",
+    "audio/g2s2_en_15.mp3" => "../../../assets/audio/g2s2_en_15.mp3",
+    "audio/g2s2_en_16.mp3" => "../../../assets/audio/g2s2_en_16.mp3",
 }
 
 #[derive(Clone)]

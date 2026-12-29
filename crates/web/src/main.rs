@@ -2,13 +2,14 @@ mod audio;
 
 use dioxus::prelude::*;
 use edu_quest_core::{
-    compose_pinyin, load_lessons_from_json, Answer, Lesson, LessonSession, MathVisual,
-    QuestionPayload, Subject, UserProgress,
+    compose_pinyin, load_lessons_from_json, speech_score, Answer, Lesson, LessonSession,
+    MathVisual, QuestionPayload, Subject, UserProgress,
 };
 use gloo_storage::{LocalStorage, Storage};
 
 mod mistakes;
 mod motivation;
+mod speech;
 mod tracing;
 
 const PROGRESS_KEY: &str = "starsprout_rust_progress_v1";
@@ -226,7 +227,9 @@ fn App() -> Element {
     let mut view = use_signal(|| View::Map);
     let mut session = use_signal(|| Option::<LessonSession>::None);
     let mut feedback = use_signal(|| Option::<FeedbackState>::None);
-    let mut show_phonetic = use_signal(|| false);
+    let mut speech_listening = use_signal(|| false);
+    let mut speech_transcript = use_signal(|| Option::<String>::None);
+    let mut speech_error = use_signal(|| Option::<String>::None);
     let mut mistake_book = use_signal(mistakes::MistakeBook::load);
     let mut stats = use_signal(motivation::LearningStats::load);
     let mut new_badge = use_signal(|| Option::<String>::None);
@@ -255,14 +258,20 @@ fn App() -> Element {
         word_order.set(Vec::new());
         math_choice.set(None);
         feedback.set(None);
-        show_phonetic.set(false);
+        speech_listening.set(false);
+        speech_transcript.set(None);
+        speech_error.set(None);
     };
 
     let mut start_lesson = move |lesson: Lesson| {
         let next_session = LessonSession::new(lesson);
         if let Some(cur) = next_session.current() {
             let q = &cur.question;
-            audio::play(q.audio_key.as_deref(), q.speak_text.as_deref(), &q.speak_lang);
+            if q.audio_only {
+                audio::play(q.audio_key.as_deref(), q.speak_text.as_deref(), &q.speak_lang);
+            } else {
+                audio::stop();
+            }
         }
         session.set(Some(next_session));
         reset_inputs();
@@ -523,12 +532,25 @@ fn App() -> Element {
                         let q_audio_key = q.audio_key.clone();
                         let q_speak_text = q.speak_text.clone();
                         let q_speak_lang = q.speak_lang.clone();
+                        let preview_key = q_audio_key.clone();
+                        let preview_text = q_speak_text.clone();
+                        let preview_lang = q_speak_lang.clone();
+                        let reveal_key = q_audio_key.clone();
+                        let reveal_text = q_speak_text.clone();
+                        let reveal_lang = q_speak_lang.clone();
+                        let check_key = q_audio_key.clone();
+                        let check_text = q_speak_text.clone();
+                        let check_lang = q_speak_lang.clone();
+                        let mic_lang = q_speak_lang.clone();
                         let pct = sess.progress_percent().max(8);
                         let fb = feedback.read().clone();
 
                         // 判断是否可以提交
                         let can_check = match &q.payload {
-                            QuestionPayload::MultipleChoice { .. } => selected_choice.read().is_some(),
+                            QuestionPayload::MultipleChoice { .. }
+                            | QuestionPayload::ListeningChoice { .. } => {
+                                selected_choice.read().is_some()
+                            }
                             QuestionPayload::PinyinBuild { .. } => {
                                 pinyin_init.read().is_some()
                                     && pinyin_final.read().is_some()
@@ -538,6 +560,7 @@ fn App() -> Element {
                                 word_order.read().len() == tokens.len()
                             }
                             QuestionPayload::MathInput { .. } => math_choice.read().is_some(),
+                            QuestionPayload::ReadAloud { .. } => speech_transcript.read().is_some(),
                         };
 
                         rsx! {
@@ -574,30 +597,51 @@ fn App() -> Element {
 
                                     h2 { class: "text-xl sm:text-2xl font-extrabold text-slate-800", "{q.payload.prompt()}" }
 
-                                    // 发音条：预生成 MP3 播放 + 文字提示
+                                    // 发音条：作答前只播放不会剧透的音频（题目本身 / 跟读示范）；
+                                    // 答案音频与 phonetic 提示在提交答案后揭示。
                                     if q.phonetic.is_some() || q.audio_key.is_some() || q.speak_text.is_some() {
-                                        div { class: "flex flex-wrap items-center gap-2",
-                                            if q.audio_key.is_some() || q.speak_text.is_some() {
-                                                button {
-                                                    class: "px-3.5 py-2 rounded-xl bg-[#1cb0f6] hover:bg-sky-500 active:translate-y-0.5 text-white text-xs font-extrabold shadow-sm flex items-center gap-1.5",
-                                                    onclick: move |_| {
-                                                        audio::play(
-                                                            q_audio_key.as_deref(),
-                                                            q_speak_text.as_deref(),
-                                                            &q_speak_lang,
-                                                        );
-                                                    },
-                                                    "🔊 听发音"
-                                                }
-                                            }
-                                            if let Some(phonetic) = q.phonetic.clone() {
-                                                button {
-                                                    class: "px-3 py-2 rounded-xl bg-sky-50 hover:bg-sky-100 border border-sky-200 text-[#0284c7] text-xs font-extrabold",
-                                                    onclick: move |_| show_phonetic.toggle(),
-                                                    if *show_phonetic.read() { "隐藏发音提示" } else { "显示发音提示" }
-                                                }
-                                                if *show_phonetic.read() {
-                                                    span { class: "px-3 py-1.5 rounded-xl bg-amber-50 border border-amber-200 text-amber-800 text-xs font-extrabold", "{phonetic}" }
+                                        {
+                                            let is_read_aloud = matches!(&q.payload, QuestionPayload::ReadAloud { .. });
+                                            let preview_safe = q.audio_only || is_read_aloud;
+                                            rsx! {
+                                                div { class: "flex flex-wrap items-center gap-2",
+                                                    if fb.is_some() {
+                                                        if q.audio_key.is_some() || q.speak_text.is_some() {
+                                                            button {
+                                                                class: "px-3.5 py-2 rounded-xl bg-[#1cb0f6] hover:bg-sky-500 active:translate-y-0.5 text-white text-xs font-extrabold shadow-sm flex items-center gap-1.5",
+                                                                onclick: move |_| {
+                                                                    audio::play(
+                                                                        reveal_key.as_deref(),
+                                                                        reveal_text.as_deref(),
+                                                                        &reveal_lang,
+                                                                    );
+                                                                },
+                                                                "🔊 听发音"
+                                                            }
+                                                        }
+                                                        if let Some(phonetic) = q.phonetic.clone() {
+                                                            span { class: "px-3 py-1.5 rounded-xl bg-amber-50 border border-amber-200 text-amber-800 text-xs font-extrabold", "{phonetic}" }
+                                                        }
+                                                    } else {
+                                                        if preview_safe {
+                                                            button {
+                                                                class: "px-3.5 py-2 rounded-xl bg-[#1cb0f6] hover:bg-sky-500 active:translate-y-0.5 text-white text-xs font-extrabold shadow-sm flex items-center gap-1.5",
+                                                                onclick: move |_| {
+                                                                    audio::play(
+                                                                        preview_key.as_deref(),
+                                                                        preview_text.as_deref(),
+                                                                        &preview_lang,
+                                                                    );
+                                                                },
+                                                                if is_read_aloud { "🔊 听示范" } else { "🔊 听题目" }
+                                                            }
+                                                        }
+                                                        if !q.hint_after_answer {
+                                                            if let Some(phonetic) = q.phonetic.clone() {
+                                                                span { class: "px-3 py-1.5 rounded-xl bg-amber-50 border border-amber-200 text-amber-800 text-xs font-extrabold", "{phonetic}" }
+                                                            }
+                                                        }
+                                                    }
                                                 }
                                             }
                                         }
@@ -759,6 +803,107 @@ fn App() -> Element {
                                                 }
                                             }
                                         },
+                                        QuestionPayload::ListeningChoice { options, correct_index, .. } => rsx! {
+                                            div { class: "space-y-4",
+                                                div { class: "flex items-center gap-2 text-xs font-extrabold text-sky-600",
+                                                    span { class: "px-2.5 py-1 rounded-xl bg-sky-50 border border-sky-200", "🎧 听力题" }
+                                                    span { "先听音频，再选出你听到的内容" }
+                                                }
+                                                div { class: "grid grid-cols-1 sm:grid-cols-2 gap-3",
+                                                    for (idx, opt) in options.into_iter().enumerate() {
+                                                        {
+                                                            let selected = *selected_choice.read() == Some(idx);
+                                                            let fb_now = feedback.read().clone();
+                                                            let cls = match fb_now {
+                                                                Some(_) if idx == correct_index => "p-4 rounded-2xl border-2 border-[#58cc02] bg-[#d7ffb8] text-left font-extrabold text-lg eq-pop",
+                                                                Some(_) if selected => "p-4 rounded-2xl border-2 border-[#ff4b4b] bg-[#ffdfe0] text-left font-extrabold text-lg eq-shake",
+                                                                Some(_) => "p-4 rounded-2xl border-2 border-slate-200 bg-white text-left font-extrabold text-lg opacity-50",
+                                                                None if selected => "p-4 rounded-2xl border-2 border-[#1cb0f6] bg-sky-50 text-left font-extrabold text-lg",
+                                                                None => "p-4 rounded-2xl border-2 border-slate-200 bg-white hover:bg-slate-50 text-left font-extrabold text-lg",
+                                                            };
+                                                            rsx! {
+                                                                button {
+                                                                    key: "{idx}",
+                                                                    class: "{cls}",
+                                                                    onclick: move |_| {
+                                                                        if feedback.read().is_none() {
+                                                                            selected_choice.set(Some(idx));
+                                                                        }
+                                                                    },
+                                                                    "{idx + 1}. {opt}"
+                                                                }
+                                                            }
+                                                        }
+                                                    }
+                                                }
+                                            }
+                                        },
+                                        QuestionPayload::ReadAloud { target_text, min_score, .. } => {
+                                            let transcript = speech_transcript.read().clone();
+                                            let recognized_score = transcript
+                                                .as_deref()
+                                                .map(|t| speech_score(t, &target_text));
+                                            let listening_now = *speech_listening.read();
+                                            let err_now = speech_error.read().clone();
+                                            let fallback_text = target_text.clone();
+                                            rsx! {
+                                                div { class: "space-y-4",
+                                                    div { class: "py-5 px-4 rounded-2xl bg-amber-50 border-2 border-dashed border-amber-300 text-center text-2xl sm:text-3xl font-extrabold text-slate-800", "{target_text}" }
+                                                    div { class: "text-center text-xs font-bold text-slate-500", "点“开始跟读”，然后大声读出上面的内容" }
+                                                    div { class: "flex flex-wrap justify-center gap-2",
+                                                        button {
+                                                            class: "px-4 py-2.5 rounded-2xl bg-[#1cb0f6] hover:bg-sky-500 text-white font-extrabold text-sm border-b-4 border-sky-600",
+                                                            disabled: listening_now || feedback.read().is_some(),
+                                                            onclick: move |_| {
+                                                                if *speech_listening.read() {
+                                                                    return;
+                                                                }
+                                                                speech_transcript.set(None);
+                                                                speech_error.set(None);
+                                                                speech_listening.set(true);
+                                                                let lang = mic_lang.clone();
+                                                                let mut transcript_sig = speech_transcript;
+                                                                let mut error_sig = speech_error;
+                                                                let mut listening_sig = speech_listening;
+                                                                spawn(async move {
+                                                                    match speech::recognize(&lang).await {
+                                                                        Ok(text) => transcript_sig.set(Some(text)),
+                                                                        Err(err) => error_sig.set(Some(err)),
+                                                                    }
+                                                                    listening_sig.set(false);
+                                                                });
+                                                            },
+                                                            if listening_now { "🎤 正在听…" } else { "🎤 开始跟读" }
+                                                        }
+                                                    }
+                                                    if let Some(t) = transcript.as_ref() {
+                                                        div { class: "p-3 rounded-2xl bg-sky-50 border-2 border-sky-200 text-center space-y-1",
+                                                            div { class: "text-xs font-bold text-slate-500", "听到的是" }
+                                                            div { class: "text-lg font-extrabold text-slate-800", "“{t}”" }
+                                                            if let Some(score) = recognized_score {
+                                                                div {
+                                                                    class: if score >= min_score { "text-sm font-extrabold text-[#46a302]" } else { "text-sm font-extrabold text-rose-500" },
+                                                                    "跟读得分：{score} 分（{min_score} 分过关）"
+                                                                }
+                                                            }
+                                                        }
+                                                    }
+                                                    if let Some(err) = err_now {
+                                                        div { class: "p-3 rounded-2xl bg-amber-50 border-2 border-amber-200 space-y-2 text-center",
+                                                            div { class: "text-xs font-extrabold text-amber-800", "{err}" }
+                                                            button {
+                                                                class: "px-3.5 py-2 rounded-xl bg-white border-2 border-amber-300 text-amber-800 text-xs font-extrabold",
+                                                                onclick: move |_| {
+                                                                    speech_transcript.set(Some(fallback_text.clone()));
+                                                                    speech_error.set(None);
+                                                                },
+                                                                if speech::allows_fallback(&err) { "我读完了（自评）" } else { "听不清？我读完了" }
+                                                            }
+                                                        }
+                                                    }
+                                                }
+                                            }
+                                        },
                                     }
                                 }
 
@@ -789,13 +934,14 @@ fn App() -> Element {
                                             onclick: move |_| {
                                                 let was_ok = f.is_correct;
                                                 let mut finished = false;
-                                                let mut next_audio: Option<(Option<String>, Option<String>, String)> = None;
+                                                let mut next_audio: Option<(bool, Option<String>, Option<String>, String)> = None;
                                                 if let Some(s) = session.write().as_mut() {
                                                     s.advance(was_ok);
                                                     finished = s.is_finished();
                                                     if let Some(cur) = s.current() {
                                                         let nq = &cur.question;
                                                         next_audio = Some((
+                                                            nq.audio_only,
                                                             nq.audio_key.clone(),
                                                             nq.speak_text.clone(),
                                                             nq.speak_lang.clone(),
@@ -818,8 +964,12 @@ fn App() -> Element {
                                                         }
                                                     }
                                                     view.set(View::Summary);
-                                                } else if let Some((ak, st, sl)) = next_audio {
-                                                    audio::play(ak.as_deref(), st.as_deref(), &sl);
+                                                } else if let Some((is_prompt_audio, ak, st, sl)) = next_audio {
+                                                    if is_prompt_audio {
+                                                        audio::play(ak.as_deref(), st.as_deref(), &sl);
+                                                    } else {
+                                                        audio::stop();
+                                                    }
                                                 }
                                             },
                                             if f.is_correct { "下一题" } else { "继续" }
@@ -833,9 +983,13 @@ fn App() -> Element {
                                             onclick: move |_| {
                                                 audio::stop();
                                                 let answer = match &q.payload {
-                                                    QuestionPayload::MultipleChoice { .. } => {
+                                                    QuestionPayload::MultipleChoice { .. }
+                                                    | QuestionPayload::ListeningChoice { .. } => {
                                                         Answer::Choice(selected_choice.read().unwrap_or(0))
                                                     }
+                                                    QuestionPayload::ReadAloud { .. } => Answer::ReadAloud {
+                                                        transcript: speech_transcript.read().clone().unwrap_or_default(),
+                                                    },
                                                     QuestionPayload::PinyinBuild { .. } => Answer::Pinyin {
                                                         initial: pinyin_init.read().clone().unwrap_or_default(),
                                                         final_vowel: pinyin_final.read().clone().unwrap_or_default(),
@@ -882,7 +1036,14 @@ fn App() -> Element {
                                                             new_badge.set(Some(a.title().to_string()));
                                                         }
                                                     }
-                                                    let explanation = if mastered {
+                                                    let explanation = if matches!(&q.payload, QuestionPayload::ReadAloud { .. }) {
+                                                        let score = speech_transcript
+                                                            .read()
+                                                            .as_deref()
+                                                            .map(|t| speech_score(t, q.speak_text.as_deref().unwrap_or("")))
+                                                            .unwrap_or(0);
+                                                        format!("{} 跟读得分：{} 分。", q.explanation, score)
+                                                    } else if mastered {
                                                         format!("{} 🎉 已连续答对 2 次，移出错题本！", q.explanation)
                                                     } else {
                                                         q.explanation.clone()
@@ -892,6 +1053,11 @@ fn App() -> Element {
                                                         explanation,
                                                         is_retry: queued.is_retry,
                                                     }));
+                                                    audio::play(
+                                                        check_key.as_deref(),
+                                                        check_text.as_deref(),
+                                                        &check_lang,
+                                                    );
                                                 }
                                             },
                                             "检查答案"
