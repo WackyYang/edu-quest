@@ -148,6 +148,15 @@ impl Validator {
             self.errors
                 .push(format!("重复的关卡 ID: {}（{}）", lesson.id, file_name));
         }
+        if let Some(stem) = file.file_stem().and_then(|s| s.to_str()) {
+            let expected_prefix = format!("{}_", stem);
+            if !lesson.id.starts_with(&expected_prefix) {
+                self.errors.push(format!(
+                    "关卡 `{}` 的 ID 必须以所在文件名 `{}.json` 的前缀 `{}` 开头",
+                    lesson.id, stem, expected_prefix
+                ));
+            }
+        }
         if lesson.questions.is_empty() {
             self.errors.push(format!("关卡 `{}` 没有题目", lesson.id));
         }
@@ -687,7 +696,7 @@ mod tests {
         };
         let mut missing = Vec::new();
         validator.validate_lesson(
-            Path::new("test.json"),
+            Path::new("g1_s1.json"),
             &lesson,
             Path::new("assets/audio"),
             &mut missing,
@@ -738,7 +747,7 @@ mod tests {
         };
         let mut missing = Vec::new();
         validator.validate_lesson(
-            Path::new("test.json"),
+            Path::new("g1_s1.json"),
             &lesson,
             Path::new("assets/audio"),
             &mut missing,

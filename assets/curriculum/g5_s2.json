@@ -1,6 +1,6 @@
 [
   {
-    "id": "g5s2_pinyin_01",
+    "id": "g5_s2_pinyin_01",
     "subject": "pinyin",
     "grade": 5,
     "semester": 2,
@@ -10,7 +10,7 @@
     "questions": [
       {
         "id": "g5s2_py_01",
-        "node_id": "g5s2_pinyin_01",
+        "node_id": "g5_s2_pinyin_01",
         "speak_text": "燕山",
         "speak_lang": "zh-CN",
         "phonetic": "提示：这里是一个地名，在河北北部",
@@ -34,7 +34,7 @@
       },
       {
         "id": "g5s2_py_02",
-        "node_id": "g5s2_pinyin_01",
+        "node_id": "g5_s2_pinyin_01",
         "speak_text": "擂鼓",
         "speak_lang": "zh-CN",
         "phonetic": "提示：这里表示敲击",
@@ -58,7 +58,7 @@
       },
       {
         "id": "g5s2_py_03",
-        "node_id": "g5s2_pinyin_01",
+        "node_id": "g5_s2_pinyin_01",
         "speak_text": "绰起",
         "speak_lang": "zh-CN",
         "phonetic": "提示：这里表示抓起、提起",
@@ -82,7 +82,7 @@
       },
       {
         "id": "g5s2_py_04",
-        "node_id": "g5s2_pinyin_01",
+        "node_id": "g5_s2_pinyin_01",
         "speak_text": "哗啦啦",
         "speak_lang": "zh-CN",
         "phonetic": "提示：这里模拟水流的声音",
@@ -106,7 +106,7 @@
       },
       {
         "id": "g5s2_py_05",
-        "node_id": "g5s2_pinyin_01",
+        "node_id": "g5_s2_pinyin_01",
         "speak_text": "载重",
         "speak_lang": "zh-CN",
         "phonetic": "提示：这里表示装载",
@@ -130,7 +130,7 @@
       },
       {
         "id": "g5s2_py_06",
-        "node_id": "g5s2_pinyin_01",
+        "node_id": "g5_s2_pinyin_01",
         "speak_text": "晃眼",
         "speak_lang": "zh-CN",
         "phonetic": "提示：这里表示光线刺眼",
@@ -154,7 +154,7 @@
       },
       {
         "id": "g5s2_py_07",
-        "node_id": "g5s2_pinyin_01",
+        "node_id": "g5_s2_pinyin_01",
         "speak_text": "血泊",
         "speak_lang": "zh-CN",
         "phonetic": "提示：这里指一大滩血",
@@ -178,7 +178,7 @@
       },
       {
         "id": "g5s2_py_08",
-        "node_id": "g5s2_pinyin_01",
+        "node_id": "g5_s2_pinyin_01",
         "speak_text": "监考",
         "speak_lang": "zh-CN",
         "phonetic": "提示：这里表示监督、监视",
@@ -202,7 +202,7 @@
       },
       {
         "id": "g5s2_py_09",
-        "node_id": "g5s2_pinyin_01",
+        "node_id": "g5_s2_pinyin_01",
         "speak_text": "擂鼓",
         "speak_lang": "zh-CN",
         "phonetic": "听力提示：擂鼓 léi gǔ",
@@ -226,7 +226,7 @@
       },
       {
         "id": "g5s2_py_10",
-        "node_id": "g5s2_pinyin_01",
+        "node_id": "g5_s2_pinyin_01",
         "speak_text": "燕山",
         "speak_lang": "zh-CN",
         "phonetic": "跟读提示：燕山 yān shān（“燕”读第一声）",
@@ -246,7 +246,7 @@
     ]
   },
   {
-    "id": "g5s2_pinyin_02",
+    "id": "g5_s2_pinyin_02",
     "subject": "pinyin",
     "grade": 5,
     "semester": 2,
@@ -256,7 +256,7 @@
     "questions": [
       {
         "id": "g5s2_py_11",
-        "node_id": "g5s2_pinyin_02",
+        "node_id": "g5_s2_pinyin_02",
         "speak_text": "徘徊",
         "speak_lang": "zh-CN",
         "phonetic": "提示：这个词表示在一个地方走来走去",
@@ -280,7 +280,7 @@
       },
       {
         "id": "g5s2_py_12",
-        "node_id": "g5s2_pinyin_02",
+        "node_id": "g5_s2_pinyin_02",
         "speak_text": "涟漪",
         "speak_lang": "zh-CN",
         "phonetic": "提示：这个词指水面上细小的波纹",
@@ -304,7 +304,7 @@
       },
       {
         "id": "g5s2_py_13",
-        "node_id": "g5s2_pinyin_02",
+        "node_id": "g5_s2_pinyin_02",
         "speak_text": "妒忌",
         "speak_lang": "zh-CN",
         "phonetic": "提示：这个词表示心里嫉妒别人",
@@ -328,7 +328,7 @@
       },
       {
         "id": "g5s2_py_14",
-        "node_id": "g5s2_pinyin_02",
+        "node_id": "g5_s2_pinyin_02",
         "speak_text": "踉跄",
         "speak_lang": "zh-CN",
         "phonetic": "提示：这个词形容走路不稳",
@@ -352,7 +352,7 @@
       },
       {
         "id": "g5s2_py_15",
-        "node_id": "g5s2_pinyin_02",
+        "node_id": "g5_s2_pinyin_02",
         "speak_text": "镌刻",
         "speak_lang": "zh-CN",
         "phonetic": "提示：这个词表示雕刻",
@@ -376,7 +376,7 @@
       },
       {
         "id": "g5s2_py_16",
-        "node_id": "g5s2_pinyin_02",
+        "node_id": "g5_s2_pinyin_02",
         "speak_text": "玷污",
         "speak_lang": "zh-CN",
         "phonetic": "提示：这个词表示弄脏、使有污点",
@@ -400,7 +400,7 @@
       },
       {
         "id": "g5s2_py_17",
-        "node_id": "g5s2_pinyin_02",
+        "node_id": "g5_s2_pinyin_02",
         "speak_text": "秉性",
         "speak_lang": "zh-CN",
         "phonetic": "提示：这个词指本性、性格",
@@ -424,7 +424,7 @@
       },
       {
         "id": "g5s2_py_18",
-        "node_id": "g5s2_pinyin_02",
+        "node_id": "g5_s2_pinyin_02",
         "speak_text": "咆哮",
         "speak_lang": "zh-CN",
         "phonetic": "提示：这个词形容猛兽怒吼或水流轰鸣",
@@ -448,7 +448,7 @@
       },
       {
         "id": "g5s2_py_19",
-        "node_id": "g5s2_pinyin_02",
+        "node_id": "g5_s2_pinyin_02",
         "speak_text": "涟漪",
         "speak_lang": "zh-CN",
         "phonetic": "听力提示：涟漪 lián yī",
@@ -472,7 +472,7 @@
       },
       {
         "id": "g5s2_py_20",
-        "node_id": "g5s2_pinyin_02",
+        "node_id": "g5_s2_pinyin_02",
         "speak_text": "徘徊",
         "speak_lang": "zh-CN",
         "phonetic": "跟读提示：徘徊 pái huái",
@@ -492,7 +492,7 @@
     ]
   },
   {
-    "id": "g5s2_chinese_01",
+    "id": "g5_s2_chinese_01",
     "subject": "chinese",
     "grade": 5,
     "semester": 2,
@@ -502,7 +502,7 @@
     "questions": [
       {
         "id": "g5s2_zh_01",
-        "node_id": "g5s2_chinese_01",
+        "node_id": "g5_s2_chinese_01",
         "speak_text": "昼出耘田夜绩麻",
         "speak_lang": "zh-CN",
         "phonetic": "提示：白天耘田，晚上在家做的活",
@@ -526,7 +526,7 @@
       },
       {
         "id": "g5s2_zh_02",
-        "node_id": "g5s2_chinese_01",
+        "node_id": "g5_s2_chinese_01",
         "speak_text": "童孙未解供耕织，也傍桑阴学种瓜",
         "speak_lang": "zh-CN",
         "phonetic": "提示：小孩子还不懂得耕田织布",
@@ -550,7 +550,7 @@
       },
       {
         "id": "g5s2_zh_03",
-        "node_id": "g5s2_chinese_01",
+        "node_id": "g5_s2_chinese_01",
         "speak_text": "杨万里",
         "speak_lang": "zh-CN",
         "phonetic": "提示：他是南宋诗人，写过“小荷才露尖尖角”",
@@ -574,7 +574,7 @@
       },
       {
         "id": "g5s2_zh_04",
-        "node_id": "g5s2_chinese_01",
+        "node_id": "g5_s2_chinese_01",
         "speak_text": "雷震",
         "speak_lang": "zh-CN",
         "phonetic": "提示：他是宋代诗人，这首诗写乡村傍晚的景色",
@@ -598,7 +598,7 @@
       },
       {
         "id": "g5s2_zh_05",
-        "node_id": "g5s2_chinese_01",
+        "node_id": "g5_s2_chinese_01",
         "speak_text": "牧童归去横牛背，短笛无腔信口吹",
         "speak_lang": "zh-CN",
         "phonetic": "提示：小牧童随意地吹着短笛",
@@ -622,7 +622,7 @@
       },
       {
         "id": "g5s2_zh_06",
-        "node_id": "g5s2_chinese_01",
+        "node_id": "g5_s2_chinese_01",
         "speak_text": "《草船借箭》",
         "speak_lang": "zh-CN",
         "phonetic": "提示：这部小说写了魏、蜀、吴三国的故事",
@@ -646,7 +646,7 @@
       },
       {
         "id": "g5s2_zh_07",
-        "node_id": "g5s2_chinese_01",
+        "node_id": "g5_s2_chinese_01",
         "speak_text": "草船借箭",
         "speak_lang": "zh-CN",
         "phonetic": "提示：诸葛亮算准了天气和曹操的性格",
@@ -670,7 +670,7 @@
       },
       {
         "id": "g5s2_zh_08",
-        "node_id": "g5s2_chinese_01",
+        "node_id": "g5_s2_chinese_01",
         "speak_text": "景阳冈",
         "speak_lang": "zh-CN",
         "phonetic": "提示：他喝了十八碗酒后上冈",
@@ -694,7 +694,7 @@
       },
       {
         "id": "g5s2_zh_09",
-        "node_id": "g5s2_chinese_01",
+        "node_id": "g5_s2_chinese_01",
         "speak_text": "草船借箭",
         "speak_lang": "zh-CN",
         "phonetic": "听力提示：草船借箭 cǎo chuán jiè jiàn",
@@ -718,7 +718,7 @@
       },
       {
         "id": "g5s2_zh_10",
-        "node_id": "g5s2_chinese_01",
+        "node_id": "g5_s2_chinese_01",
         "speak_text": "牧童归去横牛背，短笛无腔信口吹。",
         "speak_lang": "zh-CN",
         "phonetic": "读音提示：mù tóng guī qù héng niú bèi duǎn dí wú qiāng xìn kǒu chuī",
@@ -752,7 +752,7 @@
     ]
   },
   {
-    "id": "g5s2_chinese_02",
+    "id": "g5_s2_chinese_02",
     "subject": "chinese",
     "grade": 5,
     "semester": 2,
@@ -762,7 +762,7 @@
     "questions": [
       {
         "id": "g5s2_zh_11",
-        "node_id": "g5s2_chinese_02",
+        "node_id": "g5_s2_chinese_02",
         "speak_text": "《祖父的园子》",
         "speak_lang": "zh-CN",
         "phonetic": "提示：这是萧红写的一部回忆性小说",
@@ -786,7 +786,7 @@
       },
       {
         "id": "g5s2_zh_12",
-        "node_id": "g5s2_chinese_02",
+        "node_id": "g5_s2_chinese_02",
         "speak_text": "萧红",
         "speak_lang": "zh-CN",
         "phonetic": "提示：她是现代女作家，被称为“民国才女”之一",
@@ -810,7 +810,7 @@
       },
       {
         "id": "g5s2_zh_13",
-        "node_id": "g5s2_chinese_02",
+        "node_id": "g5_s2_chinese_02",
         "speak_text": "梅花魂",
         "speak_lang": "zh-CN",
         "phonetic": "提示：这幅画上画着梅花，寄托着外祖父对祖国的思念",
@@ -834,7 +834,7 @@
       },
       {
         "id": "g5s2_zh_14",
-        "node_id": "g5s2_chinese_02",
+        "node_id": "g5_s2_chinese_02",
         "speak_text": "军神",
         "speak_lang": "zh-CN",
         "phonetic": "提示：给刘伯承做手术的是一位外国医生",
@@ -858,7 +858,7 @@
       },
       {
         "id": "g5s2_zh_15",
-        "node_id": "g5s2_chinese_02",
+        "node_id": "g5_s2_chinese_02",
         "speak_text": "自相矛盾",
         "speak_lang": "zh-CN",
         "phonetic": "提示：这是法家代表人物韩非的著作",
@@ -882,7 +882,7 @@
       },
       {
         "id": "g5s2_zh_16",
-        "node_id": "g5s2_chinese_02",
+        "node_id": "g5_s2_chinese_02",
         "speak_text": "誉之曰：吾盾之坚，物莫能陷也",
         "speak_lang": "zh-CN",
         "phonetic": "提示：卖盾的人在大声夸自己的盾",
@@ -906,7 +906,7 @@
       },
       {
         "id": "g5s2_zh_17",
-        "node_id": "g5s2_chinese_02",
+        "node_id": "g5_s2_chinese_02",
         "speak_text": "未闻孔雀是夫子家禽",
         "speak_lang": "zh-CN",
         "phonetic": "提示：孔君平指着杨梅开玩笑，杨氏之子用孔雀巧妙回敬",
@@ -930,7 +930,7 @@
       },
       {
         "id": "g5s2_zh_18",
-        "node_id": "g5s2_chinese_02",
+        "node_id": "g5_s2_chinese_02",
         "speak_text": "丰子恺",
         "speak_lang": "zh-CN",
         "phonetic": "提示：他是现代作家、画家，文章语言幽默",
@@ -954,7 +954,7 @@
       },
       {
         "id": "g5s2_zh_19",
-        "node_id": "g5s2_chinese_02",
+        "node_id": "g5_s2_chinese_02",
         "speak_text": "自相矛盾",
         "speak_lang": "zh-CN",
         "phonetic": "听力提示：自相矛盾 zì xiāng máo dùn",
@@ -978,7 +978,7 @@
       },
       {
         "id": "g5s2_zh_20",
-        "node_id": "g5s2_chinese_02",
+        "node_id": "g5_s2_chinese_02",
         "speak_text": "未闻孔雀是夫子家禽",
         "speak_lang": "zh-CN",
         "phonetic": "读音提示：wèi wén kǒng què shì fū zǐ jiā qín",
@@ -1010,7 +1010,7 @@
     ]
   },
   {
-    "id": "g5s2_english_01",
+    "id": "g5_s2_english_01",
     "subject": "english",
     "grade": 5,
     "semester": 2,
@@ -1020,7 +1020,7 @@
     "questions": [
       {
         "id": "g5s2_en_01",
-        "node_id": "g5s2_english_01",
+        "node_id": "g5_s2_english_01",
         "speak_text": "When do you get up?",
         "speak_lang": "en-US",
         "phonetic": "提示：when 问时间，回答要说具体时间",
@@ -1044,7 +1044,7 @@
       },
       {
         "id": "g5s2_en_02",
-        "node_id": "g5s2_english_01",
+        "node_id": "g5_s2_english_01",
         "speak_text": "do morning exercises",
         "speak_lang": "en-US",
         "phonetic": "提示：morning 是早晨，exercises 是锻炼",
@@ -1068,7 +1068,7 @@
       },
       {
         "id": "g5s2_en_03",
-        "node_id": "g5s2_english_01",
+        "node_id": "g5_s2_english_01",
         "speak_text": "What do you do on the weekend?",
         "speak_lang": "en-US",
         "phonetic": "提示：问周末通常做什么",
@@ -1092,7 +1092,7 @@
       },
       {
         "id": "g5s2_en_04",
-        "node_id": "g5s2_english_01",
+        "node_id": "g5_s2_english_01",
         "speak_text": "usually",
         "speak_lang": "en-US",
         "phonetic": "提示：表示频率的词，比 always 少一点",
@@ -1116,7 +1116,7 @@
       },
       {
         "id": "g5s2_en_05",
-        "node_id": "g5s2_english_01",
+        "node_id": "g5_s2_english_01",
         "speak_text": "Which season do you like best?",
         "speak_lang": "en-US",
         "phonetic": "提示：问最喜欢哪个季节，要用 I like ... best",
@@ -1140,7 +1140,7 @@
       },
       {
         "id": "g5s2_en_06",
-        "node_id": "g5s2_english_01",
+        "node_id": "g5_s2_english_01",
         "speak_text": "go swimming",
         "speak_lang": "en-US",
         "phonetic": "提示：swimming 是“游泳”",
@@ -1164,7 +1164,7 @@
       },
       {
         "id": "g5s2_en_07",
-        "node_id": "g5s2_english_01",
+        "node_id": "g5_s2_english_01",
         "speak_text": "My birthday is in May.",
         "speak_lang": "en-US",
         "phonetic": "提示：in + 月份表示在某个月",
@@ -1188,7 +1188,7 @@
       },
       {
         "id": "g5s2_en_08",
-        "node_id": "g5s2_english_01",
+        "node_id": "g5_s2_english_01",
         "speak_text": "I usually eat breakfast at 7:00.",
         "speak_lang": "en-US",
         "phonetic": "提示：usually 放在主语 I 后面，时间前用 at",
@@ -1221,7 +1221,7 @@
       },
       {
         "id": "g5s2_en_09",
-        "node_id": "g5s2_english_01",
+        "node_id": "g5_s2_english_01",
         "speak_text": "autumn",
         "speak_lang": "en-US",
         "phonetic": "听力提示：autumn /ˈɔːtəm/（秋天）",
@@ -1245,7 +1245,7 @@
       },
       {
         "id": "g5s2_en_10",
-        "node_id": "g5s2_english_01",
+        "node_id": "g5_s2_english_01",
         "speak_text": "When do you get up?",
         "speak_lang": "en-US",
         "phonetic": "跟读提示：When do you get up?（你什么时候起床？）",
@@ -1265,7 +1265,7 @@
     ]
   },
   {
-    "id": "g5s2_english_02",
+    "id": "g5_s2_english_02",
     "subject": "english",
     "grade": 5,
     "semester": 2,
@@ -1275,7 +1275,7 @@
     "questions": [
       {
         "id": "g5s2_en_11",
-        "node_id": "g5s2_english_02",
+        "node_id": "g5_s2_english_02",
         "speak_text": "When is the art show?",
         "speak_lang": "en-US",
         "phonetic": "提示：具体某一天前用 on",
@@ -1299,7 +1299,7 @@
       },
       {
         "id": "g5s2_en_12",
-        "node_id": "g5s2_english_02",
+        "node_id": "g5_s2_english_02",
         "speak_text": "twelfth",
         "speak_lang": "en-US",
         "phonetic": "提示：十二是 twelve",
@@ -1323,7 +1323,7 @@
       },
       {
         "id": "g5s2_en_13",
-        "node_id": "g5s2_english_02",
+        "node_id": "g5_s2_english_02",
         "speak_text": "When is your birthday?",
         "speak_lang": "en-US",
         "phonetic": "提示：只说月份时用 in + 月份",
@@ -1347,7 +1347,7 @@
       },
       {
         "id": "g5s2_en_14",
-        "node_id": "g5s2_english_02",
+        "node_id": "g5_s2_english_02",
         "speak_text": "fifth",
         "speak_lang": "en-US",
         "phonetic": "提示：five 是基数词，fifth 是序数词",
@@ -1371,7 +1371,7 @@
       },
       {
         "id": "g5s2_en_15",
-        "node_id": "g5s2_english_02",
+        "node_id": "g5_s2_english_02",
         "speak_text": "New Year's Day",
         "speak_lang": "en-US",
         "phonetic": "提示：是一年中的第一天",
@@ -1395,7 +1395,7 @@
       },
       {
         "id": "g5s2_en_16",
-        "node_id": "g5s2_english_02",
+        "node_id": "g5_s2_english_02",
         "speak_text": "When is Children's Day?",
         "speak_lang": "en-US",
         "phonetic": "提示：儿童节是六月一日",
@@ -1419,7 +1419,7 @@
       },
       {
         "id": "g5s2_en_17",
-        "node_id": "g5s2_english_02",
+        "node_id": "g5_s2_english_02",
         "speak_text": "October",
         "speak_lang": "en-US",
         "phonetic": "提示：一年中的第十个月",
@@ -1443,7 +1443,7 @@
       },
       {
         "id": "g5s2_en_18",
-        "node_id": "g5s2_english_02",
+        "node_id": "g5_s2_english_02",
         "speak_text": "My birthday is in March.",
         "speak_lang": "en-US",
         "phonetic": "提示：in + 月份表示在某个月",
@@ -1474,7 +1474,7 @@
       },
       {
         "id": "g5s2_en_19",
-        "node_id": "g5s2_english_02",
+        "node_id": "g5_s2_english_02",
         "speak_text": "twelfth",
         "speak_lang": "en-US",
         "phonetic": "听力提示：twelfth /twelfθ/（第十二）",
@@ -1498,7 +1498,7 @@
       },
       {
         "id": "g5s2_en_20",
-        "node_id": "g5s2_english_02",
+        "node_id": "g5_s2_english_02",
         "speak_text": "When is your birthday?",
         "speak_lang": "en-US",
         "phonetic": "跟读提示：When is your birthday?（你的生日是什么时候？）",
@@ -1518,7 +1518,7 @@
     ]
   },
   {
-    "id": "g5s2_math_01",
+    "id": "g5_s2_math_01",
     "subject": "math",
     "grade": 5,
     "semester": 2,
@@ -1528,7 +1528,7 @@
     "questions": [
       {
         "id": "g5s2_ma_01",
-        "node_id": "g5s2_math_01",
+        "node_id": "g5_s2_math_01",
         "speak_text": "24 的因数一共有多少个？",
         "speak_lang": "zh-CN",
         "phonetic": "提示：按顺序一对一对地找：1 和 24、2 和 12……",
@@ -1552,7 +1552,7 @@
       },
       {
         "id": "g5s2_ma_02",
-        "node_id": "g5s2_math_01",
+        "node_id": "g5_s2_math_01",
         "speak_text": "下面哪个数是质数？",
         "speak_lang": "zh-CN",
         "phonetic": "提示：质数只有 1 和它本身两个因数",
@@ -1576,7 +1576,7 @@
       },
       {
         "id": "g5s2_ma_03",
-        "node_id": "g5s2_math_01",
+        "node_id": "g5_s2_math_01",
         "speak_text": "下面哪个数是合数？",
         "speak_lang": "zh-CN",
         "phonetic": "提示：合数除了 1 和它本身还有别的因数",
@@ -1600,7 +1600,7 @@
       },
       {
         "id": "g5s2_ma_04",
-        "node_id": "g5s2_math_01",
+        "node_id": "g5_s2_math_01",
         "speak_text": "24 和 36 的最大公因数是多少？",
         "speak_lang": "zh-CN",
         "phonetic": "提示：先分别找出两个数的因数，再看公有的最大一个",
@@ -1624,7 +1624,7 @@
       },
       {
         "id": "g5s2_ma_05",
-        "node_id": "g5s2_math_01",
+        "node_id": "g5_s2_math_01",
         "speak_text": "4 和 6 的最小公倍数是多少？",
         "speak_lang": "zh-CN",
         "phonetic": "提示：4 的倍数和 6 的倍数中最小公有的一个",
@@ -1648,7 +1648,7 @@
       },
       {
         "id": "g5s2_ma_06",
-        "node_id": "g5s2_math_01",
+        "node_id": "g5_s2_math_01",
         "speak_text": "一个正方体的棱长是 3 厘米，它的表面积是多少？",
         "speak_lang": "zh-CN",
         "phonetic": "提示：正方体有 6 个相同的正方形面",
@@ -1672,7 +1672,7 @@
       },
       {
         "id": "g5s2_ma_07",
-        "node_id": "g5s2_math_01",
+        "node_id": "g5_s2_math_01",
         "speak_text": "一个长方体长 5 厘米、宽 4 厘米、高 2 厘米，体积是多少立方厘米？",
         "speak_lang": "zh-CN",
         "phonetic": "提示：长方体体积 = 长 × 宽 × 高",
@@ -1696,7 +1696,7 @@
       },
       {
         "id": "g5s2_ma_08",
-        "node_id": "g5s2_math_01",
+        "node_id": "g5_s2_math_01",
         "speak_text": "正方体的体积公式是什么？",
         "speak_lang": "zh-CN",
         "phonetic": "提示：正方体是特殊的长方体",
@@ -1720,7 +1720,7 @@
       },
       {
         "id": "g5s2_ma_09",
-        "node_id": "g5s2_math_01",
+        "node_id": "g5_s2_math_01",
         "speak_text": "8 和 12 的最小公倍数是多少？",
         "speak_lang": "zh-CN",
         "phonetic": "听力提示：8 和 12 的最小公倍数",
@@ -1744,7 +1744,7 @@
       },
       {
         "id": "g5s2_ma_10",
-        "node_id": "g5s2_math_01",
+        "node_id": "g5_s2_math_01",
         "speak_text": "一个数最小的因数是多少？",
         "speak_lang": "zh-CN",
         "phonetic": "提示：任何数都能被 1 整除",
@@ -1769,7 +1769,7 @@
     ]
   },
   {
-    "id": "g5s2_math_02",
+    "id": "g5_s2_math_02",
     "subject": "math",
     "grade": 5,
     "semester": 2,
@@ -1779,7 +1779,7 @@
     "questions": [
       {
         "id": "g5s2_ma_11",
-        "node_id": "g5s2_math_02",
+        "node_id": "g5_s2_math_02",
         "speak_text": "把一根 5 米长的绳子平均分成 6 段，每段是全长的几分之几？",
         "speak_lang": "zh-CN",
         "phonetic": "提示：把全长看作单位“1”",
@@ -1803,7 +1803,7 @@
       },
       {
         "id": "g5s2_ma_12",
-        "node_id": "g5s2_math_02",
+        "node_id": "g5_s2_math_02",
         "speak_text": "四分之三的分子和分母同时乘 2，分数值会怎样？",
         "speak_lang": "zh-CN",
         "phonetic": "提示：分数的基本性质",
@@ -1827,7 +1827,7 @@
       },
       {
         "id": "g5s2_ma_13",
-        "node_id": "g5s2_math_02",
+        "node_id": "g5_s2_math_02",
         "speak_text": "五分之二和十分之三哪个大？",
         "speak_lang": "zh-CN",
         "phonetic": "提示：先通分化成同分母分数",
@@ -1851,7 +1851,7 @@
       },
       {
         "id": "g5s2_ma_14",
-        "node_id": "g5s2_math_02",
+        "node_id": "g5_s2_math_02",
         "speak_text": "四分之一加四分之二等于多少？",
         "speak_lang": "zh-CN",
         "phonetic": "提示：同分母分数相加，分母不变，分子相加",
@@ -1875,7 +1875,7 @@
       },
       {
         "id": "g5s2_ma_15",
-        "node_id": "g5s2_math_02",
+        "node_id": "g5_s2_math_02",
         "speak_text": "六分之五减三分之一等于多少？",
         "speak_lang": "zh-CN",
         "phonetic": "提示：先通分，把 1/3 化成 2/6",
@@ -1899,7 +1899,7 @@
       },
       {
         "id": "g5s2_ma_16",
-        "node_id": "g5s2_math_02",
+        "node_id": "g5_s2_math_02",
         "speak_text": "把四分之七化成带分数是多少？",
         "speak_lang": "zh-CN",
         "phonetic": "提示：7 ÷ 4 = 1……3",
@@ -1923,7 +1923,7 @@
       },
       {
         "id": "g5s2_ma_17",
-        "node_id": "g5s2_math_02",
+        "node_id": "g5_s2_math_02",
         "speak_text": "把十八分之十二化为最简分数是多少？",
         "speak_lang": "zh-CN",
         "phonetic": "提示：分子分母同时除以它们的最大公因数 6",
@@ -1947,7 +1947,7 @@
       },
       {
         "id": "g5s2_ma_18",
-        "node_id": "g5s2_math_02",
+        "node_id": "g5_s2_math_02",
         "speak_text": "下面哪个分数是最简分数？",
         "speak_lang": "zh-CN",
         "phonetic": "提示：最简分数的分子和分母只有公因数 1",
@@ -1971,7 +1971,7 @@
       },
       {
         "id": "g5s2_ma_19",
-        "node_id": "g5s2_math_02",
+        "node_id": "g5_s2_math_02",
         "speak_text": "四分之三加四分之一等于多少？",
         "speak_lang": "zh-CN",
         "phonetic": "听力提示：四分之三加四分之一",
@@ -1995,7 +1995,7 @@
       },
       {
         "id": "g5s2_ma_20",
-        "node_id": "g5s2_math_02",
+        "node_id": "g5_s2_math_02",
         "speak_text": "要表示一周气温的变化情况，最好选用什么统计图？",
         "speak_lang": "zh-CN",
         "phonetic": "提示：折线统计图能反映数量的增减变化",

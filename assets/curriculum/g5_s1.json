@@ -1,6 +1,6 @@
 [
   {
-    "id": "g5s1_pinyin_01",
+    "id": "g5_s1_pinyin_01",
     "subject": "pinyin",
     "grade": 5,
     "semester": 1,
@@ -10,7 +10,7 @@
     "questions": [
       {
         "id": "g5s1_py_01",
-        "node_id": "g5s1_pinyin_01",
+        "node_id": "g5_s1_pinyin_01",
         "speak_text": "喷香",
         "speak_lang": "zh-CN",
         "phonetic": "提示：这里形容香气很浓",
@@ -34,7 +34,7 @@
       },
       {
         "id": "g5s1_py_02",
-        "node_id": "g5s1_pinyin_01",
+        "node_id": "g5_s1_pinyin_01",
         "speak_text": "冠军",
         "speak_lang": "zh-CN",
         "phonetic": "提示：这里表示比赛的第一名",
@@ -58,7 +58,7 @@
       },
       {
         "id": "g5s1_py_03",
-        "node_id": "g5s1_pinyin_01",
+        "node_id": "g5_s1_pinyin_01",
         "speak_text": "削弱",
         "speak_lang": "zh-CN",
         "phonetic": "提示：这里表示力量减弱，是书面语读音",
@@ -82,7 +82,7 @@
       },
       {
         "id": "g5s1_py_04",
-        "node_id": "g5s1_pinyin_01",
+        "node_id": "g5_s1_pinyin_01",
         "speak_text": "勉强",
         "speak_lang": "zh-CN",
         "phonetic": "提示：这个词表示不是心甘情愿的",
@@ -106,7 +106,7 @@
       },
       {
         "id": "g5s1_py_05",
-        "node_id": "g5s1_pinyin_01",
+        "node_id": "g5_s1_pinyin_01",
         "speak_text": "召集",
         "speak_lang": "zh-CN",
         "phonetic": "提示：这个字表示招呼、叫来",
@@ -130,7 +130,7 @@
       },
       {
         "id": "g5s1_py_06",
-        "node_id": "g5s1_pinyin_01",
+        "node_id": "g5_s1_pinyin_01",
         "speak_text": "参差不齐",
         "speak_lang": "zh-CN",
         "phonetic": "提示：这个词形容长短、高低不一样",
@@ -154,7 +154,7 @@
       },
       {
         "id": "g5s1_py_07",
-        "node_id": "g5s1_pinyin_01",
+        "node_id": "g5_s1_pinyin_01",
         "speak_text": "划归",
         "speak_lang": "zh-CN",
         "phonetic": "提示：这里表示分出来、归入",
@@ -178,7 +178,7 @@
       },
       {
         "id": "g5s1_py_08",
-        "node_id": "g5s1_pinyin_01",
+        "node_id": "g5_s1_pinyin_01",
         "speak_text": "泊船",
         "speak_lang": "zh-CN",
         "phonetic": "提示：这里表示船停靠在岸边",
@@ -202,7 +202,7 @@
       },
       {
         "id": "g5s1_py_09",
-        "node_id": "g5s1_pinyin_01",
+        "node_id": "g5_s1_pinyin_01",
         "speak_text": "喷香",
         "speak_lang": "zh-CN",
         "phonetic": "听力提示：喷香 pèn xiāng",
@@ -226,7 +226,7 @@
       },
       {
         "id": "g5s1_py_10",
-        "node_id": "g5s1_pinyin_01",
+        "node_id": "g5_s1_pinyin_01",
         "speak_text": "参差不齐",
         "speak_lang": "zh-CN",
         "phonetic": "跟读提示：参差不齐 cēn cī bù qí",
@@ -246,7 +246,7 @@
     ]
   },
   {
-    "id": "g5s1_pinyin_02",
+    "id": "g5_s1_pinyin_02",
     "subject": "pinyin",
     "grade": 5,
     "semester": 1,
@@ -256,7 +256,7 @@
     "questions": [
       {
         "id": "g5s1_py_11",
-        "node_id": "g5s1_pinyin_02",
+        "node_id": "g5_s1_pinyin_02",
         "speak_text": "玲珑剔透",
         "speak_lang": "zh-CN",
         "phonetic": "提示：这个字表示把肉从骨头上刮下来，引申为挑出",
@@ -280,7 +280,7 @@
       },
       {
         "id": "g5s1_py_12",
-        "node_id": "g5s1_pinyin_02",
+        "node_id": "g5_s1_pinyin_02",
         "speak_text": "众星拱月",
         "speak_lang": "zh-CN",
         "phonetic": "提示：这个字表示环绕、围着",
@@ -304,7 +304,7 @@
       },
       {
         "id": "g5s1_py_13",
-        "node_id": "g5s1_pinyin_02",
+        "node_id": "g5_s1_pinyin_02",
         "speak_text": "金碧辉煌",
         "speak_lang": "zh-CN",
         "phonetic": "提示：这个字表示明亮",
@@ -328,7 +328,7 @@
       },
       {
         "id": "g5s1_py_14",
-        "node_id": "g5s1_pinyin_02",
+        "node_id": "g5_s1_pinyin_02",
         "speak_text": "不可估量",
         "speak_lang": "zh-CN",
         "phonetic": "提示：这里表示估计、衡量",
@@ -352,7 +352,7 @@
       },
       {
         "id": "g5s1_py_15",
-        "node_id": "g5s1_pinyin_02",
+        "node_id": "g5_s1_pinyin_02",
         "speak_text": "举世闻名",
         "speak_lang": "zh-CN",
         "phonetic": "提示：这里表示全、整个",
@@ -376,7 +376,7 @@
       },
       {
         "id": "g5s1_py_16",
-        "node_id": "g5s1_pinyin_02",
+        "node_id": "g5_s1_pinyin_02",
         "speak_text": "呕心沥血",
         "speak_lang": "zh-CN",
         "phonetic": "提示：这个字表示液体一滴一滴地落下来",
@@ -400,7 +400,7 @@
       },
       {
         "id": "g5s1_py_17",
-        "node_id": "g5s1_pinyin_02",
+        "node_id": "g5_s1_pinyin_02",
         "speak_text": "居高临下",
         "speak_lang": "zh-CN",
         "phonetic": "提示：这个字表示从高处往低处看",
@@ -424,7 +424,7 @@
       },
       {
         "id": "g5s1_py_18",
-        "node_id": "g5s1_pinyin_02",
+        "node_id": "g5_s1_pinyin_02",
         "speak_text": "排山倒海",
         "speak_lang": "zh-CN",
         "phonetic": "提示：这里表示翻倒、倾倒",
@@ -448,7 +448,7 @@
       },
       {
         "id": "g5s1_py_19",
-        "node_id": "g5s1_pinyin_02",
+        "node_id": "g5_s1_pinyin_02",
         "speak_text": "金碧辉煌",
         "speak_lang": "zh-CN",
         "phonetic": "听力提示：金碧辉煌 jīn bì huī huáng",
@@ -472,7 +472,7 @@
       },
       {
         "id": "g5s1_py_20",
-        "node_id": "g5s1_pinyin_02",
+        "node_id": "g5_s1_pinyin_02",
         "speak_text": "玲珑剔透",
         "speak_lang": "zh-CN",
         "phonetic": "跟读提示：玲珑剔透 líng lóng tī tòu",
@@ -492,7 +492,7 @@
     ]
   },
   {
-    "id": "g5s1_chinese_01",
+    "id": "g5_s1_chinese_01",
     "subject": "chinese",
     "grade": 5,
     "semester": 1,
@@ -502,7 +502,7 @@
     "questions": [
       {
         "id": "g5s1_zh_01",
-        "node_id": "g5s1_chinese_01",
+        "node_id": "g5_s1_chinese_01",
         "speak_text": "陆游",
         "speak_lang": "zh-CN",
         "phonetic": "提示：他是南宋爱国诗人，临终前写下这首诗",
@@ -526,7 +526,7 @@
       },
       {
         "id": "g5s1_zh_02",
-        "node_id": "g5s1_chinese_01",
+        "node_id": "g5_s1_chinese_01",
         "speak_text": "王师北定中原日，家祭无忘告乃翁",
         "speak_lang": "zh-CN",
         "phonetic": "提示：这是诗人对儿子说的话",
@@ -550,7 +550,7 @@
       },
       {
         "id": "g5s1_zh_03",
-        "node_id": "g5s1_chinese_01",
+        "node_id": "g5_s1_chinese_01",
         "speak_text": "林升",
         "speak_lang": "zh-CN",
         "phonetic": "提示：他是南宋诗人，这首诗题写在临安旅店的墙壁上",
@@ -574,7 +574,7 @@
       },
       {
         "id": "g5s1_zh_04",
-        "node_id": "g5s1_chinese_01",
+        "node_id": "g5_s1_chinese_01",
         "speak_text": "暖风熏得游人醉，直把杭州作汴州",
         "speak_lang": "zh-CN",
         "phonetic": "提示：诗人看到权贵们只顾享乐、忘了国耻",
@@ -598,7 +598,7 @@
       },
       {
         "id": "g5s1_zh_05",
-        "node_id": "g5s1_chinese_01",
+        "node_id": "g5_s1_chinese_01",
         "speak_text": "龚自珍",
         "speak_lang": "zh-CN",
         "phonetic": "提示：他是清代思想家、诗人",
@@ -622,7 +622,7 @@
       },
       {
         "id": "g5s1_zh_06",
-        "node_id": "g5s1_chinese_01",
+        "node_id": "g5_s1_chinese_01",
         "speak_text": "落红不是无情物，化作春泥更护花",
         "speak_lang": "zh-CN",
         "phonetic": "提示：“红”在古代诗词中常代指花",
@@ -646,7 +646,7 @@
       },
       {
         "id": "g5s1_zh_07",
-        "node_id": "g5s1_chinese_01",
+        "node_id": "g5_s1_chinese_01",
         "speak_text": "许地山",
         "speak_lang": "zh-CN",
         "phonetic": "提示：他的笔名就叫“落华生”",
@@ -670,7 +670,7 @@
       },
       {
         "id": "g5s1_zh_08",
-        "node_id": "g5s1_chinese_01",
+        "node_id": "g5_s1_chinese_01",
         "speak_text": "王师北定中原日，家祭无忘告乃翁。",
         "speak_lang": "zh-CN",
         "phonetic": "读音提示：wáng shī běi dìng zhōng yuán rì jiā jì wú wàng gào nǎi wēng",
@@ -703,7 +703,7 @@
       },
       {
         "id": "g5s1_zh_09",
-        "node_id": "g5s1_chinese_01",
+        "node_id": "g5_s1_chinese_01",
         "speak_text": "死去元知万事空",
         "speak_lang": "zh-CN",
         "phonetic": "听力提示：死去元知万事空",
@@ -727,7 +727,7 @@
       },
       {
         "id": "g5s1_zh_10",
-        "node_id": "g5s1_chinese_01",
+        "node_id": "g5_s1_chinese_01",
         "speak_text": "搭石，构成了家乡的一道风景。",
         "speak_lang": "zh-CN",
         "phonetic": "读音提示：dā shí gòu chéng le jiā xiāng de yī dào fēng jǐng",
@@ -757,7 +757,7 @@
     ]
   },
   {
-    "id": "g5s1_chinese_02",
+    "id": "g5_s1_chinese_02",
     "subject": "chinese",
     "grade": 5,
     "semester": 1,
@@ -767,7 +767,7 @@
     "questions": [
       {
         "id": "g5s1_zh_11",
-        "node_id": "g5s1_chinese_02",
+        "node_id": "g5_s1_chinese_02",
         "speak_text": "布封",
         "speak_lang": "zh-CN",
         "phonetic": "提示：他是法国博物学家，著有《自然史》",
@@ -791,7 +791,7 @@
       },
       {
         "id": "g5s1_zh_12",
-        "node_id": "g5s1_chinese_02",
+        "node_id": "g5_s1_chinese_02",
         "speak_text": "松鼠",
         "speak_lang": "zh-CN",
         "phonetic": "提示：课文从外貌写起，还写了它搭窝、吃食",
@@ -815,7 +815,7 @@
       },
       {
         "id": "g5s1_zh_13",
-        "node_id": "g5s1_chinese_02",
+        "node_id": "g5_s1_chinese_02",
         "speak_text": "梁晓声",
         "speak_lang": "zh-CN",
         "phonetic": "提示：课文中的作者想买一本《青年近卫军》",
@@ -839,7 +839,7 @@
       },
       {
         "id": "g5s1_zh_14",
-        "node_id": "g5s1_chinese_02",
+        "node_id": "g5_s1_chinese_02",
         "speak_text": "吴冠中",
         "speak_lang": "zh-CN",
         "phonetic": "提示：他是著名画家，文中写了父亲送他上学的情景",
@@ -863,7 +863,7 @@
       },
       {
         "id": "g5s1_zh_15",
-        "node_id": "g5s1_chinese_02",
+        "node_id": "g5_s1_chinese_02",
         "speak_text": "知之为知之，不知为不知，是知也",
         "speak_lang": "zh-CN",
         "phonetic": "提示：这是记录孔子及其弟子言行的书",
@@ -887,7 +887,7 @@
       },
       {
         "id": "g5s1_zh_16",
-        "node_id": "g5s1_chinese_02",
+        "node_id": "g5_s1_chinese_02",
         "speak_text": "敏而好学，不耻下问",
         "speak_lang": "zh-CN",
         "phonetic": "提示：这里的“耻”是意动用法，以……为耻",
@@ -911,7 +911,7 @@
       },
       {
         "id": "g5s1_zh_17",
-        "node_id": "g5s1_chinese_02",
+        "node_id": "g5_s1_chinese_02",
         "speak_text": "梁启超",
         "speak_lang": "zh-CN",
         "phonetic": "提示：他是近代维新派代表人物，号饮冰室主人",
@@ -935,7 +935,7 @@
       },
       {
         "id": "g5s1_zh_18",
-        "node_id": "g5s1_chinese_02",
+        "node_id": "g5_s1_chinese_02",
         "speak_text": "少年强则国强",
         "speak_lang": "zh-CN",
         "phonetic": "读音提示：shào nián qiáng zé guó qiáng",
@@ -962,7 +962,7 @@
       },
       {
         "id": "g5s1_zh_19",
-        "node_id": "g5s1_chinese_02",
+        "node_id": "g5_s1_chinese_02",
         "speak_text": "红日初升，其道大光",
         "speak_lang": "zh-CN",
         "phonetic": "听力提示：红日初升，其道大光",
@@ -986,7 +986,7 @@
       },
       {
         "id": "g5s1_zh_20",
-        "node_id": "g5s1_chinese_02",
+        "node_id": "g5_s1_chinese_02",
         "speak_text": "敏而好学，不耻下问。",
         "speak_lang": "zh-CN",
         "phonetic": "读音提示：mǐn ér hào xué bù chǐ xià wèn",
@@ -1016,7 +1016,7 @@
     ]
   },
   {
-    "id": "g5s1_english_01",
+    "id": "g5_s1_english_01",
     "subject": "english",
     "grade": 5,
     "semester": 1,
@@ -1026,7 +1026,7 @@
     "questions": [
       {
         "id": "g5s1_en_01",
-        "node_id": "g5s1_english_01",
+        "node_id": "g5_s1_english_01",
         "speak_text": "What's he like?",
         "speak_lang": "en-US",
         "phonetic": "提示：这个句型在问人的性格或外貌",
@@ -1050,7 +1050,7 @@
       },
       {
         "id": "g5s1_en_02",
-        "node_id": "g5s1_english_01",
+        "node_id": "g5_s1_english_01",
         "speak_text": "strict",
         "speak_lang": "en-US",
         "phonetic": "提示：形容老师要求很严",
@@ -1074,7 +1074,7 @@
       },
       {
         "id": "g5s1_en_03",
-        "node_id": "g5s1_english_01",
+        "node_id": "g5_s1_english_01",
         "speak_text": "Is she young?",
         "speak_lang": "en-US",
         "phonetic": "提示：一般疑问句用 is 提问，就用 is 回答",
@@ -1098,7 +1098,7 @@
       },
       {
         "id": "g5s1_en_04",
-        "node_id": "g5s1_english_01",
+        "node_id": "g5_s1_english_01",
         "speak_text": "polite",
         "speak_lang": "en-US",
         "phonetic": "提示：形容一个人说话做事很有礼貌",
@@ -1122,7 +1122,7 @@
       },
       {
         "id": "g5s1_en_05",
-        "node_id": "g5s1_english_01",
+        "node_id": "g5_s1_english_01",
         "speak_text": "What's your new teacher like?",
         "speak_lang": "en-US",
         "phonetic": "提示：What's ... like? 是问人或事物怎么样",
@@ -1146,7 +1146,7 @@
       },
       {
         "id": "g5s1_en_06",
-        "node_id": "g5s1_english_01",
+        "node_id": "g5_s1_english_01",
         "speak_text": "clever",
         "speak_lang": "en-US",
         "phonetic": "提示：它的反义词是 foolish / stupid",
@@ -1170,7 +1170,7 @@
       },
       {
         "id": "g5s1_en_07",
-        "node_id": "g5s1_english_01",
+        "node_id": "g5_s1_english_01",
         "speak_text": "shy",
         "speak_lang": "en-US",
         "phonetic": "提示：形容见到生人不敢说话",
@@ -1194,7 +1194,7 @@
       },
       {
         "id": "g5s1_en_08",
-        "node_id": "g5s1_english_01",
+        "node_id": "g5_s1_english_01",
         "speak_text": "He is a helpful teacher.",
         "speak_lang": "en-US",
         "phonetic": "提示：He is a + 形容词 + 名词",
@@ -1225,7 +1225,7 @@
       },
       {
         "id": "g5s1_en_09",
-        "node_id": "g5s1_english_01",
+        "node_id": "g5_s1_english_01",
         "speak_text": "strict",
         "speak_lang": "en-US",
         "phonetic": "听力提示：strict /strɪkt/（严格的）",
@@ -1249,7 +1249,7 @@
       },
       {
         "id": "g5s1_en_10",
-        "node_id": "g5s1_english_01",
+        "node_id": "g5_s1_english_01",
         "speak_text": "What's he like?",
         "speak_lang": "en-US",
         "phonetic": "跟读提示：What's he like?（他是什么样的？）",
@@ -1269,7 +1269,7 @@
     ]
   },
   {
-    "id": "g5s1_english_02",
+    "id": "g5_s1_english_02",
     "subject": "english",
     "grade": 5,
     "semester": 1,
@@ -1279,7 +1279,7 @@
     "questions": [
       {
         "id": "g5s1_en_11",
-        "node_id": "g5s1_english_02",
+        "node_id": "g5_s1_english_02",
         "speak_text": "What can you do?",
         "speak_lang": "en-US",
         "phonetic": "提示：can 是情态动词，后面跟动词原形",
@@ -1303,7 +1303,7 @@
       },
       {
         "id": "g5s1_en_12",
-        "node_id": "g5s1_english_02",
+        "node_id": "g5_s1_english_02",
         "speak_text": "dance",
         "speak_lang": "en-US",
         "phonetic": "提示：一种用身体动作表达的艺术",
@@ -1327,7 +1327,7 @@
       },
       {
         "id": "g5s1_en_13",
-        "node_id": "g5s1_english_02",
+        "node_id": "g5_s1_english_02",
         "speak_text": "Can you swim?",
         "speak_lang": "en-US",
         "phonetic": "提示：用 can 提问，就用 can 回答",
@@ -1351,7 +1351,7 @@
       },
       {
         "id": "g5s1_en_14",
-        "node_id": "g5s1_english_02",
+        "node_id": "g5_s1_english_02",
         "speak_text": "do kung fu",
         "speak_lang": "en-US",
         "phonetic": "提示：kung fu 是“功夫”",
@@ -1375,7 +1375,7 @@
       },
       {
         "id": "g5s1_en_15",
-        "node_id": "g5s1_english_02",
+        "node_id": "g5_s1_english_02",
         "speak_text": "There is a big bed in my room.",
         "speak_lang": "en-US",
         "phonetic": "提示：There be 句型表示某处有某物",
@@ -1399,7 +1399,7 @@
       },
       {
         "id": "g5s1_en_16",
-        "node_id": "g5s1_english_02",
+        "node_id": "g5_s1_english_02",
         "speak_text": "above",
         "speak_lang": "en-US",
         "phonetic": "提示：和 on 不同，above 表示位置高于",
@@ -1423,7 +1423,7 @@
       },
       {
         "id": "g5s1_en_17",
-        "node_id": "g5s1_english_02",
+        "node_id": "g5_s1_english_02",
         "speak_text": "The clock is on the wall.",
         "speak_lang": "en-US",
         "phonetic": "提示：on the wall 是“在墙上”",
@@ -1447,7 +1447,7 @@
       },
       {
         "id": "g5s1_en_18",
-        "node_id": "g5s1_english_02",
+        "node_id": "g5_s1_english_02",
         "speak_text": "I can sing English songs.",
         "speak_lang": "en-US",
         "phonetic": "提示：can 后面跟动词原形 sing",
@@ -1478,7 +1478,7 @@
       },
       {
         "id": "g5s1_en_19",
-        "node_id": "g5s1_english_02",
+        "node_id": "g5_s1_english_02",
         "speak_text": "between",
         "speak_lang": "en-US",
         "phonetic": "听力提示：between /bɪˈtwiːn/（在……中间）",
@@ -1502,7 +1502,7 @@
       },
       {
         "id": "g5s1_en_20",
-        "node_id": "g5s1_english_02",
+        "node_id": "g5_s1_english_02",
         "speak_text": "I can sing English songs.",
         "speak_lang": "en-US",
         "phonetic": "跟读提示：I can sing English songs.（我会唱英文歌。）",
@@ -1522,7 +1522,7 @@
     ]
   },
   {
-    "id": "g5s1_math_01",
+    "id": "g5_s1_math_01",
     "subject": "math",
     "grade": 5,
     "semester": 1,
@@ -1532,7 +1532,7 @@
     "questions": [
       {
         "id": "g5s1_ma_01",
-        "node_id": "g5s1_math_01",
+        "node_id": "g5_s1_math_01",
         "speak_text": "0.8 乘 5 等于多少？",
         "speak_lang": "zh-CN",
         "phonetic": "提示：先算 8 × 5 = 40，再点上小数点",
@@ -1556,7 +1556,7 @@
       },
       {
         "id": "g5s1_ma_02",
-        "node_id": "g5s1_math_01",
+        "node_id": "g5_s1_math_01",
         "speak_text": "2.5 乘 0.4 等于多少？",
         "speak_lang": "zh-CN",
         "phonetic": "提示：先算 25 × 4 = 100，再看一共有两位小数",
@@ -1580,7 +1580,7 @@
       },
       {
         "id": "g5s1_ma_03",
-        "node_id": "g5s1_math_01",
+        "node_id": "g5_s1_math_01",
         "speak_text": "3.6 除以 0.9 等于多少？",
         "speak_lang": "zh-CN",
         "phonetic": "提示：根据商不变的性质，把除数变成整数",
@@ -1604,7 +1604,7 @@
       },
       {
         "id": "g5s1_ma_04",
-        "node_id": "g5s1_math_01",
+        "node_id": "g5_s1_math_01",
         "speak_text": "4.5 除以 3 等于多少？",
         "speak_lang": "zh-CN",
         "phonetic": "提示：整数部分除完，商的小数点要和被除数的小数点对齐",
@@ -1628,7 +1628,7 @@
       },
       {
         "id": "g5s1_ma_05",
-        "node_id": "g5s1_math_01",
+        "node_id": "g5_s1_math_01",
         "speak_text": "每千克苹果 8 元，买 3.5 千克要付多少元？",
         "speak_lang": "zh-CN",
         "phonetic": "提示：单价 × 数量 = 总价",
@@ -1652,7 +1652,7 @@
       },
       {
         "id": "g5s1_ma_06",
-        "node_id": "g5s1_math_01",
+        "node_id": "g5_s1_math_01",
         "speak_text": "3.14 乘 2 等于多少？",
         "speak_lang": "zh-CN",
         "phonetic": "提示：先算 314 × 2，再点两位小数",
@@ -1676,7 +1676,7 @@
       },
       {
         "id": "g5s1_ma_07",
-        "node_id": "g5s1_math_01",
+        "node_id": "g5_s1_math_01",
         "speak_text": "0.25 乘 4 等于多少？",
         "speak_lang": "zh-CN",
         "phonetic": "提示：25 × 4 = 100",
@@ -1700,7 +1700,7 @@
       },
       {
         "id": "g5s1_ma_08",
-        "node_id": "g5s1_math_01",
+        "node_id": "g5_s1_math_01",
         "speak_text": "一个数乘 0.5，相当于把这个数怎么样？",
         "speak_lang": "zh-CN",
         "phonetic": "提示：0.5 等于二分之一",
@@ -1724,7 +1724,7 @@
       },
       {
         "id": "g5s1_ma_09",
-        "node_id": "g5s1_math_01",
+        "node_id": "g5_s1_math_01",
         "speak_text": "7.2 除以 0.8 等于多少？",
         "speak_lang": "zh-CN",
         "phonetic": "听力提示：7.2 ÷ 0.8",
@@ -1748,7 +1748,7 @@
       },
       {
         "id": "g5s1_ma_10",
-        "node_id": "g5s1_math_01",
+        "node_id": "g5_s1_math_01",
         "speak_text": "1 除以 3 的商用循环小数表示是什么？",
         "speak_lang": "zh-CN",
         "phonetic": "提示：1 ÷ 3 的商是无限重复的 3",
@@ -1773,7 +1773,7 @@
     ]
   },
   {
-    "id": "g5s1_math_02",
+    "id": "g5_s1_math_02",
     "subject": "math",
     "grade": 5,
     "semester": 1,
@@ -1783,7 +1783,7 @@
     "questions": [
       {
         "id": "g5s1_ma_11",
-        "node_id": "g5s1_math_02",
+        "node_id": "g5_s1_math_02",
         "speak_text": "方程 3x 等于 12 的解是什么？",
         "speak_lang": "zh-CN",
         "phonetic": "提示：方程两边同时除以 3",
@@ -1807,7 +1807,7 @@
       },
       {
         "id": "g5s1_ma_12",
-        "node_id": "g5s1_math_02",
+        "node_id": "g5_s1_math_02",
         "speak_text": "方程 x 加 5 等于 12 的解是什么？",
         "speak_lang": "zh-CN",
         "phonetic": "提示：方程两边同时减去 5",
@@ -1831,7 +1831,7 @@
       },
       {
         "id": "g5s1_ma_13",
-        "node_id": "g5s1_math_02",
+        "node_id": "g5_s1_math_02",
         "speak_text": "下面哪个是方程？",
         "speak_lang": "zh-CN",
         "phonetic": "提示：方程必须含有未知数，而且是等式",
@@ -1855,7 +1855,7 @@
       },
       {
         "id": "g5s1_ma_14",
-        "node_id": "g5s1_math_02",
+        "node_id": "g5_s1_math_02",
         "speak_text": "平行四边形的面积公式是什么？",
         "speak_lang": "zh-CN",
         "phonetic": "提示：把平行四边形剪拼成长方形来推导",
@@ -1879,7 +1879,7 @@
       },
       {
         "id": "g5s1_ma_15",
-        "node_id": "g5s1_math_02",
+        "node_id": "g5_s1_math_02",
         "speak_text": "一个平行四边形底 6 厘米、高 4 厘米，面积是多少？",
         "speak_lang": "zh-CN",
         "phonetic": "提示：用底乘高",
@@ -1903,7 +1903,7 @@
       },
       {
         "id": "g5s1_ma_16",
-        "node_id": "g5s1_math_02",
+        "node_id": "g5_s1_math_02",
         "speak_text": "一个三角形底 8 分米、高 5 分米，面积是多少平方分米？",
         "speak_lang": "zh-CN",
         "phonetic": "提示：三角形面积 = 底 × 高 ÷ 2",
@@ -1927,7 +1927,7 @@
       },
       {
         "id": "g5s1_ma_17",
-        "node_id": "g5s1_math_02",
+        "node_id": "g5_s1_math_02",
         "speak_text": "一个梯形上底 4 米、下底 6 米、高 3 米，面积是多少平方米？",
         "speak_lang": "zh-CN",
         "phonetic": "提示：梯形面积 =（上底 + 下底）× 高 ÷ 2",
@@ -1951,7 +1951,7 @@
       },
       {
         "id": "g5s1_ma_18",
-        "node_id": "g5s1_math_02",
+        "node_id": "g5_s1_math_02",
         "speak_text": "三角形的面积公式是什么？",
         "speak_lang": "zh-CN",
         "phonetic": "提示：两个完全一样的三角形可以拼成一个平行四边形",
@@ -1975,7 +1975,7 @@
       },
       {
         "id": "g5s1_ma_19",
-        "node_id": "g5s1_math_02",
+        "node_id": "g5_s1_math_02",
         "speak_text": "一个平行四边形底 5 米、高 4 米，面积是多少平方米？",
         "speak_lang": "zh-CN",
         "phonetic": "听力提示：底 5 米，高 4 米",
@@ -1999,7 +1999,7 @@
       },
       {
         "id": "g5s1_ma_20",
-        "node_id": "g5s1_math_02",
+        "node_id": "g5_s1_math_02",
         "speak_text": "如果 2x 等于 8，那么 x 加 3 等于多少？",
         "speak_lang": "zh-CN",
         "phonetic": "提示：先求出 x 的值",

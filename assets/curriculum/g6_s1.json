@@ -1,6 +1,6 @@
 [
   {
-    "id": "g6s1_pinyin_01",
+    "id": "g6_s1_pinyin_01",
     "subject": "pinyin",
     "grade": 6,
     "semester": 1,
@@ -10,7 +10,7 @@
     "questions": [
       {
         "id": "g6s1_py_01",
-        "node_id": "g6s1_pinyin_01",
+        "node_id": "g6_s1_pinyin_01",
         "speak_text": "宿营地",
         "speak_lang": "zh-CN",
         "phonetic": "提示：这里表示住宿、过夜",
@@ -34,7 +34,7 @@
       },
       {
         "id": "g6s1_py_02",
-        "node_id": "g6s1_pinyin_01",
+        "node_id": "g6_s1_pinyin_01",
         "speak_text": "人参",
         "speak_lang": "zh-CN",
         "phonetic": "提示：这是一种名贵药材",
@@ -58,7 +58,7 @@
       },
       {
         "id": "g6s1_py_03",
-        "node_id": "g6s1_pinyin_01",
+        "node_id": "g6_s1_pinyin_01",
         "speak_text": "劲敌",
         "speak_lang": "zh-CN",
         "phonetic": "提示：这里表示强有力的",
@@ -82,7 +82,7 @@
       },
       {
         "id": "g6s1_py_04",
-        "node_id": "g6s1_pinyin_01",
+        "node_id": "g6_s1_pinyin_01",
         "speak_text": "扁舟",
         "speak_lang": "zh-CN",
         "phonetic": "提示：这里指小船",
@@ -106,7 +106,7 @@
       },
       {
         "id": "g6s1_py_05",
-        "node_id": "g6s1_pinyin_01",
+        "node_id": "g6_s1_pinyin_01",
         "speak_text": "卷起",
         "speak_lang": "zh-CN",
         "phonetic": "提示：这里表示把东西弯成圆筒形",
@@ -130,7 +130,7 @@
       },
       {
         "id": "g6s1_py_06",
-        "node_id": "g6s1_pinyin_01",
+        "node_id": "g6_s1_pinyin_01",
         "speak_text": "曲子",
         "speak_lang": "zh-CN",
         "phonetic": "提示：这里指歌曲、乐曲",
@@ -154,7 +154,7 @@
       },
       {
         "id": "g6s1_py_07",
-        "node_id": "g6s1_pinyin_01",
+        "node_id": "g6_s1_pinyin_01",
         "speak_text": "散漫",
         "speak_lang": "zh-CN",
         "phonetic": "提示：这里表示不集中、随意",
@@ -178,7 +178,7 @@
       },
       {
         "id": "g6s1_py_08",
-        "node_id": "g6s1_pinyin_01",
+        "node_id": "g6_s1_pinyin_01",
         "speak_text": "差事",
         "speak_lang": "zh-CN",
         "phonetic": "提示：这里表示被派去做的事",
@@ -202,7 +202,7 @@
       },
       {
         "id": "g6s1_py_09",
-        "node_id": "g6s1_pinyin_01",
+        "node_id": "g6_s1_pinyin_01",
         "speak_text": "劲敌",
         "speak_lang": "zh-CN",
         "phonetic": "听力提示：劲敌 jìng dí",
@@ -226,7 +226,7 @@
       },
       {
         "id": "g6s1_py_10",
-        "node_id": "g6s1_pinyin_01",
+        "node_id": "g6_s1_pinyin_01",
         "speak_text": "扁舟",
         "speak_lang": "zh-CN",
         "phonetic": "跟读提示：扁舟 piān zhōu（“扁”读 piān）",
@@ -246,7 +246,7 @@
     ]
   },
   {
-    "id": "g6s1_pinyin_02",
+    "id": "g6_s1_pinyin_02",
     "subject": "pinyin",
     "grade": 6,
     "semester": 1,
@@ -256,7 +256,7 @@
     "questions": [
       {
         "id": "g6s1_py_11",
-        "node_id": "g6s1_pinyin_02",
+        "node_id": "g6_s1_pinyin_02",
         "speak_text": "戛然而止",
         "speak_lang": "zh-CN",
         "phonetic": "提示：这个字表示突然停止",
@@ -280,7 +280,7 @@
       },
       {
         "id": "g6s1_py_12",
-        "node_id": "g6s1_pinyin_02",
+        "node_id": "g6_s1_pinyin_02",
         "speak_text": "惟妙惟肖",
         "speak_lang": "zh-CN",
         "phonetic": "提示：这里表示相似、逼真",
@@ -304,7 +304,7 @@
       },
       {
         "id": "g6s1_py_13",
-        "node_id": "g6s1_pinyin_02",
+        "node_id": "g6_s1_pinyin_02",
         "speak_text": "栩栩如生",
         "speak_lang": "zh-CN",
         "phonetic": "提示：这个词形容形象逼真",
@@ -328,7 +328,7 @@
       },
       {
         "id": "g6s1_py_14",
-        "node_id": "g6s1_pinyin_02",
+        "node_id": "g6_s1_pinyin_02",
         "speak_text": "余音绕梁",
         "speak_lang": "zh-CN",
         "phonetic": "提示：这里表示环绕",
@@ -352,7 +352,7 @@
       },
       {
         "id": "g6s1_py_15",
-        "node_id": "g6s1_pinyin_02",
+        "node_id": "g6_s1_pinyin_02",
         "speak_text": "字正腔圆",
         "speak_lang": "zh-CN",
         "phonetic": "提示：这个字表示说话的声音、调子",
@@ -376,7 +376,7 @@
       },
       {
         "id": "g6s1_py_16",
-        "node_id": "g6s1_pinyin_02",
+        "node_id": "g6_s1_pinyin_02",
         "speak_text": "别出心裁",
         "speak_lang": "zh-CN",
         "phonetic": "提示：这个词表示想法独特、与众不同",
@@ -400,7 +400,7 @@
       },
       {
         "id": "g6s1_py_17",
-        "node_id": "g6s1_pinyin_02",
+        "node_id": "g6_s1_pinyin_02",
         "speak_text": "津津有味",
         "speak_lang": "zh-CN",
         "phonetic": "提示：这个词形容很有兴趣",
@@ -424,7 +424,7 @@
       },
       {
         "id": "g6s1_py_18",
-        "node_id": "g6s1_pinyin_02",
+        "node_id": "g6_s1_pinyin_02",
         "speak_text": "雅俗共赏",
         "speak_lang": "zh-CN",
         "phonetic": "提示：和“雅”相对，指普通大众",
@@ -448,7 +448,7 @@
       },
       {
         "id": "g6s1_py_19",
-        "node_id": "g6s1_pinyin_02",
+        "node_id": "g6_s1_pinyin_02",
         "speak_text": "惟妙惟肖",
         "speak_lang": "zh-CN",
         "phonetic": "听力提示：惟妙惟肖 wéi miào wéi xiào",
@@ -472,7 +472,7 @@
       },
       {
         "id": "g6s1_py_20",
-        "node_id": "g6s1_pinyin_02",
+        "node_id": "g6_s1_pinyin_02",
         "speak_text": "栩栩如生",
         "speak_lang": "zh-CN",
         "phonetic": "跟读提示：栩栩如生 xǔ xǔ rú shēng",
@@ -492,7 +492,7 @@
     ]
   },
   {
-    "id": "g6s1_chinese_01",
+    "id": "g6_s1_chinese_01",
     "subject": "chinese",
     "grade": 6,
     "semester": 1,
@@ -502,7 +502,7 @@
     "questions": [
       {
         "id": "g6s1_zh_01",
-        "node_id": "g6s1_chinese_01",
+        "node_id": "g6_s1_chinese_01",
         "speak_text": "孟浩然",
         "speak_lang": "zh-CN",
         "phonetic": "提示：他是唐代山水田园诗人",
@@ -526,7 +526,7 @@
       },
       {
         "id": "g6s1_zh_02",
-        "node_id": "g6s1_chinese_01",
+        "node_id": "g6_s1_chinese_01",
         "speak_text": "野旷天低树，江清月近人",
         "speak_lang": "zh-CN",
         "phonetic": "提示：原野非常辽阔",
@@ -550,7 +550,7 @@
       },
       {
         "id": "g6s1_zh_03",
-        "node_id": "g6s1_chinese_01",
+        "node_id": "g6_s1_chinese_01",
         "speak_text": "黑云翻墨未遮山，白雨跳珠乱入船",
         "speak_lang": "zh-CN",
         "phonetic": "提示：这首诗写夏天西湖上的骤雨",
@@ -574,7 +574,7 @@
       },
       {
         "id": "g6s1_zh_04",
-        "node_id": "g6s1_chinese_01",
+        "node_id": "g6_s1_chinese_01",
         "speak_text": "稻花香里说丰年，听取蛙声一片",
         "speak_lang": "zh-CN",
         "phonetic": "提示：这首词写的是乡村夏夜的景色",
@@ -598,7 +598,7 @@
       },
       {
         "id": "g6s1_zh_05",
-        "node_id": "g6s1_chinese_01",
+        "node_id": "g6_s1_chinese_01",
         "speak_text": "西江月",
         "speak_lang": "zh-CN",
         "phonetic": "提示：它规定词的曲调和字数",
@@ -622,7 +622,7 @@
       },
       {
         "id": "g6s1_zh_06",
-        "node_id": "g6s1_chinese_01",
+        "node_id": "g6_s1_chinese_01",
         "speak_text": "老舍",
         "speak_lang": "zh-CN",
         "phonetic": "提示：他还写了《猫》《北京的春节》",
@@ -646,7 +646,7 @@
       },
       {
         "id": "g6s1_zh_07",
-        "node_id": "g6s1_chinese_01",
+        "node_id": "g6_s1_chinese_01",
         "speak_text": "宗璞",
         "speak_lang": "zh-CN",
         "phonetic": "提示：她是当代女作家，课文由丁香花想到了人生的“结”",
@@ -670,7 +670,7 @@
       },
       {
         "id": "g6s1_zh_08",
-        "node_id": "g6s1_chinese_01",
+        "node_id": "g6_s1_chinese_01",
         "speak_text": "野旷天低树，江清月近人。",
         "speak_lang": "zh-CN",
         "phonetic": "读音提示：yě kuàng tiān dī shù jiāng qīng yuè jìn rén",
@@ -699,7 +699,7 @@
       },
       {
         "id": "g6s1_zh_09",
-        "node_id": "g6s1_chinese_01",
+        "node_id": "g6_s1_chinese_01",
         "speak_text": "黑云翻墨未遮山",
         "speak_lang": "zh-CN",
         "phonetic": "听力提示：黑云翻墨未遮山",
@@ -723,7 +723,7 @@
       },
       {
         "id": "g6s1_zh_10",
-        "node_id": "g6s1_chinese_01",
+        "node_id": "g6_s1_chinese_01",
         "speak_text": "稻花香里说丰年",
         "speak_lang": "zh-CN",
         "phonetic": "读音提示：dào huā xiāng lǐ shuō fēng nián",
@@ -749,7 +749,7 @@
     ]
   },
   {
-    "id": "g6s1_chinese_02",
+    "id": "g6_s1_chinese_02",
     "subject": "chinese",
     "grade": 6,
     "semester": 1,
@@ -759,7 +759,7 @@
     "questions": [
       {
         "id": "g6s1_zh_11",
-        "node_id": "g6s1_chinese_02",
+        "node_id": "g6_s1_chinese_02",
         "speak_text": "毛泽东",
         "speak_lang": "zh-CN",
         "phonetic": "提示：这首诗写于红军长征途中",
@@ -783,7 +783,7 @@
       },
       {
         "id": "g6s1_zh_12",
-        "node_id": "g6s1_chinese_02",
+        "node_id": "g6_s1_chinese_02",
         "speak_text": "红军不怕远征难，万水千山只等闲",
         "speak_lang": "zh-CN",
         "phonetic": "提示：在红军眼里，万水千山都不算什么",
@@ -807,7 +807,7 @@
       },
       {
         "id": "g6s1_zh_13",
-        "node_id": "g6s1_chinese_02",
+        "node_id": "g6_s1_chinese_02",
         "speak_text": "开国大典",
         "speak_lang": "zh-CN",
         "phonetic": "提示：中华人民共和国成立的那一年",
@@ -831,7 +831,7 @@
       },
       {
         "id": "g6s1_zh_14",
-        "node_id": "g6s1_chinese_02",
+        "node_id": "g6_s1_chinese_02",
         "speak_text": "狼牙山五壮士",
         "speak_lang": "zh-CN",
         "phonetic": "提示：他们把敌人引向绝路，掩护群众和部队转移",
@@ -855,7 +855,7 @@
       },
       {
         "id": "g6s1_zh_15",
-        "node_id": "g6s1_chinese_02",
+        "node_id": "g6_s1_chinese_02",
         "speak_text": "伯牙鼓琴",
         "speak_lang": "zh-CN",
         "phonetic": "提示：钟子期能听懂伯牙琴声中的心意",
@@ -879,7 +879,7 @@
       },
       {
         "id": "g6s1_zh_16",
-        "node_id": "g6s1_chinese_02",
+        "node_id": "g6_s1_chinese_02",
         "speak_text": "以为世无足复为鼓琴者",
         "speak_lang": "zh-CN",
         "phonetic": "提示：伯牙认为世上再也没有值得为之弹琴的人",
@@ -903,7 +903,7 @@
       },
       {
         "id": "g6s1_zh_17",
-        "node_id": "g6s1_chinese_02",
+        "node_id": "g6_s1_chinese_02",
         "speak_text": "苏轼",
         "speak_lang": "zh-CN",
         "phonetic": "提示：他是宋代文学家，号东坡居士",
@@ -927,7 +927,7 @@
       },
       {
         "id": "g6s1_zh_18",
-        "node_id": "g6s1_chinese_02",
+        "node_id": "g6_s1_chinese_02",
         "speak_text": "耕当问奴，织当问婢",
         "speak_lang": "zh-CN",
         "phonetic": "提示：这句话在说耕田要问农夫，织布要问织女",
@@ -951,7 +951,7 @@
       },
       {
         "id": "g6s1_zh_19",
-        "node_id": "g6s1_chinese_02",
+        "node_id": "g6_s1_chinese_02",
         "speak_text": "金沙水拍云崖暖",
         "speak_lang": "zh-CN",
         "phonetic": "听力提示：金沙水拍云崖暖",
@@ -975,7 +975,7 @@
       },
       {
         "id": "g6s1_zh_20",
-        "node_id": "g6s1_chinese_02",
+        "node_id": "g6_s1_chinese_02",
         "speak_text": "万水千山只等闲",
         "speak_lang": "zh-CN",
         "phonetic": "读音提示：wàn shuǐ qiān shān zhǐ děng xián",
@@ -1003,7 +1003,7 @@
     ]
   },
   {
-    "id": "g6s1_english_01",
+    "id": "g6_s1_english_01",
     "subject": "english",
     "grade": 6,
     "semester": 1,
@@ -1013,7 +1013,7 @@
     "questions": [
       {
         "id": "g6s1_en_01",
-        "node_id": "g6s1_english_01",
+        "node_id": "g6_s1_english_01",
         "speak_text": "Where is the museum?",
         "speak_lang": "en-US",
         "phonetic": "提示：问地点要回答它在哪儿",
@@ -1037,7 +1037,7 @@
       },
       {
         "id": "g6s1_en_02",
-        "node_id": "g6s1_english_01",
+        "node_id": "g6_s1_english_01",
         "speak_text": "go straight",
         "speak_lang": "en-US",
         "phonetic": "提示：straight 是“直的”",
@@ -1061,7 +1061,7 @@
       },
       {
         "id": "g6s1_en_03",
-        "node_id": "g6s1_english_01",
+        "node_id": "g6_s1_english_01",
         "speak_text": "post office",
         "speak_lang": "en-US",
         "phonetic": "提示：post 是“邮件”",
@@ -1085,7 +1085,7 @@
       },
       {
         "id": "g6s1_en_04",
-        "node_id": "g6s1_english_01",
+        "node_id": "g6_s1_english_01",
         "speak_text": "Turn right at the cinema.",
         "speak_lang": "en-US",
         "phonetic": "提示：turn right 是“右转”，at the cinema 是“在电影院”",
@@ -1109,7 +1109,7 @@
       },
       {
         "id": "g6s1_en_05",
-        "node_id": "g6s1_english_01",
+        "node_id": "g6_s1_english_01",
         "speak_text": "hospital",
         "speak_lang": "en-US",
         "phonetic": "提示：看病的地方",
@@ -1133,7 +1133,7 @@
       },
       {
         "id": "g6s1_en_06",
-        "node_id": "g6s1_english_01",
+        "node_id": "g6_s1_english_01",
         "speak_text": "Where is the library?",
         "speak_lang": "en-US",
         "phonetic": "提示：用方位介词短语回答位置",
@@ -1157,7 +1157,7 @@
       },
       {
         "id": "g6s1_en_07",
-        "node_id": "g6s1_english_01",
+        "node_id": "g6_s1_english_01",
         "speak_text": "bookstore",
         "speak_lang": "en-US",
         "phonetic": "提示：store 是“商店”",
@@ -1181,7 +1181,7 @@
       },
       {
         "id": "g6s1_en_08",
-        "node_id": "g6s1_english_01",
+        "node_id": "g6_s1_english_01",
         "speak_text": "The museum is next to the bookstore.",
         "speak_lang": "en-US",
         "phonetic": "提示：next to 是“在……旁边”",
@@ -1216,7 +1216,7 @@
       },
       {
         "id": "g6s1_en_09",
-        "node_id": "g6s1_english_01",
+        "node_id": "g6_s1_english_01",
         "speak_text": "hospital",
         "speak_lang": "en-US",
         "phonetic": "听力提示：hospital /ˈhɒspɪtl/（医院）",
@@ -1240,7 +1240,7 @@
       },
       {
         "id": "g6s1_en_10",
-        "node_id": "g6s1_english_01",
+        "node_id": "g6_s1_english_01",
         "speak_text": "Where is the museum?",
         "speak_lang": "en-US",
         "phonetic": "跟读提示：Where is the museum?（博物馆在哪里？）",
@@ -1260,7 +1260,7 @@
     ]
   },
   {
-    "id": "g6s1_english_02",
+    "id": "g6_s1_english_02",
     "subject": "english",
     "grade": 6,
     "semester": 1,
@@ -1270,7 +1270,7 @@
     "questions": [
       {
         "id": "g6s1_en_11",
-        "node_id": "g6s1_english_02",
+        "node_id": "g6_s1_english_02",
         "speak_text": "What are your hobbies?",
         "speak_lang": "en-US",
         "phonetic": "提示：hobbies 是 hobby 的复数",
@@ -1294,7 +1294,7 @@
       },
       {
         "id": "g6s1_en_12",
-        "node_id": "g6s1_english_02",
+        "node_id": "g6_s1_english_02",
         "speak_text": "He likes playing football.",
         "speak_lang": "en-US",
         "phonetic": "提示：He 后面动词要加 -s",
@@ -1318,7 +1318,7 @@
       },
       {
         "id": "g6s1_en_13",
-        "node_id": "g6s1_english_02",
+        "node_id": "g6_s1_english_02",
         "speak_text": "Do you like dancing?",
         "speak_lang": "en-US",
         "phonetic": "提示：用 do 提问就用 do 回答",
@@ -1342,7 +1342,7 @@
       },
       {
         "id": "g6s1_en_14",
-        "node_id": "g6s1_english_02",
+        "node_id": "g6_s1_english_02",
         "speak_text": "studies",
         "speak_lang": "en-US",
         "phonetic": "提示：辅音字母加 y 结尾，变第三人称单数时变 y 为 i 加 es",
@@ -1366,7 +1366,7 @@
       },
       {
         "id": "g6s1_en_15",
-        "node_id": "g6s1_english_02",
+        "node_id": "g6_s1_english_02",
         "speak_text": "What does he do?",
         "speak_lang": "en-US",
         "phonetic": "提示：这个句型在问职业",
@@ -1390,7 +1390,7 @@
       },
       {
         "id": "g6s1_en_16",
-        "node_id": "g6s1_english_02",
+        "node_id": "g6_s1_english_02",
         "speak_text": "factory worker",
         "speak_lang": "en-US",
         "phonetic": "提示：factory 是“工厂”，worker 是“工人”",
@@ -1414,7 +1414,7 @@
       },
       {
         "id": "g6s1_en_17",
-        "node_id": "g6s1_english_02",
+        "node_id": "g6_s1_english_02",
         "speak_text": "Where does your mother work?",
         "speak_lang": "en-US",
         "phonetic": "提示：问工作地点要用 in/at...",
@@ -1438,7 +1438,7 @@
       },
       {
         "id": "g6s1_en_18",
-        "node_id": "g6s1_english_02",
+        "node_id": "g6_s1_english_02",
         "speak_text": "What are your hobbies?",
         "speak_lang": "en-US",
         "phonetic": "提示：hobbies 用复数",
@@ -1467,7 +1467,7 @@
       },
       {
         "id": "g6s1_en_19",
-        "node_id": "g6s1_english_02",
+        "node_id": "g6_s1_english_02",
         "speak_text": "hobby",
         "speak_lang": "en-US",
         "phonetic": "听力提示：hobby /ˈhɒbi/（爱好）",
@@ -1491,7 +1491,7 @@
       },
       {
         "id": "g6s1_en_20",
-        "node_id": "g6s1_english_02",
+        "node_id": "g6_s1_english_02",
         "speak_text": "What are your hobbies?",
         "speak_lang": "en-US",
         "phonetic": "跟读提示：What are your hobbies?（你的爱好是什么？）",
@@ -1511,7 +1511,7 @@
     ]
   },
   {
-    "id": "g6s1_math_01",
+    "id": "g6_s1_math_01",
     "subject": "math",
     "grade": 6,
     "semester": 1,
@@ -1521,7 +1521,7 @@
     "questions": [
       {
         "id": "g6s1_ma_01",
-        "node_id": "g6s1_math_01",
+        "node_id": "g6_s1_math_01",
         "speak_text": "三分之二乘四分之三等于多少？",
         "speak_lang": "zh-CN",
         "phonetic": "提示：分子乘分子，分母乘分母，能约分的先约分",
@@ -1545,7 +1545,7 @@
       },
       {
         "id": "g6s1_ma_02",
-        "node_id": "g6s1_math_01",
+        "node_id": "g6_s1_math_01",
         "speak_text": "五分之三乘 10 等于多少？",
         "speak_lang": "zh-CN",
         "phonetic": "提示：用分子 3 × 10 作分子",
@@ -1569,7 +1569,7 @@
       },
       {
         "id": "g6s1_ma_03",
-        "node_id": "g6s1_math_01",
+        "node_id": "g6_s1_math_01",
         "speak_text": "二分之一的倒数是多少？",
         "speak_lang": "zh-CN",
         "phonetic": "提示：乘积是 1 的两个数互为倒数",
@@ -1593,7 +1593,7 @@
       },
       {
         "id": "g6s1_ma_04",
-        "node_id": "g6s1_math_01",
+        "node_id": "g6_s1_math_01",
         "speak_text": "五分之四除以 2 等于多少？",
         "speak_lang": "zh-CN",
         "phonetic": "提示：除以一个数等于乘这个数的倒数",
@@ -1617,7 +1617,7 @@
       },
       {
         "id": "g6s1_ma_05",
-        "node_id": "g6s1_math_01",
+        "node_id": "g6_s1_math_01",
         "speak_text": "6 除以四分之三等于多少？",
         "speak_lang": "zh-CN",
         "phonetic": "提示：除以 3/4 等于乘 4/3",
@@ -1641,7 +1641,7 @@
       },
       {
         "id": "g6s1_ma_06",
-        "node_id": "g6s1_math_01",
+        "node_id": "g6_s1_math_01",
         "speak_text": "把 10 克盐溶解在 90 克水中，盐和水的质量比是多少？",
         "speak_lang": "zh-CN",
         "phonetic": "提示：比的前项是盐，后项是水",
@@ -1665,7 +1665,7 @@
       },
       {
         "id": "g6s1_ma_07",
-        "node_id": "g6s1_math_01",
+        "node_id": "g6_s1_math_01",
         "speak_text": "12 比 18 的最简整数比是多少？",
         "speak_lang": "zh-CN",
         "phonetic": "提示：前项和后项同时除以它们的最大公因数 6",
@@ -1689,7 +1689,7 @@
       },
       {
         "id": "g6s1_ma_08",
-        "node_id": "g6s1_math_01",
+        "node_id": "g6_s1_math_01",
         "speak_text": "一个比的比值是四分之三，前项乘 2，后项不变，比值会怎样？",
         "speak_lang": "zh-CN",
         "phonetic": "提示：前项变大，比值也变大",
@@ -1713,7 +1713,7 @@
       },
       {
         "id": "g6s1_ma_09",
-        "node_id": "g6s1_math_01",
+        "node_id": "g6_s1_math_01",
         "speak_text": "二分之一乘三分之二等于多少？",
         "speak_lang": "zh-CN",
         "phonetic": "听力提示：二分之一乘三分之二",
@@ -1737,7 +1737,7 @@
       },
       {
         "id": "g6s1_ma_10",
-        "node_id": "g6s1_math_01",
+        "node_id": "g6_s1_math_01",
         "speak_text": "甲数是乙数的五分之二，乙数是甲数的几分之几？",
         "speak_lang": "zh-CN",
         "phonetic": "提示：把甲数看作 2 份，乙数看作 5 份",
@@ -1762,7 +1762,7 @@
     ]
   },
   {
-    "id": "g6s1_math_02",
+    "id": "g6_s1_math_02",
     "subject": "math",
     "grade": 6,
     "semester": 1,
@@ -1772,7 +1772,7 @@
     "questions": [
       {
         "id": "g6s1_ma_11",
-        "node_id": "g6s1_math_02",
+        "node_id": "g6_s1_math_02",
         "speak_text": "一个圆的半径是 3 厘米，直径是多少？",
         "speak_lang": "zh-CN",
         "phonetic": "提示：直径是半径的 2 倍",
@@ -1796,7 +1796,7 @@
       },
       {
         "id": "g6s1_ma_12",
-        "node_id": "g6s1_math_02",
+        "node_id": "g6_s1_math_02",
         "speak_text": "圆的周长公式是什么？",
         "speak_lang": "zh-CN",
         "phonetic": "提示：周长与直径的比是圆周率 π",
@@ -1820,7 +1820,7 @@
       },
       {
         "id": "g6s1_ma_13",
-        "node_id": "g6s1_math_02",
+        "node_id": "g6_s1_math_02",
         "speak_text": "一个圆的半径是 2 厘米，面积是多少平方厘米？",
         "speak_lang": "zh-CN",
         "phonetic": "提示：圆的面积 S = πr²",
@@ -1844,7 +1844,7 @@
       },
       {
         "id": "g6s1_ma_14",
-        "node_id": "g6s1_math_02",
+        "node_id": "g6_s1_math_02",
         "speak_text": "圆的直径扩大到原来的 2 倍，周长会怎样？",
         "speak_lang": "zh-CN",
         "phonetic": "提示：圆的周长和直径成正比例关系",
@@ -1868,7 +1868,7 @@
       },
       {
         "id": "g6s1_ma_15",
-        "node_id": "g6s1_math_02",
+        "node_id": "g6_s1_math_02",
         "speak_text": "百分之二十五化成小数是多少？",
         "speak_lang": "zh-CN",
         "phonetic": "提示：百分数化小数，去掉百分号，小数点左移两位",
@@ -1892,7 +1892,7 @@
       },
       {
         "id": "g6s1_ma_16",
-        "node_id": "g6s1_math_02",
+        "node_id": "g6_s1_math_02",
         "speak_text": "四分之三化成百分数是多少？",
         "speak_lang": "zh-CN",
         "phonetic": "提示：先化成小数 0.75",
@@ -1916,7 +1916,7 @@
       },
       {
         "id": "g6s1_ma_17",
-        "node_id": "g6s1_math_02",
+        "node_id": "g6_s1_math_02",
         "speak_text": "一件商品原价 100 元，打八折后的价格是多少元？",
         "speak_lang": "zh-CN",
         "phonetic": "提示：打八折就是按原价的 80% 出售",
@@ -1940,7 +1940,7 @@
       },
       {
         "id": "g6s1_ma_18",
-        "node_id": "g6s1_math_02",
+        "node_id": "g6_s1_math_02",
         "speak_text": "40 的百分之二十五是多少？",
         "speak_lang": "zh-CN",
         "phonetic": "提示：求一个数的百分之几用乘法",
@@ -1964,7 +1964,7 @@
       },
       {
         "id": "g6s1_ma_19",
-        "node_id": "g6s1_math_02",
+        "node_id": "g6_s1_math_02",
         "speak_text": "一个圆的直径是 10 厘米，半径是多少厘米？",
         "speak_lang": "zh-CN",
         "phonetic": "听力提示：直径 10 厘米",
@@ -1988,7 +1988,7 @@
       },
       {
         "id": "g6s1_ma_20",
-        "node_id": "g6s1_math_02",
+        "node_id": "g6_s1_math_02",
         "speak_text": "要表示各部分数量与总数之间的关系，最好选用什么？",
         "speak_lang": "zh-CN",
         "phonetic": "提示：扇形统计图能清楚表示各部分占总数的百分比",
