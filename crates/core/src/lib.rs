@@ -125,6 +125,37 @@ mod tests {
     }
 
     #[test]
+    fn grade3_banks_parse_with_expected_counts() {
+        for raw in [
+            include_str!("../../../assets/curriculum/g3_s1.json"),
+            include_str!("../../../assets/curriculum/g3_s2.json"),
+        ] {
+            let lessons = load_lessons_from_json(raw).expect("g3 bank should parse cleanly");
+            assert_eq!(lessons.len(), 8);
+            assert_eq!(lessons.iter().map(|l| l.questions.len()).sum::<usize>(), 80);
+            assert!(lessons.iter().all(|l| l.grade == 3));
+            for lesson in &lessons {
+                for q in &lesson.questions {
+                    let audio_key = q.audio_key.as_deref().unwrap_or("");
+                    assert!(
+                        audio_key.starts_with("audio/") && audio_key.ends_with(".mp3"),
+                        "题目 {} 缺少可用的 audio_key",
+                        q.id
+                    );
+                    if !q.audio_only {
+                        let prompt_key = q.prompt_audio_key.as_deref().unwrap_or("");
+                        assert!(
+                            prompt_key.starts_with("audio/prompt/") && prompt_key.ends_with(".mp3"),
+                            "题目 {} 缺少可用的 prompt_audio_key",
+                            q.id
+                        );
+                    }
+                }
+            }
+        }
+    }
+
+    #[test]
     fn progress_stops_when_all_lessons_completed() {
         let raw = include_str!("../../../assets/curriculum/g1_s1.json");
         let lessons = load_lessons_from_json(raw).unwrap();

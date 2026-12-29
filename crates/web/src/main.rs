@@ -48,6 +48,18 @@ const BANKS: &[Bank] = &[
         emoji: "🌳",
         json: include_str!("../../../assets/curriculum/g2_s2.json"),
     },
+    Bank {
+        id: "g3_s1",
+        label: "三年级上册",
+        emoji: "🍁",
+        json: include_str!("../../../assets/curriculum/g3_s1.json"),
+    },
+    Bank {
+        id: "g3_s2",
+        label: "三年级下册",
+        emoji: "🌾",
+        json: include_str!("../../../assets/curriculum/g3_s2.json"),
+    },
 ];
 
 fn load_bank_index() -> usize {
@@ -431,7 +443,7 @@ fn App() -> Element {
                                         div { class: "text-sm font-extrabold text-slate-700", "🎒 选择课本" }
                                         span { class: "text-xs font-bold text-slate-400", "每册进度分别保存" }
                                     }
-                                    div { class: "grid grid-cols-2 sm:grid-cols-4 gap-2.5",
+                                    div { class: "grid grid-cols-2 sm:grid-cols-3 gap-2.5",
                                         for (idx, b) in BANKS.iter().enumerate() {
                                             {
                                                 let selected = *bank_index.read() == idx;

@@ -1,0 +1,2083 @@
+[
+  {
+    "id": "g3_s1_pinyin_01",
+    "subject": "pinyin",
+    "grade": 3,
+    "semester": 1,
+    "title": "多音字大闯关",
+    "subtitle": "三年级上册常见多音字的读音辨析",
+    "xp": 25,
+    "questions": [
+      {
+        "id": "g3s1_py_01",
+        "node_id": "g3_s1_pinyin_01",
+        "speak_text": "长大",
+        "speak_lang": "zh-CN",
+        "phonetic": "读音提示：zhǎng dà（长大）",
+        "audio_key": "audio/g3s1_py_01.mp3",
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "“长大”的“长”读作？",
+          "options": [
+            "zhǎng",
+            "cháng",
+            "zhàng",
+            "chǎng"
+          ],
+          "correct_index": 0,
+          "hint_emoji": "🌱"
+        },
+        "explanation": "“长大”读 zhǎng dà；“长短”的“长”读 cháng。",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "prompt_audio_key": "audio/prompt/g3s1_py_01.mp3"
+      },
+      {
+        "id": "g3s1_py_02",
+        "node_id": "g3_s1_pinyin_01",
+        "speak_text": "音乐",
+        "speak_lang": "zh-CN",
+        "phonetic": "读音提示：yīn yuè（音乐）",
+        "audio_key": "audio/g3s1_py_02.mp3",
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "“音乐”的“乐”读作？",
+          "options": [
+            "yuè",
+            "lè",
+            "yào",
+            "luò"
+          ],
+          "correct_index": 0,
+          "hint_emoji": "🎵"
+        },
+        "explanation": "“音乐”读 yīn yuè；“快乐”读 kuài lè。",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "prompt_audio_key": "audio/prompt/g3s1_py_02.mp3"
+      },
+      {
+        "id": "g3s1_py_03",
+        "node_id": "g3_s1_pinyin_01",
+        "speak_text": "假期",
+        "speak_lang": "zh-CN",
+        "phonetic": "读音提示：jià qī（假期）",
+        "audio_key": "audio/g3s1_py_03.mp3",
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "“假期”的“假”读作？",
+          "options": [
+            "jià",
+            "jiǎ",
+            "jiá",
+            "jiā"
+          ],
+          "correct_index": 0,
+          "hint_emoji": "🏖️"
+        },
+        "explanation": "“假期”读 jià qī；“真假”读 zhēn jiǎ。",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "prompt_audio_key": "audio/prompt/g3s1_py_03.mp3"
+      },
+      {
+        "id": "g3s1_py_04",
+        "node_id": "g3_s1_pinyin_01",
+        "speak_text": "教书",
+        "speak_lang": "zh-CN",
+        "phonetic": "读音提示：jiāo shū（教书）",
+        "audio_key": "audio/g3s1_py_04.mp3",
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "“教书”的“教”读作？",
+          "options": [
+            "jiāo",
+            "jiào",
+            "jiáo",
+            "jiǎo"
+          ],
+          "correct_index": 0,
+          "hint_emoji": "📖"
+        },
+        "explanation": "“教书”读 jiāo shū，表示传授知识时读第一声；“教师”读 jiào。",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "prompt_audio_key": "audio/prompt/g3s1_py_04.mp3"
+      },
+      {
+        "id": "g3s1_py_05",
+        "node_id": "g3_s1_pinyin_01",
+        "speak_text": "发现 头发",
+        "speak_lang": "zh-CN",
+        "phonetic": "读音提示：fā xiàn / tóu fà",
+        "audio_key": "audio/g3s1_py_05.mp3",
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "“发现”和“头发”中“发”的读音分别是？",
+          "options": [
+            "fā / fà",
+            "fà / fā",
+            "fā / fā",
+            "fà / fà"
+          ],
+          "correct_index": 0,
+          "hint_emoji": "💇"
+        },
+        "explanation": "“发现”读 fā xiàn，“头发”读 tóu fà。",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "prompt_audio_key": "audio/prompt/g3s1_py_05.mp3"
+      },
+      {
+        "id": "g3s1_py_06",
+        "node_id": "g3_s1_pinyin_01",
+        "speak_text": "爱好",
+        "speak_lang": "zh-CN",
+        "phonetic": "读音提示：ài hào（爱好）",
+        "audio_key": "audio/g3s1_py_06.mp3",
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "下面哪个词语中的“好”读 hào？",
+          "options": [
+            "爱好",
+            "好人",
+            "好看",
+            "你好"
+          ],
+          "correct_index": 0,
+          "hint_emoji": "⭐"
+        },
+        "explanation": "“爱好”读 ài hào，表示喜欢；其余三个词中的“好”都读 hǎo。",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "prompt_audio_key": "audio/prompt/g3s1_py_06.mp3"
+      },
+      {
+        "id": "g3s1_py_07",
+        "node_id": "g3_s1_pinyin_01",
+        "speak_text": "数学",
+        "speak_lang": "zh-CN",
+        "phonetic": "听力提示：数学 shù xué",
+        "audio_key": "audio/g3s1_py_07.mp3",
+        "payload": {
+          "kind": "listening_choice",
+          "prompt": "听一听，选出正确的答案。",
+          "hint_emoji": "🎧",
+          "options": [
+            "shǔ xué",
+            "shù xué",
+            "shù xuě",
+            "sù xué"
+          ],
+          "correct_index": 1
+        },
+        "explanation": "听到的是 shù xué（数学）；“数一数”中的“数”才读 shǔ。",
+        "audio_only": true,
+        "hint_after_answer": true,
+        "play_after_answer": true
+      },
+      {
+        "id": "g3s1_py_08",
+        "node_id": "g3_s1_pinyin_01",
+        "speak_text": "长大",
+        "speak_lang": "zh-CN",
+        "phonetic": "跟读提示：长大 zhǎng dà（注意“长”读 zhǎng）",
+        "audio_key": "audio/g3s1_py_08.mp3",
+        "payload": {
+          "kind": "read_aloud",
+          "prompt": "跟读这个词语：长大（zhǎng dà），注意“长”读 zhǎng。",
+          "target_text": "长大",
+          "min_score": 60
+        },
+        "explanation": "“长大”读 zhǎng dà，“长”表示生长时读 zhǎng。",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "prompt_audio_key": "audio/prompt/g3s1_py_08.mp3"
+      },
+      {
+        "id": "g3s1_py_09",
+        "node_id": "g3_s1_pinyin_01",
+        "speak_text": "朝霞",
+        "speak_lang": "zh-CN",
+        "phonetic": "读音提示：zhāo xiá（朝霞）",
+        "audio_key": "audio/g3s1_py_09.mp3",
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "“朝霞”中的“朝”读作？",
+          "options": [
+            "zhāo",
+            "cháo",
+            "zhào",
+            "chāo"
+          ],
+          "correct_index": 0,
+          "hint_emoji": "🌅"
+        },
+        "explanation": "“朝霞”读 zhāo xiá，表示早晨；“朝向”的“朝”读 cháo。",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "prompt_audio_key": "audio/prompt/g3s1_py_09.mp3"
+      },
+      {
+        "id": "g3s1_py_10",
+        "node_id": "g3_s1_pinyin_01",
+        "speak_text": "尽管",
+        "speak_lang": "zh-CN",
+        "phonetic": "读音提示：jǐn guǎn（尽管）",
+        "audio_key": "audio/g3s1_py_10.mp3",
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "“尽管”中的“尽”读作？",
+          "options": [
+            "jǐn",
+            "jìn",
+            "jǐng",
+            "jīng"
+          ],
+          "correct_index": 0,
+          "hint_emoji": "💪"
+        },
+        "explanation": "“尽管”读 jǐn guǎn；“尽头”读 jìn tóu。",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "prompt_audio_key": "audio/prompt/g3s1_py_10.mp3"
+      }
+    ]
+  },
+  {
+    "id": "g3_s1_pinyin_02",
+    "subject": "pinyin",
+    "grade": 3,
+    "semester": 1,
+    "title": "易错字音与声调",
+    "subtitle": "三年级上册易读错的字音、轻声与平翘舌",
+    "xp": 25,
+    "questions": [
+      {
+        "id": "g3s1_py_11",
+        "node_id": "g3_s1_pinyin_02",
+        "speak_text": "绒球花",
+        "speak_lang": "zh-CN",
+        "phonetic": "读音提示：róng qiú huā（绒球花）",
+        "audio_key": "audio/g3s1_py_11.mp3",
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "“绒球花”的“绒”读作？",
+          "options": [
+            "róng",
+            "rǒng",
+            "yóng",
+            "rōng"
+          ],
+          "correct_index": 0,
+          "hint_emoji": "🌺"
+        },
+        "explanation": "“绒”读 róng，第二声，不要读成 yóng。",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "prompt_audio_key": "audio/prompt/g3s1_py_11.mp3"
+      },
+      {
+        "id": "g3s1_py_12",
+        "node_id": "g3_s1_pinyin_02",
+        "speak_text": "坪坝",
+        "speak_lang": "zh-CN",
+        "phonetic": "读音提示：píng bà（坪坝）",
+        "audio_key": "audio/g3s1_py_12.mp3",
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "“坪坝”的“坝”读作？",
+          "options": [
+            "bà",
+            "bǎ",
+            "pà",
+            "bài"
+          ],
+          "correct_index": 0,
+          "hint_emoji": "🏞️"
+        },
+        "explanation": "“坝”读 bà，第四声；“坪坝”读 píng bà。",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "prompt_audio_key": "audio/prompt/g3s1_py_12.mp3"
+      },
+      {
+        "id": "g3s1_py_13",
+        "node_id": "g3_s1_pinyin_02",
+        "speak_text": "摔跤",
+        "speak_lang": "zh-CN",
+        "phonetic": "读音提示：shuāi jiāo（摔跤）",
+        "audio_key": "audio/g3s1_py_13.mp3",
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "“摔跤”的“摔”读作？",
+          "options": [
+            "shuāi",
+            "suāi",
+            "shuǎi",
+            "shài"
+          ],
+          "correct_index": 0,
+          "hint_emoji": "🤼"
+        },
+        "explanation": "“摔”读 shuāi，翘舌音第一声。",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "prompt_audio_key": "audio/prompt/g3s1_py_13.mp3"
+      },
+      {
+        "id": "g3s1_py_14",
+        "node_id": "g3_s1_pinyin_02",
+        "speak_text": "放假 真假",
+        "speak_lang": "zh-CN",
+        "phonetic": "读音提示：fàng jià / zhēn jiǎ",
+        "audio_key": "audio/g3s1_py_14.mp3",
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "“放假”的“假”和“真假”的“假”读音分别是？",
+          "options": [
+            "jià / jiǎ",
+            "jiǎ / jià",
+            "jià / jià",
+            "jiǎ / jiǎ"
+          ],
+          "correct_index": 0,
+          "hint_emoji": "🎉"
+        },
+        "explanation": "“放假”读 fàng jià，“真假”读 zhēn jiǎ。",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "prompt_audio_key": "audio/prompt/g3s1_py_14.mp3"
+      },
+      {
+        "id": "g3s1_py_15",
+        "node_id": "g3_s1_pinyin_02",
+        "speak_text": "钥匙",
+        "speak_lang": "zh-CN",
+        "phonetic": "读音提示：yào shi（“匙”读轻声）",
+        "audio_key": "audio/g3s1_py_15.mp3",
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "“钥匙”的“匙”读作？",
+          "options": [
+            "shi（轻声）",
+            "shí",
+            "chí",
+            "shì"
+          ],
+          "correct_index": 0,
+          "hint_emoji": "🔑"
+        },
+        "explanation": "“钥匙”读 yào shi，“匙”在词语里读轻声。",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "prompt_audio_key": "audio/prompt/g3s1_py_15.mp3"
+      },
+      {
+        "id": "g3s1_py_16",
+        "node_id": "g3_s1_pinyin_02",
+        "speak_text": "湿润",
+        "speak_lang": "zh-CN",
+        "phonetic": "读音提示：shī rùn（湿润）",
+        "audio_key": "audio/g3s1_py_16.mp3",
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "“湿润”的“润”读作？",
+          "options": [
+            "rùn",
+            "yùn",
+            "lùn",
+            "rèn"
+          ],
+          "correct_index": 0,
+          "hint_emoji": "💧"
+        },
+        "explanation": "“润”读 rùn，翘舌音第四声。",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "prompt_audio_key": "audio/prompt/g3s1_py_16.mp3"
+      },
+      {
+        "id": "g3s1_py_17",
+        "node_id": "g3_s1_pinyin_02",
+        "speak_text": "荒野",
+        "speak_lang": "zh-CN",
+        "phonetic": "听力提示：荒野 huāng yě",
+        "audio_key": "audio/g3s1_py_17.mp3",
+        "payload": {
+          "kind": "listening_choice",
+          "prompt": "听一听，选出正确的答案。",
+          "hint_emoji": "🎧",
+          "options": [
+            "huāng yě",
+            "huáng yě",
+            "huāng yiě",
+            "fāng yě"
+          ],
+          "correct_index": 0
+        },
+        "explanation": "听到的是 huāng yě（荒野）。",
+        "audio_only": true,
+        "hint_after_answer": true,
+        "play_after_answer": true
+      },
+      {
+        "id": "g3s1_py_18",
+        "node_id": "g3_s1_pinyin_02",
+        "speak_text": "鲜艳",
+        "speak_lang": "zh-CN",
+        "phonetic": "跟读提示：鲜艳 xiān yàn（不要读成 xiān yán）",
+        "audio_key": "audio/g3s1_py_18.mp3",
+        "payload": {
+          "kind": "read_aloud",
+          "prompt": "跟读这个词语：鲜艳（xiān yàn）。",
+          "target_text": "鲜艳",
+          "min_score": 60
+        },
+        "explanation": "“鲜艳”读 xiān yàn，“艳”是第四声。",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "prompt_audio_key": "audio/prompt/g3s1_py_18.mp3"
+      },
+      {
+        "id": "g3s1_py_19",
+        "node_id": "g3_s1_pinyin_02",
+        "speak_text": "拂过",
+        "speak_lang": "zh-CN",
+        "phonetic": "读音提示：fú guò（拂过）",
+        "audio_key": "audio/g3s1_py_19.mp3",
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "“拂过”的“拂”读作？",
+          "options": [
+            "fú",
+            "fó",
+            "fù",
+            "bì"
+          ],
+          "correct_index": 0,
+          "hint_emoji": "🍃"
+        },
+        "explanation": "“拂”读 fú，第二声。",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "prompt_audio_key": "audio/prompt/g3s1_py_19.mp3"
+      },
+      {
+        "id": "g3s1_py_20",
+        "node_id": "g3_s1_pinyin_02",
+        "speak_text": "粗壮",
+        "speak_lang": "zh-CN",
+        "phonetic": "读音提示：cū zhuàng（粗壮）",
+        "audio_key": "audio/g3s1_py_20.mp3",
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "“粗壮”的“粗”读作？",
+          "options": [
+            "cū",
+            "chū",
+            "zū",
+            "cǔ"
+          ],
+          "correct_index": 0,
+          "hint_emoji": "🌳"
+        },
+        "explanation": "“粗”读 cū，平舌音第一声。",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "prompt_audio_key": "audio/prompt/g3s1_py_20.mp3"
+      }
+    ]
+  },
+  {
+    "id": "g3_s1_chinese_01",
+    "subject": "chinese",
+    "grade": 3,
+    "semester": 1,
+    "title": "大青树下的小学",
+    "subtitle": "课文词语、近反义词与拟人句",
+    "xp": 25,
+    "questions": [
+      {
+        "id": "g3s1_zh_01",
+        "node_id": "g3_s1_chinese_01",
+        "speak_text": "小鸟在枝头唱歌",
+        "speak_lang": "zh-CN",
+        "phonetic": "读音提示：xiǎo niǎo zài zhī tóu chàng gē",
+        "audio_key": "audio/g3s1_zh_01.mp3",
+        "payload": {
+          "kind": "word_order",
+          "prompt": "把《大青树下的小学》中的句子按顺序排好",
+          "tokens": [
+            "唱歌",
+            "小鸟",
+            "在枝头"
+          ],
+          "correct_order": [
+            1,
+            2,
+            0
+          ]
+        },
+        "explanation": "句子顺序：小鸟在枝头唱歌。",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "prompt_audio_key": "audio/prompt/g3s1_zh_01.mp3"
+      },
+      {
+        "id": "g3s1_zh_02",
+        "node_id": "g3_s1_chinese_01",
+        "speak_text": "鲜艳",
+        "speak_lang": "zh-CN",
+        "phonetic": "提示：“鲜艳”形容颜色鲜明、好看",
+        "audio_key": "audio/g3s1_zh_02.mp3",
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "和“鲜艳”意思最接近的词语是？",
+          "options": [
+            "艳丽",
+            "暗淡",
+            "陈旧",
+            "朴素"
+          ],
+          "correct_index": 0,
+          "hint_emoji": "🌺"
+        },
+        "explanation": "“鲜艳”的近义词是“艳丽”，反义词是“暗淡”。",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "prompt_audio_key": "audio/prompt/g3s1_zh_02.mp3"
+      },
+      {
+        "id": "g3s1_zh_03",
+        "node_id": "g3_s1_chinese_01",
+        "speak_text": "安静",
+        "speak_lang": "zh-CN",
+        "phonetic": "提示：“安静”形容没有声音",
+        "audio_key": "audio/g3s1_zh_03.mp3",
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "“安静”的反义词是？",
+          "options": [
+            "热闹",
+            "平静",
+            "宁静",
+            "安稳"
+          ],
+          "correct_index": 0,
+          "hint_emoji": "🤫"
+        },
+        "explanation": "“安静”指没有声音，“热闹”指场面活跃、声音大，二者是反义词。",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "prompt_audio_key": "audio/prompt/g3s1_zh_03.mp3"
+      },
+      {
+        "id": "g3s1_zh_04",
+        "node_id": "g3_s1_chinese_01",
+        "speak_text": "不同民族的小学生来到同一所学校上学",
+        "speak_lang": "zh-CN",
+        "phonetic": "提示：想一想“不同民族、同一所学校”说明了什么",
+        "audio_key": "audio/g3s1_zh_04.mp3",
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "《大青树下的小学》中，不同民族的小学生来到同一所学校上学，说明？",
+          "options": [
+            "各民族小朋友团结友爱",
+            "学校只有汉族学生",
+            "同学们互不往来",
+            "学校建在城市里"
+          ],
+          "correct_index": 0,
+          "hint_emoji": "🏫"
+        },
+        "explanation": "课文写了傣族、景颇族、阿昌族、德昂族和汉族的小学生一起上学，体现各民族小朋友团结友爱。",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "prompt_audio_key": "audio/prompt/g3s1_zh_04.mp3"
+      },
+      {
+        "id": "g3s1_zh_05",
+        "node_id": "g3_s1_chinese_01",
+        "speak_text": "早晨，从山坡上，从坪坝里，从一条条开着绒球花和太阳花的小路上，走来了许多小学生。",
+        "speak_lang": "zh-CN",
+        "phonetic": "提示：注意句子中连续出现的三个“从”",
+        "audio_key": "audio/g3s1_zh_05.mp3",
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "句子中连续用了三个“从”，写出了小学生来自？",
+          "options": [
+            "四面八方",
+            "同一个村子",
+            "一所房子",
+            "一条小路"
+          ],
+          "correct_index": 0,
+          "hint_emoji": "🧭"
+        },
+        "explanation": "三个“从”写出了小学生的家在不同的地方，从四面八方汇聚到学校。",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "prompt_audio_key": "audio/prompt/g3s1_zh_05.mp3"
+      },
+      {
+        "id": "g3s1_zh_06",
+        "node_id": "g3_s1_chinese_01",
+        "speak_text": "泰戈尔",
+        "speak_lang": "zh-CN",
+        "phonetic": "提示：课文《花的学校》选自《新月集》",
+        "audio_key": "audio/g3s1_zh_06.mp3",
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "《花的学校》的作者是？",
+          "options": [
+            "泰戈尔",
+            "老舍",
+            "冰心",
+            "叶圣陶"
+          ],
+          "correct_index": 0,
+          "hint_emoji": "✍️"
+        },
+        "explanation": "《花的学校》节选自印度诗人泰戈尔的散文诗集《新月集》。",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "prompt_audio_key": "audio/prompt/g3s1_zh_06.mp3"
+      },
+      {
+        "id": "g3s1_zh_07",
+        "node_id": "g3_s1_chinese_01",
+        "speak_text": "绚丽多彩",
+        "speak_lang": "zh-CN",
+        "phonetic": "听力提示：绚丽多彩 xuàn lì duō cǎi",
+        "audio_key": "audio/g3s1_zh_07.mp3",
+        "payload": {
+          "kind": "listening_choice",
+          "prompt": "听一听，选出正确的答案。",
+          "hint_emoji": "🎧",
+          "options": [
+            "绚丽多彩",
+            "五颜六色",
+            "五彩缤纷",
+            "丰富多彩"
+          ],
+          "correct_index": 0
+        },
+        "explanation": "听到的是“绚丽多彩”，形容色彩华丽、多种多样。",
+        "audio_only": true,
+        "hint_after_answer": true,
+        "play_after_answer": true
+      },
+      {
+        "id": "g3s1_zh_08",
+        "node_id": "g3_s1_chinese_01",
+        "speak_text": "花儿在草地上跳舞",
+        "speak_lang": "zh-CN",
+        "phonetic": "读音提示：huā ér zài cǎo dì shàng tiào wǔ",
+        "audio_key": "audio/g3s1_zh_08.mp3",
+        "payload": {
+          "kind": "word_order",
+          "prompt": "把《花的学校》中的句子按顺序排好",
+          "tokens": [
+            "跳舞",
+            "花儿",
+            "在草地上"
+          ],
+          "correct_order": [
+            1,
+            2,
+            0
+          ]
+        },
+        "explanation": "句子顺序：花儿在草地上跳舞。",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "prompt_audio_key": "audio/prompt/g3s1_zh_08.mp3"
+      },
+      {
+        "id": "g3s1_zh_09",
+        "node_id": "g3_s1_chinese_01",
+        "speak_text": "金桂飘香",
+        "speak_lang": "zh-CN",
+        "phonetic": "提示：想一想哪个词描写的是秋天的景色",
+        "audio_key": "audio/g3s1_zh_09.mp3",
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "下面哪个词语描写的是秋天的景色？",
+          "options": [
+            "金桂飘香",
+            "春暖花开",
+            "烈日炎炎",
+            "白雪皑皑"
+          ],
+          "correct_index": 0,
+          "hint_emoji": "🍂"
+        },
+        "explanation": "“金桂飘香”写秋天桂花开放；其余分别写春、夏、冬。",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "prompt_audio_key": "audio/prompt/g3s1_zh_09.mp3"
+      },
+      {
+        "id": "g3s1_zh_10",
+        "node_id": "g3_s1_chinese_01",
+        "speak_text": "花儿在绿草上跳舞，狂欢。",
+        "speak_lang": "zh-CN",
+        "phonetic": "提示：把事物当作人来写，就是拟人",
+        "audio_key": "audio/g3s1_zh_10.mp3",
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "下面哪一句用了拟人的写法？",
+          "options": [
+            "花儿在绿草上跳舞，狂欢。",
+            "小鸟在树上飞。",
+            "同学们在教室里读书。",
+            "太阳从东方升起。"
+          ],
+          "correct_index": 0,
+          "hint_emoji": "💃"
+        },
+        "explanation": "把花儿当作人来写，说它会“跳舞、狂欢”，这是拟人句。",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "prompt_audio_key": "audio/prompt/g3s1_zh_10.mp3"
+      }
+    ]
+  },
+  {
+    "id": "g3_s1_chinese_02",
+    "subject": "chinese",
+    "grade": 3,
+    "semester": 1,
+    "title": "古诗三首",
+    "subtitle": "《山行》《赠刘景文》《夜书所见》",
+    "xp": 25,
+    "questions": [
+      {
+        "id": "g3s1_zh_11",
+        "node_id": "g3_s1_chinese_02",
+        "speak_text": "杜牧",
+        "speak_lang": "zh-CN",
+        "phonetic": "提示：他是唐代著名诗人，与李商隐并称“小李杜”",
+        "audio_key": "audio/g3s1_zh_11.mp3",
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "《山行》的作者是？",
+          "options": [
+            "杜牧",
+            "李白",
+            "苏轼",
+            "叶绍翁"
+          ],
+          "correct_index": 0,
+          "hint_emoji": "✍️"
+        },
+        "explanation": "《山行》是唐代诗人杜牧的作品。",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "prompt_audio_key": "audio/prompt/g3s1_zh_11.mp3"
+      },
+      {
+        "id": "g3s1_zh_12",
+        "node_id": "g3_s1_chinese_02",
+        "speak_text": "远上寒山石径斜，白云生处有人家",
+        "speak_lang": "zh-CN",
+        "phonetic": "提示：想一想《山行》第一句的下一句",
+        "audio_key": "audio/g3s1_zh_12.mp3",
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "“远上寒山石径斜”的下一句是？",
+          "options": [
+            "白云生处有人家",
+            "霜叶红于二月花",
+            "菊残犹有傲霜枝",
+            "夜深篱落一灯明"
+          ],
+          "correct_index": 0,
+          "hint_emoji": "⛰️"
+        },
+        "explanation": "《山行》：远上寒山石径斜，白云生处有人家。",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "prompt_audio_key": "audio/prompt/g3s1_zh_12.mp3"
+      },
+      {
+        "id": "g3s1_zh_13",
+        "node_id": "g3_s1_chinese_02",
+        "speak_text": "停车坐爱枫林晚",
+        "speak_lang": "zh-CN",
+        "phonetic": "提示：这里的“坐”不是坐下",
+        "audio_key": "audio/g3s1_zh_13.mp3",
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "《山行》中“停车坐爱枫林晚”的“坐”意思是？",
+          "options": [
+            "因为",
+            "坐下",
+            "座位",
+            "乘坐"
+          ],
+          "correct_index": 0,
+          "hint_emoji": "🍁"
+        },
+        "explanation": "“坐”在这里是“因为”的意思：因为喜爱傍晚枫林的美景而停车。",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "prompt_audio_key": "audio/prompt/g3s1_zh_13.mp3"
+      },
+      {
+        "id": "g3s1_zh_14",
+        "node_id": "g3_s1_chinese_02",
+        "speak_text": "霜叶红于二月花",
+        "speak_lang": "zh-CN",
+        "phonetic": "提示：想一想“红于”是在和什么作比较",
+        "audio_key": "audio/g3s1_zh_14.mp3",
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "“霜叶红于二月花”中“于”的意思是？",
+          "options": [
+            "比",
+            "在",
+            "到",
+            "于是"
+          ],
+          "correct_index": 0,
+          "hint_emoji": "🍁"
+        },
+        "explanation": "“红于”就是“比……更红”，经霜的枫叶比二月的春花还要红。",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "prompt_audio_key": "audio/prompt/g3s1_zh_14.mp3"
+      },
+      {
+        "id": "g3s1_zh_15",
+        "node_id": "g3_s1_chinese_02",
+        "speak_text": "苏轼",
+        "speak_lang": "zh-CN",
+        "phonetic": "提示：他是宋代文学家，号东坡居士",
+        "audio_key": "audio/g3s1_zh_15.mp3",
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "《赠刘景文》的作者是？",
+          "options": [
+            "苏轼",
+            "杜牧",
+            "叶绍翁",
+            "王安石"
+          ],
+          "correct_index": 0,
+          "hint_emoji": "✍️"
+        },
+        "explanation": "《赠刘景文》是宋代诗人苏轼写给朋友刘景文的诗。",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "prompt_audio_key": "audio/prompt/g3s1_zh_15.mp3"
+      },
+      {
+        "id": "g3s1_zh_16",
+        "node_id": "g3_s1_chinese_02",
+        "speak_text": "荷尽已无擎雨盖，菊残犹有傲霜枝",
+        "speak_lang": "zh-CN",
+        "phonetic": "提示：诗中以荷与菊写深秋",
+        "audio_key": "audio/g3s1_zh_16.mp3",
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "“荷尽已无擎雨盖，菊残犹有傲霜枝。”出自哪首诗？",
+          "options": [
+            "《赠刘景文》",
+            "《山行》",
+            "《夜书所见》",
+            "《望天门山》"
+          ],
+          "correct_index": 0,
+          "hint_emoji": "🌸"
+        },
+        "explanation": "这两句出自苏轼的《赠刘景文》。",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "prompt_audio_key": "audio/prompt/g3s1_zh_16.mp3"
+      },
+      {
+        "id": "g3s1_zh_17",
+        "node_id": "g3_s1_chinese_02",
+        "speak_text": "远上寒山石径斜",
+        "speak_lang": "zh-CN",
+        "phonetic": "听力提示：远上寒山石径斜",
+        "audio_key": "audio/g3s1_zh_17.mp3",
+        "payload": {
+          "kind": "listening_choice",
+          "prompt": "听一听，选出正确的答案。",
+          "hint_emoji": "🎧",
+          "options": [
+            "远上寒山石径斜",
+            "白云生处有人家",
+            "停车坐爱枫林晚",
+            "霜叶红于二月花"
+          ],
+          "correct_index": 0
+        },
+        "explanation": "听到的是《山行》第一句：远上寒山石径斜。",
+        "audio_only": true,
+        "hint_after_answer": true,
+        "play_after_answer": true
+      },
+      {
+        "id": "g3s1_zh_18",
+        "node_id": "g3_s1_chinese_02",
+        "speak_text": "江上秋风动客情",
+        "speak_lang": "zh-CN",
+        "phonetic": "读音提示：jiāng shàng qiū fēng dòng kè qíng",
+        "audio_key": "audio/g3s1_zh_18.mp3",
+        "payload": {
+          "kind": "word_order",
+          "prompt": "把《夜书所见》的这一句按顺序排好",
+          "tokens": [
+            "动客情",
+            "江上",
+            "秋风"
+          ],
+          "correct_order": [
+            1,
+            2,
+            0
+          ]
+        },
+        "explanation": "《夜书所见》诗句：江上秋风动客情。",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "prompt_audio_key": "audio/prompt/g3s1_zh_18.mp3"
+      },
+      {
+        "id": "g3s1_zh_19",
+        "node_id": "g3_s1_chinese_02",
+        "speak_text": "知有儿童挑促织",
+        "speak_lang": "zh-CN",
+        "phonetic": "提示：“促织”是一种会鸣叫的小昆虫",
+        "audio_key": "audio/g3s1_zh_19.mp3",
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "《夜书所见》中“知有儿童挑促织”的“促织”指的是？",
+          "options": [
+            "蟋蟀",
+            "蜜蜂",
+            "蝴蝶",
+            "蜻蜓"
+          ],
+          "correct_index": 0,
+          "hint_emoji": "🦗"
+        },
+        "explanation": "“促织”就是蟋蟀，儿童夜里提着灯捉蟋蟀。",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "prompt_audio_key": "audio/prompt/g3s1_zh_19.mp3"
+      },
+      {
+        "id": "g3s1_zh_20",
+        "node_id": "g3_s1_chinese_02",
+        "speak_text": "叶绍翁",
+        "speak_lang": "zh-CN",
+        "phonetic": "提示：他是宋代诗人，这首诗写秋夜所见",
+        "audio_key": "audio/g3s1_zh_20.mp3",
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "《夜书所见》的作者是？",
+          "options": [
+            "叶绍翁",
+            "苏轼",
+            "杜牧",
+            "李白"
+          ],
+          "correct_index": 0,
+          "hint_emoji": "✍️"
+        },
+        "explanation": "《夜书所见》是宋代诗人叶绍翁的作品。",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "prompt_audio_key": "audio/prompt/g3s1_zh_20.mp3"
+      }
+    ]
+  },
+  {
+    "id": "g3_s1_english_01",
+    "subject": "english",
+    "grade": 3,
+    "semester": 1,
+    "title": "Hello & School Things",
+    "subtitle": "三年级上册：字母、问候与文具",
+    "xp": 25,
+    "questions": [
+      {
+        "id": "g3s1_en_01",
+        "node_id": "g3_s1_english_01",
+        "speak_text": "Hello! I am Amy.",
+        "speak_lang": "en-US",
+        "phonetic": "提示：主语是 I，be 动词用 am",
+        "audio_key": "audio/g3s1_en_01.mp3",
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "Hello! I ___ Amy.",
+          "options": [
+            "am",
+            "is",
+            "are",
+            "be"
+          ],
+          "correct_index": 0,
+          "hint_emoji": "👋"
+        },
+        "explanation": "主语 I 后面用 am：I am Amy.",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "prompt_audio_key": "audio/prompt/g3s1_en_01.mp3"
+      },
+      {
+        "id": "g3s1_en_02",
+        "node_id": "g3_s1_english_01",
+        "speak_text": "Good morning!",
+        "speak_lang": "en-US",
+        "phonetic": "提示：morning 是早晨",
+        "audio_key": "audio/g3s1_en_02.mp3",
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "“Good morning!” 的意思是？",
+          "options": [
+            "早上好！",
+            "下午好！",
+            "晚上好！",
+            "再见！"
+          ],
+          "correct_index": 0,
+          "hint_emoji": "🌅"
+        },
+        "explanation": "Good morning! 是早上见面时的问候语。",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "prompt_audio_key": "audio/prompt/g3s1_en_02.mp3"
+      },
+      {
+        "id": "g3s1_en_03",
+        "node_id": "g3_s1_english_01",
+        "speak_text": "ruler",
+        "speak_lang": "en-US",
+        "phonetic": "提示：ruler /ˈruːlə(r)/",
+        "audio_key": "audio/g3s1_en_03.mp3",
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "“ruler” 的意思是？",
+          "options": [
+            "尺子",
+            "橡皮",
+            "铅笔",
+            "书包"
+          ],
+          "correct_index": 0,
+          "hint_emoji": "📏"
+        },
+        "explanation": "ruler 尺子，eraser 橡皮，pencil 铅笔，bag 书包。",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "prompt_audio_key": "audio/prompt/g3s1_en_03.mp3"
+      },
+      {
+        "id": "g3s1_en_04",
+        "node_id": "g3_s1_english_01",
+        "speak_text": "book",
+        "speak_lang": "en-US",
+        "phonetic": "提示：book /bʊk/（书）",
+        "audio_key": "audio/g3s1_en_04.mp3",
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "与 “book” 属于同一类的是？",
+          "options": [
+            "ruler",
+            "red",
+            "morning",
+            "hello"
+          ],
+          "correct_index": 0,
+          "hint_emoji": "📚"
+        },
+        "explanation": "book 和 ruler 都是文具；red 是颜色，morning 是早晨，hello 是问候语。",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "prompt_audio_key": "audio/prompt/g3s1_en_04.mp3"
+      },
+      {
+        "id": "g3s1_en_05",
+        "node_id": "g3_s1_english_01",
+        "speak_text": "My name is Amy.",
+        "speak_lang": "en-US",
+        "phonetic": "提示：自我介绍先说 My name",
+        "audio_key": "audio/g3s1_en_05.mp3",
+        "payload": {
+          "kind": "word_order",
+          "prompt": "按顺序拼出句子：“我叫艾米。”",
+          "tokens": [
+            "name",
+            "My",
+            "Amy",
+            "is"
+          ],
+          "correct_order": [
+            1,
+            0,
+            3,
+            2
+          ]
+        },
+        "explanation": "自我介绍句型：My name is Amy.",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "prompt_audio_key": "audio/prompt/g3s1_en_05.mp3"
+      },
+      {
+        "id": "g3s1_en_06",
+        "node_id": "g3_s1_english_01",
+        "speak_text": "A, Z",
+        "speak_lang": "en-US",
+        "phonetic": "提示：字母表从 A 到 Z，共 26 个字母",
+        "audio_key": "audio/g3s1_en_06.mp3",
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "26 个英文字母中的第一个和最后一个分别是？",
+          "options": [
+            "Aa 和 Zz",
+            "Aa 和 Yy",
+            "Bb 和 Zz",
+            "Aa 和 Xx"
+          ],
+          "correct_index": 0,
+          "hint_emoji": "🔤"
+        },
+        "explanation": "字母表从 Aa 开始，到 Zz 结束，共 26 个字母。",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "prompt_audio_key": "audio/prompt/g3s1_en_06.mp3"
+      },
+      {
+        "id": "g3s1_en_07",
+        "node_id": "g3_s1_english_01",
+        "speak_text": "eraser",
+        "speak_lang": "en-US",
+        "phonetic": "听力提示：eraser /ɪˈreɪzə(r)/（橡皮）",
+        "audio_key": "audio/g3s1_en_07.mp3",
+        "payload": {
+          "kind": "listening_choice",
+          "prompt": "听一听，选出正确的答案。",
+          "hint_emoji": "🎧",
+          "options": [
+            "ruler",
+            "eraser",
+            "pencil",
+            "crayon"
+          ],
+          "correct_index": 1
+        },
+        "explanation": "听到的是 eraser（橡皮）。",
+        "audio_only": true,
+        "hint_after_answer": true,
+        "play_after_answer": true
+      },
+      {
+        "id": "g3s1_en_08",
+        "node_id": "g3_s1_english_01",
+        "speak_text": "Good morning!",
+        "speak_lang": "en-US",
+        "phonetic": "跟读提示：Good morning! /ɡʊd ˈmɔːnɪŋ/（早上好！）",
+        "audio_key": "audio/g3s1_en_08.mp3",
+        "payload": {
+          "kind": "read_aloud",
+          "prompt": "大声跟读这个句子：Good morning!",
+          "target_text": "Good morning!",
+          "min_score": 60
+        },
+        "explanation": "Good morning! 是早上见面时的问候语。",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "prompt_audio_key": "audio/prompt/g3s1_en_08.mp3"
+      },
+      {
+        "id": "g3s1_en_09",
+        "node_id": "g3_s1_english_01",
+        "speak_text": "Hello! I'm Lily.",
+        "speak_lang": "en-US",
+        "phonetic": "提示：第一次见面要主动问好并介绍自己",
+        "audio_key": "audio/g3s1_en_09.mp3",
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "第一次见到新同学，想主动打招呼并介绍自己，可以说？",
+          "options": [
+            "Hello! I'm Lily.",
+            "Goodbye!",
+            "Thank you.",
+            "Sorry."
+          ],
+          "correct_index": 0,
+          "hint_emoji": "🙋"
+        },
+        "explanation": "Hello! I'm Lily. 是见面问好并自我介绍；Goodbye 是再见，Thank you 是谢谢，Sorry 是对不起。",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "prompt_audio_key": "audio/prompt/g3s1_en_09.mp3"
+      },
+      {
+        "id": "g3s1_en_10",
+        "node_id": "g3_s1_english_01",
+        "speak_text": "B, b",
+        "speak_lang": "en-US",
+        "phonetic": "提示：大写 B 的小写字母长得像数字 6 的反写",
+        "audio_key": "audio/g3s1_en_10.mp3",
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "字母 “B” 的小写是？",
+          "options": [
+            "b",
+            "d",
+            "p",
+            "q"
+          ],
+          "correct_index": 0,
+          "hint_emoji": "🔤"
+        },
+        "explanation": "B 的小写是 b；d、p、q 是另外几个容易混淆的字母。",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "prompt_audio_key": "audio/prompt/g3s1_en_10.mp3"
+      }
+    ]
+  },
+  {
+    "id": "g3_s1_english_02",
+    "subject": "english",
+    "grade": 3,
+    "semester": 1,
+    "title": "Colours & My Body",
+    "subtitle": "三年级上册：颜色与身体部位",
+    "xp": 25,
+    "questions": [
+      {
+        "id": "g3s1_en_11",
+        "node_id": "g3_s1_english_02",
+        "speak_text": "red",
+        "speak_lang": "en-US",
+        "phonetic": "提示：red /red/（红色）",
+        "audio_key": "audio/g3s1_en_11.mp3",
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "“红色”的英文是？",
+          "options": [
+            "red",
+            "blue",
+            "green",
+            "yellow"
+          ],
+          "correct_index": 0,
+          "hint_emoji": "🔴"
+        },
+        "explanation": "red 红色，blue 蓝色，green 绿色，yellow 黄色。",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "prompt_audio_key": "audio/prompt/g3s1_en_11.mp3"
+      },
+      {
+        "id": "g3s1_en_12",
+        "node_id": "g3_s1_english_02",
+        "speak_text": "green",
+        "speak_lang": "en-US",
+        "phonetic": "提示：green /ɡriːn/（绿色）",
+        "audio_key": "audio/g3s1_en_12.mp3",
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "“green” 的意思是？",
+          "options": [
+            "绿色",
+            "蓝色",
+            "黄色",
+            "白色"
+          ],
+          "correct_index": 0,
+          "hint_emoji": "🟢"
+        },
+        "explanation": "green 是绿色，blue 是蓝色，yellow 是黄色，white 是白色。",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "prompt_audio_key": "audio/prompt/g3s1_en_12.mp3"
+      },
+      {
+        "id": "g3s1_en_13",
+        "node_id": "g3_s1_english_02",
+        "speak_text": "I have a blue bag.",
+        "speak_lang": "en-US",
+        "phonetic": "提示：have 表示“有”",
+        "audio_key": "audio/g3s1_en_13.mp3",
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "“I have a blue bag.” 的意思是？",
+          "options": [
+            "我有一个蓝色的书包。",
+            "我有一个红色的书包。",
+            "我没有书包。",
+            "我的书包是绿色的。"
+          ],
+          "correct_index": 0,
+          "hint_emoji": "🎒"
+        },
+        "explanation": "have 有，blue 蓝色，bag 书包。",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "prompt_audio_key": "audio/prompt/g3s1_en_13.mp3"
+      },
+      {
+        "id": "g3s1_en_14",
+        "node_id": "g3_s1_english_02",
+        "speak_text": "nose",
+        "speak_lang": "en-US",
+        "phonetic": "提示：nose /nəʊz/（鼻子）",
+        "audio_key": "audio/g3s1_en_14.mp3",
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "下面哪个单词表示身体部位？",
+          "options": [
+            "nose",
+            "brown",
+            "white",
+            "black"
+          ],
+          "correct_index": 0,
+          "hint_emoji": "👃"
+        },
+        "explanation": "nose 是鼻子，属于身体部位；brown、white、black 都是颜色。",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "prompt_audio_key": "audio/prompt/g3s1_en_14.mp3"
+      },
+      {
+        "id": "g3s1_en_15",
+        "node_id": "g3_s1_english_02",
+        "speak_text": "Show me your red crayon.",
+        "speak_lang": "en-US",
+        "phonetic": "提示：Show me 开头",
+        "audio_key": "audio/g3s1_en_15.mp3",
+        "payload": {
+          "kind": "word_order",
+          "prompt": "按顺序拼出句子：“给我看看你的红色蜡笔。”",
+          "tokens": [
+            "crayon",
+            "Show",
+            "red",
+            "me",
+            "your"
+          ],
+          "correct_order": [
+            1,
+            3,
+            4,
+            2,
+            0
+          ]
+        },
+        "explanation": "祈使句：Show me your red crayon.",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "prompt_audio_key": "audio/prompt/g3s1_en_15.mp3"
+      },
+      {
+        "id": "g3s1_en_16",
+        "node_id": "g3_s1_english_02",
+        "speak_text": "I have two ears.",
+        "speak_lang": "en-US",
+        "phonetic": "提示：ear 是耳朵，两只耳朵用复数 ears",
+        "audio_key": "audio/g3s1_en_16.mp3",
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "“I have two ears.” 中 “ears” 指的是？",
+          "options": [
+            "耳朵",
+            "眼睛",
+            "手",
+            "脚"
+          ],
+          "correct_index": 0,
+          "hint_emoji": "👂"
+        },
+        "explanation": "ear 耳朵，复数 ears；eye 眼睛，hand 手，foot 脚。",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "prompt_audio_key": "audio/prompt/g3s1_en_16.mp3"
+      },
+      {
+        "id": "g3s1_en_17",
+        "node_id": "g3_s1_english_02",
+        "speak_text": "yellow",
+        "speak_lang": "en-US",
+        "phonetic": "听力提示：yellow /ˈjeləʊ/（黄色）",
+        "audio_key": "audio/g3s1_en_17.mp3",
+        "payload": {
+          "kind": "listening_choice",
+          "prompt": "听一听，选出正确的答案。",
+          "hint_emoji": "🎧",
+          "options": [
+            "yellow",
+            "red",
+            "blue",
+            "brown"
+          ],
+          "correct_index": 0
+        },
+        "explanation": "听到的是 yellow（黄色）。",
+        "audio_only": true,
+        "hint_after_answer": true,
+        "play_after_answer": true
+      },
+      {
+        "id": "g3s1_en_18",
+        "node_id": "g3_s1_english_02",
+        "speak_text": "I see green.",
+        "speak_lang": "en-US",
+        "phonetic": "跟读提示：I see green. /aɪ siː ɡriːn/（我看见了绿色。）",
+        "audio_key": "audio/g3s1_en_18.mp3",
+        "payload": {
+          "kind": "read_aloud",
+          "prompt": "大声跟读这个句子：I see green.",
+          "target_text": "I see green.",
+          "min_score": 60
+        },
+        "explanation": "I see green. 意思是“我看见了绿色”。",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "prompt_audio_key": "audio/prompt/g3s1_en_18.mp3"
+      },
+      {
+        "id": "g3s1_en_19",
+        "node_id": "g3_s1_english_02",
+        "speak_text": "Colour it brown.",
+        "speak_lang": "en-US",
+        "phonetic": "提示：colour 是涂色的意思",
+        "audio_key": "audio/g3s1_en_19.mp3",
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "“Colour it brown.” 的意思是？",
+          "options": [
+            "把它涂成棕色。",
+            "把它涂成黑色。",
+            "把书涂成棕色。",
+            "棕色的一支笔。"
+          ],
+          "correct_index": 0,
+          "hint_emoji": "🖍️"
+        },
+        "explanation": "colour 涂色，it 它，brown 棕色。",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "prompt_audio_key": "audio/prompt/g3s1_en_19.mp3"
+      },
+      {
+        "id": "g3s1_en_20",
+        "node_id": "g3_s1_english_02",
+        "speak_text": "Touch your nose.",
+        "speak_lang": "en-US",
+        "phonetic": "提示：touch 是摸、碰的意思",
+        "audio_key": "audio/g3s1_en_20.mp3",
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "“Touch your nose.” 的意思是？",
+          "options": [
+            "摸摸你的鼻子。",
+            "张开你的嘴巴。",
+            "摸摸你的耳朵。",
+            "眨眨你的眼睛。"
+          ],
+          "correct_index": 0,
+          "hint_emoji": "👆"
+        },
+        "explanation": "touch 摸，nose 鼻子。",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "prompt_audio_key": "audio/prompt/g3s1_en_20.mp3"
+      }
+    ]
+  },
+  {
+    "id": "g3_s1_math_01",
+    "subject": "math",
+    "grade": 3,
+    "semester": 1,
+    "title": "万以内加减法与乘法",
+    "subtitle": "三位数加减、倍的认识、多位数乘一位数",
+    "xp": 25,
+    "questions": [
+      {
+        "id": "g3s1_ma_01",
+        "node_id": "g3_s1_math_01",
+        "speak_text": "345 加 278 等于多少？",
+        "speak_lang": "zh-CN",
+        "phonetic": "口诀提示：个位 5 + 8 = 13，向十位进 1",
+        "audio_key": "audio/g3s1_ma_01.mp3",
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "计算：345 + 278 = ?",
+          "options": [
+            "523",
+            "623",
+            "613",
+            "633"
+          ],
+          "correct_index": 1,
+          "hint_emoji": "🧮"
+        },
+        "explanation": "个位 5 + 8 = 13，写 3 进 1；十位 4 + 7 + 1 = 12，写 2 进 1；百位 3 + 2 + 1 = 6，所以是 623。",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": false,
+        "prompt_audio_key": "audio/prompt/g3s1_ma_01.mp3"
+      },
+      {
+        "id": "g3s1_ma_02",
+        "node_id": "g3_s1_math_01",
+        "speak_text": "600 减 348 等于多少？",
+        "speak_lang": "zh-CN",
+        "phonetic": "提示：个位不够减，要向十位、百位借位",
+        "audio_key": "audio/g3s1_ma_02.mp3",
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "计算：600 - 348 = ?",
+          "options": [
+            "252",
+            "262",
+            "352",
+            "248"
+          ],
+          "correct_index": 0,
+          "hint_emoji": "➖"
+        },
+        "explanation": "个位 10 - 8 = 2；十位 9 - 4 = 5；百位 5 - 3 = 2，所以是 252。",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": false,
+        "prompt_audio_key": "audio/prompt/g3s1_ma_02.mp3"
+      },
+      {
+        "id": "g3s1_ma_03",
+        "node_id": "g3_s1_math_01",
+        "speak_text": "小明有 4 盒彩笔，每盒 12 支，一共有多少支？",
+        "speak_lang": "zh-CN",
+        "phonetic": "提示：求 4 个 12 是多少，用乘法",
+        "audio_key": "audio/g3s1_ma_03.mp3",
+        "payload": {
+          "kind": "math_input",
+          "prompt": "小明有 4 盒彩笔，每盒 12 支，一共有多少支？",
+          "choices": [
+            36,
+            40,
+            48,
+            52
+          ],
+          "answer": 48
+        },
+        "explanation": "求 4 个 12，用乘法：12 × 4 = 48（支）。",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": false,
+        "prompt_audio_key": "audio/prompt/g3s1_ma_03.mp3"
+      },
+      {
+        "id": "g3s1_ma_04",
+        "node_id": "g3_s1_math_01",
+        "speak_text": "213 乘 3 等于多少？",
+        "speak_lang": "zh-CN",
+        "phonetic": "提示：从个位乘起，每一位分别乘 3",
+        "audio_key": "audio/g3s1_ma_04.mp3",
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "计算：213 × 3 = ?",
+          "options": [
+            "639",
+            "619",
+            "649",
+            "729"
+          ],
+          "correct_index": 0,
+          "hint_emoji": "✖️"
+        },
+        "explanation": "2×3=6，1×3=3，3×3=9，所以 213 × 3 = 639。",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": false,
+        "prompt_audio_key": "audio/prompt/g3s1_ma_04.mp3"
+      },
+      {
+        "id": "g3s1_ma_05",
+        "node_id": "g3_s1_math_01",
+        "speak_text": "一个数的 3 倍是 27，这个数是多少？",
+        "speak_lang": "zh-CN",
+        "phonetic": "提示：已知几倍是多少，求一份用除法",
+        "audio_key": "audio/g3s1_ma_05.mp3",
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "一个数的 3 倍是 27，这个数是？",
+          "options": [
+            "9",
+            "24",
+            "30",
+            "81"
+          ],
+          "correct_index": 0,
+          "hint_emoji": "🔢"
+        },
+        "explanation": "把 27 平均分成 3 份：27 ÷ 3 = 9。",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": false,
+        "prompt_audio_key": "audio/prompt/g3s1_ma_05.mp3"
+      },
+      {
+        "id": "g3s1_ma_06",
+        "node_id": "g3_s1_math_01",
+        "speak_text": "一本书有 128 页，小红已经看了 65 页，还剩多少页？",
+        "speak_lang": "zh-CN",
+        "phonetic": "提示：用总页数减去已经看的页数",
+        "audio_key": "audio/g3s1_ma_06.mp3",
+        "payload": {
+          "kind": "math_input",
+          "prompt": "一本书有 128 页，小红已经看了 65 页，还剩多少页？",
+          "choices": [
+            53,
+            63,
+            73,
+            83
+          ],
+          "answer": 63
+        },
+        "explanation": "128 - 65 = 63（页）。",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": false,
+        "prompt_audio_key": "audio/prompt/g3s1_ma_06.mp3"
+      },
+      {
+        "id": "g3s1_ma_07",
+        "node_id": "g3_s1_math_01",
+        "speak_text": "305 加 198 等于多少？",
+        "speak_lang": "zh-CN",
+        "phonetic": "听力提示：305 + 198",
+        "audio_key": "audio/g3s1_ma_07.mp3",
+        "payload": {
+          "kind": "listening_choice",
+          "prompt": "听一听，选出正确的答案。",
+          "hint_emoji": "🎧",
+          "options": [
+            "403",
+            "503",
+            "493",
+            "513"
+          ],
+          "correct_index": 1
+        },
+        "explanation": "305 + 198 = 503。",
+        "audio_only": true,
+        "hint_after_answer": true,
+        "play_after_answer": true
+      },
+      {
+        "id": "g3s1_ma_08",
+        "node_id": "g3_s1_math_01",
+        "speak_text": "找规律：5，10，15，20，下一个数是多少？",
+        "speak_lang": "zh-CN",
+        "phonetic": "提示：观察相邻两个数的差",
+        "audio_key": "audio/g3s1_ma_08.mp3",
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "找规律：5, 10, 15, 20, （ ）",
+          "options": [
+            "24",
+            "25",
+            "30",
+            "35"
+          ],
+          "correct_index": 1,
+          "hint_emoji": "⭐",
+          "hint_visual": {
+            "leftEmoji": "⭐",
+            "leftCount": 0,
+            "op": "pattern",
+            "rightEmoji": "",
+            "rightCount": 0,
+            "pattern": [
+              5,
+              10,
+              15,
+              20
+            ]
+          }
+        },
+        "explanation": "每次多 5，20 + 5 = 25。",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": false,
+        "prompt_audio_key": "audio/prompt/g3s1_ma_08.mp3"
+      },
+      {
+        "id": "g3s1_ma_09",
+        "node_id": "g3_s1_math_01",
+        "speak_text": "操场上有 3 排树，每排 15 棵，一共有多少棵？",
+        "speak_lang": "zh-CN",
+        "phonetic": "提示：求 3 个 15 是多少，用乘法",
+        "audio_key": "audio/g3s1_ma_09.mp3",
+        "payload": {
+          "kind": "math_input",
+          "prompt": "操场上有 3 排树，每排 15 棵，一共有多少棵？",
+          "choices": [
+            30,
+            40,
+            45,
+            48
+          ],
+          "answer": 45
+        },
+        "explanation": "15 × 3 = 45（棵）。",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": false,
+        "prompt_audio_key": "audio/prompt/g3s1_ma_09.mp3"
+      },
+      {
+        "id": "g3s1_ma_10",
+        "node_id": "g3_s1_math_01",
+        "speak_text": "298 加 405 约等于多少？",
+        "speak_lang": "zh-CN",
+        "phonetic": "提示：把 298 看作 300，405 看作 400",
+        "audio_key": "audio/g3s1_ma_10.mp3",
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "估算：298 + 405 的结果最接近下面哪个数？",
+          "options": [
+            "600",
+            "700",
+            "800",
+            "900"
+          ],
+          "correct_index": 1,
+          "hint_emoji": "📏"
+        },
+        "explanation": "298 接近 300，405 接近 400，300 + 400 = 700。",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": false,
+        "prompt_audio_key": "audio/prompt/g3s1_ma_10.mp3"
+      }
+    ]
+  },
+  {
+    "id": "g3_s1_math_02",
+    "subject": "math",
+    "grade": 3,
+    "semester": 1,
+    "title": "测量、周长与分数",
+    "subtitle": "毫米、分米、千米、吨，周长与几分之一",
+    "xp": 25,
+    "questions": [
+      {
+        "id": "g3s1_ma_11",
+        "node_id": "g3_s1_math_02",
+        "speak_text": "1 米等于多少毫米？",
+        "speak_lang": "zh-CN",
+        "phonetic": "提示：1 米 = 10 分米 = 100 厘米",
+        "audio_key": "audio/g3s1_ma_11.mp3",
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "1 米 = （ ）毫米",
+          "options": [
+            "10",
+            "100",
+            "1000",
+            "10000"
+          ],
+          "correct_index": 2,
+          "hint_emoji": "📏"
+        },
+        "explanation": "1 米 = 10 分米 = 100 厘米 = 1000 毫米。",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": false,
+        "prompt_audio_key": "audio/prompt/g3s1_ma_11.mp3"
+      },
+      {
+        "id": "g3s1_ma_12",
+        "node_id": "g3_s1_math_02",
+        "speak_text": "一支铅笔长约 18 什么单位？",
+        "speak_lang": "zh-CN",
+        "phonetic": "提示：想想 1 米、1 分米、1 厘米大约有多长",
+        "audio_key": "audio/g3s1_ma_12.mp3",
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "一支铅笔长约 18（ ）",
+          "options": [
+            "毫米",
+            "厘米",
+            "分米",
+            "米"
+          ],
+          "correct_index": 1,
+          "hint_emoji": "✏️"
+        },
+        "explanation": "铅笔长约 18 厘米；1 米大约是小学生两臂张开的长度。",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": false,
+        "prompt_audio_key": "audio/prompt/g3s1_ma_12.mp3"
+      },
+      {
+        "id": "g3s1_ma_13",
+        "node_id": "g3_s1_math_02",
+        "speak_text": "1 千米等于多少米？",
+        "speak_lang": "zh-CN",
+        "phonetic": "提示：千米是比米大的长度单位",
+        "audio_key": "audio/g3s1_ma_13.mp3",
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "1 千米 = （ ）米",
+          "options": [
+            "100",
+            "1000",
+            "10000",
+            "10"
+          ],
+          "correct_index": 1,
+          "hint_emoji": "🚶"
+        },
+        "explanation": "1 千米 = 1000 米，走 1 千米大约要 15 分钟。",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": false,
+        "prompt_audio_key": "audio/prompt/g3s1_ma_13.mp3"
+      },
+      {
+        "id": "g3s1_ma_14",
+        "node_id": "g3_s1_math_02",
+        "speak_text": "1 吨等于多少千克？",
+        "speak_lang": "zh-CN",
+        "phonetic": "提示：吨是比千克大的质量单位",
+        "audio_key": "audio/g3s1_ma_14.mp3",
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "1 吨 = （ ）千克",
+          "options": [
+            "100",
+            "1000",
+            "10000",
+            "10"
+          ],
+          "correct_index": 1,
+          "hint_emoji": "⚖️"
+        },
+        "explanation": "1 吨 = 1000 千克。",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": false,
+        "prompt_audio_key": "audio/prompt/g3s1_ma_14.mp3"
+      },
+      {
+        "id": "g3s1_ma_15",
+        "node_id": "g3_s1_math_02",
+        "speak_text": "一个长方形长 8 厘米、宽 5 厘米，它的周长是多少厘米？",
+        "speak_lang": "zh-CN",
+        "phonetic": "提示：长方形周长 =（长 + 宽）× 2",
+        "audio_key": "audio/g3s1_ma_15.mp3",
+        "payload": {
+          "kind": "math_input",
+          "prompt": "一个长方形长 8 厘米、宽 5 厘米，它的周长是多少厘米？",
+          "choices": [
+            13,
+            26,
+            40,
+            18
+          ],
+          "answer": 26
+        },
+        "explanation": "（8 + 5）× 2 = 26（厘米）。",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": false,
+        "prompt_audio_key": "audio/prompt/g3s1_ma_15.mp3"
+      },
+      {
+        "id": "g3s1_ma_16",
+        "node_id": "g3_s1_math_02",
+        "speak_text": "边长是 6 厘米的正方形，周长是多少厘米？",
+        "speak_lang": "zh-CN",
+        "phonetic": "提示：正方形周长 = 边长 × 4",
+        "audio_key": "audio/g3s1_ma_16.mp3",
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "边长是 6 厘米的正方形，周长是多少厘米？",
+          "options": [
+            "12",
+            "24",
+            "36",
+            "18"
+          ],
+          "correct_index": 1,
+          "hint_emoji": "🟦"
+        },
+        "explanation": "6 × 4 = 24（厘米）。",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": false,
+        "prompt_audio_key": "audio/prompt/g3s1_ma_16.mp3"
+      },
+      {
+        "id": "g3s1_ma_17",
+        "node_id": "g3_s1_math_02",
+        "speak_text": "把一个月饼平均分成 4 份，每份是这个月饼的几分之几？",
+        "speak_lang": "zh-CN",
+        "phonetic": "听力提示：平均分成 4 份，求每份",
+        "audio_key": "audio/g3s1_ma_17.mp3",
+        "payload": {
+          "kind": "listening_choice",
+          "prompt": "听一听，选出正确的答案。",
+          "hint_emoji": "🎧",
+          "options": [
+            "四分之一",
+            "二分之一",
+            "三分之一",
+            "四分之三"
+          ],
+          "correct_index": 0
+        },
+        "explanation": "平均分成 4 份，每份是四分之一，写作 1/4。",
+        "audio_only": true,
+        "hint_after_answer": true,
+        "play_after_answer": true
+      },
+      {
+        "id": "g3s1_ma_18",
+        "node_id": "g3_s1_math_02",
+        "speak_text": "把一个蛋糕平均分成 2 份，每份是它的几分之几？",
+        "speak_lang": "zh-CN",
+        "phonetic": "提示：平均分成 2 份",
+        "audio_key": "audio/g3s1_ma_18.mp3",
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "把一个蛋糕平均分成 2 份，每份是这个蛋糕的？",
+          "options": [
+            "1/2",
+            "1/3",
+            "1/4",
+            "2/1"
+          ],
+          "correct_index": 0,
+          "hint_emoji": "🍰"
+        },
+        "explanation": "平均分成 2 份，每份是二分之一，写作 1/2。",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": false,
+        "prompt_audio_key": "audio/prompt/g3s1_ma_18.mp3"
+      },
+      {
+        "id": "g3s1_ma_19",
+        "node_id": "g3_s1_math_02",
+        "speak_text": "三分之一和五分之一相比，哪个大？",
+        "speak_lang": "zh-CN",
+        "phonetic": "提示：分子都是 1 时，分母越小分数越大",
+        "audio_key": "audio/g3s1_ma_19.mp3",
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "1/3 和 1/5 相比，哪个大？",
+          "options": [
+            "1/3 大",
+            "1/5 大",
+            "一样大",
+            "无法比较"
+          ],
+          "correct_index": 0,
+          "hint_emoji": "🍕"
+        },
+        "explanation": "分子都是 1 时，分母越小每份越大，所以 1/3 > 1/5。",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": false,
+        "prompt_audio_key": "audio/prompt/g3s1_ma_19.mp3"
+      },
+      {
+        "id": "g3s1_ma_20",
+        "node_id": "g3_s1_math_02",
+        "speak_text": "1 分米和 9 厘米相比，哪个大？",
+        "speak_lang": "zh-CN",
+        "phonetic": "提示：先把 1 分米换算成 10 厘米",
+        "audio_key": "audio/g3s1_ma_20.mp3",
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "比较大小：1 分米 （ ） 9 厘米",
+          "options": [
+            ">",
+            "<",
+            "=",
+            "不能比较"
+          ],
+          "correct_index": 0,
+          "hint_emoji": "📐"
+        },
+        "explanation": "1 分米 = 10 厘米，10 厘米 > 9 厘米。",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": false,
+        "prompt_audio_key": "audio/prompt/g3s1_ma_20.mp3"
+      }
+    ]
+  }
+]
