@@ -1,0 +1,2022 @@
+[
+  {
+    "id": "g5s2_pinyin_01",
+    "subject": "pinyin",
+    "grade": 5,
+    "semester": 2,
+    "title": "多音字辨析（下册）",
+    "subtitle": "五年级下册常见多音字：燕、擂、绰、哗、载等",
+    "xp": 25,
+    "questions": [
+      {
+        "id": "g5s2_py_01",
+        "node_id": "g5s2_pinyin_01",
+        "speak_text": "燕山",
+        "speak_lang": "zh-CN",
+        "phonetic": "提示：这里是一个地名，在河北北部",
+        "audio_key": "audio/g5s2_py_01.mp3",
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "“燕山”的“燕”读作？",
+          "options": [
+            "yǎn",
+            "yàn",
+            "yān",
+            "yuān"
+          ],
+          "correct_index": 2
+        },
+        "explanation": "“燕山”读 yān shān；“燕子”读 yàn zi。",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "prompt_audio_key": "audio/prompt/g5s2_py_01.mp3"
+      },
+      {
+        "id": "g5s2_py_02",
+        "node_id": "g5s2_pinyin_01",
+        "speak_text": "擂鼓",
+        "speak_lang": "zh-CN",
+        "phonetic": "提示：这里表示敲击",
+        "audio_key": "audio/g5s2_py_02.mp3",
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "“擂鼓”的“擂”读作？",
+          "options": [
+            "lèi",
+            "lěi",
+            "lēi",
+            "léi"
+          ],
+          "correct_index": 3
+        },
+        "explanation": "“擂鼓”读 léi gǔ；“擂台”读 lèi tái。",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "prompt_audio_key": "audio/prompt/g5s2_py_02.mp3"
+      },
+      {
+        "id": "g5s2_py_03",
+        "node_id": "g5s2_pinyin_01",
+        "speak_text": "绰起",
+        "speak_lang": "zh-CN",
+        "phonetic": "提示：这里表示抓起、提起",
+        "audio_key": "audio/g5s2_py_03.mp3",
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "“绰起”的“绰”读作？",
+          "options": [
+            "chāo",
+            "chuō",
+            "zhuō",
+            "chuò"
+          ],
+          "correct_index": 0
+        },
+        "explanation": "“绰起”读 chāo qǐ；“绰约”读 chuò yuē。",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "prompt_audio_key": "audio/prompt/g5s2_py_03.mp3"
+      },
+      {
+        "id": "g5s2_py_04",
+        "node_id": "g5s2_pinyin_01",
+        "speak_text": "哗啦啦",
+        "speak_lang": "zh-CN",
+        "phonetic": "提示：这里模拟水流的声音",
+        "audio_key": "audio/g5s2_py_04.mp3",
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "“哗啦啦”的“哗”读作？",
+          "options": [
+            "huà",
+            "huā",
+            "huǎ",
+            "huá"
+          ],
+          "correct_index": 1
+        },
+        "explanation": "“哗啦啦”读 huā lā lā；“喧哗”读 xuān huá。",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "prompt_audio_key": "audio/prompt/g5s2_py_04.mp3"
+      },
+      {
+        "id": "g5s2_py_05",
+        "node_id": "g5s2_pinyin_01",
+        "speak_text": "载重",
+        "speak_lang": "zh-CN",
+        "phonetic": "提示：这里表示装载",
+        "audio_key": "audio/g5s2_py_05.mp3",
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "“载重”的“载”读作？",
+          "options": [
+            "zài",
+            "zǎi",
+            "zāi",
+            "zhài"
+          ],
+          "correct_index": 0
+        },
+        "explanation": "“载重”读 zài zhòng；“记载”读 jì zǎi。",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "prompt_audio_key": "audio/prompt/g5s2_py_05.mp3"
+      },
+      {
+        "id": "g5s2_py_06",
+        "node_id": "g5s2_pinyin_01",
+        "speak_text": "晃眼",
+        "speak_lang": "zh-CN",
+        "phonetic": "提示：这里表示光线刺眼",
+        "audio_key": "audio/g5s2_py_06.mp3",
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "“晃眼”的“晃”读作？",
+          "options": [
+            "huāng",
+            "huàng",
+            "huáng",
+            "huǎng"
+          ],
+          "correct_index": 3
+        },
+        "explanation": "“晃眼”读 huǎng yǎn；“摇晃”读 yáo huàng。",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "prompt_audio_key": "audio/prompt/g5s2_py_06.mp3"
+      },
+      {
+        "id": "g5s2_py_07",
+        "node_id": "g5s2_pinyin_01",
+        "speak_text": "血泊",
+        "speak_lang": "zh-CN",
+        "phonetic": "提示：这里指一大滩血",
+        "audio_key": "audio/g5s2_py_07.mp3",
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "“血泊”的“泊”读作？",
+          "options": [
+            "pò",
+            "bō",
+            "bó",
+            "pō"
+          ],
+          "correct_index": 3
+        },
+        "explanation": "“血泊”读 xuè pō；“停泊”读 tíng bó。",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "prompt_audio_key": "audio/prompt/g5s2_py_07.mp3"
+      },
+      {
+        "id": "g5s2_py_08",
+        "node_id": "g5s2_pinyin_01",
+        "speak_text": "监考",
+        "speak_lang": "zh-CN",
+        "phonetic": "提示：这里表示监督、监视",
+        "audio_key": "audio/g5s2_py_08.mp3",
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "“监考”的“监”读作？",
+          "options": [
+            "jiàn",
+            "jiàng",
+            "jiān",
+            "jiǎn"
+          ],
+          "correct_index": 2
+        },
+        "explanation": "“监考”读 jiān kǎo；“监生”读 jiàn shēng。",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "prompt_audio_key": "audio/prompt/g5s2_py_08.mp3"
+      },
+      {
+        "id": "g5s2_py_09",
+        "node_id": "g5s2_pinyin_01",
+        "speak_text": "擂鼓",
+        "speak_lang": "zh-CN",
+        "phonetic": "听力提示：擂鼓 léi gǔ",
+        "audio_key": "audio/g5s2_py_09.mp3",
+        "payload": {
+          "kind": "listening_choice",
+          "prompt": "听一听，选出正确的答案。",
+          "hint_emoji": "🎧",
+          "options": [
+            "lěi gǔ",
+            "lèi gǔ",
+            "léi gū",
+            "léi gǔ"
+          ],
+          "correct_index": 3
+        },
+        "explanation": "听到的是 léi gǔ（擂鼓）。",
+        "audio_only": true,
+        "hint_after_answer": true,
+        "play_after_answer": true
+      },
+      {
+        "id": "g5s2_py_10",
+        "node_id": "g5s2_pinyin_01",
+        "speak_text": "燕山",
+        "speak_lang": "zh-CN",
+        "phonetic": "跟读提示：燕山 yān shān（“燕”读第一声）",
+        "audio_key": "audio/g5s2_py_10.mp3",
+        "payload": {
+          "kind": "read_aloud",
+          "prompt": "跟读这个词语：燕山（yān shān）。",
+          "target_text": "燕山",
+          "min_score": 60
+        },
+        "explanation": "“燕山”读 yān shān。",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "prompt_audio_key": "audio/prompt/g5s2_py_10.mp3"
+      }
+    ]
+  },
+  {
+    "id": "g5s2_pinyin_02",
+    "subject": "pinyin",
+    "grade": 5,
+    "semester": 2,
+    "title": "易错字音",
+    "subtitle": "五年级下册易读错的字音",
+    "xp": 25,
+    "questions": [
+      {
+        "id": "g5s2_py_11",
+        "node_id": "g5s2_pinyin_02",
+        "speak_text": "徘徊",
+        "speak_lang": "zh-CN",
+        "phonetic": "提示：这个词表示在一个地方走来走去",
+        "audio_key": "audio/g5s2_py_11.mp3",
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "“徘徊”的“徊”读作？",
+          "options": [
+            "huái",
+            "wěi",
+            "huí",
+            "huán"
+          ],
+          "correct_index": 0
+        },
+        "explanation": "“徘徊”读 pái huái。",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "prompt_audio_key": "audio/prompt/g5s2_py_11.mp3"
+      },
+      {
+        "id": "g5s2_py_12",
+        "node_id": "g5s2_pinyin_02",
+        "speak_text": "涟漪",
+        "speak_lang": "zh-CN",
+        "phonetic": "提示：这个词指水面上细小的波纹",
+        "audio_key": "audio/g5s2_py_12.mp3",
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "“涟漪”的“漪”读作？",
+          "options": [
+            "yǐ",
+            "qí",
+            "yì",
+            "yī"
+          ],
+          "correct_index": 3
+        },
+        "explanation": "“涟漪”读 lián yī。",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "prompt_audio_key": "audio/prompt/g5s2_py_12.mp3"
+      },
+      {
+        "id": "g5s2_py_13",
+        "node_id": "g5s2_pinyin_02",
+        "speak_text": "妒忌",
+        "speak_lang": "zh-CN",
+        "phonetic": "提示：这个词表示心里嫉妒别人",
+        "audio_key": "audio/g5s2_py_13.mp3",
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "“妒忌”的“忌”读作？",
+          "options": [
+            "jǐ",
+            "jí",
+            "qì",
+            "jì"
+          ],
+          "correct_index": 3
+        },
+        "explanation": "“妒忌”读 dù jì。",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "prompt_audio_key": "audio/prompt/g5s2_py_13.mp3"
+      },
+      {
+        "id": "g5s2_py_14",
+        "node_id": "g5s2_pinyin_02",
+        "speak_text": "踉跄",
+        "speak_lang": "zh-CN",
+        "phonetic": "提示：这个词形容走路不稳",
+        "audio_key": "audio/g5s2_py_14.mp3",
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "“踉跄”的“跄”读作？",
+          "options": [
+            "qiāng",
+            "qiàng",
+            "qiáng",
+            "cāng"
+          ],
+          "correct_index": 1
+        },
+        "explanation": "“踉跄”读 liàng qiàng。",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "prompt_audio_key": "audio/prompt/g5s2_py_14.mp3"
+      },
+      {
+        "id": "g5s2_py_15",
+        "node_id": "g5s2_pinyin_02",
+        "speak_text": "镌刻",
+        "speak_lang": "zh-CN",
+        "phonetic": "提示：这个词表示雕刻",
+        "audio_key": "audio/g5s2_py_15.mp3",
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "“镌刻”的“镌”读作？",
+          "options": [
+            "juān",
+            "juàn",
+            "jùn",
+            "zhuān"
+          ],
+          "correct_index": 0
+        },
+        "explanation": "“镌刻”读 juān kè。",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "prompt_audio_key": "audio/prompt/g5s2_py_15.mp3"
+      },
+      {
+        "id": "g5s2_py_16",
+        "node_id": "g5s2_pinyin_02",
+        "speak_text": "玷污",
+        "speak_lang": "zh-CN",
+        "phonetic": "提示：这个词表示弄脏、使有污点",
+        "audio_key": "audio/g5s2_py_16.mp3",
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "“玷污”的“玷”读作？",
+          "options": [
+            "zhān",
+            "diǎn",
+            "zhàn",
+            "diàn"
+          ],
+          "correct_index": 3
+        },
+        "explanation": "“玷污”读 diàn wū。",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "prompt_audio_key": "audio/prompt/g5s2_py_16.mp3"
+      },
+      {
+        "id": "g5s2_py_17",
+        "node_id": "g5s2_pinyin_02",
+        "speak_text": "秉性",
+        "speak_lang": "zh-CN",
+        "phonetic": "提示：这个词指本性、性格",
+        "audio_key": "audio/g5s2_py_17.mp3",
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "“秉性”的“秉”读作？",
+          "options": [
+            "bǐng",
+            "bǐn",
+            "bìng",
+            "píng"
+          ],
+          "correct_index": 0
+        },
+        "explanation": "“秉性”读 bǐng xìng。",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "prompt_audio_key": "audio/prompt/g5s2_py_17.mp3"
+      },
+      {
+        "id": "g5s2_py_18",
+        "node_id": "g5s2_pinyin_02",
+        "speak_text": "咆哮",
+        "speak_lang": "zh-CN",
+        "phonetic": "提示：这个词形容猛兽怒吼或水流轰鸣",
+        "audio_key": "audio/g5s2_py_18.mp3",
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "“咆哮”的“咆”读作？",
+          "options": [
+            "pǎo",
+            "pào",
+            "páo",
+            "bāo"
+          ],
+          "correct_index": 2
+        },
+        "explanation": "“咆哮”读 páo xiào。",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "prompt_audio_key": "audio/prompt/g5s2_py_18.mp3"
+      },
+      {
+        "id": "g5s2_py_19",
+        "node_id": "g5s2_pinyin_02",
+        "speak_text": "涟漪",
+        "speak_lang": "zh-CN",
+        "phonetic": "听力提示：涟漪 lián yī",
+        "audio_key": "audio/g5s2_py_19.mp3",
+        "payload": {
+          "kind": "listening_choice",
+          "prompt": "听一听，选出正确的答案。",
+          "hint_emoji": "🎧",
+          "options": [
+            "lián yī",
+            "lián yì",
+            "liáng yī",
+            "lián yí"
+          ],
+          "correct_index": 0
+        },
+        "explanation": "听到的是 lián yī（涟漪）。",
+        "audio_only": true,
+        "hint_after_answer": true,
+        "play_after_answer": true
+      },
+      {
+        "id": "g5s2_py_20",
+        "node_id": "g5s2_pinyin_02",
+        "speak_text": "徘徊",
+        "speak_lang": "zh-CN",
+        "phonetic": "跟读提示：徘徊 pái huái",
+        "audio_key": "audio/g5s2_py_20.mp3",
+        "payload": {
+          "kind": "read_aloud",
+          "prompt": "跟读这个词语：徘徊（pái huái）。",
+          "target_text": "徘徊",
+          "min_score": 60
+        },
+        "explanation": "“徘徊”读 pái huái。",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "prompt_audio_key": "audio/prompt/g5s2_py_20.mp3"
+      }
+    ]
+  },
+  {
+    "id": "g5s2_chinese_01",
+    "subject": "chinese",
+    "grade": 5,
+    "semester": 2,
+    "title": "古诗与古典名著",
+    "subtitle": "《古诗三首》与《草船借箭》《景阳冈》等",
+    "xp": 25,
+    "questions": [
+      {
+        "id": "g5s2_zh_01",
+        "node_id": "g5s2_chinese_01",
+        "speak_text": "昼出耘田夜绩麻",
+        "speak_lang": "zh-CN",
+        "phonetic": "提示：白天耘田，晚上在家做的活",
+        "audio_key": "audio/g5s2_zh_01.mp3",
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "“昼出耘田夜绩麻”中“绩麻”指的是？",
+          "options": [
+            "搓麻线",
+            "织布",
+            "种麻",
+            "收麻"
+          ],
+          "correct_index": 0
+        },
+        "explanation": "“绩麻”是把麻搓成线。",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "prompt_audio_key": "audio/prompt/g5s2_zh_01.mp3"
+      },
+      {
+        "id": "g5s2_zh_02",
+        "node_id": "g5s2_chinese_01",
+        "speak_text": "童孙未解供耕织，也傍桑阴学种瓜",
+        "speak_lang": "zh-CN",
+        "phonetic": "提示：小孩子还不懂得耕田织布",
+        "audio_key": "audio/g5s2_zh_02.mp3",
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "“童孙未解供耕织，也傍桑阴学种瓜。”中“解”的意思是？",
+          "options": [
+            "解开",
+            "懂得",
+            "解释",
+            "分开"
+          ],
+          "correct_index": 1
+        },
+        "explanation": "“解”在这里是“懂得”的意思。",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "prompt_audio_key": "audio/prompt/g5s2_zh_02.mp3"
+      },
+      {
+        "id": "g5s2_zh_03",
+        "node_id": "g5s2_chinese_01",
+        "speak_text": "杨万里",
+        "speak_lang": "zh-CN",
+        "phonetic": "提示：他是南宋诗人，写过“小荷才露尖尖角”",
+        "audio_key": "audio/g5s2_zh_03.mp3",
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "《稚子弄冰》的作者是？",
+          "options": [
+            "杨万里",
+            "雷震",
+            "辛弃疾",
+            "范成大"
+          ],
+          "correct_index": 0
+        },
+        "explanation": "《稚子弄冰》是杨万里的作品。",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "prompt_audio_key": "audio/prompt/g5s2_zh_03.mp3"
+      },
+      {
+        "id": "g5s2_zh_04",
+        "node_id": "g5s2_chinese_01",
+        "speak_text": "雷震",
+        "speak_lang": "zh-CN",
+        "phonetic": "提示：他是宋代诗人，这首诗写乡村傍晚的景色",
+        "audio_key": "audio/g5s2_zh_04.mp3",
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "《村晚》的作者是？",
+          "options": [
+            "陆游",
+            "雷震",
+            "范成大",
+            "杨万里"
+          ],
+          "correct_index": 1
+        },
+        "explanation": "《村晚》是宋代雷震的作品。",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "prompt_audio_key": "audio/prompt/g5s2_zh_04.mp3"
+      },
+      {
+        "id": "g5s2_zh_05",
+        "node_id": "g5s2_chinese_01",
+        "speak_text": "牧童归去横牛背，短笛无腔信口吹",
+        "speak_lang": "zh-CN",
+        "phonetic": "提示：小牧童随意地吹着短笛",
+        "audio_key": "audio/g5s2_zh_05.mp3",
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "“牧童归去横牛背，短笛无腔信口吹。”中“信口”的意思是？",
+          "options": [
+            "随口",
+            "相信",
+            "书信",
+            "口信"
+          ],
+          "correct_index": 0
+        },
+        "explanation": "“信口”是随口的意思。",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "prompt_audio_key": "audio/prompt/g5s2_zh_05.mp3"
+      },
+      {
+        "id": "g5s2_zh_06",
+        "node_id": "g5s2_chinese_01",
+        "speak_text": "《草船借箭》",
+        "speak_lang": "zh-CN",
+        "phonetic": "提示：这部小说写了魏、蜀、吴三国的故事",
+        "audio_key": "audio/g5s2_zh_06.mp3",
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "《草船借箭》的故事出自？",
+          "options": [
+            "《红楼梦》",
+            "《西游记》",
+            "《水浒传》",
+            "《三国演义》"
+          ],
+          "correct_index": 3
+        },
+        "explanation": "《草船借箭》选自罗贯中的《三国演义》。",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "prompt_audio_key": "audio/prompt/g5s2_zh_06.mp3"
+      },
+      {
+        "id": "g5s2_zh_07",
+        "node_id": "g5s2_chinese_01",
+        "speak_text": "草船借箭",
+        "speak_lang": "zh-CN",
+        "phonetic": "提示：诸葛亮算准了天气和曹操的性格",
+        "audio_key": "audio/g5s2_zh_07.mp3",
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "《草船借箭》中，诸葛亮借箭利用的是？",
+          "options": [
+            "鲁肃的帮助",
+            "船只的速度",
+            "大雾和曹操的多疑",
+            "大风和雨水"
+          ],
+          "correct_index": 2
+        },
+        "explanation": "诸葛亮利用大雾和曹操多疑的特点，用草船借到了十万支箭。",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "prompt_audio_key": "audio/prompt/g5s2_zh_07.mp3"
+      },
+      {
+        "id": "g5s2_zh_08",
+        "node_id": "g5s2_chinese_01",
+        "speak_text": "景阳冈",
+        "speak_lang": "zh-CN",
+        "phonetic": "提示：他喝了十八碗酒后上冈",
+        "audio_key": "audio/g5s2_zh_08.mp3",
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "《景阳冈》中打虎的英雄是？",
+          "options": [
+            "武松",
+            "李逵",
+            "宋江",
+            "林冲"
+          ],
+          "correct_index": 0
+        },
+        "explanation": "《景阳冈》中打虎的英雄是武松。",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "prompt_audio_key": "audio/prompt/g5s2_zh_08.mp3"
+      },
+      {
+        "id": "g5s2_zh_09",
+        "node_id": "g5s2_chinese_01",
+        "speak_text": "草船借箭",
+        "speak_lang": "zh-CN",
+        "phonetic": "听力提示：草船借箭 cǎo chuán jiè jiàn",
+        "audio_key": "audio/g5s2_zh_09.mp3",
+        "payload": {
+          "kind": "listening_choice",
+          "prompt": "听一听，选出正确的答案。",
+          "hint_emoji": "🎧",
+          "options": [
+            "完璧归赵",
+            "草船借箭",
+            "三顾茅庐",
+            "负荆请罪"
+          ],
+          "correct_index": 1
+        },
+        "explanation": "听到的是成语“草船借箭”。",
+        "audio_only": true,
+        "hint_after_answer": true,
+        "play_after_answer": true
+      },
+      {
+        "id": "g5s2_zh_10",
+        "node_id": "g5s2_chinese_01",
+        "speak_text": "牧童归去横牛背，短笛无腔信口吹。",
+        "speak_lang": "zh-CN",
+        "phonetic": "读音提示：mù tóng guī qù héng niú bèi duǎn dí wú qiāng xìn kǒu chuī",
+        "audio_key": "audio/g5s2_zh_10.mp3",
+        "payload": {
+          "kind": "word_order",
+          "prompt": "把《村晚》的诗句按顺序排好",
+          "tokens": [
+            "横牛背",
+            "短笛",
+            "无腔",
+            "信口吹",
+            "牧童",
+            "归去"
+          ],
+          "correct_order": [
+            4,
+            5,
+            0,
+            1,
+            2,
+            3
+          ]
+        },
+        "explanation": "这是《村晚》的后两句。",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "prompt_audio_key": "audio/prompt/g5s2_zh_10.mp3"
+      }
+    ]
+  },
+  {
+    "id": "g5s2_chinese_02",
+    "subject": "chinese",
+    "grade": 5,
+    "semester": 2,
+    "title": "课文阅读与文言",
+    "subtitle": "《祖父的园子》《自相矛盾》《杨氏之子》等",
+    "xp": 25,
+    "questions": [
+      {
+        "id": "g5s2_zh_11",
+        "node_id": "g5s2_chinese_02",
+        "speak_text": "《祖父的园子》",
+        "speak_lang": "zh-CN",
+        "phonetic": "提示：这是萧红写的一部回忆性小说",
+        "audio_key": "audio/g5s2_zh_11.mp3",
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "《祖父的园子》选自？",
+          "options": [
+            "《呼兰河传》",
+            "《骆驼祥子》",
+            "《城南旧事》",
+            "《朝花夕拾》"
+          ],
+          "correct_index": 0
+        },
+        "explanation": "《祖父的园子》选自萧红的《呼兰河传》。",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "prompt_audio_key": "audio/prompt/g5s2_zh_11.mp3"
+      },
+      {
+        "id": "g5s2_zh_12",
+        "node_id": "g5s2_chinese_02",
+        "speak_text": "萧红",
+        "speak_lang": "zh-CN",
+        "phonetic": "提示：她是现代女作家，被称为“民国才女”之一",
+        "audio_key": "audio/g5s2_zh_12.mp3",
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "《祖父的园子》的作者是？",
+          "options": [
+            "老舍",
+            "鲁迅",
+            "冰心",
+            "萧红"
+          ],
+          "correct_index": 3
+        },
+        "explanation": "《祖父的园子》的作者是萧红。",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "prompt_audio_key": "audio/prompt/g5s2_zh_12.mp3"
+      },
+      {
+        "id": "g5s2_zh_13",
+        "node_id": "g5s2_chinese_02",
+        "speak_text": "梅花魂",
+        "speak_lang": "zh-CN",
+        "phonetic": "提示：这幅画上画着梅花，寄托着外祖父对祖国的思念",
+        "audio_key": "audio/g5s2_zh_13.mp3",
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "《梅花魂》中，外祖父最珍爱的是一幅？",
+          "options": [
+            "老照片",
+            "墨梅图",
+            "书法作品",
+            "山水画"
+          ],
+          "correct_index": 1
+        },
+        "explanation": "外祖父最珍爱的是一幅墨梅图。",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "prompt_audio_key": "audio/prompt/g5s2_zh_13.mp3"
+      },
+      {
+        "id": "g5s2_zh_14",
+        "node_id": "g5s2_chinese_02",
+        "speak_text": "军神",
+        "speak_lang": "zh-CN",
+        "phonetic": "提示：给刘伯承做手术的是一位外国医生",
+        "audio_key": "audio/g5s2_zh_14.mp3",
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "《军神》中，被刘伯承的坚强意志深深感动的是谁？",
+          "options": [
+            "警卫员",
+            "护士",
+            "沃克医生",
+            "陈毅"
+          ],
+          "correct_index": 2
+        },
+        "explanation": "被刘伯承坚强意志感动的是沃克医生。",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "prompt_audio_key": "audio/prompt/g5s2_zh_14.mp3"
+      },
+      {
+        "id": "g5s2_zh_15",
+        "node_id": "g5s2_chinese_02",
+        "speak_text": "自相矛盾",
+        "speak_lang": "zh-CN",
+        "phonetic": "提示：这是法家代表人物韩非的著作",
+        "audio_key": "audio/g5s2_zh_15.mp3",
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "《自相矛盾》选自？",
+          "options": [
+            "《孟子》",
+            "《庄子》",
+            "《论语》",
+            "《韩非子》"
+          ],
+          "correct_index": 3
+        },
+        "explanation": "《自相矛盾》选自《韩非子》。",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "prompt_audio_key": "audio/prompt/g5s2_zh_15.mp3"
+      },
+      {
+        "id": "g5s2_zh_16",
+        "node_id": "g5s2_chinese_02",
+        "speak_text": "誉之曰：吾盾之坚，物莫能陷也",
+        "speak_lang": "zh-CN",
+        "phonetic": "提示：卖盾的人在大声夸自己的盾",
+        "audio_key": "audio/g5s2_zh_16.mp3",
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "“誉之曰：‘吾盾之坚，物莫能陷也。’”中“誉”的意思是？",
+          "options": [
+            "赞美别人",
+            "夸耀",
+            "声音",
+            "荣誉"
+          ],
+          "correct_index": 1
+        },
+        "explanation": "“誉”在这里是夸耀、夸赞的意思。",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "prompt_audio_key": "audio/prompt/g5s2_zh_16.mp3"
+      },
+      {
+        "id": "g5s2_zh_17",
+        "node_id": "g5s2_chinese_02",
+        "speak_text": "未闻孔雀是夫子家禽",
+        "speak_lang": "zh-CN",
+        "phonetic": "提示：孔君平指着杨梅开玩笑，杨氏之子用孔雀巧妙回敬",
+        "audio_key": "audio/g5s2_zh_17.mp3",
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "《杨氏之子》中，杨氏之子回答孔君平的话是？",
+          "options": [
+            "甚聪惠",
+            "未闻孔雀是夫子家禽",
+            "此是君家果",
+            "为设果"
+          ],
+          "correct_index": 1
+        },
+        "explanation": "杨氏之子回答：“未闻孔雀是夫子家禽。”",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "prompt_audio_key": "audio/prompt/g5s2_zh_17.mp3"
+      },
+      {
+        "id": "g5s2_zh_18",
+        "node_id": "g5s2_chinese_02",
+        "speak_text": "丰子恺",
+        "speak_lang": "zh-CN",
+        "phonetic": "提示：他是现代作家、画家，文章语言幽默",
+        "audio_key": "audio/g5s2_zh_18.mp3",
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "《手指》的作者是？",
+          "options": [
+            "叶圣陶",
+            "冰心",
+            "丰子恺",
+            "老舍"
+          ],
+          "correct_index": 2
+        },
+        "explanation": "《手指》是丰子恺的散文。",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "prompt_audio_key": "audio/prompt/g5s2_zh_18.mp3"
+      },
+      {
+        "id": "g5s2_zh_19",
+        "node_id": "g5s2_chinese_02",
+        "speak_text": "自相矛盾",
+        "speak_lang": "zh-CN",
+        "phonetic": "听力提示：自相矛盾 zì xiāng máo dùn",
+        "audio_key": "audio/g5s2_zh_19.mp3",
+        "payload": {
+          "kind": "listening_choice",
+          "prompt": "听一听，选出正确的答案。",
+          "hint_emoji": "🎧",
+          "options": [
+            "自相矛盾",
+            "守株待兔",
+            "掩耳盗铃",
+            "画蛇添足"
+          ],
+          "correct_index": 0
+        },
+        "explanation": "听到的是成语“自相矛盾”。",
+        "audio_only": true,
+        "hint_after_answer": true,
+        "play_after_answer": true
+      },
+      {
+        "id": "g5s2_zh_20",
+        "node_id": "g5s2_chinese_02",
+        "speak_text": "未闻孔雀是夫子家禽",
+        "speak_lang": "zh-CN",
+        "phonetic": "读音提示：wèi wén kǒng què shì fū zǐ jiā qín",
+        "audio_key": "audio/g5s2_zh_20.mp3",
+        "payload": {
+          "kind": "word_order",
+          "prompt": "把文言句子按顺序排好",
+          "tokens": [
+            "夫子",
+            "是",
+            "未闻",
+            "孔雀",
+            "家禽"
+          ],
+          "correct_order": [
+            2,
+            3,
+            1,
+            0,
+            4
+          ]
+        },
+        "explanation": "这是《杨氏之子》中杨氏之子的妙答。",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "prompt_audio_key": "audio/prompt/g5s2_zh_20.mp3"
+      }
+    ]
+  },
+  {
+    "id": "g5s2_english_01",
+    "subject": "english",
+    "grade": 5,
+    "semester": 2,
+    "title": "My Day & Seasons",
+    "subtitle": "五年级下册 Unit 1–3：日常、季节与校历",
+    "xp": 25,
+    "questions": [
+      {
+        "id": "g5s2_en_01",
+        "node_id": "g5s2_english_01",
+        "speak_text": "When do you get up?",
+        "speak_lang": "en-US",
+        "phonetic": "提示：when 问时间，回答要说具体时间",
+        "audio_key": "audio/g5s2_en_01.mp3",
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "“When do you get up?” 的正确回答是？",
+          "options": [
+            "Yes, I do.",
+            "I get up in the morning.",
+            "I get up at 6:30.",
+            "I'm getting up."
+          ],
+          "correct_index": 2
+        },
+        "explanation": "When do you get up? 用 at + 时间回答：I get up at 6:30.",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "prompt_audio_key": "audio/prompt/g5s2_en_01.mp3"
+      },
+      {
+        "id": "g5s2_en_02",
+        "node_id": "g5s2_english_01",
+        "speak_text": "do morning exercises",
+        "speak_lang": "en-US",
+        "phonetic": "提示：morning 是早晨，exercises 是锻炼",
+        "audio_key": "audio/g5s2_en_02.mp3",
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "“do morning exercises” 的意思是？",
+          "options": [
+            "晨读",
+            "做作业",
+            "吃早饭",
+            "做早操"
+          ],
+          "correct_index": 3
+        },
+        "explanation": "do morning exercises 意为“做早操”。",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "prompt_audio_key": "audio/prompt/g5s2_en_02.mp3"
+      },
+      {
+        "id": "g5s2_en_03",
+        "node_id": "g5s2_english_01",
+        "speak_text": "What do you do on the weekend?",
+        "speak_lang": "en-US",
+        "phonetic": "提示：问周末通常做什么",
+        "audio_key": "audio/g5s2_en_03.mp3",
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "“What do you do on the weekend?” 的正确回答是？",
+          "options": [
+            "It's Saturday.",
+            "I'm at home.",
+            "I often go for a walk.",
+            "Yes, I do."
+          ],
+          "correct_index": 2
+        },
+        "explanation": "What do you do on the weekend? 用 I often... 回答。",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "prompt_audio_key": "audio/prompt/g5s2_en_03.mp3"
+      },
+      {
+        "id": "g5s2_en_04",
+        "node_id": "g5s2_english_01",
+        "speak_text": "usually",
+        "speak_lang": "en-US",
+        "phonetic": "提示：表示频率的词，比 always 少一点",
+        "audio_key": "audio/g5s2_en_04.mp3",
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "“usually” 的意思是？",
+          "options": [
+            "有时",
+            "通常",
+            "总是",
+            "从不"
+          ],
+          "correct_index": 1
+        },
+        "explanation": "usually 意为“通常”。",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "prompt_audio_key": "audio/prompt/g5s2_en_04.mp3"
+      },
+      {
+        "id": "g5s2_en_05",
+        "node_id": "g5s2_english_01",
+        "speak_text": "Which season do you like best?",
+        "speak_lang": "en-US",
+        "phonetic": "提示：问最喜欢哪个季节，要用 I like ... best",
+        "audio_key": "audio/g5s2_en_05.mp3",
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "“Which season do you like best?” 的正确回答是？",
+          "options": [
+            "Because it's cool.",
+            "I often pick apples.",
+            "It's autumn.",
+            "I like autumn best."
+          ],
+          "correct_index": 3
+        },
+        "explanation": "Which season do you like best? 用 I like ... best 回答。",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "prompt_audio_key": "audio/prompt/g5s2_en_05.mp3"
+      },
+      {
+        "id": "g5s2_en_06",
+        "node_id": "g5s2_english_01",
+        "speak_text": "go swimming",
+        "speak_lang": "en-US",
+        "phonetic": "提示：swimming 是“游泳”",
+        "audio_key": "audio/g5s2_en_06.mp3",
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "“go swimming” 的意思是？",
+          "options": [
+            "去游泳",
+            "去购物",
+            "去散步",
+            "去钓鱼"
+          ],
+          "correct_index": 0
+        },
+        "explanation": "go swimming 意为“去游泳”。",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "prompt_audio_key": "audio/prompt/g5s2_en_06.mp3"
+      },
+      {
+        "id": "g5s2_en_07",
+        "node_id": "g5s2_english_01",
+        "speak_text": "My birthday is in May.",
+        "speak_lang": "en-US",
+        "phonetic": "提示：in + 月份表示在某个月",
+        "audio_key": "audio/g5s2_en_07.mp3",
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "“My birthday is in May.” 的意思是？",
+          "options": [
+            "我喜欢五月。",
+            "我的生日在五月一日。",
+            "我的生日在五月。",
+            "我的生日在星期一。"
+          ],
+          "correct_index": 2
+        },
+        "explanation": "My birthday is in May. 意为“我的生日在五月”。",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "prompt_audio_key": "audio/prompt/g5s2_en_07.mp3"
+      },
+      {
+        "id": "g5s2_en_08",
+        "node_id": "g5s2_english_01",
+        "speak_text": "I usually eat breakfast at 7:00.",
+        "speak_lang": "en-US",
+        "phonetic": "提示：usually 放在主语 I 后面，时间前用 at",
+        "audio_key": "audio/g5s2_en_08.mp3",
+        "payload": {
+          "kind": "word_order",
+          "prompt": "按顺序拼出句子：“我通常七点吃早饭。”",
+          "tokens": [
+            "breakfast",
+            "I",
+            "at",
+            "7:00",
+            "usually",
+            "eat"
+          ],
+          "correct_order": [
+            1,
+            4,
+            5,
+            0,
+            2,
+            3
+          ]
+        },
+        "explanation": "“我通常七点吃早饭。”的英文是 I usually eat breakfast at 7:00.",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "prompt_audio_key": "audio/prompt/g5s2_en_08.mp3"
+      },
+      {
+        "id": "g5s2_en_09",
+        "node_id": "g5s2_english_01",
+        "speak_text": "autumn",
+        "speak_lang": "en-US",
+        "phonetic": "听力提示：autumn /ˈɔːtəm/（秋天）",
+        "audio_key": "audio/g5s2_en_09.mp3",
+        "payload": {
+          "kind": "listening_choice",
+          "prompt": "听一听，选出正确的答案。",
+          "hint_emoji": "🎧",
+          "options": [
+            "winter",
+            "autumn",
+            "summer",
+            "spring"
+          ],
+          "correct_index": 1
+        },
+        "explanation": "听到的是 autumn（秋天）。",
+        "audio_only": true,
+        "hint_after_answer": true,
+        "play_after_answer": true
+      },
+      {
+        "id": "g5s2_en_10",
+        "node_id": "g5s2_english_01",
+        "speak_text": "When do you get up?",
+        "speak_lang": "en-US",
+        "phonetic": "跟读提示：When do you get up?（你什么时候起床？）",
+        "audio_key": "audio/g5s2_en_10.mp3",
+        "payload": {
+          "kind": "read_aloud",
+          "prompt": "大声跟读这个句子：When do you get up?",
+          "target_text": "When do you get up?",
+          "min_score": 60
+        },
+        "explanation": "When do you get up? 意为“你什么时候起床？”。",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "prompt_audio_key": "audio/prompt/g5s2_en_10.mp3"
+      }
+    ]
+  },
+  {
+    "id": "g5s2_english_02",
+    "subject": "english",
+    "grade": 5,
+    "semester": 2,
+    "title": "Whose Dog Is It?",
+    "subtitle": "五年级下册 Unit 4–6：日期、物主代词与正在进行时",
+    "xp": 25,
+    "questions": [
+      {
+        "id": "g5s2_en_11",
+        "node_id": "g5s2_english_02",
+        "speak_text": "When is the art show?",
+        "speak_lang": "en-US",
+        "phonetic": "提示：具体某一天前用 on",
+        "audio_key": "audio/g5s2_en_11.mp3",
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "“When is the art show?” 的正确回答是？",
+          "options": [
+            "It's on May 1st.",
+            "It's on Monday.",
+            "Yes, it is.",
+            "It's in May."
+          ],
+          "correct_index": 0
+        },
+        "explanation": "When is the art show? 用 It's on + 具体日期回答。",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "prompt_audio_key": "audio/prompt/g5s2_en_11.mp3"
+      },
+      {
+        "id": "g5s2_en_12",
+        "node_id": "g5s2_english_02",
+        "speak_text": "twelfth",
+        "speak_lang": "en-US",
+        "phonetic": "提示：十二是 twelve",
+        "audio_key": "audio/g5s2_en_12.mp3",
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "序数词 “twelfth” 对应的基数词是？",
+          "options": [
+            "twelve",
+            "twentieth",
+            "two",
+            "twenty"
+          ],
+          "correct_index": 0
+        },
+        "explanation": "twelfth 是 twelve 的序数词形式。",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "prompt_audio_key": "audio/prompt/g5s2_en_12.mp3"
+      },
+      {
+        "id": "g5s2_en_13",
+        "node_id": "g5s2_english_02",
+        "speak_text": "When is your birthday?",
+        "speak_lang": "en-US",
+        "phonetic": "提示：只说月份时用 in + 月份",
+        "audio_key": "audio/g5s2_en_13.mp3",
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "“When is your birthday?” 的正确回答是？",
+          "options": [
+            "It's June.",
+            "It's on June.",
+            "It's in June.",
+            "It's at June."
+          ],
+          "correct_index": 2
+        },
+        "explanation": "When is your birthday? 可以回答 It's in June.",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "prompt_audio_key": "audio/prompt/g5s2_en_13.mp3"
+      },
+      {
+        "id": "g5s2_en_14",
+        "node_id": "g5s2_english_02",
+        "speak_text": "fifth",
+        "speak_lang": "en-US",
+        "phonetic": "提示：five 是基数词，fifth 是序数词",
+        "audio_key": "audio/g5s2_en_14.mp3",
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "“fifth” 指的是？",
+          "options": [
+            "五",
+            "十五",
+            "第五",
+            "第五十"
+          ],
+          "correct_index": 2
+        },
+        "explanation": "fifth 是序数词“第五”。",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "prompt_audio_key": "audio/prompt/g5s2_en_14.mp3"
+      },
+      {
+        "id": "g5s2_en_15",
+        "node_id": "g5s2_english_02",
+        "speak_text": "New Year's Day",
+        "speak_lang": "en-US",
+        "phonetic": "提示：是一年中的第一天",
+        "audio_key": "audio/g5s2_en_15.mp3",
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "“New Year's Day” 指的是？",
+          "options": [
+            "国庆节",
+            "儿童节",
+            "元旦",
+            "春节"
+          ],
+          "correct_index": 2
+        },
+        "explanation": "New Year's Day 意为“元旦”。",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "prompt_audio_key": "audio/prompt/g5s2_en_15.mp3"
+      },
+      {
+        "id": "g5s2_en_16",
+        "node_id": "g5s2_english_02",
+        "speak_text": "When is Children's Day?",
+        "speak_lang": "en-US",
+        "phonetic": "提示：儿童节是六月一日",
+        "audio_key": "audio/g5s2_en_16.mp3",
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "“When is Children's Day?” 的正确回答是？",
+          "options": [
+            "It's on June 1st.",
+            "It's on May 1st.",
+            "It's in June 1st.",
+            "It's in July."
+          ],
+          "correct_index": 0
+        },
+        "explanation": "儿童节是六月一日：It's on June 1st.",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "prompt_audio_key": "audio/prompt/g5s2_en_16.mp3"
+      },
+      {
+        "id": "g5s2_en_17",
+        "node_id": "g5s2_english_02",
+        "speak_text": "October",
+        "speak_lang": "en-US",
+        "phonetic": "提示：一年中的第十个月",
+        "audio_key": "audio/g5s2_en_17.mp3",
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "“October” 的中文意思是？",
+          "options": [
+            "八月",
+            "十一月",
+            "十月",
+            "九月"
+          ],
+          "correct_index": 2
+        },
+        "explanation": "October 意为“十月”。",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "prompt_audio_key": "audio/prompt/g5s2_en_17.mp3"
+      },
+      {
+        "id": "g5s2_en_18",
+        "node_id": "g5s2_english_02",
+        "speak_text": "My birthday is in March.",
+        "speak_lang": "en-US",
+        "phonetic": "提示：in + 月份表示在某个月",
+        "audio_key": "audio/g5s2_en_18.mp3",
+        "payload": {
+          "kind": "word_order",
+          "prompt": "按顺序拼出句子：“我的生日在三月。”",
+          "tokens": [
+            "is",
+            "in",
+            "My",
+            "March",
+            "birthday"
+          ],
+          "correct_order": [
+            2,
+            4,
+            0,
+            1,
+            3
+          ]
+        },
+        "explanation": "“我的生日在三月。”的英文是 My birthday is in March.",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "prompt_audio_key": "audio/prompt/g5s2_en_18.mp3"
+      },
+      {
+        "id": "g5s2_en_19",
+        "node_id": "g5s2_english_02",
+        "speak_text": "twelfth",
+        "speak_lang": "en-US",
+        "phonetic": "听力提示：twelfth /twelfθ/（第十二）",
+        "audio_key": "audio/g5s2_en_19.mp3",
+        "payload": {
+          "kind": "listening_choice",
+          "prompt": "听一听，选出正确的答案。",
+          "hint_emoji": "🎧",
+          "options": [
+            "第十二",
+            "十二",
+            "第二",
+            "第二十"
+          ],
+          "correct_index": 0
+        },
+        "explanation": "twelfth 意为“第十二”。",
+        "audio_only": true,
+        "hint_after_answer": true,
+        "play_after_answer": true
+      },
+      {
+        "id": "g5s2_en_20",
+        "node_id": "g5s2_english_02",
+        "speak_text": "When is your birthday?",
+        "speak_lang": "en-US",
+        "phonetic": "跟读提示：When is your birthday?（你的生日是什么时候？）",
+        "audio_key": "audio/g5s2_en_20.mp3",
+        "payload": {
+          "kind": "read_aloud",
+          "prompt": "大声跟读这个句子：When is your birthday?",
+          "target_text": "When is your birthday?",
+          "min_score": 60
+        },
+        "explanation": "When is your birthday? 意为“你的生日是什么时候？”。",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "prompt_audio_key": "audio/prompt/g5s2_en_20.mp3"
+      }
+    ]
+  },
+  {
+    "id": "g5s2_math_01",
+    "subject": "math",
+    "grade": 5,
+    "semester": 2,
+    "title": "因数与倍数、长方体",
+    "subtitle": "因数与倍数、质数与合数、长方体和正方体",
+    "xp": 25,
+    "questions": [
+      {
+        "id": "g5s2_ma_01",
+        "node_id": "g5s2_math_01",
+        "speak_text": "24 的因数一共有多少个？",
+        "speak_lang": "zh-CN",
+        "phonetic": "提示：按顺序一对一对地找：1 和 24、2 和 12……",
+        "audio_key": "audio/g5s2_ma_01.mp3",
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "24 的因数一共有（ ）个。",
+          "options": [
+            "8",
+            "10",
+            "6",
+            "12"
+          ],
+          "correct_index": 0
+        },
+        "explanation": "24 的因数有 1、2、3、4、6、8、12、24，共 8 个。",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": false,
+        "prompt_audio_key": "audio/prompt/g5s2_ma_01.mp3"
+      },
+      {
+        "id": "g5s2_ma_02",
+        "node_id": "g5s2_math_01",
+        "speak_text": "下面哪个数是质数？",
+        "speak_lang": "zh-CN",
+        "phonetic": "提示：质数只有 1 和它本身两个因数",
+        "audio_key": "audio/g5s2_ma_02.mp3",
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "下面哪个数是质数？",
+          "options": [
+            "9",
+            "15",
+            "11",
+            "21"
+          ],
+          "correct_index": 2
+        },
+        "explanation": "11 只有 1 和 11 两个因数，是质数。",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": false,
+        "prompt_audio_key": "audio/prompt/g5s2_ma_02.mp3"
+      },
+      {
+        "id": "g5s2_ma_03",
+        "node_id": "g5s2_math_01",
+        "speak_text": "下面哪个数是合数？",
+        "speak_lang": "zh-CN",
+        "phonetic": "提示：合数除了 1 和它本身还有别的因数",
+        "audio_key": "audio/g5s2_ma_03.mp3",
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "下面哪个数是合数？",
+          "options": [
+            "17",
+            "13",
+            "7",
+            "12"
+          ],
+          "correct_index": 3
+        },
+        "explanation": "12 的因数有 1、2、3、4、6、12，是合数。",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": false,
+        "prompt_audio_key": "audio/prompt/g5s2_ma_03.mp3"
+      },
+      {
+        "id": "g5s2_ma_04",
+        "node_id": "g5s2_math_01",
+        "speak_text": "24 和 36 的最大公因数是多少？",
+        "speak_lang": "zh-CN",
+        "phonetic": "提示：先分别找出两个数的因数，再看公有的最大一个",
+        "audio_key": "audio/g5s2_ma_04.mp3",
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "24 和 36 的最大公因数是？",
+          "options": [
+            "36",
+            "12",
+            "6",
+            "24"
+          ],
+          "correct_index": 1
+        },
+        "explanation": "24 和 36 的公因数中最大的是 12。",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": false,
+        "prompt_audio_key": "audio/prompt/g5s2_ma_04.mp3"
+      },
+      {
+        "id": "g5s2_ma_05",
+        "node_id": "g5s2_math_01",
+        "speak_text": "4 和 6 的最小公倍数是多少？",
+        "speak_lang": "zh-CN",
+        "phonetic": "提示：4 的倍数和 6 的倍数中最小公有的一个",
+        "audio_key": "audio/g5s2_ma_05.mp3",
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "4 和 6 的最小公倍数是？",
+          "options": [
+            "24",
+            "2",
+            "6",
+            "12"
+          ],
+          "correct_index": 3
+        },
+        "explanation": "4 和 6 的最小公倍数是 12。",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": false,
+        "prompt_audio_key": "audio/prompt/g5s2_ma_05.mp3"
+      },
+      {
+        "id": "g5s2_ma_06",
+        "node_id": "g5s2_math_01",
+        "speak_text": "一个正方体的棱长是 3 厘米，它的表面积是多少？",
+        "speak_lang": "zh-CN",
+        "phonetic": "提示：正方体有 6 个相同的正方形面",
+        "audio_key": "audio/g5s2_ma_06.mp3",
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "一个正方体的棱长是 3 厘米，它的表面积是？",
+          "options": [
+            "54 平方厘米",
+            "36 平方厘米",
+            "9 平方厘米",
+            "27 平方厘米"
+          ],
+          "correct_index": 0
+        },
+        "explanation": "3 × 3 × 6 = 54（平方厘米）。",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": false,
+        "prompt_audio_key": "audio/prompt/g5s2_ma_06.mp3"
+      },
+      {
+        "id": "g5s2_ma_07",
+        "node_id": "g5s2_math_01",
+        "speak_text": "一个长方体长 5 厘米、宽 4 厘米、高 2 厘米，体积是多少立方厘米？",
+        "speak_lang": "zh-CN",
+        "phonetic": "提示：长方体体积 = 长 × 宽 × 高",
+        "audio_key": "audio/g5s2_ma_07.mp3",
+        "payload": {
+          "kind": "math_input",
+          "prompt": "一个长方体长 5 厘米、宽 4 厘米、高 2 厘米，体积是多少立方厘米？",
+          "choices": [
+            80,
+            11,
+            40,
+            20
+          ],
+          "answer": 40
+        },
+        "explanation": "5 × 4 × 2 = 40（立方厘米）。",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": false,
+        "prompt_audio_key": "audio/prompt/g5s2_ma_07.mp3"
+      },
+      {
+        "id": "g5s2_ma_08",
+        "node_id": "g5s2_math_01",
+        "speak_text": "正方体的体积公式是什么？",
+        "speak_lang": "zh-CN",
+        "phonetic": "提示：正方体是特殊的长方体",
+        "audio_key": "audio/g5s2_ma_08.mp3",
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "正方体的体积 =",
+          "options": [
+            "棱长 × 6",
+            "棱长 × 棱长 × 棱长",
+            "棱长 + 棱长 + 棱长",
+            "棱长 × 3"
+          ],
+          "correct_index": 1
+        },
+        "explanation": "正方体的体积 = 棱长 × 棱长 × 棱长。",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": false,
+        "prompt_audio_key": "audio/prompt/g5s2_ma_08.mp3"
+      },
+      {
+        "id": "g5s2_ma_09",
+        "node_id": "g5s2_math_01",
+        "speak_text": "8 和 12 的最小公倍数是多少？",
+        "speak_lang": "zh-CN",
+        "phonetic": "听力提示：8 和 12 的最小公倍数",
+        "audio_key": "audio/g5s2_ma_09.mp3",
+        "payload": {
+          "kind": "listening_choice",
+          "prompt": "听一听，选出正确的答案。",
+          "hint_emoji": "🎧",
+          "options": [
+            "4",
+            "48",
+            "12",
+            "24"
+          ],
+          "correct_index": 3
+        },
+        "explanation": "8 和 12 的最小公倍数是 24。",
+        "audio_only": true,
+        "hint_after_answer": true,
+        "play_after_answer": true
+      },
+      {
+        "id": "g5s2_ma_10",
+        "node_id": "g5s2_math_01",
+        "speak_text": "一个数最小的因数是多少？",
+        "speak_lang": "zh-CN",
+        "phonetic": "提示：任何数都能被 1 整除",
+        "audio_key": "audio/g5s2_ma_10.mp3",
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "一个数最小的因数是？",
+          "options": [
+            "它本身",
+            "2",
+            "0",
+            "1"
+          ],
+          "correct_index": 3
+        },
+        "explanation": "任何自然数最小的因数都是 1。",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": false,
+        "prompt_audio_key": "audio/prompt/g5s2_ma_10.mp3"
+      }
+    ]
+  },
+  {
+    "id": "g5s2_math_02",
+    "subject": "math",
+    "grade": 5,
+    "semester": 2,
+    "title": "分数的意义与加减",
+    "subtitle": "分数的意义和性质、分数加减法、折线统计图",
+    "xp": 25,
+    "questions": [
+      {
+        "id": "g5s2_ma_11",
+        "node_id": "g5s2_math_02",
+        "speak_text": "把一根 5 米长的绳子平均分成 6 段，每段是全长的几分之几？",
+        "speak_lang": "zh-CN",
+        "phonetic": "提示：把全长看作单位“1”",
+        "audio_key": "audio/g5s2_ma_11.mp3",
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "把一根 5 米长的绳子平均分成 6 段，每段是全长的？",
+          "options": [
+            "1/5",
+            "6/5",
+            "5/6",
+            "1/6"
+          ],
+          "correct_index": 3
+        },
+        "explanation": "平均分成 6 段，每段是全长的 1/6。",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": false,
+        "prompt_audio_key": "audio/prompt/g5s2_ma_11.mp3"
+      },
+      {
+        "id": "g5s2_ma_12",
+        "node_id": "g5s2_math_02",
+        "speak_text": "四分之三的分子和分母同时乘 2，分数值会怎样？",
+        "speak_lang": "zh-CN",
+        "phonetic": "提示：分数的基本性质",
+        "audio_key": "audio/g5s2_ma_12.mp3",
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "3/4 的分子和分母同时乘 2，分数值？",
+          "options": [
+            "不变",
+            "无法确定",
+            "缩小到原来的一半",
+            "扩大到原来的 2 倍"
+          ],
+          "correct_index": 0
+        },
+        "explanation": "分数的分子和分母同时乘相同的数（0 除外），分数值不变。",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": false,
+        "prompt_audio_key": "audio/prompt/g5s2_ma_12.mp3"
+      },
+      {
+        "id": "g5s2_ma_13",
+        "node_id": "g5s2_math_02",
+        "speak_text": "五分之二和十分之三哪个大？",
+        "speak_lang": "zh-CN",
+        "phonetic": "提示：先通分化成同分母分数",
+        "audio_key": "audio/g5s2_ma_13.mp3",
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "比较大小：2/5 ○ 3/10",
+          "options": [
+            "<",
+            "无法比较",
+            "=",
+            ">"
+          ],
+          "correct_index": 3
+        },
+        "explanation": "2/5 = 4/10，4/10 > 3/10，所以 2/5 > 3/10。",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": false,
+        "prompt_audio_key": "audio/prompt/g5s2_ma_13.mp3"
+      },
+      {
+        "id": "g5s2_ma_14",
+        "node_id": "g5s2_math_02",
+        "speak_text": "四分之一加四分之二等于多少？",
+        "speak_lang": "zh-CN",
+        "phonetic": "提示：同分母分数相加，分母不变，分子相加",
+        "audio_key": "audio/g5s2_ma_14.mp3",
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "计算：1/4 + 2/4 = ?",
+          "options": [
+            "1/2",
+            "3/4",
+            "2/4",
+            "3/8"
+          ],
+          "correct_index": 1
+        },
+        "explanation": "1/4 + 2/4 = 3/4。",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": false,
+        "prompt_audio_key": "audio/prompt/g5s2_ma_14.mp3"
+      },
+      {
+        "id": "g5s2_ma_15",
+        "node_id": "g5s2_math_02",
+        "speak_text": "六分之五减三分之一等于多少？",
+        "speak_lang": "zh-CN",
+        "phonetic": "提示：先通分，把 1/3 化成 2/6",
+        "audio_key": "audio/g5s2_ma_15.mp3",
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "计算：5/6 - 1/3 = ?",
+          "options": [
+            "2/3",
+            "4/3",
+            "1/2",
+            "1/6"
+          ],
+          "correct_index": 2
+        },
+        "explanation": "5/6 - 1/3 = 5/6 - 2/6 = 3/6 = 1/2。",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": false,
+        "prompt_audio_key": "audio/prompt/g5s2_ma_15.mp3"
+      },
+      {
+        "id": "g5s2_ma_16",
+        "node_id": "g5s2_math_02",
+        "speak_text": "把四分之七化成带分数是多少？",
+        "speak_lang": "zh-CN",
+        "phonetic": "提示：7 ÷ 4 = 1……3",
+        "audio_key": "audio/g5s2_ma_16.mp3",
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "把 7/4 化成带分数是？",
+          "options": [
+            "1又1/4",
+            "3又1/4",
+            "1又3/4",
+            "7又1/4"
+          ],
+          "correct_index": 2
+        },
+        "explanation": "7/4 = 1又3/4。",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": false,
+        "prompt_audio_key": "audio/prompt/g5s2_ma_16.mp3"
+      },
+      {
+        "id": "g5s2_ma_17",
+        "node_id": "g5s2_math_02",
+        "speak_text": "把十八分之十二化为最简分数是多少？",
+        "speak_lang": "zh-CN",
+        "phonetic": "提示：分子分母同时除以它们的最大公因数 6",
+        "audio_key": "audio/g5s2_ma_17.mp3",
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "把 12/18 化为最简分数是？",
+          "options": [
+            "3/4",
+            "1/2",
+            "4/6",
+            "2/3"
+          ],
+          "correct_index": 3
+        },
+        "explanation": "12/18 = (12÷6)/(18÷6) = 2/3。",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": false,
+        "prompt_audio_key": "audio/prompt/g5s2_ma_17.mp3"
+      },
+      {
+        "id": "g5s2_ma_18",
+        "node_id": "g5s2_math_02",
+        "speak_text": "下面哪个分数是最简分数？",
+        "speak_lang": "zh-CN",
+        "phonetic": "提示：最简分数的分子和分母只有公因数 1",
+        "audio_key": "audio/g5s2_ma_18.mp3",
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "下面哪个分数是最简分数？",
+          "options": [
+            "9/12",
+            "6/8",
+            "10/15",
+            "3/4"
+          ],
+          "correct_index": 3
+        },
+        "explanation": "3/4 的分子分母只有公因数 1，是最简分数。",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": false,
+        "prompt_audio_key": "audio/prompt/g5s2_ma_18.mp3"
+      },
+      {
+        "id": "g5s2_ma_19",
+        "node_id": "g5s2_math_02",
+        "speak_text": "四分之三加四分之一等于多少？",
+        "speak_lang": "zh-CN",
+        "phonetic": "听力提示：四分之三加四分之一",
+        "audio_key": "audio/g5s2_ma_19.mp3",
+        "payload": {
+          "kind": "listening_choice",
+          "prompt": "听一听，选出正确的答案。",
+          "hint_emoji": "🎧",
+          "options": [
+            "4/8",
+            "1/2",
+            "3/4",
+            "1"
+          ],
+          "correct_index": 3
+        },
+        "explanation": "3/4 + 1/4 = 4/4 = 1。",
+        "audio_only": true,
+        "hint_after_answer": true,
+        "play_after_answer": true
+      },
+      {
+        "id": "g5s2_ma_20",
+        "node_id": "g5s2_math_02",
+        "speak_text": "要表示一周气温的变化情况，最好选用什么统计图？",
+        "speak_lang": "zh-CN",
+        "phonetic": "提示：折线统计图能反映数量的增减变化",
+        "audio_key": "audio/g5s2_ma_20.mp3",
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "要清楚表示一周气温的变化情况，最好选用？",
+          "options": [
+            "折线统计图",
+            "扇形统计图",
+            "条形统计图",
+            "统计表"
+          ],
+          "correct_index": 0
+        },
+        "explanation": "表示气温变化情况最好选用折线统计图。",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": false,
+        "prompt_audio_key": "audio/prompt/g5s2_ma_20.mp3"
+      }
+    ]
+  }
+]

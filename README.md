@@ -18,7 +18,7 @@ edu_quest/
 │       ├── Dioxus.toml
 │       └── src/main.rs
 ├── assets/
-│   ├── curriculum/             # g1_s1 / g1_s2 / g2_s1 / g2_s2 / g3_s1 / g3_s2（各 8 关 × 10 题 = 80 题，共 480 题）
+│   ├── curriculum/             # 一至六年级上/下册 g1_s1 … g6_s2（12 册，每册 8 关 × 10 题 = 80 题，共 960 题）
 │   │   ├── kg_skeleton.json    # 一、二年级四科课程骨架（由 import_k12_kg.py 生成）
 │   │   └── outline_g1_g2.json  # 人工整理的一、二年级单元大纲（含知识点匹配关键词）
 │   └── audio/                  # 预生成的标准发音 MP3 存放目录
@@ -89,4 +89,4 @@ python3 scripts/generate_audio.py
 - `xiaoyang111222/cn-math-taxonomy`（JSON 学科知识图谱，用于核对数学单元顺序）
 - `NBrangerF/China-Textbook-New`（仅用于核对最新单元顺序与课标版本）
 
-当前骨架覆盖一、二年级四个学期、四科共 32 个单元；三年级上、下册题库（`g3_s1.json` / `g3_s2.json`，共 16 关 160 题）按人教版三年级课标人工整理，未纳入骨架文件。首页「🎒 选择课本」可在六册之间切换，每册进度独立保存。`scripts/import_k12_kg.py` 从 `mmlong818/k12-knowledge-points` 的 `split/小学` 中按年级学期和关键词为语文/数学单元挂载真实知识点；该数据集的小学英语从三年级开始、且不含拼音学科，因此一、二年级英语与拼音单元在 `outline_g1_g2.json` 中标记为 `curated`，按人教版单元顺序人工整理。
+当前骨架覆盖一、二年级四个学期、四科共 32 个单元；三年级至六年级上、下册题库（`g3_s1.json` … `g6_s2.json`，共 8 册 64 关 640 题）按人教版课标人工整理，未纳入骨架文件。首页「🎒 选择课本」可在 12 册之间切换，每册进度独立保存。`scripts/import_k12_kg.py` 从 `mmlong818/k12-knowledge-points` 的 `split/小学` 中按年级学期和关键词为语文/数学单元挂载真实知识点；该数据集的小学英语从三年级开始、且不含拼音学科，因此一、二年级英语与拼音单元在 `outline_g1_g2.json` 中标记为 `curated`，按人教版单元顺序人工整理。
