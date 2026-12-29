@@ -3,7 +3,7 @@ name = "edu-quest-web"
 default_platform = "web"
 
 [web.app]
-title = "星芽学堂 · 小学四科闯关"
+title = "蓁宝学堂 · 小学四科闯关"
 base_path = "edu-quest"
 
 [web.resource]

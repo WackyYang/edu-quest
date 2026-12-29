@@ -1,4 +1,4 @@
-# 星芽学堂（edu-quest）— Rust 原生小学四科闯关 App
+# 蓁宝学堂（edu-quest）— Rust 原生小学四科闯关 App
 
 对标多邻国（Duolingo），覆盖小学**拼音、语文、英语、数学**四科。使用 **Rust + Dioxus (WebAssembly)** 原生开发，前期聚焦网页端，核心题库与闯关引擎完全平台无关，后续可直接扩展到 iOS / Android。
 

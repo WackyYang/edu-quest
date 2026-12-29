@@ -345,7 +345,7 @@ fn App() -> Element {
                         view.set(View::Map)
                     },
                     span { class: "w-9 h-9 rounded-xl bg-[#58cc02] text-white flex items-center justify-center border-b-4 border-[#46a302]", "芽" }
-                    span { "星芽学堂 · Rust/Wasm" }
+                    span { "蓁宝学堂 · Rust/Wasm" }
                 }
                 div { class: "flex items-center gap-3 text-sm font-extrabold",
                     button {
