@@ -5,6 +5,9 @@ use edu_quest_core::{
 };
 use gloo_storage::{LocalStorage, Storage};
 
+mod mistakes;
+mod tracing;
+
 const PROGRESS_KEY: &str = "starsprout_rust_progress_v1";
 const CURRICULUM_JSON: &str = include_str!("../../../assets/curriculum/g1_s1.json");
 
@@ -13,6 +16,7 @@ enum View {
     Map,
     Lesson,
     Summary,
+    Book,
 }
 
 #[derive(Clone)]
@@ -45,6 +49,15 @@ fn App() -> Element {
     let mut session = use_signal(|| Option::<LessonSession>::None);
     let mut feedback = use_signal(|| Option::<FeedbackState>::None);
     let mut show_phonetic = use_signal(|| false);
+    let mut mistake_book = use_signal(mistakes::MistakeBook::load);
+    let mut today = use_signal(String::new);
+
+    use_future(move || async move {
+        let mut ev = dioxus::document::eval("dioxus.send(new Date().toLocaleDateString('en-CA'))");
+        if let Ok(day) = ev.recv::<String>().await {
+            today.set(day);
+        }
+    });
 
     // 各题型临时输入状态
     let mut selected_choice = use_signal(|| Option::<usize>::None);
@@ -71,9 +84,41 @@ fn App() -> Element {
         view.set(View::Lesson);
     };
 
+    // 用错题拼一条复习关，复用 LessonSession 的答题流程
+    let start_review_lesson = move |ids: Vec<String>, tag: String, title: String, subtitle: String| {
+        let entries: Vec<mistakes::MistakeEntry> = {
+            let book = mistake_book.read();
+            ids.iter()
+                .filter_map(|id| book.entries.iter().find(|e| &e.question_id == id).cloned())
+                .collect()
+        };
+        let current_lessons = lessons.read().clone();
+        let mut start = start_lesson;
+        if let Some(lesson) =
+            mistakes::build_review_lesson(&current_lessons, &entries, &tag, &title, &subtitle, 10)
+        {
+            start(lesson);
+        }
+    };
+    let start_due_review = move |ids: Vec<String>| {
+        let day = today.read().clone();
+        start_review_lesson(
+            ids,
+            format!("daily_{day}"),
+            "每日复习关".to_string(),
+            "把今天到期的错题再练一遍，连续答对 2 次就掌握啦".to_string(),
+        );
+    };
+
     let cur_progress = progress.read().clone();
     let all_lessons = lessons.read().clone();
     let all_done = cur_progress.all_completed(&all_lessons);
+    let book_rows = mistakes::book_rows(
+        &all_lessons,
+        &mistake_book.read().entries,
+        today.read().as_str(),
+    );
+    let mistake_count = mistake_book.read().entries.len();
 
     rsx! {
         div { class: "min-h-screen bg-[#f7f9fc] text-[#3c3c3c] font-sans flex flex-col",
@@ -86,6 +131,11 @@ fn App() -> Element {
                     span { "星芽学堂 · Rust/Wasm" }
                 }
                 div { class: "flex items-center gap-3 text-sm font-extrabold",
+                    button {
+                        class: "px-2.5 py-1 rounded-xl bg-rose-50 text-rose-500 cursor-pointer",
+                        onclick: move |_| view.set(View::Book),
+                        "📕 错题本 {mistake_count}"
+                    }
                     span { class: "px-2.5 py-1 rounded-xl bg-orange-50 text-[#ff9600]", "🔥 {cur_progress.streak}" }
                     span { class: "px-2.5 py-1 rounded-xl bg-amber-50 text-amber-500", "⚡ {cur_progress.xp}" }
                     span { class: "px-2.5 py-1 rounded-xl bg-sky-50 text-[#1cb0f6]", "🛡️ {cur_progress.shields}" }
@@ -104,6 +154,14 @@ fn App() -> Element {
 
                         rsx! {
                             div { class: "space-y-5",
+                                // 每日复习关入口（有待复习错题时优先展示）
+                                mistakes::ReviewHomeCard {
+                                    rows: book_rows.clone(),
+                                    today_ready: !today.read().is_empty(),
+                                    on_start: move |ids: Vec<String>| start_due_review(ids),
+                                    on_open_book: move |_| view.set(View::Book),
+                                }
+
                                 // 学科筛选
                                 div { class: "flex flex-wrap gap-2",
                                     button {
@@ -187,6 +245,15 @@ fn App() -> Element {
                             return rsx! { div { "正在结算..." } };
                         };
                         let q = queued.question.clone();
+                        let q_subject = all_lessons
+                            .iter()
+                            .find_map(|l| {
+                                l.questions
+                                    .iter()
+                                    .any(|qq| qq.id == q.id)
+                                    .then_some(l.subject)
+                            })
+                            .unwrap_or(sess.lesson.subject);
                         let pct = sess.progress_percent().max(8);
                         let fb = feedback.read().clone();
 
@@ -380,6 +447,11 @@ fn App() -> Element {
                                     }
                                 }
 
+                                // 语文/拼音题目：汉字描红与笔顺练习
+                                if let Some(ch) = tracing::target_char(q_subject, &q) {
+                                    tracing::TracingPanel { key: "{q.id}", character: ch, dom_key: format!("q_{}", q.id) }
+                                }
+
                                 // 反馈与主按钮
                                 if let Some(f) = fb {
                                     div {
@@ -402,9 +474,11 @@ fn App() -> Element {
                                                 reset_inputs();
                                                 if finished {
                                                     if let Some(s) = session.read().as_ref() {
-                                                        let mut p = progress.write();
-                                                        p.record_lesson_complete(&s.lesson);
-                                                        save_progress(&p);
+                                                        if !mistakes::is_review_lesson(&s.lesson) {
+                                                            let mut p = progress.write();
+                                                            p.record_lesson_complete(&s.lesson);
+                                                            save_progress(&p);
+                                                        }
                                                     }
                                                     view.set(View::Summary);
                                                 }
@@ -434,10 +508,36 @@ fn App() -> Element {
                                                         Answer::Math(math_choice.read().unwrap_or(0))
                                                     }
                                                 };
-                                                if let Some(ok) = session.write().as_mut().and_then(|s| s.check_answer(&answer)) {
+                                                let checked = session
+                                                    .write()
+                                                    .as_mut()
+                                                    .and_then(|s| s.check_answer(&answer));
+                                                if let Some(ok) = checked {
+                                                    let reviewing = session
+                                                        .read()
+                                                        .as_ref()
+                                                        .is_some_and(|s| mistakes::is_review_lesson(&s.lesson));
+                                                    let day = today.read().clone();
+                                                    let mut mastered = false;
+                                                    {
+                                                        let mut book = mistake_book.write();
+                                                        if ok {
+                                                            if reviewing {
+                                                                mastered = book.record_correct(&q.id, &day);
+                                                            }
+                                                        } else {
+                                                            book.record_wrong(&q.id, q_subject, &day);
+                                                        }
+                                                        book.save();
+                                                    }
+                                                    let explanation = if mastered {
+                                                        format!("{} 🎉 已连续答对 2 次，移出错题本！", q.explanation)
+                                                    } else {
+                                                        q.explanation.clone()
+                                                    };
                                                     feedback.set(Some(FeedbackState {
                                                         is_correct: ok,
-                                                        explanation: q.explanation.clone(),
+                                                        explanation,
                                                         is_retry: queued.is_retry,
                                                     }));
                                                 }
@@ -446,6 +546,34 @@ fn App() -> Element {
                                         }
                                     }
                                 }
+                            }
+                        }
+                    }
+
+                    View::Book => {
+                        rsx! {
+                            mistakes::MistakeBookView {
+                                rows: book_rows.clone(),
+                                on_redo: move |ids: Vec<String>| {
+                                    let first = ids.first().cloned().unwrap_or_default();
+                                    let day = today.read().clone();
+                                    start_review_lesson(
+                                        ids,
+                                        format!("redo_{first}_{day}"),
+                                        "错题重做".to_string(),
+                                        "把错题再做一遍，连续答对 2 次就掌握啦".to_string(),
+                                    );
+                                },
+                                on_redo_due: move |ids: Vec<String>| start_due_review(ids),
+                                on_remove: move |id: String| {
+                                    mistake_book.write().remove(&id);
+                                    mistake_book.read().save();
+                                },
+                                on_clear: move |_| {
+                                    mistake_book.write().clear();
+                                    mistake_book.read().save();
+                                },
+                                on_back: move |_| view.set(View::Map),
                             }
                         }
                     }

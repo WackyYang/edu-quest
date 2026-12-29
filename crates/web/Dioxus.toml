@@ -8,11 +8,17 @@ base_path = "edu-quest"
 
 [web.resource]
 style = []
-script = ["https://cdn.tailwindcss.com/3.4.17"]
+script = [
+    "https://cdn.tailwindcss.com/3.4.17",
+    "https://cdn.jsdelivr.net/npm/hanzi-writer@3.5.0/dist/hanzi-writer.min.js",
+]
 
 [web.resource.dev]
 style = []
-script = ["https://cdn.tailwindcss.com/3.4.17"]
+script = [
+    "https://cdn.tailwindcss.com/3.4.17",
+    "https://cdn.jsdelivr.net/npm/hanzi-writer@3.5.0/dist/hanzi-writer.min.js",
+]
 
 [web.watcher]
 reload_html = true
