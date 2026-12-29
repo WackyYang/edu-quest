@@ -3,7 +3,7 @@ mod audio;
 use dioxus::prelude::*;
 use edu_quest_core::{
     compose_pinyin, load_lessons_from_json, speech_score, Answer, Lesson, LessonSession,
-    MathVisual, QuestionPayload, Subject, UserProgress,
+    MathVisual, Question, QuestionPayload, Subject, UserProgress,
 };
 use gloo_storage::{LocalStorage, Storage};
 
@@ -61,6 +61,15 @@ fn load_all_lessons() -> Vec<Lesson> {
         .iter()
         .flat_map(|b| load_lessons_from_json(b.json).expect("内置题库 JSON 必须合法"))
         .collect()
+}
+
+/// 进入题目时的自动播放：audio_only 题播放题目音频本身，其他题朗读题干。
+fn play_question_audio(q: &Question) {
+    if q.audio_only {
+        audio::play(q.audio_key.as_deref(), q.speak_text.as_deref(), &q.speak_lang);
+    } else {
+        audio::play_prompt(q.prompt_audio_key.as_deref(), q.payload.prompt());
+    }
 }
 
 const CUSTOM_CSS: &str = r#"
@@ -266,12 +275,7 @@ fn App() -> Element {
     let mut start_lesson = move |lesson: Lesson| {
         let next_session = LessonSession::new(lesson);
         if let Some(cur) = next_session.current() {
-            let q = &cur.question;
-            if q.audio_only {
-                audio::play(q.audio_key.as_deref(), q.speak_text.as_deref(), &q.speak_lang);
-            } else {
-                audio::stop();
-            }
+            play_question_audio(&cur.question);
         }
         session.set(Some(next_session));
         reset_inputs();
@@ -537,6 +541,8 @@ fn App() -> Element {
                         let q_audio_key = q.audio_key.clone();
                         let q_speak_text = q.speak_text.clone();
                         let q_speak_lang = q.speak_lang.clone();
+                        let prompt_key = q.prompt_audio_key.clone();
+                        let prompt_text = q.payload.prompt().to_string();
                         let preview_key = q_audio_key.clone();
                         let preview_text = q_speak_text.clone();
                         let preview_lang = q_speak_lang.clone();
@@ -602,12 +608,11 @@ fn App() -> Element {
 
                                     h2 { class: "text-xl sm:text-2xl font-extrabold text-slate-800", "{q.payload.prompt()}" }
 
-                                    // 发音条：作答前只播放不会剧透的音频（题目本身 / 跟读示范）；
+                                    // 发音条：作答前朗读题目（audio_only 题播题目音频，其他题播题干）；
                                     // 答案音频与 phonetic 提示在提交答案后揭示。
-                                    if q.phonetic.is_some() || q.audio_key.is_some() || q.speak_text.is_some() {
+                                    if q.phonetic.is_some() || q.audio_key.is_some() || q.speak_text.is_some() || !q.payload.prompt().trim().is_empty() {
                                         {
                                             let is_read_aloud = matches!(&q.payload, QuestionPayload::ReadAloud { .. });
-                                            let preview_safe = q.audio_only || is_read_aloud;
                                             rsx! {
                                                 div { class: "flex flex-wrap items-center gap-2",
                                                     if fb.is_some() {
@@ -628,7 +633,7 @@ fn App() -> Element {
                                                             span { class: "px-3 py-1.5 rounded-xl bg-amber-50 border border-amber-200 text-amber-800 text-xs font-extrabold", "{phonetic}" }
                                                         }
                                                     } else {
-                                                        if preview_safe {
+                                                        if is_read_aloud || q.audio_only {
                                                             button {
                                                                 class: "px-3.5 py-2 rounded-xl bg-[#1cb0f6] hover:bg-sky-500 active:translate-y-0.5 text-white text-xs font-extrabold shadow-sm flex items-center gap-1.5",
                                                                 onclick: move |_| {
@@ -639,6 +644,17 @@ fn App() -> Element {
                                                                     );
                                                                 },
                                                                 if is_read_aloud { "🔊 听示范" } else { "🔊 听题目" }
+                                                            }
+                                                        } else {
+                                                            button {
+                                                                class: "px-3.5 py-2 rounded-xl bg-[#1cb0f6] hover:bg-sky-500 active:translate-y-0.5 text-white text-xs font-extrabold shadow-sm flex items-center gap-1.5",
+                                                                onclick: move |_| {
+                                                                    audio::play_prompt(
+                                                                        prompt_key.as_deref(),
+                                                                        &prompt_text,
+                                                                    );
+                                                                },
+                                                                "🔊 听题目"
                                                             }
                                                         }
                                                         if !q.hint_after_answer {
@@ -939,18 +955,12 @@ fn App() -> Element {
                                             onclick: move |_| {
                                                 let was_ok = f.is_correct;
                                                 let mut finished = false;
-                                                let mut next_audio: Option<(bool, Option<String>, Option<String>, String)> = None;
+                                                let mut next_question: Option<Question> = None;
                                                 if let Some(s) = session.write().as_mut() {
                                                     s.advance(was_ok);
                                                     finished = s.is_finished();
                                                     if let Some(cur) = s.current() {
-                                                        let nq = &cur.question;
-                                                        next_audio = Some((
-                                                            nq.audio_only,
-                                                            nq.audio_key.clone(),
-                                                            nq.speak_text.clone(),
-                                                            nq.speak_lang.clone(),
-                                                        ));
+                                                        next_question = Some(cur.question.clone());
                                                     }
                                                 }
                                                 reset_inputs();
@@ -969,12 +979,8 @@ fn App() -> Element {
                                                         }
                                                     }
                                                     view.set(View::Summary);
-                                                } else if let Some((is_prompt_audio, ak, st, sl)) = next_audio {
-                                                    if is_prompt_audio {
-                                                        audio::play(ak.as_deref(), st.as_deref(), &sl);
-                                                    } else {
-                                                        audio::stop();
-                                                    }
+                                                } else if let Some(nq) = next_question {
+                                                    play_question_audio(&nq);
                                                 }
                                             },
                                             if f.is_correct { "下一题" } else { "继续" }
