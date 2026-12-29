@@ -133,6 +133,9 @@ pub struct Question {
     pub phonetic: Option<String>,
     #[serde(default)]
     pub audio_key: Option<String>,
+    /// 题干朗读音频：非 audio_only 题作答前播放，只读题干、不泄露答案。
+    #[serde(default)]
+    pub prompt_audio_key: Option<String>,
     /// 音频是否就是题目本身（如拼音听音题、听力选择题）：true 时作答前播放，
     /// false 时音频包含答案，提交答案后才揭示。
     pub audio_only: bool,

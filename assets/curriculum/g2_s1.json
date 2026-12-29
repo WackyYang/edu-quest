@@ -29,7 +29,8 @@
         },
         "explanation": "表示生长、长大时读 zhǎng；表示长短时读 cháng。",
         "audio_only": false,
-        "hint_after_answer": true
+        "hint_after_answer": true,
+        "prompt_audio_key": "audio/prompt/g2s1_py_01.mp3"
       },
       {
         "id": "g2s1_py_02",
@@ -52,7 +53,8 @@
         },
         "explanation": "“音乐”读 yīn yuè；“快乐”读 kuài lè。",
         "audio_only": false,
-        "hint_after_answer": true
+        "hint_after_answer": true,
+        "prompt_audio_key": "audio/prompt/g2s1_py_02.mp3"
       },
       {
         "id": "g2s1_py_03",
@@ -75,7 +77,8 @@
         },
         "explanation": "“觉得”读 jué de；“睡觉”读 shuì jiào。",
         "audio_only": false,
-        "hint_after_answer": true
+        "hint_after_answer": true,
+        "prompt_audio_key": "audio/prompt/g2s1_py_03.mp3"
       },
       {
         "id": "g2s1_py_04",
@@ -98,7 +101,8 @@
         },
         "explanation": "“孩子”的“子”读轻声 zi，其他几个词中的“子”读 zǐ。",
         "audio_only": false,
-        "hint_after_answer": true
+        "hint_after_answer": true,
+        "prompt_audio_key": "audio/prompt/g2s1_py_04.mp3"
       },
       {
         "id": "g2s1_py_05",
@@ -121,7 +125,8 @@
         },
         "explanation": "“种子”读 zhǒng zi；表示种植时读 zhòng。",
         "audio_only": false,
-        "hint_after_answer": true
+        "hint_after_answer": true,
+        "prompt_audio_key": "audio/prompt/g2s1_py_05.mp3"
       },
       {
         "id": "g2s1_py_06",
@@ -144,7 +149,8 @@
         },
         "explanation": "“还是”读 hái shì；表示归还时读 huán。",
         "audio_only": false,
-        "hint_after_answer": true
+        "hint_after_answer": true,
+        "prompt_audio_key": "audio/prompt/g2s1_py_06.mp3"
       },
       {
         "id": "g2s1_py_13",
@@ -184,7 +190,8 @@
           "target_text": "长大",
           "min_score": 60
         },
-        "explanation": "“长大”的“长”读 zhǎng。"
+        "explanation": "“长大”的“长”读 zhǎng。",
+        "prompt_audio_key": "audio/prompt/g2s1_py_14.mp3"
       },
       {
         "id": "g2s1_py_17",
@@ -206,7 +213,8 @@
           ],
           "correct_index": 1
         },
-        "explanation": "“好客”的“好”表示喜欢，读 hào。"
+        "explanation": "“好客”的“好”表示喜欢，读 hào。",
+        "prompt_audio_key": "audio/prompt/g2s1_py_17.mp3"
       },
       {
         "id": "g2s1_py_18",
@@ -228,7 +236,8 @@
           ],
           "correct_index": 3
         },
-        "explanation": "“漂亮”的“漂”读 piào。"
+        "explanation": "“漂亮”的“漂”读 piào。",
+        "prompt_audio_key": "audio/prompt/g2s1_py_18.mp3"
       }
     ]
   },
@@ -262,7 +271,8 @@
         },
         "explanation": "情读 qíng，与“晴”同音；清读 qīng，请读 qǐng，睛读 jīng。",
         "audio_only": false,
-        "hint_after_answer": true
+        "hint_after_answer": true,
+        "prompt_audio_key": "audio/prompt/g2s1_py_07.mp3"
       },
       {
         "id": "g2s1_py_08",
@@ -285,7 +295,8 @@
         },
         "explanation": "“一”在第四声前变读第二声：一会儿读 yí huìr。",
         "audio_only": false,
-        "hint_after_answer": true
+        "hint_after_answer": true,
+        "prompt_audio_key": "audio/prompt/g2s1_py_08.mp3"
       },
       {
         "id": "g2s1_py_09",
@@ -308,7 +319,8 @@
         },
         "explanation": "“不”在第四声前变读第二声：不对读 bú duì。",
         "audio_only": false,
-        "hint_after_answer": true
+        "hint_after_answer": true,
+        "prompt_audio_key": "audio/prompt/g2s1_py_09.mp3"
       },
       {
         "id": "g2s1_py_10",
@@ -331,7 +343,8 @@
         },
         "explanation": "“鹅”的拼音是 é，第一个字母 e 的大写是 E。",
         "audio_only": false,
-        "hint_after_answer": true
+        "hint_after_answer": true,
+        "prompt_audio_key": "audio/prompt/g2s1_py_10.mp3"
       },
       {
         "id": "g2s1_py_11",
@@ -354,7 +367,8 @@
         },
         "explanation": "“银行”读 yín háng；“行走”读 xíng zǒu。",
         "audio_only": false,
-        "hint_after_answer": true
+        "hint_after_answer": true,
+        "prompt_audio_key": "audio/prompt/g2s1_py_11.mp3"
       },
       {
         "id": "g2s1_py_12",
@@ -377,7 +391,8 @@
         },
         "explanation": "音乐读 yīn yuè，快乐读 kuài lè。",
         "audio_only": false,
-        "hint_after_answer": true
+        "hint_after_answer": true,
+        "prompt_audio_key": "audio/prompt/g2s1_py_12.mp3"
       },
       {
         "id": "g2s1_py_15",
@@ -417,7 +432,8 @@
           "target_text": "银行",
           "min_score": 60
         },
-        "explanation": "“银行”的“行”读 háng。"
+        "explanation": "“银行”的“行”读 háng。",
+        "prompt_audio_key": "audio/prompt/g2s1_py_16.mp3"
       },
       {
         "id": "g2s1_py_19",
@@ -439,7 +455,8 @@
           ],
           "correct_index": 0
         },
-        "explanation": "“园”和“圆”都读 yuán。"
+        "explanation": "“园”和“圆”都读 yuán。",
+        "prompt_audio_key": "audio/prompt/g2s1_py_19.mp3"
       },
       {
         "id": "g2s1_py_20",
@@ -461,7 +478,8 @@
           ],
           "correct_index": 3
         },
-        "explanation": "“一天”的“一”变读四声，读作 yì tiān。"
+        "explanation": "“一天”的“一”变读四声，读作 yì tiān。",
+        "prompt_audio_key": "audio/prompt/g2s1_py_20.mp3"
       }
     ]
   },
@@ -495,7 +513,8 @@
         },
         "explanation": "杨树、榕树、梧桐树都是树木的名称。",
         "audio_only": false,
-        "hint_after_answer": true
+        "hint_after_answer": true,
+        "prompt_audio_key": "audio/prompt/g2s1_zh_01.mp3"
       },
       {
         "id": "g2s1_zh_02",
@@ -518,7 +537,8 @@
         },
         "explanation": "蜻蜓、蝴蝶、孔雀都是动物的名称。",
         "audio_only": false,
-        "hint_after_answer": true
+        "hint_after_answer": true,
+        "prompt_audio_key": "audio/prompt/g2s1_zh_02.mp3"
       },
       {
         "id": "g2s1_zh_03",
@@ -541,7 +561,8 @@
         },
         "explanation": "“四季”就是春、夏、秋、冬四个季节。",
         "audio_only": false,
-        "hint_after_answer": true
+        "hint_after_answer": true,
+        "prompt_audio_key": "audio/prompt/g2s1_zh_03.mp3"
       },
       {
         "id": "g2s1_zh_04",
@@ -564,7 +585,8 @@
         },
         "explanation": "鱼是长条形的，用“一条鱼”。",
         "audio_only": false,
-        "hint_after_answer": true
+        "hint_after_answer": true,
+        "prompt_audio_key": "audio/prompt/g2s1_zh_04.mp3"
       },
       {
         "id": "g2s1_zh_05",
@@ -589,7 +611,8 @@
         },
         "explanation": "按“谁 + 在哪里 + 做什么”的顺序：小蝌蚪在池塘里游来游去。",
         "audio_only": false,
-        "hint_after_answer": true
+        "hint_after_answer": true,
+        "prompt_audio_key": "audio/prompt/g2s1_zh_05.mp3"
       },
       {
         "id": "g2s1_zh_06",
@@ -612,7 +635,8 @@
         },
         "explanation": "蒲公英的种子像小降落伞，靠风把种子吹到远方。",
         "audio_only": false,
-        "hint_after_answer": true
+        "hint_after_answer": true,
+        "prompt_audio_key": "audio/prompt/g2s1_zh_06.mp3"
       },
       {
         "id": "g2s1_zh_13",
@@ -657,7 +681,8 @@
           ],
           "correct_index": 0
         },
-        "explanation": "一棵大树，树常用量词“棵”。"
+        "explanation": "一棵大树，树常用量词“棵”。",
+        "prompt_audio_key": "audio/prompt/g2s1_zh_15.mp3"
       },
       {
         "id": "g2s1_zh_16",
@@ -682,7 +707,8 @@
             0
           ]
         },
-        "explanation": "连起来是“蜜蜂在花丛中采蜜”。"
+        "explanation": "连起来是“蜜蜂在花丛中采蜜”。",
+        "prompt_audio_key": "audio/prompt/g2s1_zh_16.mp3"
       },
       {
         "id": "g2s1_zh_17",
@@ -704,7 +730,8 @@
           ],
           "correct_index": 0
         },
-        "explanation": "“一边……一边……”表示两个动作同时进行。"
+        "explanation": "“一边……一边……”表示两个动作同时进行。",
+        "prompt_audio_key": "audio/prompt/g2s1_zh_17.mp3"
       }
     ]
   },
@@ -740,7 +767,8 @@
         },
         "explanation": "《登鹳雀楼》诗句：白日依山尽。",
         "audio_only": false,
-        "hint_after_answer": true
+        "hint_after_answer": true,
+        "prompt_audio_key": "audio/prompt/g2s1_zh_07.mp3"
       },
       {
         "id": "g2s1_zh_08",
@@ -763,7 +791,8 @@
         },
         "explanation": "“飞流直下三千尺，疑是银河落九天。”",
         "audio_only": false,
-        "hint_after_answer": true
+        "hint_after_answer": true,
+        "prompt_audio_key": "audio/prompt/g2s1_zh_08.mp3"
       },
       {
         "id": "g2s1_zh_09",
@@ -786,7 +815,8 @@
         },
         "explanation": "句子把稻谷比作黄金，是比喻。",
         "audio_only": false,
-        "hint_after_answer": true
+        "hint_after_answer": true,
+        "prompt_audio_key": "audio/prompt/g2s1_zh_09.mp3"
       },
       {
         "id": "g2s1_zh_10",
@@ -811,7 +841,8 @@
         },
         "explanation": "按“什么样的 + 什么 + 像什么”的顺序：弯弯的月亮像小船。",
         "audio_only": false,
-        "hint_after_answer": true
+        "hint_after_answer": true,
+        "prompt_audio_key": "audio/prompt/g2s1_zh_10.mp3"
       },
       {
         "id": "g2s1_zh_11",
@@ -834,7 +865,8 @@
         },
         "explanation": "《敕勒歌》描写的是辽阔的草原风光。",
         "audio_only": false,
-        "hint_after_answer": true
+        "hint_after_answer": true,
+        "prompt_audio_key": "audio/prompt/g2s1_zh_11.mp3"
       },
       {
         "id": "g2s1_zh_12",
@@ -857,7 +889,8 @@
         },
         "explanation": "这是在提问，句末要用问号。",
         "audio_only": false,
-        "hint_after_answer": true
+        "hint_after_answer": true,
+        "prompt_audio_key": "audio/prompt/g2s1_zh_12.mp3"
       },
       {
         "id": "g2s1_zh_14",
@@ -903,7 +936,8 @@
             0
           ]
         },
-        "explanation": "《登鹳雀楼》中这一句是“黄河入海流”。"
+        "explanation": "《登鹳雀楼》中这一句是“黄河入海流”。",
+        "prompt_audio_key": "audio/prompt/g2s1_zh_18.mp3"
       },
       {
         "id": "g2s1_zh_19",
@@ -925,7 +959,8 @@
           ],
           "correct_index": 0
         },
-        "explanation": "“日照香炉生紫烟”的下一句是“遥看瀑布挂前川”。"
+        "explanation": "“日照香炉生紫烟”的下一句是“遥看瀑布挂前川”。",
+        "prompt_audio_key": "audio/prompt/g2s1_zh_19.mp3"
       },
       {
         "id": "g2s1_zh_20",
@@ -950,7 +985,8 @@
             0
           ]
         },
-        "explanation": "连起来是“天上的星星一闪一闪”。"
+        "explanation": "连起来是“天上的星星一闪一闪”。",
+        "prompt_audio_key": "audio/prompt/g2s1_zh_20.mp3"
       }
     ]
   },
@@ -984,7 +1020,8 @@
         },
         "explanation": "grandma 是“奶奶/外婆”，grandpa 是“爷爷/外公”。",
         "audio_only": false,
-        "hint_after_answer": true
+        "hint_after_answer": true,
+        "prompt_audio_key": "audio/prompt/g2s1_en_01.mp3"
       },
       {
         "id": "g2s1_en_02",
@@ -1007,7 +1044,8 @@
         },
         "explanation": "brother 指哥哥或弟弟，sister 指姐姐或妹妹。",
         "audio_only": false,
-        "hint_after_answer": true
+        "hint_after_answer": true,
+        "prompt_audio_key": "audio/prompt/g2s1_en_02.mp3"
       },
       {
         "id": "g2s1_en_03",
@@ -1036,7 +1074,8 @@
         },
         "explanation": "英语句子顺序：She is my good friend.",
         "audio_only": false,
-        "hint_after_answer": true
+        "hint_after_answer": true,
+        "prompt_audio_key": "audio/prompt/g2s1_en_03.mp3"
       },
       {
         "id": "g2s1_en_04",
@@ -1059,7 +1098,8 @@
         },
         "explanation": "teacher 是“老师”，student 是“学生”。",
         "audio_only": false,
-        "hint_after_answer": true
+        "hint_after_answer": true,
+        "prompt_audio_key": "audio/prompt/g2s1_en_04.mp3"
       },
       {
         "id": "g2s1_en_05",
@@ -1082,7 +1122,8 @@
         },
         "explanation": "This is ... 用来介绍身边的人，friend 是“朋友”。",
         "audio_only": false,
-        "hint_after_answer": true
+        "hint_after_answer": true,
+        "prompt_audio_key": "audio/prompt/g2s1_en_05.mp3"
       },
       {
         "id": "g2s1_en_06",
@@ -1109,7 +1150,8 @@
         },
         "explanation": "英语句子顺序：I love my family.",
         "audio_only": false,
-        "hint_after_answer": true
+        "hint_after_answer": true,
+        "prompt_audio_key": "audio/prompt/g2s1_en_06.mp3"
       },
       {
         "id": "g2s1_en_13",
@@ -1149,7 +1191,8 @@
           "target_text": "She is my good friend.",
           "min_score": 60
         },
-        "explanation": "She is my good friend. 意思是“她是我的好朋友”，friend 读 /frend/。"
+        "explanation": "She is my good friend. 意思是“她是我的好朋友”，friend 读 /frend/。",
+        "prompt_audio_key": "audio/prompt/g2s1_en_14.mp3"
       },
       {
         "id": "g2s1_en_17",
@@ -1171,7 +1214,8 @@
           ],
           "correct_index": 0
         },
-        "explanation": "aunt 的意思是“阿姨/姑姑”。"
+        "explanation": "aunt 的意思是“阿姨/姑姑”。",
+        "prompt_audio_key": "audio/prompt/g2s1_en_17.mp3"
       },
       {
         "id": "g2s1_en_18",
@@ -1193,7 +1237,8 @@
           ],
           "correct_index": 0
         },
-        "explanation": "This is my sister. 的意思是“这是我的姐姐/妹妹。”。"
+        "explanation": "This is my sister. 的意思是“这是我的姐姐/妹妹。”。",
+        "prompt_audio_key": "audio/prompt/g2s1_en_18.mp3"
       }
     ]
   },
@@ -1227,7 +1272,8 @@
         },
         "explanation": "hand 是“手”，foot 是“脚”。",
         "audio_only": false,
-        "hint_after_answer": true
+        "hint_after_answer": true,
+        "prompt_audio_key": "audio/prompt/g2s1_en_07.mp3"
       },
       {
         "id": "g2s1_en_08",
@@ -1250,7 +1296,8 @@
         },
         "explanation": "mouth 是“嘴巴”，nose 是“鼻子”，eye 是“眼睛”。",
         "audio_only": false,
-        "hint_after_answer": true
+        "hint_after_answer": true,
+        "prompt_audio_key": "audio/prompt/g2s1_en_08.mp3"
       },
       {
         "id": "g2s1_en_09",
@@ -1273,7 +1320,8 @@
         },
         "explanation": "clap 是“拍”，hands 是“手”，所以是“拍拍手”。",
         "audio_only": false,
-        "hint_after_answer": true
+        "hint_after_answer": true,
+        "prompt_audio_key": "audio/prompt/g2s1_en_09.mp3"
       },
       {
         "id": "g2s1_en_10",
@@ -1298,7 +1346,8 @@
         },
         "explanation": "祈使句以动词开头：Wash your hands.",
         "audio_only": false,
-        "hint_after_answer": true
+        "hint_after_answer": true,
+        "prompt_audio_key": "audio/prompt/g2s1_en_10.mp3"
       },
       {
         "id": "g2s1_en_11",
@@ -1321,7 +1370,8 @@
         },
         "explanation": "foot 的复数是不规则变化：feet。",
         "audio_only": false,
-        "hint_after_answer": true
+        "hint_after_answer": true,
+        "prompt_audio_key": "audio/prompt/g2s1_en_11.mp3"
       },
       {
         "id": "g2s1_en_12",
@@ -1344,7 +1394,8 @@
         },
         "explanation": "see 是“看”，用眼睛看，所以填 eyes。",
         "audio_only": false,
-        "hint_after_answer": true
+        "hint_after_answer": true,
+        "prompt_audio_key": "audio/prompt/g2s1_en_12.mp3"
       },
       {
         "id": "g2s1_en_15",
@@ -1384,7 +1435,8 @@
           "target_text": "Clap your hands.",
           "min_score": 60
         },
-        "explanation": "Clap your hands. 意思是“拍拍手”，hands 是 hand 的复数。"
+        "explanation": "Clap your hands. 意思是“拍拍手”，hands 是 hand 的复数。",
+        "prompt_audio_key": "audio/prompt/g2s1_en_16.mp3"
       },
       {
         "id": "g2s1_en_19",
@@ -1406,7 +1458,8 @@
           ],
           "correct_index": 0
         },
-        "explanation": "ear 的意思是“耳朵”。"
+        "explanation": "ear 的意思是“耳朵”。",
+        "prompt_audio_key": "audio/prompt/g2s1_en_19.mp3"
       },
       {
         "id": "g2s1_en_20",
@@ -1428,7 +1481,8 @@
           ],
           "correct_index": 0
         },
-        "explanation": "Stamp your feet. 的意思是“跺跺脚”。"
+        "explanation": "Stamp your feet. 的意思是“跺跺脚”。",
+        "prompt_audio_key": "audio/prompt/g2s1_en_20.mp3"
       }
     ]
   },
@@ -1462,7 +1516,8 @@
         },
         "explanation": "个位 6 + 8 = 14，写 4 进 1；十位 3 + 2 + 1 = 6，所以是 64。",
         "audio_only": false,
-        "hint_after_answer": true
+        "hint_after_answer": true,
+        "prompt_audio_key": "audio/prompt/g2s1_ma_01.mp3"
       },
       {
         "id": "g2s1_ma_02",
@@ -1485,7 +1540,8 @@
         },
         "explanation": "个位 12 - 8 = 4，十位 6 - 3 = 3，所以是 34。",
         "audio_only": false,
-        "hint_after_answer": true
+        "hint_after_answer": true,
+        "prompt_audio_key": "audio/prompt/g2s1_ma_02.mp3"
       },
       {
         "id": "g2s1_ma_03",
@@ -1507,7 +1563,8 @@
         },
         "explanation": "45 - 18：个位 15 - 8 = 7，十位 3 - 1 = 2，所以是 27。",
         "audio_only": false,
-        "hint_after_answer": true
+        "hint_after_answer": true,
+        "prompt_audio_key": "audio/prompt/g2s1_ma_03.mp3"
       },
       {
         "id": "g2s1_ma_04",
@@ -1530,7 +1587,8 @@
         },
         "explanation": "个位满十，写 3 向十位进 1；十位 4 + 2 + 1 = 7，结果是 73。",
         "audio_only": false,
-        "hint_after_answer": true
+        "hint_after_answer": true,
+        "prompt_audio_key": "audio/prompt/g2s1_ma_04.mp3"
       },
       {
         "id": "g2s1_ma_05",
@@ -1553,7 +1611,8 @@
         },
         "explanation": "26 + 24 = 50，其他算式的结果分别是 51、45、49。",
         "audio_only": false,
-        "hint_after_answer": true
+        "hint_after_answer": true,
+        "prompt_audio_key": "audio/prompt/g2s1_ma_05.mp3"
       },
       {
         "id": "g2s1_ma_06",
@@ -1576,7 +1635,8 @@
         },
         "explanation": "个位 14 - 6 = 8，十位 4 - 2 = 2，所以是 28。",
         "audio_only": false,
-        "hint_after_answer": true
+        "hint_after_answer": true,
+        "prompt_audio_key": "audio/prompt/g2s1_ma_06.mp3"
       },
       {
         "id": "g2s1_ma_13",
@@ -1621,7 +1681,8 @@
           ],
           "correct_index": 2
         },
-        "explanation": "个位 7 + 5 = 12，写 2 进 1；十位 4 + 3 + 1 = 8，结果是 82。"
+        "explanation": "个位 7 + 5 = 12，写 2 进 1；十位 4 + 3 + 1 = 8，结果是 82。",
+        "prompt_audio_key": "audio/prompt/g2s1_ma_15.mp3"
       },
       {
         "id": "g2s1_ma_16",
@@ -1643,7 +1704,8 @@
           ],
           "answer": 82
         },
-        "explanation": "63 + 19 = 82，一共有 82 棵苹果树。"
+        "explanation": "63 + 19 = 82，一共有 82 棵苹果树。",
+        "prompt_audio_key": "audio/prompt/g2s1_ma_16.mp3"
       },
       {
         "id": "g2s1_ma_17",
@@ -1665,7 +1727,8 @@
           ],
           "correct_index": 0
         },
-        "explanation": "个位 11 - 6 = 5，十位 7 - 4 = 3，结果是 35。"
+        "explanation": "个位 11 - 6 = 5，十位 7 - 4 = 3，结果是 35。",
+        "prompt_audio_key": "audio/prompt/g2s1_ma_17.mp3"
       }
     ]
   },
@@ -1699,7 +1762,8 @@
         },
         "explanation": "乘法口诀“三四十二”，所以 3 × 4 = 12。",
         "audio_only": false,
-        "hint_after_answer": true
+        "hint_after_answer": true,
+        "prompt_audio_key": "audio/prompt/g2s1_ma_07.mp3"
       },
       {
         "id": "g2s1_ma_08",
@@ -1722,7 +1786,8 @@
         },
         "explanation": "“二五一十”就是 2 个 5 相加，写成 2 × 5 = 10。",
         "audio_only": false,
-        "hint_after_answer": true
+        "hint_after_answer": true,
+        "prompt_audio_key": "audio/prompt/g2s1_ma_08.mp3"
       },
       {
         "id": "g2s1_ma_09",
@@ -1744,7 +1809,8 @@
         },
         "explanation": "求 3 个 4 是多少，用乘法：4 × 3 = 12。",
         "audio_only": false,
-        "hint_after_answer": true
+        "hint_after_answer": true,
+        "prompt_audio_key": "audio/prompt/g2s1_ma_09.mp3"
       },
       {
         "id": "g2s1_ma_10",
@@ -1767,7 +1833,8 @@
         },
         "explanation": "乘法口诀“四四十六”，所以 4 × 4 = 16。",
         "audio_only": false,
-        "hint_after_answer": true
+        "hint_after_answer": true,
+        "prompt_audio_key": "audio/prompt/g2s1_ma_10.mp3"
       },
       {
         "id": "g2s1_ma_11",
@@ -1790,7 +1857,8 @@
         },
         "explanation": "3 × 5 = 15，所以 15 ÷ 3 = 5。",
         "audio_only": false,
-        "hint_after_answer": true
+        "hint_after_answer": true,
+        "prompt_audio_key": "audio/prompt/g2s1_ma_11.mp3"
       },
       {
         "id": "g2s1_ma_12",
@@ -1813,7 +1881,8 @@
         },
         "explanation": "求 4 个 5 是多少，用乘法：5 × 4 = 20。",
         "audio_only": false,
-        "hint_after_answer": true
+        "hint_after_answer": true,
+        "prompt_audio_key": "audio/prompt/g2s1_ma_12.mp3"
       },
       {
         "id": "g2s1_ma_14",
@@ -1858,7 +1927,8 @@
           ],
           "correct_index": 2
         },
-        "explanation": "4 个 5 相加是 20，4 × 5 = 20。"
+        "explanation": "4 个 5 相加是 20，4 × 5 = 20。",
+        "prompt_audio_key": "audio/prompt/g2s1_ma_18.mp3"
       },
       {
         "id": "g2s1_ma_19",
@@ -1880,7 +1950,8 @@
           ],
           "answer": 10
         },
-        "explanation": "5 × 2 = 10，一共有 10 个桃子。"
+        "explanation": "5 × 2 = 10，一共有 10 个桃子。",
+        "prompt_audio_key": "audio/prompt/g2s1_ma_19.mp3"
       },
       {
         "id": "g2s1_ma_20",
@@ -1902,7 +1973,8 @@
           ],
           "correct_index": 1
         },
-        "explanation": "口诀“四五二十”表示 4 × 5 = 20。"
+        "explanation": "口诀“四五二十”表示 4 × 5 = 20。",
+        "prompt_audio_key": "audio/prompt/g2s1_ma_20.mp3"
       }
     ]
   }

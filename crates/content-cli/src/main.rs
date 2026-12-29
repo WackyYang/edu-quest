@@ -116,6 +116,7 @@ struct Validator {
     lesson_ids: HashSet<String>,
     question_ids: HashSet<String>,
     audio_keys: HashSet<String>,
+    prompt_audio_keys: HashSet<String>,
     total_lessons: usize,
     total_questions: usize,
 }
@@ -128,6 +129,7 @@ impl Validator {
             lesson_ids: HashSet::new(),
             question_ids: HashSet::new(),
             audio_keys: HashSet::new(),
+            prompt_audio_keys: HashSet::new(),
             total_lessons: 0,
             total_questions: 0,
         }
@@ -195,6 +197,25 @@ impl Validator {
                     }
                 }
                 _ => self.errors.push(format!("题目 `{}` 缺少 audio_key", q.id)),
+            }
+            match q.prompt_audio_key.as_deref().filter(|k| !k.trim().is_empty()) {
+                Some(key) => {
+                    if !self.prompt_audio_keys.insert(key.to_string()) {
+                        self.errors.push(format!(
+                            "重复的 prompt_audio_key: {}（题目 `{}`）",
+                            key, q.id
+                        ));
+                    }
+                    let file_part = key.strip_prefix("audio/").unwrap_or(key);
+                    let audio_path = audio_dir.join(file_part);
+                    if !audio_path.exists() {
+                        missing_audio.push(format!("{} -> {}", q.id, audio_path.display()));
+                    }
+                }
+                None if !q.audio_only => {
+                    missing_audio.push(format!("{} -> 缺少 prompt_audio_key（题干朗读音频）", q.id));
+                }
+                None => {}
             }
             self.validate_payload(q);
         }
@@ -609,6 +630,7 @@ mod tests {
             speak_lang: "zh-CN".to_string(),
             phonetic: Some("提示".to_string()),
             audio_key: Some(format!("audio/{}.mp3", id)),
+            prompt_audio_key: None,
             audio_only: false,
             hint_after_answer: true,
             payload,
