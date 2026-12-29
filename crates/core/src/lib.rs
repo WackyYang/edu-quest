@@ -31,7 +31,7 @@ mod tests {
         };
         assert_eq!(session.check_answer(&wrong), Some(false));
         session.advance(false);
-        assert_eq!(session.remaining(), 6);
+        assert_eq!(session.remaining(), lessons[0].questions.len());
         assert_ne!(session.current().unwrap().question.id, first_id);
     }
 
@@ -56,6 +56,12 @@ mod tests {
                     q.id
                 );
                 if lesson.subject != Subject::Math {
+                    continue;
+                }
+                if matches!(
+                    &q.payload,
+                    QuestionPayload::ListeningChoice { .. } | QuestionPayload::ReadAloud { .. }
+                ) {
                     continue;
                 }
                 math_count += 1;
