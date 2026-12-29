@@ -8,6 +8,7 @@ use edu_quest_core::{
 use gloo_storage::{LocalStorage, Storage};
 
 mod mistakes;
+mod motivation;
 mod tracing;
 
 const PROGRESS_KEY: &str = "starsprout_rust_progress_v1";
@@ -202,6 +203,15 @@ fn save_progress(bank_id: &str, progress: &UserProgress) {
     let _ = LocalStorage::set(progress_key(bank_id), progress);
 }
 
+fn current_day(today: &Signal<String>) -> String {
+    let day = today.read().clone();
+    if day.is_empty() {
+        motivation::local_today()
+    } else {
+        day
+    }
+}
+
 fn main() {
     dioxus::launch(App);
 }
@@ -218,6 +228,8 @@ fn App() -> Element {
     let mut feedback = use_signal(|| Option::<FeedbackState>::None);
     let mut show_phonetic = use_signal(|| false);
     let mut mistake_book = use_signal(mistakes::MistakeBook::load);
+    let mut stats = use_signal(motivation::LearningStats::load);
+    let mut new_badge = use_signal(|| Option::<String>::None);
     let mut today = use_signal(String::new);
 
     use_future(move || async move {
@@ -314,6 +326,10 @@ fn App() -> Element {
         today.read().as_str(),
     );
     let mistake_count = mistake_book.read().entries.len();
+    let stats_snapshot = stats.read().clone();
+    let day_key = current_day(&today);
+    let header_streak = stats_snapshot.current_streak(&day_key);
+    let header_xp = stats_snapshot.total_xp();
 
     rsx! {
         style { dangerous_inner_html: CUSTOM_CSS }
@@ -337,9 +353,16 @@ fn App() -> Element {
                         onclick: move |_| view.set(View::Book),
                         "📕 错题本 {mistake_count}"
                     }
-                    span { class: "px-2.5 py-1 rounded-xl bg-orange-50 text-[#ff9600]", "🔥 {cur_progress.streak}" }
-                    span { class: "px-2.5 py-1 rounded-xl bg-amber-50 text-amber-500", "⚡ {cur_progress.xp}" }
+                    span { class: "px-2.5 py-1 rounded-xl bg-orange-50 text-[#ff9600]", "🔥 {header_streak}" }
+                    span { class: "px-2.5 py-1 rounded-xl bg-amber-50 text-amber-500", "⚡ {header_xp}" }
                     span { class: "px-2.5 py-1 rounded-xl bg-sky-50 text-[#1cb0f6]", "🛡️ {cur_progress.shields}" }
+                }
+            }
+
+            if let Some(badge) = new_badge.read().clone() {
+                div { class: "fixed top-20 left-1/2 -translate-x-1/2 z-30 eq-pop bg-amber-100 border-2 border-amber-300 text-amber-800 rounded-2xl px-5 py-3 shadow-md flex items-center gap-3 font-extrabold",
+                    span { "🏅 解锁新成就：{badge}" }
+                    button { class: "text-amber-500 font-bold", onclick: move |_| new_badge.set(None), "✕" }
                 }
             }
 
@@ -382,6 +405,19 @@ fn App() -> Element {
                                             }
                                         }
                                     }
+                                }
+
+                                // 学习激励：每日目标 / 连续打卡 / 近 7 天 / 成就徽章
+                                motivation::MotivationPanel {
+                                    stats: stats_snapshot.clone(),
+                                    today: day_key.clone(),
+                                    on_set_goal: move |goal: u32| {
+                                        let day = current_day(&today);
+                                        let newly = stats.write().set_goal(goal, &day);
+                                        if let Some(a) = newly.last() {
+                                            new_badge.set(Some(a.title().to_string()));
+                                        }
+                                    },
                                 }
 
                                 // 每日复习关入口（有待复习错题时优先展示）
@@ -489,7 +525,6 @@ fn App() -> Element {
                         let q_speak_lang = q.speak_lang.clone();
                         let pct = sess.progress_percent().max(8);
                         let fb = feedback.read().clone();
-                        let lesson_xp = sess.lesson.xp;
 
                         // 判断是否可以提交
                         let can_check = match &q.payload {
@@ -744,7 +779,7 @@ fn App() -> Element {
                                             div { class: "font-extrabold flex items-center gap-2 flex-wrap",
                                                 if f.is_correct { "答对啦！真聪明！" } else { "差一点点，已加入本关末尾再练一次！" }
                                                 if f.is_correct {
-                                                    span { class: "eq-float px-2 py-0.5 rounded-lg bg-white/70 text-[#46a302] text-xs font-extrabold", "+{lesson_xp} XP" }
+                                                    span { class: "eq-float px-2 py-0.5 rounded-lg bg-white/70 text-[#46a302] text-xs font-extrabold", "+{motivation::XP_PER_CORRECT} XP" }
                                                 }
                                             }
                                             div { class: "text-xs mt-1", "{f.explanation}" }
@@ -775,6 +810,11 @@ fn App() -> Element {
                                                             let mut p = progress.write();
                                                             p.record_lesson_complete(&s.lesson);
                                                             save_progress(current_bank.id, &p);
+                                                            let day = current_day(&today);
+                                                            let newly = stats.write().record_lesson_complete(&day);
+                                                            if let Some(a) = newly.last() {
+                                                                new_badge.set(Some(a.title().to_string()));
+                                                            }
                                                         }
                                                     }
                                                     view.set(View::Summary);
@@ -817,8 +857,13 @@ fn App() -> Element {
                                                         .read()
                                                         .as_ref()
                                                         .is_some_and(|s| mistakes::is_review_lesson(&s.lesson));
-                                                    let day = today.read().clone();
+                                                    let day = current_day(&today);
+                                                    let newly = stats.write().record_answer(&day, ok);
+                                                    if let Some(a) = newly.last() {
+                                                        new_badge.set(Some(a.title().to_string()));
+                                                    }
                                                     let mut mastered = false;
+                                                    let mut book_cleared = false;
                                                     {
                                                         let mut book = mistake_book.write();
                                                         if ok {
@@ -828,7 +873,14 @@ fn App() -> Element {
                                                         } else {
                                                             book.record_wrong(&q.id, q_subject, &day);
                                                         }
+                                                        book_cleared = mastered && book.entries.is_empty();
                                                         book.save();
+                                                    }
+                                                    if book_cleared {
+                                                        let newly = stats.write().record_mistake_clear(&day);
+                                                        if let Some(a) = newly.last() {
+                                                            new_badge.set(Some(a.title().to_string()));
+                                                        }
                                                     }
                                                     let explanation = if mastered {
                                                         format!("{} 🎉 已连续答对 2 次，移出错题本！", q.explanation)
@@ -868,10 +920,25 @@ fn App() -> Element {
                                 on_remove: move |id: String| {
                                     mistake_book.write().remove(&id);
                                     mistake_book.read().save();
+                                    if mistake_book.read().entries.is_empty() {
+                                        let day = current_day(&today);
+                                        let newly = stats.write().record_mistake_clear(&day);
+                                        if let Some(a) = newly.last() {
+                                            new_badge.set(Some(a.title().to_string()));
+                                        }
+                                    }
                                 },
                                 on_clear: move |_| {
+                                    let had_entries = !mistake_book.read().entries.is_empty();
                                     mistake_book.write().clear();
                                     mistake_book.read().save();
+                                    if had_entries {
+                                        let day = current_day(&today);
+                                        let newly = stats.write().record_mistake_clear(&day);
+                                        if let Some(a) = newly.last() {
+                                            new_badge.set(Some(a.title().to_string()));
+                                        }
+                                    }
                                 },
                                 on_back: move |_| view.set(View::Map),
                             }
