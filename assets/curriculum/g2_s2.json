@@ -185,6 +185,50 @@
           "min_score": 60
         },
         "explanation": "“美丽”的“丽”读 lì。"
+      },
+      {
+        "id": "g2s2_py_17",
+        "node_id": "g2_s2_pinyin_01",
+        "speak_text": "钻石",
+        "speak_lang": "zh-CN",
+        "phonetic": "提示：表示宝石的时候",
+        "audio_key": "audio/g2s2_py_17.mp3",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "“钻石”的 “钻” 读什么？",
+          "options": [
+            "zuān",
+            "zuàn",
+            "zhuān",
+            "zhuàn"
+          ],
+          "correct_index": 1
+        },
+        "explanation": "“钻石”的“钻”读 zuàn。"
+      },
+      {
+        "id": "g2s2_py_18",
+        "node_id": "g2_s2_pinyin_01",
+        "speak_text": "扇子",
+        "speak_lang": "zh-CN",
+        "phonetic": "提示：表示扇风的东西时读四声",
+        "audio_key": "audio/g2s2_py_18.mp3",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "“扇子”的 “扇” 读什么？",
+          "options": [
+            "shān",
+            "shàn",
+            "shǎn",
+            "sàn"
+          ],
+          "correct_index": 1
+        },
+        "explanation": "“扇子”的“扇”读 shàn。"
       }
     ]
   },
@@ -374,6 +418,50 @@
           "min_score": 60
         },
         "explanation": "暖和读 nuǎn huo，“和”读轻声。"
+      },
+      {
+        "id": "g2s2_py_19",
+        "node_id": "g2_s2_pinyin_02",
+        "speak_text": "星，星星的星",
+        "speak_lang": "zh-CN",
+        "phonetic": "提示：后鼻韵母",
+        "audio_key": "audio/g2s2_py_19.mp3",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "“星 (xīng)” 的韵母是？",
+          "options": [
+            "ing",
+            "in",
+            "eng",
+            "xin"
+          ],
+          "correct_index": 0
+        },
+        "explanation": "“星”的拼音是 xīng，韵母是后鼻韵母 ing。"
+      },
+      {
+        "id": "g2s2_py_20",
+        "node_id": "g2_s2_pinyin_02",
+        "speak_text": "广，广场的广",
+        "speak_lang": "zh-CN",
+        "phonetic": "提示：声母在韵母前面",
+        "audio_key": "audio/g2s2_py_20.mp3",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "“广 (guǎng)” 的声母是？",
+          "options": [
+            "g",
+            "k",
+            "h",
+            "gu"
+          ],
+          "correct_index": 0
+        },
+        "explanation": "“广”的拼音是 guǎng，声母是 g。"
       }
     ]
   },
@@ -550,6 +638,75 @@
           "correct_index": 0
         },
         "explanation": "听到的是“草长莺飞二月天”，出自《村居》。"
+      },
+      {
+        "id": "g2s2_zh_15",
+        "node_id": "g2_s2_chinese_01",
+        "speak_text": "把《村居》的词块排好",
+        "speak_lang": "zh-CN",
+        "phonetic": "提示：上一句是“草长莺飞二月天”",
+        "audio_key": "audio/g2s2_zh_15.mp3",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "payload": {
+          "kind": "word_order",
+          "prompt": "把《村居》的这一句按顺序排好",
+          "tokens": [
+            "杨柳",
+            "醉春烟",
+            "拂堤"
+          ],
+          "correct_order": [
+            2,
+            0,
+            1
+          ]
+        },
+        "explanation": "《村居》中这一句是“拂堤杨柳醉春烟”。"
+      },
+      {
+        "id": "g2s2_zh_16",
+        "node_id": "g2_s2_chinese_01",
+        "speak_text": "咏柳",
+        "speak_lang": "zh-CN",
+        "phonetic": "提示：诗中写“万条垂下……”",
+        "audio_key": "audio/g2s2_zh_16.mp3",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "《咏柳》中，诗人把柳树的枝条比作什么？",
+          "options": [
+            "绿丝绦",
+            "剪刀",
+            "碧玉",
+            "小船"
+          ],
+          "correct_index": 0
+        },
+        "explanation": "“万条垂下绿丝绦”把柳枝比作绿色的丝带。"
+      },
+      {
+        "id": "g2s2_zh_17",
+        "node_id": "g2_s2_chinese_01",
+        "speak_text": "碧玉妆成一树高",
+        "speak_lang": "zh-CN",
+        "phonetic": "提示：接着写柳枝垂下来",
+        "audio_key": "audio/g2s2_zh_17.mp3",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "“碧玉妆成一树高”的下一句是？",
+          "options": [
+            "二月春风似剪刀",
+            "万条垂下绿丝绦",
+            "不知细叶谁裁出",
+            "草长莺飞二月天"
+          ],
+          "correct_index": 1
+        },
+        "explanation": "“碧玉妆成一树高”的下一句是“万条垂下绿丝绦”。"
       }
     ]
   },
@@ -724,6 +881,72 @@
           "correct_index": 0
         },
         "explanation": "听到的是课文《蜘蛛开店》。"
+      },
+      {
+        "id": "g2s2_zh_18",
+        "node_id": "g2_s2_chinese_02",
+        "speak_text": "小马过河",
+        "speak_lang": "zh-CN",
+        "phonetic": "提示：老牛和松鼠的说法不一样",
+        "audio_key": "audio/g2s2_zh_18.mp3",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "《小马过河》中，小马最后明白了什么道理？",
+          "options": [
+            "别人的说法要自己动脑想一想，亲自试一试",
+            "河水像松鼠说的那么深",
+            "河水像老牛说的那么浅",
+            "不能请教别人"
+          ],
+          "correct_index": 0
+        },
+        "explanation": "小马明白了：遇到事情要自己动脑想一想，亲自试一试。"
+      },
+      {
+        "id": "g2s2_zh_19",
+        "node_id": "g2_s2_chinese_02",
+        "speak_text": "小马过河",
+        "speak_lang": "zh-CN",
+        "phonetic": "提示：让它自己去试一试的家人",
+        "audio_key": "audio/g2s2_zh_19.mp3",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "《小马过河》中，是谁让小马自己去试一试的？",
+          "options": [
+            "妈妈",
+            "老牛",
+            "松鼠",
+            "小鸟"
+          ],
+          "correct_index": 0
+        },
+        "explanation": "小马的妈妈让它自己到河边去试一试。"
+      },
+      {
+        "id": "g2s2_zh_20",
+        "node_id": "g2_s2_chinese_02",
+        "speak_text": "你今天怎么没来",
+        "speak_lang": "zh-CN",
+        "phonetic": "提示：这是在问别人",
+        "audio_key": "audio/g2s2_zh_20.mp3",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "给句子加上合适的标点：“你今天怎么没来（  ）”",
+          "options": [
+            "。",
+            "？",
+            "！",
+            "，"
+          ],
+          "correct_index": 1
+        },
+        "explanation": "这是在向别人提问，应该用问号。"
       }
     ]
   },
@@ -921,6 +1144,50 @@
           "min_score": 60
         },
         "explanation": "It is cold today. 意思是“今天天气很冷”，cold 读 /koʊld/。"
+      },
+      {
+        "id": "g2s2_en_17",
+        "node_id": "g2_s2_english_01",
+        "speak_text": "请选出英文单词 scarf 的意思。",
+        "speak_lang": "zh-CN",
+        "phonetic": "提示：冬天围在脖子上的衣物",
+        "audio_key": "audio/g2s2_en_17.mp3",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "“scarf” 的意思是？",
+          "options": [
+            "围巾",
+            "手套",
+            "帽子",
+            "鞋子"
+          ],
+          "correct_index": 0
+        },
+        "explanation": "scarf 的意思是“围巾”。"
+      },
+      {
+        "id": "g2s2_en_18",
+        "node_id": "g2_s2_english_01",
+        "speak_text": "请选出 It is snowy today 的意思。",
+        "speak_lang": "zh-CN",
+        "phonetic": "提示：snowy 和雪有关",
+        "audio_key": "audio/g2s2_en_18.mp3",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "“It's snowy today.” 是什么意思？",
+          "options": [
+            "今天下雪。",
+            "今天下雨。",
+            "今天刮风。",
+            "今天晴朗。"
+          ],
+          "correct_index": 0
+        },
+        "explanation": "It's snowy today. 的意思是“今天下雪。”。"
       }
     ]
   },
@@ -1112,6 +1379,50 @@
           "min_score": 60
         },
         "explanation": "I get up at seven. 意思是“我七点起床”，get up 是起床。"
+      },
+      {
+        "id": "g2s2_en_19",
+        "node_id": "g2_s2_english_02",
+        "speak_text": "请选出英文单词 lunch 对应的餐次。",
+        "speak_lang": "zh-CN",
+        "phonetic": "提示：中午吃的那一餐",
+        "audio_key": "audio/g2s2_en_19.mp3",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "“lunch” 通常指哪一餐？",
+          "options": [
+            "早餐",
+            "午餐",
+            "晚餐",
+            "点心"
+          ],
+          "correct_index": 1
+        },
+        "explanation": "lunch 的意思是“午餐”。"
+      },
+      {
+        "id": "g2s2_en_20",
+        "node_id": "g2_s2_english_02",
+        "speak_text": "请选出 go to bed 的意思。",
+        "speak_lang": "zh-CN",
+        "phonetic": "提示：晚上做的事",
+        "audio_key": "audio/g2s2_en_20.mp3",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "“go to bed” 的意思是？",
+          "options": [
+            "去睡觉",
+            "去上学",
+            "起床",
+            "吃晚饭"
+          ],
+          "correct_index": 0
+        },
+        "explanation": "go to bed 的意思是“去睡觉”。"
       }
     ]
   },
@@ -1284,6 +1595,72 @@
           "correct_index": 1
         },
         "explanation": "24 ÷ 6 = 4，口诀“四六二十四”。"
+      },
+      {
+        "id": "g2s2_ma_15",
+        "node_id": "g2_s2_math_01",
+        "speak_text": "30 除以 5 等于多少？",
+        "speak_lang": "zh-CN",
+        "phonetic": "口诀提示：几个 5 相加是 30",
+        "audio_key": "audio/g2s2_ma_15.mp3",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "计算：30 ÷ 5 = ?",
+          "options": [
+            "5",
+            "6",
+            "7",
+            "8"
+          ],
+          "correct_index": 1
+        },
+        "explanation": "五六三十，30 ÷ 5 = 6。"
+      },
+      {
+        "id": "g2s2_ma_16",
+        "node_id": "g2_s2_math_01",
+        "speak_text": "28 除以 4 等于多少？",
+        "speak_lang": "zh-CN",
+        "phonetic": "口诀提示：4 个几相加是 28",
+        "audio_key": "audio/g2s2_ma_16.mp3",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "计算：28 ÷ 4 = ?",
+          "options": [
+            "6",
+            "7",
+            "8",
+            "9"
+          ],
+          "correct_index": 1
+        },
+        "explanation": "四七二十八，28 ÷ 4 = 7。"
+      },
+      {
+        "id": "g2s2_ma_17",
+        "node_id": "g2_s2_math_01",
+        "speak_text": "二六十二",
+        "speak_lang": "zh-CN",
+        "phonetic": "提示：2 和 6 相乘得 12",
+        "audio_key": "audio/g2s2_ma_17.mp3",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "用口诀 “二六十二” 计算：12 ÷ 2 = ?",
+          "options": [
+            "2",
+            "6",
+            "8",
+            "12"
+          ],
+          "correct_index": 1
+        },
+        "explanation": "二六十二，12 ÷ 2 = 6。"
       }
     ]
   },
@@ -1455,6 +1832,71 @@
           "correct_index": 1
         },
         "explanation": "3 个千、5 个百和 2 个一组成的数是 3502。"
+      },
+      {
+        "id": "g2s2_ma_18",
+        "node_id": "g2_s2_math_02",
+        "speak_text": "506 读作什么？",
+        "speak_lang": "zh-CN",
+        "phonetic": "提示：百位是 5，十位是 0，个位是 6",
+        "audio_key": "audio/g2s2_ma_18.mp3",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "506 读作？",
+          "options": [
+            "五百零六",
+            "五百六十",
+            "五千零六",
+            "五百六"
+          ],
+          "correct_index": 0
+        },
+        "explanation": "506 读作“五百零六”。"
+      },
+      {
+        "id": "g2s2_ma_19",
+        "node_id": "g2_s2_math_02",
+        "speak_text": "8 个百 4 个十 6 个一组成的数",
+        "speak_lang": "zh-CN",
+        "phonetic": "提示：百位 8，十位 4，个位 6",
+        "audio_key": "audio/g2s2_ma_19.mp3",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "8 个百、4 个十和 6 个一组成的数是？",
+          "options": [
+            "846",
+            "864",
+            "486",
+            "8406"
+          ],
+          "correct_index": 0
+        },
+        "explanation": "8 个百、4 个十和 6 个一组成 846。"
+      },
+      {
+        "id": "g2s2_ma_20",
+        "node_id": "g2_s2_math_02",
+        "speak_text": "比较 702 和 720 的大小",
+        "speak_lang": "zh-CN",
+        "phonetic": "提示：百位相同，比十位",
+        "audio_key": "audio/g2s2_ma_20.mp3",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "比较大小：702 （  ） 720",
+          "options": [
+            "<",
+            ">",
+            "="
+          ],
+          "correct_index": 0
+        },
+        "explanation": "百位都是 7，十位 0 小于 2，所以 702 < 720。"
       }
     ]
   }

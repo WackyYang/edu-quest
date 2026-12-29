@@ -18,7 +18,7 @@ edu_quest/
 │       ├── Dioxus.toml
 │       └── src/main.rs
 ├── assets/
-│   ├── curriculum/             # g1_s1 / g1_s2 / g2_s1 / g2_s2（各 8 关 × 6 题 = 48 题，共 192 题）
+│   ├── curriculum/             # g1_s1 / g1_s2 / g2_s1 / g2_s2（各 8 关 × 10 题 = 80 题，共 320 题）
 │   │   ├── kg_skeleton.json    # 一、二年级四科课程骨架（由 import_k12_kg.py 生成）
 │   │   └── outline_g1_g2.json  # 人工整理的一、二年级单元大纲（含知识点匹配关键词）
 │   └── audio/                  # 预生成的标准发音 MP3 存放目录

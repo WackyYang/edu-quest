@@ -245,6 +245,66 @@
           "min_score": 60
         },
         "explanation": "爸爸读 bà ba，第二个“爸”读轻声。"
+      },
+      {
+        "id": "py_17",
+        "node_id": "g1_s1_pinyin_01",
+        "speak_text": "七，数字的七",
+        "speak_lang": "zh-CN",
+        "phonetic": "读音提示：声母 q，韵母 i，注意声调",
+        "audio_key": "audio/py_17.mp3",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "payload": {
+          "kind": "pinyin_build",
+          "prompt": "听一听，拼出 “七 (7)” 的正确拼音",
+          "target_syllable": "qī",
+          "initials": [
+            "q",
+            "j",
+            "x",
+            "d"
+          ],
+          "finals": [
+            "a",
+            "o",
+            "e",
+            "i",
+            "u"
+          ],
+          "tones": [
+            1,
+            2,
+            3,
+            4
+          ],
+          "answer_initial": "q",
+          "answer_final": "i",
+          "answer_tone": 1
+        },
+        "explanation": "“七”读一声（阴平），声母是 q，韵母是 i，合起来是 qī。"
+      },
+      {
+        "id": "py_18",
+        "node_id": "g1_s1_pinyin_01",
+        "speak_text": "五，数字的五",
+        "speak_lang": "zh-CN",
+        "phonetic": "读音提示：三声先降后升",
+        "audio_key": "audio/py_18.mp3",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "下面哪个拼音是 “五”？",
+          "options": [
+            "wǔ",
+            "wū",
+            "wú",
+            "wù"
+          ],
+          "correct_index": 0
+        },
+        "explanation": "“五”读三声（上声），拼音是 wǔ。"
       }
     ]
   },
@@ -417,6 +477,73 @@
           "correct_index": 0
         },
         "explanation": "听到的是“日”，太阳的“日”。"
+      },
+      {
+        "id": "zh_15",
+        "node_id": "g1_s1_chinese_01",
+        "speak_text": "月亮，弯弯的月亮",
+        "speak_lang": "zh-CN",
+        "phonetic": "提示：弯弯的像小船",
+        "audio_key": "audio/zh_15.mp3",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "表示“月亮”的汉字是哪一个？",
+          "options": [
+            "月",
+            "日",
+            "水",
+            "火"
+          ],
+          "correct_index": 0
+        },
+        "explanation": "“月”像弯弯的月牙，表示月亮。"
+      },
+      {
+        "id": "zh_16",
+        "node_id": "g1_s1_chinese_01",
+        "speak_text": "人，口，手",
+        "speak_lang": "zh-CN",
+        "phonetic": "提示：它们都长在我们身上",
+        "audio_key": "audio/zh_16.mp3",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "“人、口、手”这些字大多和什么有关？",
+          "options": [
+            "人体",
+            "植物",
+            "天气",
+            "颜色"
+          ],
+          "correct_index": 0
+        },
+        "explanation": "“人、口、手”都是表示人体的字。"
+      },
+      {
+        "id": "zh_17",
+        "node_id": "g1_s1_chinese_01",
+        "speak_text": "把古诗的词块排成一句通顺的话",
+        "speak_lang": "zh-CN",
+        "phonetic": "提示：先写鹅的样子，再写它朝天叫",
+        "audio_key": "audio/zh_17.mp3",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "payload": {
+          "kind": "word_order",
+          "prompt": "把古诗《咏鹅》的这一句按顺序排好",
+          "tokens": [
+            "向天歌",
+            "曲项"
+          ],
+          "correct_order": [
+            1,
+            0
+          ]
+        },
+        "explanation": "《咏鹅》原句是“曲项向天歌”，写鹅伸长脖子朝着天空叫。"
       }
     ]
   },
@@ -614,6 +741,50 @@
           "min_score": 60
         },
         "explanation": "Good morning! 是早上见面时的问候语，注意 morning 的发音。"
+      },
+      {
+        "id": "en_17",
+        "node_id": "g1_s1_english_01",
+        "speak_text": "请选出表示红色的英语单词。",
+        "speak_lang": "zh-CN",
+        "phonetic": "音标提示：一个音节，以 /r/ 开头",
+        "audio_key": "audio/en_17.mp3",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "听一听，选出表示 “红色” 的单词。",
+          "options": [
+            "red",
+            "blue",
+            "green",
+            "yellow"
+          ],
+          "correct_index": 0
+        },
+        "explanation": "red 的意思是“红色”。"
+      },
+      {
+        "id": "en_18",
+        "node_id": "g1_s1_english_01",
+        "speak_text": "别人对你说谢谢，你可以怎么回答？",
+        "speak_lang": "zh-CN",
+        "phonetic": "提示：表示“不客气”",
+        "audio_key": "audio/en_18.mp3",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "别人对你说 “Thank you!”，你可以回答什么？",
+          "options": [
+            "You are welcome!",
+            "Good night!",
+            "Goodbye!",
+            "Good morning!"
+          ],
+          "correct_index": 0
+        },
+        "explanation": "You are welcome! 的意思是“不客气！”。"
       }
     ]
   },
@@ -821,6 +992,93 @@
           "correct_index": 1
         },
         "explanation": "3 加 2 等于 5。"
+      },
+      {
+        "id": "ma_15",
+        "node_id": "g1_s1_math_01",
+        "speak_text": "盘子里有 4 根香蕉，又放进 3 根香蕉，一共有几根？",
+        "speak_lang": "zh-CN",
+        "phonetic": "提示：4 往后数 3 下",
+        "audio_key": "audio/ma_15.mp3",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "payload": {
+          "kind": "math_input",
+          "prompt": "盘子里有 4 根香蕉，又放进 3 根，一共有几根？",
+          "choices": [
+            6,
+            7,
+            8,
+            9
+          ],
+          "answer": 7,
+          "hint_visual": {
+            "leftEmoji": "🍌",
+            "leftCount": 4,
+            "op": "+",
+            "rightEmoji": "🍌",
+            "rightCount": 3
+          }
+        },
+        "explanation": "4 + 3 = 7，一共有 7 根香蕉。"
+      },
+      {
+        "id": "ma_16",
+        "node_id": "g1_s1_math_01",
+        "speak_text": "有 8 个气球，飞走了 3 个，还剩几个？",
+        "speak_lang": "zh-CN",
+        "phonetic": "提示：8 去掉 3",
+        "audio_key": "audio/ma_16.mp3",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "payload": {
+          "kind": "math_input",
+          "prompt": "有 8 个气球，飞走了 3 个，还剩几个？",
+          "choices": [
+            4,
+            5,
+            6,
+            7
+          ],
+          "answer": 5,
+          "hint_visual": {
+            "leftEmoji": "🎈",
+            "leftCount": 8,
+            "op": "-",
+            "rightEmoji": "🎈",
+            "rightCount": 3
+          }
+        },
+        "explanation": "8 - 3 = 5，还剩 5 个气球。"
+      },
+      {
+        "id": "ma_17",
+        "node_id": "g1_s1_math_01",
+        "speak_text": "3 加 5 等于几？",
+        "speak_lang": "zh-CN",
+        "phonetic": "提示：3 和 5 合起来",
+        "audio_key": "audio/ma_17.mp3",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "口算：3 + 5 = ?",
+          "hint_visual": {
+            "leftEmoji": "🍬",
+            "leftCount": 3,
+            "op": "+",
+            "rightEmoji": "🍬",
+            "rightCount": 5
+          },
+          "options": [
+            "7",
+            "8",
+            "9",
+            "10"
+          ],
+          "correct_index": 1
+        },
+        "explanation": "3 和 5 合起来是 8。"
       }
     ]
   },
@@ -1055,6 +1313,80 @@
           "min_score": 60
         },
         "explanation": "花朵读 huā duǒ，huā 是三拼音节。"
+      },
+      {
+        "id": "py_19",
+        "node_id": "g1_s1_pinyin_02",
+        "speak_text": "虎，老虎的虎",
+        "speak_lang": "zh-CN",
+        "phonetic": "读音提示：声母 h，韵母 u，三声先降后升",
+        "audio_key": "audio/py_19.mp3",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "payload": {
+          "kind": "pinyin_build",
+          "prompt": "拼一拼 “虎” 的拼音",
+          "target_syllable": "hǔ",
+          "initials": [
+            "g",
+            "k",
+            "h",
+            "j"
+          ],
+          "finals": [
+            "a",
+            "o",
+            "e",
+            "u"
+          ],
+          "tones": [
+            1,
+            2,
+            3,
+            4
+          ],
+          "answer_initial": "h",
+          "answer_final": "u",
+          "answer_tone": 3
+        },
+        "explanation": "“虎”读三声，声母 h，韵母 u，合起来是 hǔ。"
+      },
+      {
+        "id": "py_20",
+        "node_id": "g1_s1_pinyin_02",
+        "speak_text": "哭，哭泣的哭",
+        "speak_lang": "zh-CN",
+        "phonetic": "读音提示：声母 k，韵母 u，一声平平",
+        "audio_key": "audio/py_20.mp3",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "payload": {
+          "kind": "pinyin_build",
+          "prompt": "拼一拼 “哭” 的拼音",
+          "target_syllable": "kū",
+          "initials": [
+            "g",
+            "k",
+            "h",
+            "t"
+          ],
+          "finals": [
+            "a",
+            "e",
+            "i",
+            "u"
+          ],
+          "tones": [
+            1,
+            2,
+            3,
+            4
+          ],
+          "answer_initial": "k",
+          "answer_final": "u",
+          "answer_tone": 1
+        },
+        "explanation": "“哭”读一声，声母 k，韵母 u，合起来是 kū。"
       }
     ]
   },
@@ -1230,6 +1562,77 @@
           "correct_index": 0
         },
         "explanation": "听到的是“明”，日字旁加月。"
+      },
+      {
+        "id": "zh_18",
+        "node_id": "g1_s1_chinese_02",
+        "speak_text": "春夏秋冬",
+        "speak_lang": "zh-CN",
+        "phonetic": "提示：知了叫、吃西瓜的季节",
+        "audio_key": "audio/zh_18.mp3",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "“春、夏、秋、冬” 中，天气最热的是哪个季节？",
+          "options": [
+            "春天",
+            "夏天",
+            "秋天",
+            "冬天"
+          ],
+          "correct_index": 1
+        },
+        "explanation": "夏天是四季中最热的季节。"
+      },
+      {
+        "id": "zh_19",
+        "node_id": "g1_s1_chinese_02",
+        "speak_text": "选一选“上”的反义词",
+        "speak_lang": "zh-CN",
+        "phonetic": "提示：想一想楼梯的上面和下面",
+        "audio_key": "audio/zh_19.mp3",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "“上”的反义词是哪一个？",
+          "options": [
+            "下",
+            "大",
+            "多",
+            "高"
+          ],
+          "correct_index": 0
+        },
+        "explanation": "“上”和“下”是一对反义词。"
+      },
+      {
+        "id": "zh_20",
+        "node_id": "g1_s1_chinese_02",
+        "speak_text": "把词块排成一句通顺的话",
+        "speak_lang": "zh-CN",
+        "phonetic": "提示：先说谁，再说在哪里，最后说做什么",
+        "audio_key": "audio/zh_20.mp3",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "payload": {
+          "kind": "word_order",
+          "prompt": "把词块连成一句通顺的话",
+          "tokens": [
+            "树上",
+            "小鸟",
+            "唱歌",
+            "在"
+          ],
+          "correct_order": [
+            1,
+            3,
+            0,
+            2
+          ]
+        },
+        "explanation": "连起来是“小鸟在树上唱歌”。"
       }
     ]
   },
@@ -1422,6 +1825,50 @@
           "min_score": 60
         },
         "explanation": "It is a cute dog. 意思是“它是一只可爱的小狗”，cute 读 /kjuːt/。"
+      },
+      {
+        "id": "en_19",
+        "node_id": "g1_s1_english_02",
+        "speak_text": "请选出表示小狗的英语单词。",
+        "speak_lang": "zh-CN",
+        "phonetic": "音标提示：一个音节，以 /d/ 开头",
+        "audio_key": "audio/en_19.mp3",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "听一听，选出表示 “小狗” 的单词。",
+          "options": [
+            "duck",
+            "dog",
+            "cat",
+            "fish"
+          ],
+          "correct_index": 1
+        },
+        "explanation": "dog 的意思是“小狗”。"
+      },
+      {
+        "id": "en_20",
+        "node_id": "g1_s1_english_02",
+        "speak_text": "请选出与英文单词 eight 对应的数字。",
+        "speak_lang": "zh-CN",
+        "phonetic": "提示：seven 后面一个数",
+        "audio_key": "audio/en_20.mp3",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "英语数字 “eight” 是几？",
+          "options": [
+            "6",
+            "7",
+            "8",
+            "9"
+          ],
+          "correct_index": 2
+        },
+        "explanation": "eight 表示数字 8。"
       }
     ]
   },
@@ -1636,6 +2083,99 @@
           "correct_index": 1
         },
         "explanation": "9 + 4 = 13，用凑十法：9 + 1 = 10，10 + 3 = 13。"
+      },
+      {
+        "id": "ma_18",
+        "node_id": "g1_s1_math_02",
+        "speak_text": "9 加 7 等于几？用凑十法想一想。",
+        "speak_lang": "zh-CN",
+        "phonetic": "凑十法：把 7 拆成 1 和 6，9 + 1 = 10",
+        "audio_key": "audio/ma_18.mp3",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "凑十法口算：9 + 7 = ?",
+          "hint_visual": {
+            "leftEmoji": "🍊",
+            "leftCount": 9,
+            "op": "+",
+            "rightEmoji": "🍊",
+            "rightCount": 7
+          },
+          "options": [
+            "15",
+            "16",
+            "17",
+            "18"
+          ],
+          "correct_index": 1
+        },
+        "explanation": "9 + 1 = 10，再加上 6 等于 16。"
+      },
+      {
+        "id": "ma_19",
+        "node_id": "g1_s1_math_02",
+        "speak_text": "找规律：5，10，15，20，下一个数是多少？",
+        "speak_lang": "zh-CN",
+        "phonetic": "提示：每次多加 5",
+        "audio_key": "audio/ma_19.mp3",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "找规律：5, 10, 15, 20, （  ）",
+          "hint_visual": {
+            "leftEmoji": "⭐",
+            "leftCount": 0,
+            "op": "pattern",
+            "rightEmoji": "",
+            "rightCount": 0,
+            "pattern": [
+              5,
+              10,
+              15,
+              20
+            ]
+          },
+          "options": [
+            "23",
+            "24",
+            "25",
+            "26"
+          ],
+          "correct_index": 2
+        },
+        "explanation": "每次多加 5，20 后面是 25。"
+      },
+      {
+        "id": "ma_20",
+        "node_id": "g1_s1_math_02",
+        "speak_text": "8 加 9 等于几？",
+        "speak_lang": "zh-CN",
+        "phonetic": "凑十法：把 8 拆成 7 和 1，9 + 1 = 10",
+        "audio_key": "audio/ma_20.mp3",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "口算：8 + 9 = ?",
+          "hint_visual": {
+            "leftEmoji": "🍭",
+            "leftCount": 8,
+            "op": "+",
+            "rightEmoji": "🍭",
+            "rightCount": 9
+          },
+          "options": [
+            "16",
+            "17",
+            "18",
+            "19"
+          ],
+          "correct_index": 1
+        },
+        "explanation": "9 + 1 = 10，再加上 7 等于 17。"
       }
     ]
   }
