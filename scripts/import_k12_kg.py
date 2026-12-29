@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """
 将 GitHub 开源 K12 知识点 JSON（如 mmlong818/k12-knowledge-points）映射为
-星芽学堂（edu-quest）的课程骨架 JSON。
+蓁宝学堂（edu-quest）的课程骨架 JSON。
 
 支持两种用法：
 
