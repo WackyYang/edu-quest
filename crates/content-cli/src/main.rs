@@ -4,9 +4,36 @@ use std::fs;
 use std::path::{Path, PathBuf};
 use std::process;
 
-use edu_quest_core::{load_lessons_from_json, Lesson, QuestionPayload};
+use edu_quest_core::{load_lessons_from_json, Lesson, MathVisual, QuestionPayload};
 use serde::Deserialize;
 use serde_json::Value;
+
+fn validate_math_visual(qid: &str, visual: &MathVisual, errors: &mut Vec<String>) {
+    if let Some(counts) = visual.pattern_counts() {
+        if visual.left_emoji.trim().is_empty() {
+            errors.push(format!("题目 `{}` 的规律图示缺少 emoji", qid));
+        }
+        if counts.iter().any(|&c| c == 0 || c > 30) {
+            errors.push(format!("题目 `{}` 的规律图示数量应在 1..=30", qid));
+        }
+    } else {
+        if !matches!(visual.op.as_str(), "+" | "-" | "?") {
+            errors.push(format!(
+                "题目 `{}` 的数学图示运算符 `{}` 不受支持",
+                qid, visual.op
+            ));
+        }
+        if visual.left_emoji.trim().is_empty()
+            || visual.right_emoji.trim().is_empty()
+            || visual.left_count == 0
+            || visual.right_count == 0
+            || visual.left_count > 30
+            || visual.right_count > 30
+        {
+            errors.push(format!("题目 `{}` 的数学图示分组不合法", qid));
+        }
+    }
+}
 
 #[derive(Default)]
 struct Args {
@@ -178,8 +205,12 @@ impl Validator {
             QuestionPayload::MultipleChoice {
                 options,
                 correct_index,
+                hint_visual,
                 ..
             } => {
+                if let Some(visual) = hint_visual {
+                    validate_math_visual(&q.id, visual, &mut self.errors);
+                }
                 if options.len() < 2 {
                     self.errors
                         .push(format!("题目 `{}` 的选择题至少需要 2 个选项", q.id));
@@ -243,8 +274,14 @@ impl Validator {
                 }
             }
             QuestionPayload::MathInput {
-                choices, answer, ..
+                choices,
+                answer,
+                hint_visual,
+                ..
             } => {
+                if let Some(visual) = hint_visual {
+                    validate_math_visual(&q.id, visual, &mut self.errors);
+                }
                 if choices.len() < 2 {
                     self.errors
                         .push(format!("题目 `{}` 的数学题至少需要 2 个选项", q.id));

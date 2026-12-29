@@ -31,15 +31,28 @@ impl Subject {
 
 #[derive(Debug, Clone, PartialEq, Eq, Serialize, Deserialize)]
 pub struct MathVisual {
-    #[serde(rename = "leftEmoji")]
+    #[serde(rename = "leftEmoji", default)]
     pub left_emoji: String,
-    #[serde(rename = "leftCount")]
+    #[serde(rename = "leftCount", default)]
     pub left_count: usize,
+    #[serde(default)]
     pub op: String,
-    #[serde(rename = "rightEmoji")]
+    #[serde(rename = "rightEmoji", default)]
     pub right_emoji: String,
-    #[serde(rename = "rightCount")]
+    #[serde(rename = "rightCount", default)]
     pub right_count: usize,
+    /// 规律题用：按顺序展示每组实物的数量，例如 [2, 4, 6, 8]
+    #[serde(default)]
+    pub pattern: Option<Vec<usize>>,
+}
+
+impl MathVisual {
+    /// 是否为「按顺序展示每组数量」的规律图
+    pub fn pattern_counts(&self) -> Option<&[usize]> {
+        self.pattern
+            .as_deref()
+            .filter(|counts| !counts.is_empty())
+    }
 }
 
 #[derive(Debug, Clone, PartialEq, Eq, Serialize, Deserialize)]
@@ -49,6 +62,8 @@ pub enum QuestionPayload {
         prompt: String,
         #[serde(default)]
         hint_emoji: Option<String>,
+        #[serde(default)]
+        hint_visual: Option<MathVisual>,
         options: Vec<String>,
         correct_index: usize,
     },

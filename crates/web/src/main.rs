@@ -1,7 +1,9 @@
+mod audio;
+
 use dioxus::prelude::*;
 use edu_quest_core::{
-    compose_pinyin, load_lessons_from_json, Answer, Lesson, LessonSession, QuestionPayload,
-    Subject, UserProgress,
+    compose_pinyin, load_lessons_from_json, Answer, Lesson, LessonSession, MathVisual,
+    QuestionPayload, Subject, UserProgress,
 };
 use gloo_storage::{LocalStorage, Storage};
 
@@ -10,6 +12,116 @@ mod tracing;
 
 const PROGRESS_KEY: &str = "starsprout_rust_progress_v1";
 const CURRICULUM_JSON: &str = include_str!("../../../assets/curriculum/g1_s1.json");
+
+const CUSTOM_CSS: &str = r#"
+@keyframes eq-pop {
+  0% { transform: scale(.55); opacity: 0; }
+  60% { transform: scale(1.12); }
+  100% { transform: scale(1); opacity: 1; }
+}
+.eq-pop { animation: eq-pop .3s ease-out both; }
+@keyframes eq-shake {
+  10%, 90% { transform: translateX(-1px); }
+  20%, 80% { transform: translateX(2px); }
+  30%, 50%, 70% { transform: translateX(-4px); }
+  40%, 60% { transform: translateX(4px); }
+}
+.eq-shake { animation: eq-shake .45s ease-in-out both; }
+@keyframes eq-float {
+  0% { transform: translateY(8px); opacity: 0; }
+  100% { transform: translateY(0); opacity: 1; }
+}
+.eq-float { animation: eq-float .35s ease-out both; }
+@keyframes eq-pulse-ring {
+  0% { box-shadow: 0 0 0 0 rgba(88, 204, 2, .45); }
+  100% { box-shadow: 0 0 0 14px rgba(88, 204, 2, 0); }
+}
+.eq-pulse { animation: eq-pulse-ring .7s ease-out 1; }
+"#;
+
+fn emoji_group(emoji: &str, count: usize, label: &str, dimmed: bool, key_prefix: &str) -> Element {
+    let mut cls = String::from(
+        "flex flex-wrap justify-center content-center gap-0.5 max-w-[14rem] min-h-16 text-2xl sm:text-3xl leading-none",
+    );
+    if dimmed {
+        cls.push_str(" opacity-35 grayscale");
+    }
+    rsx! {
+        div { class: "flex flex-col items-center gap-1.5",
+            div { class: "{cls}",
+                for i in 0..count {
+                    span {
+                        key: "{key_prefix}-{i}",
+                        class: "eq-pop",
+                        style: "animation-delay: {i * 28}ms",
+                        "{emoji}"
+                    }
+                }
+            }
+            span { class: "text-[11px] font-extrabold text-slate-400", "{label}" }
+        }
+    }
+}
+
+fn render_math_visual(visual: &MathVisual) -> Element {
+    if let Some(counts) = visual.pattern_counts() {
+        let emoji = visual.left_emoji.clone();
+        return rsx! {
+            div { class: "rounded-2xl bg-amber-50 border-2 border-amber-200 p-4 space-y-2",
+                for (row, count) in counts.iter().enumerate() {
+                    div { key: "pat-{row}", class: "flex items-center gap-2",
+                        span { class: "w-5 text-right text-xs font-extrabold text-amber-600", "{row + 1}" }
+                        div { class: "flex items-center gap-0.5 text-2xl leading-none",
+                            for i in 0..*count {
+                                span {
+                                    key: "{row}-{i}",
+                                    class: "eq-pop",
+                                    style: "animation-delay: {i * 30}ms",
+                                    "{emoji}"
+                                }
+                            }
+                        }
+                        span { class: "text-xs font-extrabold text-amber-600", "共 {count} 个" }
+                    }
+                }
+                div { class: "flex items-center gap-2",
+                    span { class: "w-5 text-right text-xs font-extrabold text-amber-600", "?" }
+                    div { class: "eq-pop w-10 h-10 rounded-xl border-2 border-dashed border-amber-400 bg-white flex items-center justify-center text-xl font-extrabold text-amber-500", "?" }
+                    span { class: "text-xs font-extrabold text-amber-600", "下一个是多少？" }
+                }
+            }
+        };
+    }
+
+    let (op_symbol, op_class) = match visual.op.as_str() {
+        "+" => ("+", "bg-[#58cc02] text-white"),
+        "-" => ("−", "bg-[#ff4b4b] text-white"),
+        _ => ("?", "bg-[#1cb0f6] text-white"),
+    };
+    let dim_right = visual.op == "-";
+    let left_label = if dim_right {
+        format!("原有 {} 个", visual.left_count)
+    } else {
+        format!("共 {} 个", visual.left_count)
+    };
+    let right_label = if dim_right {
+        format!("拿走 {} 个", visual.right_count)
+    } else {
+        format!("共 {} 个", visual.right_count)
+    };
+    let left_emoji = visual.left_emoji.clone();
+    let right_emoji = visual.right_emoji.clone();
+
+    rsx! {
+        div { class: "rounded-2xl bg-gradient-to-r from-sky-50 via-white to-amber-50 border-2 border-sky-100 p-4",
+            div { class: "flex items-center justify-center gap-3 sm:gap-5 flex-wrap",
+                {emoji_group(&left_emoji, visual.left_count, &left_label, false, "l")}
+                span { class: "w-9 h-9 rounded-full {op_class} flex items-center justify-center text-2xl font-extrabold shrink-0 shadow-sm eq-pop", "{op_symbol}" }
+                {emoji_group(&right_emoji, visual.right_count, &right_label, dim_right, "r")}
+            }
+        }
+    }
+}
 
 #[derive(Clone, Copy, PartialEq, Eq)]
 enum View {
@@ -79,7 +191,12 @@ fn App() -> Element {
     };
 
     let mut start_lesson = move |lesson: Lesson| {
-        session.set(Some(LessonSession::new(lesson)));
+        let next_session = LessonSession::new(lesson);
+        if let Some(cur) = next_session.current() {
+            let q = &cur.question;
+            audio::play(q.audio_key.as_deref(), q.speak_text.as_deref(), &q.speak_lang);
+        }
+        session.set(Some(next_session));
         reset_inputs();
         view.set(View::Lesson);
     };
@@ -121,12 +238,18 @@ fn App() -> Element {
     let mistake_count = mistake_book.read().entries.len();
 
     rsx! {
-        div { class: "min-h-screen bg-[#f7f9fc] text-[#3c3c3c] font-sans flex flex-col",
+        style { dangerous_inner_html: CUSTOM_CSS }
+        div {
+            class: "min-h-screen bg-[#f7f9fc] text-[#3c3c3c] font-sans flex flex-col",
+            onpointerdown: move |_| audio::retry_pending(),
             // 顶部状态栏
             header { class: "sticky top-0 z-20 bg-white border-b-2 border-slate-200 px-4 h-16 flex items-center justify-between",
                 button {
                     class: "flex items-center gap-2 font-extrabold text-lg text-slate-800 cursor-pointer",
-                    onclick: move |_| view.set(View::Map),
+                    onclick: move |_| {
+                        audio::stop();
+                        view.set(View::Map)
+                    },
                     span { class: "w-9 h-9 rounded-xl bg-[#58cc02] text-white flex items-center justify-center border-b-4 border-[#46a302]", "芽" }
                     span { "星芽学堂 · Rust/Wasm" }
                 }
@@ -254,8 +377,12 @@ fn App() -> Element {
                                     .then_some(l.subject)
                             })
                             .unwrap_or(sess.lesson.subject);
+                        let q_audio_key = q.audio_key.clone();
+                        let q_speak_text = q.speak_text.clone();
+                        let q_speak_lang = q.speak_lang.clone();
                         let pct = sess.progress_percent().max(8);
                         let fb = feedback.read().clone();
+                        let lesson_xp = sess.lesson.xp;
 
                         // 判断是否可以提交
                         let can_check = match &q.payload {
@@ -277,7 +404,10 @@ fn App() -> Element {
                                 div { class: "flex items-center gap-3",
                                     button {
                                         class: "w-10 h-10 rounded-full hover:bg-slate-200 font-bold text-slate-500",
-                                        onclick: move |_| view.set(View::Map),
+                                        onclick: move |_| {
+                                            audio::stop();
+                                            view.set(View::Map);
+                                        },
                                         "✕"
                                     }
                                     div { class: "flex-1 h-4 bg-slate-200 rounded-full overflow-hidden",
@@ -302,38 +432,67 @@ fn App() -> Element {
 
                                     h2 { class: "text-xl sm:text-2xl font-extrabold text-slate-800", "{q.payload.prompt()}" }
 
-                                    // 发音提示条（可接入预生成 audio_key 文件）
-                                    if let Some(phonetic) = q.phonetic.clone() {
+                                    // 发音条：预生成 MP3 播放 + 文字提示
+                                    if q.phonetic.is_some() || q.audio_key.is_some() || q.speak_text.is_some() {
                                         div { class: "flex flex-wrap items-center gap-2",
-                                            button {
-                                                class: "px-3 py-1.5 rounded-xl bg-sky-50 hover:bg-sky-100 border border-sky-200 text-[#0284c7] text-xs font-extrabold",
-                                                onclick: move |_| show_phonetic.toggle(),
-                                                if *show_phonetic.read() { "🔊 隐藏发音提示" } else { "🔊 显示发音提示" }
+                                            if q.audio_key.is_some() || q.speak_text.is_some() {
+                                                button {
+                                                    class: "px-3.5 py-2 rounded-xl bg-[#1cb0f6] hover:bg-sky-500 active:translate-y-0.5 text-white text-xs font-extrabold shadow-sm flex items-center gap-1.5",
+                                                    onclick: move |_| {
+                                                        audio::play(
+                                                            q_audio_key.as_deref(),
+                                                            q_speak_text.as_deref(),
+                                                            &q_speak_lang,
+                                                        );
+                                                    },
+                                                    "🔊 听发音"
+                                                }
                                             }
-                                            if *show_phonetic.read() {
-                                                span { class: "px-3 py-1.5 rounded-xl bg-amber-50 border border-amber-200 text-amber-800 text-xs font-extrabold", "{phonetic}" }
+                                            if let Some(phonetic) = q.phonetic.clone() {
+                                                button {
+                                                    class: "px-3 py-2 rounded-xl bg-sky-50 hover:bg-sky-100 border border-sky-200 text-[#0284c7] text-xs font-extrabold",
+                                                    onclick: move |_| show_phonetic.toggle(),
+                                                    if *show_phonetic.read() { "隐藏发音提示" } else { "显示发音提示" }
+                                                }
+                                                if *show_phonetic.read() {
+                                                    span { class: "px-3 py-1.5 rounded-xl bg-amber-50 border border-amber-200 text-amber-800 text-xs font-extrabold", "{phonetic}" }
+                                                }
                                             }
                                         }
                                     }
 
                                     // 动态题型渲染
                                     match q.payload.clone() {
-                                        QuestionPayload::MultipleChoice { options, .. } => rsx! {
-                                            div { class: "grid grid-cols-1 sm:grid-cols-2 gap-3",
-                                                for (idx, opt) in options.into_iter().enumerate() {
-                                                    button {
-                                                        key: "{idx}",
-                                                        class: if *selected_choice.read() == Some(idx) {
-                                                            "p-4 rounded-2xl border-2 border-[#1cb0f6] bg-sky-50 text-left font-extrabold text-lg"
-                                                        } else {
-                                                            "p-4 rounded-2xl border-2 border-slate-200 bg-white hover:bg-slate-50 text-left font-extrabold text-lg"
-                                                        },
-                                                        onclick: move |_| {
-                                                            if feedback.read().is_none() {
-                                                                selected_choice.set(Some(idx));
+                                        QuestionPayload::MultipleChoice { options, correct_index, hint_visual, .. } => rsx! {
+                                            div { class: "space-y-4",
+                                                if let Some(visual) = hint_visual.as_ref() {
+                                                    {render_math_visual(visual)}
+                                                }
+                                                div { class: "grid grid-cols-1 sm:grid-cols-2 gap-3",
+                                                    for (idx, opt) in options.into_iter().enumerate() {
+                                                        {
+                                                            let selected = *selected_choice.read() == Some(idx);
+                                                            let fb_now = feedback.read().clone();
+                                                            let cls = match fb_now {
+                                                                Some(_) if idx == correct_index => "p-4 rounded-2xl border-2 border-[#58cc02] bg-[#d7ffb8] text-left font-extrabold text-lg eq-pop",
+                                                                Some(_) if selected => "p-4 rounded-2xl border-2 border-[#ff4b4b] bg-[#ffdfe0] text-left font-extrabold text-lg eq-shake",
+                                                                Some(_) => "p-4 rounded-2xl border-2 border-slate-200 bg-white text-left font-extrabold text-lg opacity-50",
+                                                                None if selected => "p-4 rounded-2xl border-2 border-[#1cb0f6] bg-sky-50 text-left font-extrabold text-lg",
+                                                                None => "p-4 rounded-2xl border-2 border-slate-200 bg-white hover:bg-slate-50 text-left font-extrabold text-lg",
+                                                            };
+                                                            rsx! {
+                                                                button {
+                                                                    key: "{idx}",
+                                                                    class: "{cls}",
+                                                                    onclick: move |_| {
+                                                                        if feedback.read().is_none() {
+                                                                            selected_choice.set(Some(idx));
+                                                                        }
+                                                                    },
+                                                                    "{idx + 1}. {opt}"
+                                                                }
                                                             }
-                                                        },
-                                                        "{idx + 1}. {opt}"
+                                                        }
                                                     }
                                                 }
                                             }
@@ -424,22 +583,36 @@ fn App() -> Element {
                                                 }
                                             }
                                         },
-                                        QuestionPayload::MathInput { choices, .. } => rsx! {
-                                            div { class: "grid grid-cols-2 sm:grid-cols-4 gap-3",
-                                                for num in choices {
-                                                    button {
-                                                        key: "num-{num}",
-                                                        class: if *math_choice.read() == Some(num) {
-                                                            "py-4 rounded-2xl border-2 border-[#1cb0f6] bg-sky-50 font-extrabold text-2xl"
-                                                        } else {
-                                                            "py-4 rounded-2xl border-2 border-slate-200 bg-white font-extrabold text-2xl"
-                                                        },
-                                                        onclick: move |_| {
-                                                            if feedback.read().is_none() {
-                                                                math_choice.set(Some(num));
+                                        QuestionPayload::MathInput { choices, answer, hint_visual, .. } => rsx! {
+                                            div { class: "space-y-4",
+                                                if let Some(visual) = hint_visual.as_ref() {
+                                                    {render_math_visual(visual)}
+                                                }
+                                                div { class: "grid grid-cols-2 sm:grid-cols-4 gap-3",
+                                                    for num in choices {
+                                                        {
+                                                            let selected = *math_choice.read() == Some(num);
+                                                            let fb_now = feedback.read().clone();
+                                                            let cls = match fb_now {
+                                                                Some(_) if num == answer => "py-4 rounded-2xl border-2 border-[#58cc02] bg-[#d7ffb8] font-extrabold text-2xl eq-pop",
+                                                                Some(_) if selected => "py-4 rounded-2xl border-2 border-[#ff4b4b] bg-[#ffdfe0] font-extrabold text-2xl eq-shake",
+                                                                Some(_) => "py-4 rounded-2xl border-2 border-slate-200 bg-white font-extrabold text-2xl opacity-50",
+                                                                None if selected => "py-4 rounded-2xl border-2 border-[#1cb0f6] bg-sky-50 font-extrabold text-2xl",
+                                                                None => "py-4 rounded-2xl border-2 border-slate-200 bg-white hover:bg-slate-50 font-extrabold text-2xl",
+                                                            };
+                                                            rsx! {
+                                                                button {
+                                                                    key: "num-{num}",
+                                                                    class: "{cls}",
+                                                                    onclick: move |_| {
+                                                                        if feedback.read().is_none() {
+                                                                            math_choice.set(Some(num));
+                                                                        }
+                                                                    },
+                                                                    "{num}"
+                                                                }
                                                             }
-                                                        },
-                                                        "{num}"
+                                                        }
                                                     }
                                                 }
                                             }
@@ -455,24 +628,41 @@ fn App() -> Element {
                                 // 反馈与主按钮
                                 if let Some(f) = fb {
                                     div {
-                                        class: if f.is_correct { "p-4 rounded-2xl bg-[#d7ffb8] border-2 border-[#58cc02] flex items-center justify-between gap-3" } else { "p-4 rounded-2xl bg-[#ffdfe0] border-2 border-[#ff4b4b] flex items-center justify-between gap-3" },
+                                        class: if f.is_correct { "eq-pop p-4 rounded-2xl bg-[#d7ffb8] border-2 border-[#58cc02] flex items-center gap-3" } else { "eq-shake p-4 rounded-2xl bg-[#ffdfe0] border-2 border-[#ff4b4b] flex items-center gap-3" },
                                         div {
-                                            div { class: "font-extrabold",
+                                            class: if f.is_correct { "eq-pulse w-14 h-14 rounded-full bg-[#58cc02] text-white flex items-center justify-center text-3xl shrink-0" } else { "w-14 h-14 rounded-full bg-[#ff4b4b] text-white flex items-center justify-center text-3xl shrink-0" },
+                                            if f.is_correct { "🎉" } else { "💪" }
+                                        }
+                                        div { class: "flex-1 min-w-0",
+                                            div { class: "font-extrabold flex items-center gap-2 flex-wrap",
                                                 if f.is_correct { "答对啦！真聪明！" } else { "差一点点，已加入本关末尾再练一次！" }
+                                                if f.is_correct {
+                                                    span { class: "eq-float px-2 py-0.5 rounded-lg bg-white/70 text-[#46a302] text-xs font-extrabold", "+{lesson_xp} XP" }
+                                                }
                                             }
                                             div { class: "text-xs mt-1", "{f.explanation}" }
                                         }
                                         button {
-                                            class: "px-5 py-3 rounded-2xl bg-[#58cc02] text-white font-extrabold shrink-0",
+                                            class: if f.is_correct { "px-5 py-3 rounded-2xl bg-[#58cc02] text-white font-extrabold shrink-0 border-b-4 border-[#46a302]" } else { "px-5 py-3 rounded-2xl bg-[#ff9600] text-white font-extrabold shrink-0 border-b-4 border-[#d67c00]" },
                                             onclick: move |_| {
                                                 let was_ok = f.is_correct;
                                                 let mut finished = false;
+                                                let mut next_audio: Option<(Option<String>, Option<String>, String)> = None;
                                                 if let Some(s) = session.write().as_mut() {
                                                     s.advance(was_ok);
                                                     finished = s.is_finished();
+                                                    if let Some(cur) = s.current() {
+                                                        let nq = &cur.question;
+                                                        next_audio = Some((
+                                                            nq.audio_key.clone(),
+                                                            nq.speak_text.clone(),
+                                                            nq.speak_lang.clone(),
+                                                        ));
+                                                    }
                                                 }
                                                 reset_inputs();
                                                 if finished {
+                                                    audio::stop();
                                                     if let Some(s) = session.read().as_ref() {
                                                         if !mistakes::is_review_lesson(&s.lesson) {
                                                             let mut p = progress.write();
@@ -481,6 +671,8 @@ fn App() -> Element {
                                                         }
                                                     }
                                                     view.set(View::Summary);
+                                                } else if let Some((ak, st, sl)) = next_audio {
+                                                    audio::play(ak.as_deref(), st.as_deref(), &sl);
                                                 }
                                             },
                                             if f.is_correct { "下一题" } else { "继续" }
@@ -492,6 +684,7 @@ fn App() -> Element {
                                             disabled: !can_check,
                                             class: "px-6 py-3 rounded-2xl bg-[#58cc02] disabled:opacity-50 text-white font-extrabold border-b-4 border-[#46a302]",
                                             onclick: move |_| {
+                                                audio::stop();
                                                 let answer = match &q.payload {
                                                     QuestionPayload::MultipleChoice { .. } => {
                                                         Answer::Choice(selected_choice.read().unwrap_or(0))
@@ -616,7 +809,10 @@ fn App() -> Element {
                                     }
                                     button {
                                         class: "w-full py-3 rounded-2xl bg-slate-100 text-slate-700 font-extrabold",
-                                        onclick: move |_| view.set(View::Map),
+                                        onclick: move |_| {
+                                            audio::stop();
+                                            view.set(View::Map);
+                                        },
                                         "返回学习地图"
                                     }
                                 }

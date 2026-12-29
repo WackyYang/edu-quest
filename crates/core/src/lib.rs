@@ -43,6 +43,41 @@ mod tests {
     }
 
     #[test]
+    fn every_question_has_audio_and_math_questions_have_visuals() {
+        let raw = include_str!("../../../assets/curriculum/g1_s1.json");
+        let lessons = load_lessons_from_json(raw).unwrap();
+        let mut math_count = 0;
+        for lesson in &lessons {
+            for q in &lesson.questions {
+                let audio_key = q.audio_key.as_deref().unwrap_or("");
+                assert!(
+                    audio_key.starts_with("audio/") && audio_key.ends_with(".mp3"),
+                    "题目 {} 缺少可用的 audio_key",
+                    q.id
+                );
+                if lesson.subject != Subject::Math {
+                    continue;
+                }
+                math_count += 1;
+                let visual = match &q.payload {
+                    QuestionPayload::MathInput { hint_visual, .. } => hint_visual.as_ref(),
+                    QuestionPayload::MultipleChoice { hint_visual, .. } => hint_visual.as_ref(),
+                    _ => None,
+                };
+                let visual = visual.unwrap_or_else(|| panic!("数学题 {} 缺少 hint_visual", q.id));
+                assert!(!visual.left_emoji.trim().is_empty());
+                if let Some(counts) = visual.pattern_counts() {
+                    assert!(!counts.is_empty());
+                } else {
+                    assert!(visual.left_count > 0 && visual.right_count > 0);
+                    assert!(matches!(visual.op.as_str(), "+" | "-" | "?"));
+                }
+            }
+        }
+        assert_eq!(math_count, 12);
+    }
+
+    #[test]
     fn progress_stops_when_all_lessons_completed() {
         let raw = include_str!("../../../assets/curriculum/g1_s1.json");
         let lessons = load_lessons_from_json(raw).unwrap();
