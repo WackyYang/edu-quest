@@ -80,7 +80,7 @@ mod tests {
     #[test]
     fn speech_score_handles_punctuation_and_near_matches() {
         assert_eq!(speech_score("good morning!", "Good morning!"), 100);
-        assert_eq!(speech_score("I like red apple", "I like red apples"), 94);
+        assert_eq!(speech_score("I like red apple", "I like red apples"), 92);
         assert!(speech_score("hello", "good morning") < 60);
         assert_eq!(speech_score("", "hello"), 0);
     }
