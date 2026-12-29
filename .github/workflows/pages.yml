@@ -36,7 +36,11 @@ jobs:
 
       - name: Prepare Pages artifact
         run: |
+          cp -r assets/audio target/dx/edu-quest-web/release/web/public/audio
           cp target/dx/edu-quest-web/release/web/public/index.html target/dx/edu-quest-web/release/web/public/404.html
+          echo "bundled wasm:"
+          find target/dx/edu-quest-web/release/web/public -name '*.wasm' -exec ls -lh {} \;
+          echo "static audio files: $(find target/dx/edu-quest-web/release/web/public/audio -type f | wc -l)"
 
       - name: Upload Pages artifact
         uses: actions/upload-pages-artifact@v3

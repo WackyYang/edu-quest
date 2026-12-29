@@ -78,7 +78,7 @@ pip install edge-tts
 python3 scripts/generate_audio.py
 ```
 
-网页端会把 `assets/audio/` 里的 48 个 MP3 编译期内嵌进 Wasm（因此部署到 GitHub Pages 的 `/edu-quest/` 子路径也能直接播放），题目出现时自动播放，点击「🔊 听发音」可随时重播；音频缺失或播放失败时自动回退到浏览器 `speechSynthesis`。数学题则根据 `hint_visual`（emoji、分组数量、运算符或规律序列）渲染实物图示。
+网页端不会把 MP3 编进 Wasm：`dx bundle` 之后由 `.github/workflows/pages.yml` 把 `assets/audio/` 复制到站点静态目录 `audio/`，前端按题目里的 `audio_key` / `prompt_audio_key`（如 `audio/py_01.mp3`、`audio/prompt/zh_01.mp3`）用相对路径按需加载（因此在 GitHub Pages 的 `/edu-quest/` 子路径下也能直接播放），并提前预取下一题的音频。题目出现时自动播放，点击「🔊 听发音」可随时重播；音频缺失或播放失败时自动回退到浏览器 `speechSynthesis`。数学题则根据 `hint_visual`（emoji、分组数量、运算符或规律序列）渲染实物图示。
 
 ## 后续扩展开源教材知识图谱
 
