@@ -185,6 +185,50 @@
           "min_score": 60
         },
         "explanation": "“长大”的“长”读 zhǎng。"
+      },
+      {
+        "id": "g2s1_py_17",
+        "node_id": "g2_s1_pinyin_01",
+        "speak_text": "好客",
+        "speak_lang": "zh-CN",
+        "phonetic": "读音提示：表示喜欢、爱好时读四声",
+        "audio_key": "audio/g2s1_py_17.mp3",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "“好客”的 “好” 读什么？",
+          "options": [
+            "hǎo",
+            "hào",
+            "háo",
+            "hāo"
+          ],
+          "correct_index": 1
+        },
+        "explanation": "“好客”的“好”表示喜欢，读 hào。"
+      },
+      {
+        "id": "g2s1_py_18",
+        "node_id": "g2_s1_pinyin_01",
+        "speak_text": "漂亮",
+        "speak_lang": "zh-CN",
+        "phonetic": "读音提示：表示好看的时候读四声",
+        "audio_key": "audio/g2s1_py_18.mp3",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "“漂亮”的 “漂” 读什么？",
+          "options": [
+            "piāo",
+            "piáo",
+            "piǎo",
+            "piào"
+          ],
+          "correct_index": 3
+        },
+        "explanation": "“漂亮”的“漂”读 piào。"
       }
     ]
   },
@@ -374,6 +418,50 @@
           "min_score": 60
         },
         "explanation": "“银行”的“行”读 háng。"
+      },
+      {
+        "id": "g2s1_py_19",
+        "node_id": "g2_s1_pinyin_02",
+        "speak_text": "园，花园的园",
+        "speak_lang": "zh-CN",
+        "phonetic": "提示：读音是二声 yuán",
+        "audio_key": "audio/g2s1_py_19.mp3",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "与 “园 (yuán)” 读音相同的字是？",
+          "options": [
+            "圆",
+            "远",
+            "愿",
+            "院"
+          ],
+          "correct_index": 0
+        },
+        "explanation": "“园”和“圆”都读 yuán。"
+      },
+      {
+        "id": "g2s1_py_20",
+        "node_id": "g2_s1_pinyin_02",
+        "speak_text": "一天",
+        "speak_lang": "zh-CN",
+        "phonetic": "提示：后面的“天”是一声，前面的“一”要变调",
+        "audio_key": "audio/g2s1_py_20.mp3",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "“一天” 中的 “一” 读作？",
+          "options": [
+            "yī",
+            "yí",
+            "yǐ",
+            "yì"
+          ],
+          "correct_index": 3
+        },
+        "explanation": "“一天”的“一”变读四声，读作 yì tiān。"
       }
     ]
   },
@@ -548,6 +636,75 @@
           "correct_index": 0
         },
         "explanation": "听到的是“梧桐树”，它是《树之歌》里的树木。"
+      },
+      {
+        "id": "g2s1_zh_15",
+        "node_id": "g2_s1_chinese_01",
+        "speak_text": "大树",
+        "speak_lang": "zh-CN",
+        "phonetic": "提示：树常用哪个量词",
+        "audio_key": "audio/g2s1_zh_15.mp3",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "量词填空：一（  ）大树",
+          "options": [
+            "棵",
+            "只",
+            "条",
+            "本"
+          ],
+          "correct_index": 0
+        },
+        "explanation": "一棵大树，树常用量词“棵”。"
+      },
+      {
+        "id": "g2s1_zh_16",
+        "node_id": "g2_s1_chinese_01",
+        "speak_text": "把词语排成一句通顺的话",
+        "speak_lang": "zh-CN",
+        "phonetic": "提示：先说谁，再说在哪里，最后说做什么",
+        "audio_key": "audio/g2s1_zh_16.mp3",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "payload": {
+          "kind": "word_order",
+          "prompt": "把词语连成一句通顺的话",
+          "tokens": [
+            "采蜜",
+            "蜜蜂",
+            "在花丛中"
+          ],
+          "correct_order": [
+            1,
+            2,
+            0
+          ]
+        },
+        "explanation": "连起来是“蜜蜂在花丛中采蜜”。"
+      },
+      {
+        "id": "g2s1_zh_17",
+        "node_id": "g2_s1_chinese_01",
+        "speak_text": "一边唱歌一边跳舞",
+        "speak_lang": "zh-CN",
+        "phonetic": "提示：两个动作可以一起做",
+        "audio_key": "audio/g2s1_zh_17.mp3",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "“一边……一边……” 表示两个动作怎么样？",
+          "options": [
+            "同时进行",
+            "先后发生",
+            "互相矛盾",
+            "没有关系"
+          ],
+          "correct_index": 0
+        },
+        "explanation": "“一边……一边……”表示两个动作同时进行。"
       }
     ]
   },
@@ -724,6 +881,76 @@
           "correct_index": 0
         },
         "explanation": "听到的是“白日依山尽”，出自《登鹳雀楼》。"
+      },
+      {
+        "id": "g2s1_zh_18",
+        "node_id": "g2_s1_chinese_02",
+        "speak_text": "把《登鹳雀楼》的词块排好",
+        "speak_lang": "zh-CN",
+        "phonetic": "提示：上一句是“白日依山尽”",
+        "audio_key": "audio/g2s1_zh_18.mp3",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "payload": {
+          "kind": "word_order",
+          "prompt": "把《登鹳雀楼》的这一句排好",
+          "tokens": [
+            "入海流",
+            "黄河"
+          ],
+          "correct_order": [
+            1,
+            0
+          ]
+        },
+        "explanation": "《登鹳雀楼》中这一句是“黄河入海流”。"
+      },
+      {
+        "id": "g2s1_zh_19",
+        "node_id": "g2_s1_chinese_02",
+        "speak_text": "日照香炉生紫烟",
+        "speak_lang": "zh-CN",
+        "phonetic": "提示：下一句写远远地看瀑布",
+        "audio_key": "audio/g2s1_zh_19.mp3",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "《望庐山瀑布》中 “日照香炉生紫烟” 的下一句是？",
+          "options": [
+            "遥看瀑布挂前川",
+            "飞流直下三千尺",
+            "疑是银河落九天",
+            "低头思故乡"
+          ],
+          "correct_index": 0
+        },
+        "explanation": "“日照香炉生紫烟”的下一句是“遥看瀑布挂前川”。"
+      },
+      {
+        "id": "g2s1_zh_20",
+        "node_id": "g2_s1_chinese_02",
+        "speak_text": "把词语排成一句通顺的话",
+        "speak_lang": "zh-CN",
+        "phonetic": "提示：先说哪里的什么，再说它怎么样",
+        "audio_key": "audio/g2s1_zh_20.mp3",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "payload": {
+          "kind": "word_order",
+          "prompt": "把词语排成一句通顺的话",
+          "tokens": [
+            "一闪一闪",
+            "天上的",
+            "星星"
+          ],
+          "correct_order": [
+            1,
+            2,
+            0
+          ]
+        },
+        "explanation": "连起来是“天上的星星一闪一闪”。"
       }
     ]
   },
@@ -923,6 +1150,50 @@
           "min_score": 60
         },
         "explanation": "She is my good friend. 意思是“她是我的好朋友”，friend 读 /frend/。"
+      },
+      {
+        "id": "g2s1_en_17",
+        "node_id": "g2_s1_english_01",
+        "speak_text": "请选出英文单词 aunt 的意思。",
+        "speak_lang": "zh-CN",
+        "phonetic": "提示：爸爸或妈妈的姐妹",
+        "audio_key": "audio/g2s1_en_17.mp3",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "“aunt” 的意思是？",
+          "options": [
+            "阿姨/姑姑",
+            "叔叔/舅舅",
+            "爷爷",
+            "哥哥"
+          ],
+          "correct_index": 0
+        },
+        "explanation": "aunt 的意思是“阿姨/姑姑”。"
+      },
+      {
+        "id": "g2s1_en_18",
+        "node_id": "g2_s1_english_01",
+        "speak_text": "请选出 This is my sister 的意思。",
+        "speak_lang": "zh-CN",
+        "phonetic": "提示：sister 是家里的女孩",
+        "audio_key": "audio/g2s1_en_18.mp3",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "“This is my sister.” 的意思是？",
+          "options": [
+            "这是我的姐姐/妹妹。",
+            "这是我的哥哥/弟弟。",
+            "这是我的妈妈。",
+            "这是我的朋友。"
+          ],
+          "correct_index": 0
+        },
+        "explanation": "This is my sister. 的意思是“这是我的姐姐/妹妹。”。"
       }
     ]
   },
@@ -1114,6 +1385,50 @@
           "min_score": 60
         },
         "explanation": "Clap your hands. 意思是“拍拍手”，hands 是 hand 的复数。"
+      },
+      {
+        "id": "g2s1_en_19",
+        "node_id": "g2_s1_english_02",
+        "speak_text": "请选出英文单词 ear 对应的身体部位。",
+        "speak_lang": "zh-CN",
+        "phonetic": "提示：用它来听声音",
+        "audio_key": "audio/g2s1_en_19.mp3",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "“ear” 指的是身体的哪个部位？",
+          "options": [
+            "耳朵",
+            "眼睛",
+            "鼻子",
+            "手"
+          ],
+          "correct_index": 0
+        },
+        "explanation": "ear 的意思是“耳朵”。"
+      },
+      {
+        "id": "g2s1_en_20",
+        "node_id": "g2_s1_english_02",
+        "speak_text": "请选出 Stamp your feet 的意思。",
+        "speak_lang": "zh-CN",
+        "phonetic": "提示：feet 是脚",
+        "audio_key": "audio/g2s1_en_20.mp3",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "“Stamp your feet.” 的意思是？",
+          "options": [
+            "跺跺脚",
+            "拍拍手",
+            "摸摸头",
+            "眨眨眼"
+          ],
+          "correct_index": 0
+        },
+        "explanation": "Stamp your feet. 的意思是“跺跺脚”。"
       }
     ]
   },
@@ -1285,6 +1600,72 @@
           "correct_index": 2
         },
         "explanation": "36 + 28 = 64，个位 6 + 8 = 14，向十位进 1。"
+      },
+      {
+        "id": "g2s1_ma_15",
+        "node_id": "g2_s1_math_01",
+        "speak_text": "47 加 35 等于多少？",
+        "speak_lang": "zh-CN",
+        "phonetic": "口诀提示：个位 7 + 5 = 12，向十位进 1",
+        "audio_key": "audio/g2s1_ma_15.mp3",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "计算：47 + 35 = ?",
+          "options": [
+            "72",
+            "81",
+            "82",
+            "92"
+          ],
+          "correct_index": 2
+        },
+        "explanation": "个位 7 + 5 = 12，写 2 进 1；十位 4 + 3 + 1 = 8，结果是 82。"
+      },
+      {
+        "id": "g2s1_ma_16",
+        "node_id": "g2_s1_math_01",
+        "speak_text": "果园里有 63 棵苹果树，又种了 19 棵，一共有多少棵？",
+        "speak_lang": "zh-CN",
+        "phonetic": "口诀提示：个位 3 + 9 = 12，满十进一",
+        "audio_key": "audio/g2s1_ma_16.mp3",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "payload": {
+          "kind": "math_input",
+          "prompt": "果园里有 63 棵苹果树，又种了 19 棵，一共有多少棵？",
+          "choices": [
+            81,
+            82,
+            83,
+            84
+          ],
+          "answer": 82
+        },
+        "explanation": "63 + 19 = 82，一共有 82 棵苹果树。"
+      },
+      {
+        "id": "g2s1_ma_17",
+        "node_id": "g2_s1_math_01",
+        "speak_text": "81 减 46 等于多少？",
+        "speak_lang": "zh-CN",
+        "phonetic": "口诀提示：个位 1 不够减 6，从十位借 1",
+        "audio_key": "audio/g2s1_ma_17.mp3",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "计算：81 - 46 = ?",
+          "options": [
+            "35",
+            "45",
+            "34",
+            "36"
+          ],
+          "correct_index": 0
+        },
+        "explanation": "个位 11 - 6 = 5，十位 7 - 4 = 3，结果是 35。"
       }
     ]
   },
@@ -1456,6 +1837,72 @@
           "correct_index": 2
         },
         "explanation": "3 × 4 = 12，口诀“三四十二”。"
+      },
+      {
+        "id": "g2s1_ma_18",
+        "node_id": "g2_s1_math_02",
+        "speak_text": "4 乘 5 等于多少？",
+        "speak_lang": "zh-CN",
+        "phonetic": "口诀提示：4 个 5 相加",
+        "audio_key": "audio/g2s1_ma_18.mp3",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "4 × 5 = ?",
+          "options": [
+            "15",
+            "16",
+            "20",
+            "25"
+          ],
+          "correct_index": 2
+        },
+        "explanation": "4 个 5 相加是 20，4 × 5 = 20。"
+      },
+      {
+        "id": "g2s1_ma_19",
+        "node_id": "g2_s1_math_02",
+        "speak_text": "每盘放 5 个桃子，2 盘一共有几个？",
+        "speak_lang": "zh-CN",
+        "phonetic": "口诀提示：2 个 5 相加",
+        "audio_key": "audio/g2s1_ma_19.mp3",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "payload": {
+          "kind": "math_input",
+          "prompt": "每盘放 5 个桃子，2 盘一共有几个？",
+          "choices": [
+            8,
+            9,
+            10,
+            11
+          ],
+          "answer": 10
+        },
+        "explanation": "5 × 2 = 10，一共有 10 个桃子。"
+      },
+      {
+        "id": "g2s1_ma_20",
+        "node_id": "g2_s1_math_02",
+        "speak_text": "口诀 四五二十",
+        "speak_lang": "zh-CN",
+        "phonetic": "提示：四和五相乘",
+        "audio_key": "audio/g2s1_ma_20.mp3",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "口诀 “四五二十” 对应的乘法算式是？",
+          "options": [
+            "4 + 5 = 9",
+            "4 × 5 = 20",
+            "5 × 5 = 25",
+            "4 × 4 = 16"
+          ],
+          "correct_index": 1
+        },
+        "explanation": "口诀“四五二十”表示 4 × 5 = 20。"
       }
     ]
   }

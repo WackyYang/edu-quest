@@ -230,6 +230,80 @@
           "min_score": 60
         },
         "explanation": "春天读 chūn tiān，注意 chūn 是翘舌音。"
+      },
+      {
+        "id": "g1s2_py_17",
+        "node_id": "g1_s2_pinyin_01",
+        "speak_text": "心，爱心的心",
+        "speak_lang": "zh-CN",
+        "phonetic": "读音提示：声母 x，前鼻韵母 in，一声",
+        "audio_key": "audio/g1s2_py_17.mp3",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "payload": {
+          "kind": "pinyin_build",
+          "prompt": "拼一拼 “心” 的拼音",
+          "target_syllable": "xīn",
+          "initials": [
+            "x",
+            "sh",
+            "s",
+            "q"
+          ],
+          "finals": [
+            "in",
+            "ing",
+            "en",
+            "an"
+          ],
+          "tones": [
+            1,
+            2,
+            3,
+            4
+          ],
+          "answer_initial": "x",
+          "answer_final": "in",
+          "answer_tone": 1
+        },
+        "explanation": "“心”读一声，声母 x，前鼻韵母 in，合起来是 xīn。"
+      },
+      {
+        "id": "g1s2_py_18",
+        "node_id": "g1_s2_pinyin_01",
+        "speak_text": "帮，帮忙的帮",
+        "speak_lang": "zh-CN",
+        "phonetic": "读音提示：声母 b，后鼻韵母 ang，一声",
+        "audio_key": "audio/g1s2_py_18.mp3",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "payload": {
+          "kind": "pinyin_build",
+          "prompt": "拼一拼 “帮” 的拼音",
+          "target_syllable": "bāng",
+          "initials": [
+            "b",
+            "p",
+            "m",
+            "f"
+          ],
+          "finals": [
+            "ang",
+            "an",
+            "eng",
+            "ing"
+          ],
+          "tones": [
+            1,
+            2,
+            3,
+            4
+          ],
+          "answer_initial": "b",
+          "answer_final": "ang",
+          "answer_tone": 1
+        },
+        "explanation": "“帮”读一声，声母 b，后鼻韵母 ang，合起来是 bāng。"
       }
     ]
   },
@@ -419,6 +493,50 @@
           "min_score": 60
         },
         "explanation": "月亮读 yuè liang，yuè 中 ü 的两点省略。"
+      },
+      {
+        "id": "g1s2_py_19",
+        "node_id": "g1_s2_pinyin_02",
+        "speak_text": "桥，小桥的桥",
+        "speak_lang": "zh-CN",
+        "phonetic": "提示：找一找 q 和 áo 中间的那个字母",
+        "audio_key": "audio/g1s2_py_19.mp3",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "“桥 (qiáo)” 是三拼音节，它的介母是哪一个？",
+          "options": [
+            "i",
+            "q",
+            "a",
+            "o"
+          ],
+          "correct_index": 0
+        },
+        "explanation": "qiáo 由 q、i、áo 组成，中间的 i 是介母。"
+      },
+      {
+        "id": "g1s2_py_20",
+        "node_id": "g1_s2_pinyin_02",
+        "speak_text": "田，田地的田",
+        "speak_lang": "zh-CN",
+        "phonetic": "提示：三拼音节 t-i-án，二声",
+        "audio_key": "audio/g1s2_py_20.mp3",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "“田”的正确拼音是哪一个？",
+          "options": [
+            "tián",
+            "tán",
+            "tiāng",
+            "tiǎn"
+          ],
+          "correct_index": 0
+        },
+        "explanation": "“田”读 tián，是由 t、i、án 组成的三拼音节。"
       }
     ]
   },
@@ -593,6 +711,75 @@
           "correct_index": 0
         },
         "explanation": "听到的是“秋”，秋天的秋。"
+      },
+      {
+        "id": "g1s2_zh_15",
+        "node_id": "g1_s2_chinese_01",
+        "speak_text": "雪，雪花的雪",
+        "speak_lang": "zh-CN",
+        "phonetic": "提示：天气很冷、会下雪的季节",
+        "audio_key": "audio/g1s2_zh_15.mp3",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "“雪”字表示哪个季节常见的景象？",
+          "options": [
+            "春天",
+            "夏天",
+            "秋天",
+            "冬天"
+          ],
+          "correct_index": 3
+        },
+        "explanation": "冬天天冷，常常会下雪。"
+      },
+      {
+        "id": "g1s2_zh_16",
+        "node_id": "g1_s2_chinese_01",
+        "speak_text": "妈妈，奶奶，姐姐",
+        "speak_lang": "zh-CN",
+        "phonetic": "提示：和女性有关的偏旁",
+        "audio_key": "audio/g1s2_zh_16.mp3",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "“妈、奶、姐”这些字都带什么偏旁？",
+          "options": [
+            "女字旁",
+            "单人旁",
+            "木字旁",
+            "三点水"
+          ],
+          "correct_index": 0
+        },
+        "explanation": "“妈、奶、姐”都有女字旁。"
+      },
+      {
+        "id": "g1s2_zh_17",
+        "node_id": "g1_s2_chinese_01",
+        "speak_text": "把词语排成一句通顺的话",
+        "speak_lang": "zh-CN",
+        "phonetic": "提示：先说谁，再说在哪里，最后说做什么",
+        "audio_key": "audio/g1s2_zh_17.mp3",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "payload": {
+          "kind": "word_order",
+          "prompt": "把词语排成一句通顺的话",
+          "tokens": [
+            "做游戏",
+            "小朋友",
+            "在草地上"
+          ],
+          "correct_order": [
+            1,
+            2,
+            0
+          ]
+        },
+        "explanation": "连起来是“小朋友在草地上做游戏”。"
       }
     ]
   },
@@ -773,6 +960,73 @@
           "correct_index": 0
         },
         "explanation": "听到的是“彩虹”，一道彩虹。"
+      },
+      {
+        "id": "g1s2_zh_18",
+        "node_id": "g1_s2_chinese_02",
+        "speak_text": "把《池上》的词块排好",
+        "speak_lang": "zh-CN",
+        "phonetic": "提示：上一句是“小娃撑小艇”",
+        "audio_key": "audio/g1s2_zh_18.mp3",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "payload": {
+          "kind": "word_order",
+          "prompt": "把《池上》的这一句按顺序排好",
+          "tokens": [
+            "白莲回",
+            "偷采"
+          ],
+          "correct_order": [
+            1,
+            0
+          ]
+        },
+        "explanation": "《池上》中这一句是“偷采白莲回”。"
+      },
+      {
+        "id": "g1s2_zh_19",
+        "node_id": "g1_s2_chinese_02",
+        "speak_text": "小荷才露尖尖角",
+        "speak_lang": "zh-CN",
+        "phonetic": "提示：荷花刚刚露出尖角的时候",
+        "audio_key": "audio/g1s2_zh_19.mp3",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "《小池》中 “小荷才露尖尖角” 写的是哪个季节？",
+          "options": [
+            "初夏",
+            "深秋",
+            "寒冬",
+            "晚春"
+          ],
+          "correct_index": 0
+        },
+        "explanation": "小荷刚露出尖尖角，蜻蜓就立在上头，写的是初夏。"
+      },
+      {
+        "id": "g1s2_zh_20",
+        "node_id": "g1_s2_chinese_02",
+        "speak_text": "荷叶圆圆",
+        "speak_lang": "zh-CN",
+        "phonetic": "提示：小水珠躺在荷叶上，像睡在什么里",
+        "audio_key": "audio/g1s2_zh_20.mp3",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "《荷叶圆圆》中，荷叶是小水珠的什么？",
+          "options": [
+            "摇篮",
+            "小船",
+            "凉伞",
+            "歌台"
+          ],
+          "correct_index": 0
+        },
+        "explanation": "课文中说荷叶是小水珠的摇篮。"
       }
     ]
   },
@@ -968,6 +1222,50 @@
           "min_score": 60
         },
         "explanation": "This is my mother. 意思是“这是我的妈妈”，注意 this 的发音。"
+      },
+      {
+        "id": "g1s2_en_17",
+        "node_id": "g1_s2_english_01",
+        "speak_text": "请选出英文单词 sister 的意思。",
+        "speak_lang": "zh-CN",
+        "phonetic": "提示：指家里的女孩",
+        "audio_key": "audio/g1s2_en_17.mp3",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "“sister” 的意思是？",
+          "options": [
+            "姐姐/妹妹",
+            "哥哥/弟弟",
+            "妈妈",
+            "奶奶"
+          ],
+          "correct_index": 0
+        },
+        "explanation": "sister 的意思是“姐姐/妹妹”。"
+      },
+      {
+        "id": "g1s2_en_18",
+        "node_id": "g1_s2_english_01",
+        "speak_text": "请选出表示耳朵的英语单词。",
+        "speak_lang": "zh-CN",
+        "phonetic": "提示：用它来听声音，字母 e 开头",
+        "audio_key": "audio/g1s2_en_18.mp3",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "哪个单词表示 “耳朵”？",
+          "options": [
+            "eye",
+            "ear",
+            "nose",
+            "mouth"
+          ],
+          "correct_index": 1
+        },
+        "explanation": "ear 的意思是“耳朵”。"
       }
     ]
   },
@@ -1159,6 +1457,50 @@
           "min_score": 60
         },
         "explanation": "I like juice. 意思是“我喜欢果汁”，juice 读 /dʒuːs/。"
+      },
+      {
+        "id": "g1s2_en_19",
+        "node_id": "g1_s2_english_02",
+        "speak_text": "请选出英文单词 water 的意思。",
+        "speak_lang": "zh-CN",
+        "phonetic": "提示：每天都要喝的东西",
+        "audio_key": "audio/g1s2_en_19.mp3",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "“water” 是什么意思？",
+          "options": [
+            "水",
+            "果汁",
+            "牛奶",
+            "茶"
+          ],
+          "correct_index": 0
+        },
+        "explanation": "water 的意思是“水”。"
+      },
+      {
+        "id": "g1s2_en_20",
+        "node_id": "g1_s2_english_02",
+        "speak_text": "请选出英文单词 rice 的意思。",
+        "speak_lang": "zh-CN",
+        "phonetic": "提示：南方人常吃的主食，白白的",
+        "audio_key": "audio/g1s2_en_20.mp3",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "“rice” 是什么意思？",
+          "options": [
+            "面条",
+            "米饭",
+            "面包",
+            "鸡蛋"
+          ],
+          "correct_index": 1
+        },
+        "explanation": "rice 的意思是“米饭”。"
       }
     ]
   },
@@ -1330,6 +1672,72 @@
           "correct_index": 2
         },
         "explanation": "13 - 9 = 4，把 13 分成 10 和 3，10 - 9 = 1，1 + 3 = 4。"
+      },
+      {
+        "id": "g1s2_ma_15",
+        "node_id": "g1_s2_math_01",
+        "speak_text": "15 减 9 等于多少？",
+        "speak_lang": "zh-CN",
+        "phonetic": "破十法：10 - 9 = 1，再加 5",
+        "audio_key": "audio/g1s2_ma_15.mp3",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "计算：15 - 9 = ?",
+          "options": [
+            "5",
+            "6",
+            "7",
+            "8"
+          ],
+          "correct_index": 1
+        },
+        "explanation": "10 - 9 = 1，1 + 5 = 6。"
+      },
+      {
+        "id": "g1s2_ma_16",
+        "node_id": "g1_s2_math_01",
+        "speak_text": "停车场有 13 辆车，开走了 7 辆，还剩几辆？",
+        "speak_lang": "zh-CN",
+        "phonetic": "口诀提示：13 分成 10 和 3，10 - 7 = 3",
+        "audio_key": "audio/g1s2_ma_16.mp3",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "payload": {
+          "kind": "math_input",
+          "prompt": "停车场有 13 辆车，开走了 7 辆，还剩几辆？",
+          "choices": [
+            5,
+            6,
+            7,
+            8
+          ],
+          "answer": 6
+        },
+        "explanation": "10 - 7 = 3，3 + 3 = 6，还剩 6 辆车。"
+      },
+      {
+        "id": "g1s2_ma_17",
+        "node_id": "g1_s2_math_01",
+        "speak_text": "12 减 8 等于多少？",
+        "speak_lang": "zh-CN",
+        "phonetic": "破十法：10 - 8 = 2，再加 2",
+        "audio_key": "audio/g1s2_ma_17.mp3",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "计算：12 - 8 = ?",
+          "options": [
+            "3",
+            "4",
+            "5",
+            "6"
+          ],
+          "correct_index": 1
+        },
+        "explanation": "10 - 8 = 2，2 + 2 = 4。"
       }
     ]
   },
@@ -1502,6 +1910,71 @@
           "correct_index": 1
         },
         "explanation": "7 个十和 8 个一合起来是 78。"
+      },
+      {
+        "id": "g1s2_ma_18",
+        "node_id": "g1_s2_math_02",
+        "speak_text": "比 89 多 1 的数是多少？",
+        "speak_lang": "zh-CN",
+        "phonetic": "提示：个位满十要向十位进一",
+        "audio_key": "audio/g1s2_ma_18.mp3",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "比 89 多 1 的数是？",
+          "options": [
+            "88",
+            "90",
+            "99",
+            "100"
+          ],
+          "correct_index": 1
+        },
+        "explanation": "89 再加 1 是 90。"
+      },
+      {
+        "id": "g1s2_ma_19",
+        "node_id": "g1_s2_math_02",
+        "speak_text": "比较 36 和 63 的大小",
+        "speak_lang": "zh-CN",
+        "phonetic": "提示：先比十位",
+        "audio_key": "audio/g1s2_ma_19.mp3",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "比较大小：36 （  ） 63",
+          "options": [
+            "<",
+            ">",
+            "="
+          ],
+          "correct_index": 0
+        },
+        "explanation": "36 的十位是 3，63 的十位是 6，所以 36 < 63。"
+      },
+      {
+        "id": "g1s2_ma_20",
+        "node_id": "g1_s2_math_02",
+        "speak_text": "十位是 4，个位是 7，这个数是多少？",
+        "speak_lang": "zh-CN",
+        "phonetic": "提示：4 个十和 7 个一合起来",
+        "audio_key": "audio/g1s2_ma_20.mp3",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "一个两位数的十位是 4，个位是 7，这个数是？",
+          "options": [
+            "47",
+            "74",
+            "44",
+            "77"
+          ],
+          "correct_index": 0
+        },
+        "explanation": "4 个十和 7 个一合起来是 47。"
       }
     ]
   }
