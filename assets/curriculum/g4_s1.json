@@ -1,6 +1,6 @@
 [
   {
-    "id": "g4s1_pinyin_01",
+    "id": "g4_s1_pinyin_01",
     "subject": "pinyin",
     "grade": 4,
     "semester": 1,
@@ -10,7 +10,7 @@
     "questions": [
       {
         "id": "g4s1_py_01",
-        "node_id": "g4s1_pinyin_01",
+        "node_id": "g4_s1_pinyin_01",
         "speak_text": "笼罩",
         "speak_lang": "zh-CN",
         "phonetic": "提示：“笼罩”指像笼子似的罩在上面",
@@ -34,7 +34,7 @@
       },
       {
         "id": "g4s1_py_02",
-        "node_id": "g4s1_pinyin_01",
+        "node_id": "g4_s1_pinyin_01",
         "speak_text": "薄雾",
         "speak_lang": "zh-CN",
         "phonetic": "提示：“薄雾”指淡淡的雾气，这里的“薄”不读 báo",
@@ -58,7 +58,7 @@
       },
       {
         "id": "g4s1_py_03",
-        "node_id": "g4s1_pinyin_01",
+        "node_id": "g4_s1_pinyin_01",
         "speak_text": "风号浪吼",
         "speak_lang": "zh-CN",
         "phonetic": "提示：这里形容风浪大声呼啸",
@@ -82,7 +82,7 @@
       },
       {
         "id": "g4s1_py_04",
-        "node_id": "g4s1_pinyin_01",
+        "node_id": "g4_s1_pinyin_01",
         "speak_text": "闷雷滚动",
         "speak_lang": "zh-CN",
         "phonetic": "提示：这里形容雷声低沉、不响亮",
@@ -106,7 +106,7 @@
       },
       {
         "id": "g4s1_py_05",
-        "node_id": "g4s1_pinyin_01",
+        "node_id": "g4_s1_pinyin_01",
         "speak_text": "踮着脚",
         "speak_lang": "zh-CN",
         "phonetic": "提示：这个动作是抬起脚后跟用脚尖站着",
@@ -130,7 +130,7 @@
       },
       {
         "id": "g4s1_py_06",
-        "node_id": "g4s1_pinyin_01",
+        "node_id": "g4_s1_pinyin_01",
         "speak_text": "屏息凝视",
         "speak_lang": "zh-CN",
         "phonetic": "提示：这里表示忍住呼吸",
@@ -154,7 +154,7 @@
       },
       {
         "id": "g4s1_py_07",
-        "node_id": "g4s1_pinyin_01",
+        "node_id": "g4_s1_pinyin_01",
         "speak_text": "慎重",
         "speak_lang": "zh-CN",
         "phonetic": "提示：这个字表示小心谨慎",
@@ -178,7 +178,7 @@
       },
       {
         "id": "g4s1_py_08",
-        "node_id": "g4s1_pinyin_01",
+        "node_id": "g4_s1_pinyin_01",
         "speak_text": "供品",
         "speak_lang": "zh-CN",
         "phonetic": "提示：摆出来祭祀用的物品",
@@ -202,7 +202,7 @@
       },
       {
         "id": "g4s1_py_09",
-        "node_id": "g4s1_pinyin_01",
+        "node_id": "g4_s1_pinyin_01",
         "speak_text": "风平浪静",
         "speak_lang": "zh-CN",
         "phonetic": "听力提示：风平浪静 fēng píng làng jìng",
@@ -226,7 +226,7 @@
       },
       {
         "id": "g4s1_py_10",
-        "node_id": "g4s1_pinyin_01",
+        "node_id": "g4_s1_pinyin_01",
         "speak_text": "笼罩",
         "speak_lang": "zh-CN",
         "phonetic": "跟读提示：笼罩 lǒng zhào（“笼”读第三声）",
@@ -246,7 +246,7 @@
     ]
   },
   {
-    "id": "g4s1_pinyin_02",
+    "id": "g4_s1_pinyin_02",
     "subject": "pinyin",
     "grade": 4,
     "semester": 1,
@@ -256,7 +256,7 @@
     "questions": [
       {
         "id": "g4s1_py_11",
-        "node_id": "g4s1_pinyin_02",
+        "node_id": "g4_s1_pinyin_02",
         "speak_text": "人声鼎沸",
         "speak_lang": "zh-CN",
         "phonetic": "提示：这个字是古代的一种三足炊器",
@@ -280,7 +280,7 @@
       },
       {
         "id": "g4s1_py_12",
-        "node_id": "g4s1_pinyin_02",
+        "node_id": "g4_s1_pinyin_02",
         "speak_text": "窃窃私语",
         "speak_lang": "zh-CN",
         "phonetic": "提示：这里形容小声说话",
@@ -304,7 +304,7 @@
       },
       {
         "id": "g4s1_py_13",
-        "node_id": "g4s1_pinyin_02",
+        "node_id": "g4_s1_pinyin_02",
         "speak_text": "半明半昧",
         "speak_lang": "zh-CN",
         "phonetic": "提示：这个字表示昏暗、不明",
@@ -328,7 +328,7 @@
       },
       {
         "id": "g4s1_py_14",
-        "node_id": "g4s1_pinyin_02",
+        "node_id": "g4_s1_pinyin_02",
         "speak_text": "摇摇欲坠",
         "speak_lang": "zh-CN",
         "phonetic": "提示：这个字表示往下掉、落下",
@@ -352,7 +352,7 @@
       },
       {
         "id": "g4s1_py_15",
-        "node_id": "g4s1_pinyin_02",
+        "node_id": "g4_s1_pinyin_02",
         "speak_text": "昂首东望",
         "speak_lang": "zh-CN",
         "phonetic": "提示：这里表示抬起头",
@@ -376,7 +376,7 @@
       },
       {
         "id": "g4s1_py_16",
-        "node_id": "g4s1_pinyin_02",
+        "node_id": "g4_s1_pinyin_02",
         "speak_text": "齐头并进",
         "speak_lang": "zh-CN",
         "phonetic": "提示：这个字表示一起、同时",
@@ -400,7 +400,7 @@
       },
       {
         "id": "g4s1_py_17",
-        "node_id": "g4s1_pinyin_02",
+        "node_id": "g4_s1_pinyin_02",
         "speak_text": "漫天卷地",
         "speak_lang": "zh-CN",
         "phonetic": "提示：这里表示翻卷、席卷",
@@ -424,7 +424,7 @@
       },
       {
         "id": "g4s1_py_18",
-        "node_id": "g4s1_pinyin_02",
+        "node_id": "g4_s1_pinyin_02",
         "speak_text": "若隐若现",
         "speak_lang": "zh-CN",
         "phonetic": "提示：这个字表示隐藏、不明显",
@@ -448,7 +448,7 @@
       },
       {
         "id": "g4s1_py_19",
-        "node_id": "g4s1_pinyin_02",
+        "node_id": "g4_s1_pinyin_02",
         "speak_text": "山崩地裂",
         "speak_lang": "zh-CN",
         "phonetic": "听力提示：山崩地裂 shān bēng dì liè",
@@ -472,7 +472,7 @@
       },
       {
         "id": "g4s1_py_20",
-        "node_id": "g4s1_pinyin_02",
+        "node_id": "g4_s1_pinyin_02",
         "speak_text": "人声鼎沸",
         "speak_lang": "zh-CN",
         "phonetic": "跟读提示：人声鼎沸 rén shēng dǐng fèi",
@@ -492,7 +492,7 @@
     ]
   },
   {
-    "id": "g4s1_chinese_01",
+    "id": "g4_s1_chinese_01",
     "subject": "chinese",
     "grade": 4,
     "semester": 1,
@@ -502,7 +502,7 @@
     "questions": [
       {
         "id": "g4s1_zh_01",
-        "node_id": "g4s1_chinese_01",
+        "node_id": "g4_s1_chinese_01",
         "speak_text": "白居易",
         "speak_lang": "zh-CN",
         "phonetic": "提示：他是唐代大诗人，还写下了《琵琶行》",
@@ -526,7 +526,7 @@
       },
       {
         "id": "g4s1_zh_02",
-        "node_id": "g4s1_chinese_01",
+        "node_id": "g4_s1_chinese_01",
         "speak_text": "一道残阳铺水中，半江瑟瑟半江红",
         "speak_lang": "zh-CN",
         "phonetic": "提示：想一想没有被夕阳照到的江水是什么颜色",
@@ -550,7 +550,7 @@
       },
       {
         "id": "g4s1_zh_03",
-        "node_id": "g4s1_chinese_01",
+        "node_id": "g4_s1_chinese_01",
         "speak_text": "不识庐山真面目，只缘身在此山中",
         "speak_lang": "zh-CN",
         "phonetic": "提示：这首诗写的是从不同角度看庐山",
@@ -574,7 +574,7 @@
       },
       {
         "id": "g4s1_zh_04",
-        "node_id": "g4s1_chinese_01",
+        "node_id": "g4_s1_chinese_01",
         "speak_text": "苏轼",
         "speak_lang": "zh-CN",
         "phonetic": "提示：他是宋代文学家，号东坡居士",
@@ -598,7 +598,7 @@
       },
       {
         "id": "g4s1_zh_05",
-        "node_id": "g4s1_chinese_01",
+        "node_id": "g4_s1_chinese_01",
         "speak_text": "梅须逊雪三分白，雪却输梅一段香",
         "speak_lang": "zh-CN",
         "phonetic": "提示：句中雪和梅各有长处，在互相比较",
@@ -622,7 +622,7 @@
       },
       {
         "id": "g4s1_zh_06",
-        "node_id": "g4s1_chinese_01",
+        "node_id": "g4_s1_chinese_01",
         "speak_text": "卢梅坡",
         "speak_lang": "zh-CN",
         "phonetic": "提示：他的号里有一个“梅”字，这首诗也写梅与雪",
@@ -646,7 +646,7 @@
       },
       {
         "id": "g4s1_zh_07",
-        "node_id": "g4s1_chinese_01",
+        "node_id": "g4_s1_chinese_01",
         "speak_text": "天下奇观",
         "speak_lang": "zh-CN",
         "phonetic": "提示：“奇观”指奇特的景象",
@@ -670,7 +670,7 @@
       },
       {
         "id": "g4s1_zh_08",
-        "node_id": "g4s1_chinese_01",
+        "node_id": "g4_s1_chinese_01",
         "speak_text": "浪潮越来越近，犹如千万匹白色战马齐头并进。",
         "speak_lang": "zh-CN",
         "phonetic": "读音提示：làng cháo yuè lái yuè jìn yóu rú qiān wàn pǐ bái sè zhàn mǎ qí tóu bìng jìn",
@@ -703,7 +703,7 @@
       },
       {
         "id": "g4s1_zh_09",
-        "node_id": "g4s1_chinese_01",
+        "node_id": "g4_s1_chinese_01",
         "speak_text": "一道残阳铺水中",
         "speak_lang": "zh-CN",
         "phonetic": "听力提示：一道残阳铺水中",
@@ -727,7 +727,7 @@
       },
       {
         "id": "g4s1_zh_10",
-        "node_id": "g4s1_chinese_01",
+        "node_id": "g4_s1_chinese_01",
         "speak_text": "细细的溪水，流着山草和野花的香味。",
         "speak_lang": "zh-CN",
         "phonetic": "读音提示：xì xì de xī shuǐ liú zhe shān cǎo hé yě huā de xiāng wèi",
@@ -757,7 +757,7 @@
     ]
   },
   {
-    "id": "g4s1_chinese_02",
+    "id": "g4_s1_chinese_02",
     "subject": "chinese",
     "grade": 4,
     "semester": 1,
@@ -767,7 +767,7 @@
     "questions": [
       {
         "id": "g4s1_zh_11",
-        "node_id": "g4s1_chinese_02",
+        "node_id": "g4_s1_chinese_02",
         "speak_text": "《山海经》",
         "speak_lang": "zh-CN",
         "phonetic": "提示：这是一部记载了很多古代神话的地理著作",
@@ -791,7 +791,7 @@
       },
       {
         "id": "g4s1_zh_12",
-        "node_id": "g4s1_chinese_02",
+        "node_id": "g4_s1_chinese_02",
         "speak_text": "女娃游于东海，溺而不返",
         "speak_lang": "zh-CN",
         "phonetic": "提示：联系“溺而不返”，想想女娃遭遇了什么",
@@ -815,7 +815,7 @@
       },
       {
         "id": "g4s1_zh_13",
-        "node_id": "g4s1_chinese_02",
+        "node_id": "g4_s1_chinese_02",
         "speak_text": "《世说新语》",
         "speak_lang": "zh-CN",
         "phonetic": "提示：这是一部记载魏晋人物言行轶事的书",
@@ -839,7 +839,7 @@
       },
       {
         "id": "g4s1_zh_14",
-        "node_id": "g4s1_chinese_02",
+        "node_id": "g4_s1_chinese_02",
         "speak_text": "树在道边而多子，此必苦李",
         "speak_lang": "zh-CN",
         "phonetic": "提示：这句话在说路边的树上结了很多果实",
@@ -863,7 +863,7 @@
       },
       {
         "id": "g4s1_zh_15",
-        "node_id": "g4s1_chinese_02",
+        "node_id": "g4_s1_chinese_02",
         "speak_text": "盘古开天地",
         "speak_lang": "zh-CN",
         "phonetic": "提示：想想神话中天地万物是怎么来的",
@@ -887,7 +887,7 @@
       },
       {
         "id": "g4s1_zh_16",
-        "node_id": "g4s1_chinese_02",
+        "node_id": "g4_s1_chinese_02",
         "speak_text": "普罗米修斯",
         "speak_lang": "zh-CN",
         "phonetic": "提示：人类因为有了它才不再吃生冷食物",
@@ -911,7 +911,7 @@
       },
       {
         "id": "g4s1_zh_17",
-        "node_id": "g4s1_chinese_02",
+        "node_id": "g4_s1_chinese_02",
         "speak_text": "西门豹治邺",
         "speak_lang": "zh-CN",
         "phonetic": "提示：西门豹用的是“以其人之道，还治其人之身”的办法",
@@ -935,7 +935,7 @@
       },
       {
         "id": "g4s1_zh_18",
-        "node_id": "g4s1_chinese_02",
+        "node_id": "g4_s1_chinese_02",
         "speak_text": "女娲补天",
         "speak_lang": "zh-CN",
         "phonetic": "提示：这种石头颜色鲜艳，有五种颜色",
@@ -959,7 +959,7 @@
       },
       {
         "id": "g4s1_zh_19",
-        "node_id": "g4s1_chinese_02",
+        "node_id": "g4_s1_chinese_02",
         "speak_text": "精卫填海",
         "speak_lang": "zh-CN",
         "phonetic": "听力提示：精卫填海 jīng wèi tián hǎi",
@@ -983,7 +983,7 @@
       },
       {
         "id": "g4s1_zh_20",
-        "node_id": "g4s1_chinese_02",
+        "node_id": "g4_s1_chinese_02",
         "speak_text": "王戎七岁，尝与诸小儿游。",
         "speak_lang": "zh-CN",
         "phonetic": "读音提示：wáng róng qī suì cháng yǔ zhū xiǎo ér yóu",
@@ -1015,7 +1015,7 @@
     ]
   },
   {
-    "id": "g4s1_english_01",
+    "id": "g4_s1_english_01",
     "subject": "english",
     "grade": 4,
     "semester": 1,
@@ -1025,7 +1025,7 @@
     "questions": [
       {
         "id": "g4s1_en_01",
-        "node_id": "g4s1_english_01",
+        "node_id": "g4_s1_english_01",
         "speak_text": "classroom",
         "speak_lang": "en-US",
         "phonetic": "提示：class 是“班级”，room 是“房间”",
@@ -1049,7 +1049,7 @@
       },
       {
         "id": "g4s1_en_02",
-        "node_id": "g4s1_english_01",
+        "node_id": "g4_s1_english_01",
         "speak_text": "Where is the picture? It's near the door.",
         "speak_lang": "en-US",
         "phonetic": "提示：问位置要用 It's near / in / on...",
@@ -1073,7 +1073,7 @@
       },
       {
         "id": "g4s1_en_03",
-        "node_id": "g4s1_english_01",
+        "node_id": "g4_s1_english_01",
         "speak_text": "I have a new schoolbag.",
         "speak_lang": "en-US",
         "phonetic": "提示：have 表示“有”，new 表示“新的”",
@@ -1097,7 +1097,7 @@
       },
       {
         "id": "g4s1_en_04",
-        "node_id": "g4s1_english_01",
+        "node_id": "g4_s1_english_01",
         "speak_text": "maths book",
         "speak_lang": "en-US",
         "phonetic": "提示：maths 是“数学”",
@@ -1121,7 +1121,7 @@
       },
       {
         "id": "g4s1_en_05",
-        "node_id": "g4s1_english_01",
+        "node_id": "g4_s1_english_01",
         "speak_text": "Chinese book",
         "speak_lang": "en-US",
         "phonetic": "提示：想一想哪些词都是“书”",
@@ -1145,7 +1145,7 @@
       },
       {
         "id": "g4s1_en_06",
-        "node_id": "g4s1_english_01",
+        "node_id": "g4_s1_english_01",
         "speak_text": "What's in your schoolbag?",
         "speak_lang": "en-US",
         "phonetic": "提示：in 表示“在……里面”",
@@ -1169,7 +1169,7 @@
       },
       {
         "id": "g4s1_en_07",
-        "node_id": "g4s1_english_01",
+        "node_id": "g4_s1_english_01",
         "speak_text": "He is tall and strong.",
         "speak_lang": "en-US",
         "phonetic": "提示：这个形容词和“力气大”有关",
@@ -1193,7 +1193,7 @@
       },
       {
         "id": "g4s1_en_08",
-        "node_id": "g4s1_english_01",
+        "node_id": "g4_s1_english_01",
         "speak_text": "He is tall and strong.",
         "speak_lang": "en-US",
         "phonetic": "提示：主语 He 后用 is，tall 和 strong 用 and 连接",
@@ -1224,7 +1224,7 @@
       },
       {
         "id": "g4s1_en_09",
-        "node_id": "g4s1_english_01",
+        "node_id": "g4_s1_english_01",
         "speak_text": "notebook",
         "speak_lang": "en-US",
         "phonetic": "听力提示：notebook /ˈnəʊtbʊk/（笔记本）",
@@ -1248,7 +1248,7 @@
       },
       {
         "id": "g4s1_en_10",
-        "node_id": "g4s1_english_01",
+        "node_id": "g4_s1_english_01",
         "speak_text": "What's in your schoolbag?",
         "speak_lang": "en-US",
         "phonetic": "跟读提示：What's in your schoolbag?（你书包里有什么？）",
@@ -1268,7 +1268,7 @@
     ]
   },
   {
-    "id": "g4s1_english_02",
+    "id": "g4_s1_english_02",
     "subject": "english",
     "grade": 4,
     "semester": 1,
@@ -1278,7 +1278,7 @@
     "questions": [
       {
         "id": "g4s1_en_11",
-        "node_id": "g4s1_english_02",
+        "node_id": "g4_s1_english_02",
         "speak_text": "bedroom",
         "speak_lang": "en-US",
         "phonetic": "提示：bed 是“床”",
@@ -1302,7 +1302,7 @@
       },
       {
         "id": "g4s1_en_12",
-        "node_id": "g4s1_english_02",
+        "node_id": "g4_s1_english_02",
         "speak_text": "Where are the keys? They're on the table.",
         "speak_lang": "en-US",
         "phonetic": "提示：keys 是复数，回答要用 They're",
@@ -1326,7 +1326,7 @@
       },
       {
         "id": "g4s1_en_13",
-        "node_id": "g4s1_english_02",
+        "node_id": "g4_s1_english_02",
         "speak_text": "Go to the living room. Watch TV.",
         "speak_lang": "en-US",
         "phonetic": "提示：看 TV 应该在哪个房间",
@@ -1350,7 +1350,7 @@
       },
       {
         "id": "g4s1_en_14",
-        "node_id": "g4s1_english_02",
+        "node_id": "g4_s1_english_02",
         "speak_text": "I'd like some soup and bread.",
         "speak_lang": "en-US",
         "phonetic": "提示：I'd like = I would like，表示“想要”",
@@ -1374,7 +1374,7 @@
       },
       {
         "id": "g4s1_en_15",
-        "node_id": "g4s1_english_02",
+        "node_id": "g4_s1_english_02",
         "speak_text": "Would you like some noodles?",
         "speak_lang": "en-US",
         "phonetic": "提示：这句话是在提供食物，回答要表示要不要",
@@ -1398,7 +1398,7 @@
       },
       {
         "id": "g4s1_en_16",
-        "node_id": "g4s1_english_02",
+        "node_id": "g4_s1_english_02",
         "speak_text": "chopsticks",
         "speak_lang": "en-US",
         "phonetic": "提示：中国人吃饭常用的餐具",
@@ -1422,7 +1422,7 @@
       },
       {
         "id": "g4s1_en_17",
-        "node_id": "g4s1_english_02",
+        "node_id": "g4_s1_english_02",
         "speak_text": "How many people are there in your family?",
         "speak_lang": "en-US",
         "phonetic": "提示：how many people 是在问人数",
@@ -1446,7 +1446,7 @@
       },
       {
         "id": "g4s1_en_18",
-        "node_id": "g4s1_english_02",
+        "node_id": "g4_s1_english_02",
         "speak_text": "What would you like for dinner?",
         "speak_lang": "en-US",
         "phonetic": "提示：What would you like... 表示“你想要什么”",
@@ -1479,7 +1479,7 @@
       },
       {
         "id": "g4s1_en_19",
-        "node_id": "g4s1_english_02",
+        "node_id": "g4_s1_english_02",
         "speak_text": "kitchen",
         "speak_lang": "en-US",
         "phonetic": "听力提示：kitchen /ˈkɪtʃɪn/（厨房）",
@@ -1503,7 +1503,7 @@
       },
       {
         "id": "g4s1_en_20",
-        "node_id": "g4s1_english_02",
+        "node_id": "g4_s1_english_02",
         "speak_text": "Would you like some soup?",
         "speak_lang": "en-US",
         "phonetic": "跟读提示：Would you like some soup?（你想要一些汤吗？）",
@@ -1523,7 +1523,7 @@
     ]
   },
   {
-    "id": "g4s1_math_01",
+    "id": "g4_s1_math_01",
     "subject": "math",
     "grade": 4,
     "semester": 1,
@@ -1533,7 +1533,7 @@
     "questions": [
       {
         "id": "g4s1_ma_01",
-        "node_id": "g4s1_math_01",
+        "node_id": "g4_s1_math_01",
         "speak_text": "十个一万是多少？",
         "speak_lang": "zh-CN",
         "phonetic": "提示：相邻两个计数单位之间的进率是 10",
@@ -1557,7 +1557,7 @@
       },
       {
         "id": "g4s1_ma_02",
-        "node_id": "g4s1_math_01",
+        "node_id": "g4_s1_math_01",
         "speak_text": "3040000 读作什么？",
         "speak_lang": "zh-CN",
         "phonetic": "提示：先分级，万级是 304",
@@ -1581,7 +1581,7 @@
       },
       {
         "id": "g4s1_ma_03",
-        "node_id": "g4s1_math_01",
+        "node_id": "g4_s1_math_01",
         "speak_text": "八万零五十写作多少？",
         "speak_lang": "zh-CN",
         "phonetic": "提示：万级是 8，十位是 5，百位和千位都是 0",
@@ -1605,7 +1605,7 @@
       },
       {
         "id": "g4s1_ma_04",
-        "node_id": "g4s1_math_01",
+        "node_id": "g4_s1_math_01",
         "speak_text": "98760000 中的八在哪一位上？",
         "speak_lang": "zh-CN",
         "phonetic": "提示：从右往左数，每四位一级",
@@ -1629,7 +1629,7 @@
       },
       {
         "id": "g4s1_ma_05",
-        "node_id": "g4s1_math_01",
+        "node_id": "g4_s1_math_01",
         "speak_text": "999999 和 1000000 哪个大？",
         "speak_lang": "zh-CN",
         "phonetic": "提示：六位数一定小于七位数",
@@ -1653,7 +1653,7 @@
       },
       {
         "id": "g4s1_ma_06",
-        "node_id": "g4s1_math_01",
+        "node_id": "g4_s1_math_01",
         "speak_text": "384500 省略万位后面的尾数约是多少万？",
         "speak_lang": "zh-CN",
         "phonetic": "提示：看千位上的数字，4 小于 5，直接舍去",
@@ -1677,7 +1677,7 @@
       },
       {
         "id": "g4s1_ma_07",
-        "node_id": "g4s1_math_01",
+        "node_id": "g4_s1_math_01",
         "speak_text": "最小的六位数是多少？",
         "speak_lang": "zh-CN",
         "phonetic": "提示：最高位最小是 1，后面都是 0",
@@ -1701,7 +1701,7 @@
       },
       {
         "id": "g4s1_ma_08",
-        "node_id": "g4s1_math_01",
+        "node_id": "g4_s1_math_01",
         "speak_text": "一个数由五个百万、三个万和六个十组成，这个数是多少？",
         "speak_lang": "zh-CN",
         "phonetic": "提示：按数位把各部分加起来",
@@ -1725,7 +1725,7 @@
       },
       {
         "id": "g4s1_ma_09",
-        "node_id": "g4s1_math_01",
+        "node_id": "g4_s1_math_01",
         "speak_text": "一百零三万五千",
         "speak_lang": "zh-CN",
         "phonetic": "听力提示：一百零三万五千",
@@ -1749,7 +1749,7 @@
       },
       {
         "id": "g4s1_ma_10",
-        "node_id": "g4s1_math_01",
+        "node_id": "g4_s1_math_01",
         "speak_text": "和十万相邻的两个数是多少？",
         "speak_lang": "zh-CN",
         "phonetic": "提示：相邻的两个数相差 1",
@@ -1774,7 +1774,7 @@
     ]
   },
   {
-    "id": "g4s1_math_02",
+    "id": "g4_s1_math_02",
     "subject": "math",
     "grade": 4,
     "semester": 1,
@@ -1784,7 +1784,7 @@
     "questions": [
       {
         "id": "g4s1_ma_11",
-        "node_id": "g4s1_math_02",
+        "node_id": "g4_s1_math_02",
         "speak_text": "125 乘 24 等于多少？",
         "speak_lang": "zh-CN",
         "phonetic": "提示：先算 125 × 4 = 500，再算 125 × 20 = 2500",
@@ -1808,7 +1808,7 @@
       },
       {
         "id": "g4s1_ma_12",
-        "node_id": "g4s1_math_02",
+        "node_id": "g4_s1_math_02",
         "speak_text": "780 除以 26 等于多少？",
         "speak_lang": "zh-CN",
         "phonetic": "提示：把 26 看作 30 来试商，再乘回去检验",
@@ -1832,7 +1832,7 @@
       },
       {
         "id": "g4s1_ma_13",
-        "node_id": "g4s1_math_02",
+        "node_id": "g4_s1_math_02",
         "speak_text": "图书馆有 24 个书架，每个书架放 135 本书，一共可以放多少本书？",
         "speak_lang": "zh-CN",
         "phonetic": "提示：求 24 个 135 是多少，用乘法",
@@ -1856,7 +1856,7 @@
       },
       {
         "id": "g4s1_ma_14",
-        "node_id": "g4s1_math_02",
+        "node_id": "g4_s1_math_02",
         "speak_text": "学校买来 540 本图书，平均分给 18 个班，每个班分到多少本？",
         "speak_lang": "zh-CN",
         "phonetic": "提示：平均分用除法",
@@ -1880,7 +1880,7 @@
       },
       {
         "id": "g4s1_ma_15",
-        "node_id": "g4s1_math_02",
+        "node_id": "g4_s1_math_02",
         "speak_text": "两位数乘三位数，积可能是几位数？",
         "speak_lang": "zh-CN",
         "phonetic": "提示：100 × 10 = 1000，999 × 99 接近十万",
@@ -1904,7 +1904,7 @@
       },
       {
         "id": "g4s1_ma_16",
-        "node_id": "g4s1_math_02",
+        "node_id": "g4_s1_math_02",
         "speak_text": "角的两条边张开得越大，角会怎样？",
         "speak_lang": "zh-CN",
         "phonetic": "提示：角的大小与两边张开的程度有关",
@@ -1928,7 +1928,7 @@
       },
       {
         "id": "g4s1_ma_17",
-        "node_id": "g4s1_math_02",
+        "node_id": "g4_s1_math_02",
         "speak_text": "平角是多少度？",
         "speak_lang": "zh-CN",
         "phonetic": "提示：平角的两条边在同一条直线上",
@@ -1952,7 +1952,7 @@
       },
       {
         "id": "g4s1_ma_18",
-        "node_id": "g4s1_math_02",
+        "node_id": "g4_s1_math_02",
         "speak_text": "一个直角是多少度？",
         "speak_lang": "zh-CN",
         "phonetic": "提示：直角的两条边互相垂直",
@@ -1976,7 +1976,7 @@
       },
       {
         "id": "g4s1_ma_19",
-        "node_id": "g4s1_math_02",
+        "node_id": "g4_s1_math_02",
         "speak_text": "360 除以 40 等于多少？",
         "speak_lang": "zh-CN",
         "phonetic": "听力提示：360 ÷ 40",
@@ -2000,7 +2000,7 @@
       },
       {
         "id": "g4s1_ma_20",
-        "node_id": "g4s1_math_02",
+        "node_id": "g4_s1_math_02",
         "speak_text": "只有一组对边平行的四边形叫什么？",
         "speak_lang": "zh-CN",
         "phonetic": "提示：抓住“只有一组对边平行”这个特点",

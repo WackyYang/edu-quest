@@ -1,6 +1,6 @@
 [
   {
-    "id": "g6s2_pinyin_01",
+    "id": "g6_s2_pinyin_01",
     "subject": "pinyin",
     "grade": 6,
     "semester": 2,
@@ -10,7 +10,7 @@
     "questions": [
       {
         "id": "g6s2_py_01",
-        "node_id": "g6s2_pinyin_01",
+        "node_id": "g6_s2_pinyin_01",
         "speak_text": "单薄",
         "speak_lang": "zh-CN",
         "phonetic": "提示：这里表示身体瘦弱或力量不雄厚",
@@ -34,7 +34,7 @@
       },
       {
         "id": "g6s2_py_02",
-        "node_id": "g6s2_pinyin_01",
+        "node_id": "g6_s2_pinyin_01",
         "speak_text": "着火",
         "speak_lang": "zh-CN",
         "phonetic": "提示：这里表示燃烧起来",
@@ -58,7 +58,7 @@
       },
       {
         "id": "g6s2_py_03",
-        "node_id": "g6s2_pinyin_01",
+        "node_id": "g6_s2_pinyin_01",
         "speak_text": "折本",
         "speak_lang": "zh-CN",
         "phonetic": "提示：这里表示亏本、赔钱",
@@ -82,7 +82,7 @@
       },
       {
         "id": "g6s2_py_04",
-        "node_id": "g6s2_pinyin_01",
+        "node_id": "g6_s2_pinyin_01",
         "speak_text": "散步",
         "speak_lang": "zh-CN",
         "phonetic": "提示：这里表示分开、分散",
@@ -106,7 +106,7 @@
       },
       {
         "id": "g6s2_py_05",
-        "node_id": "g6s2_pinyin_01",
+        "node_id": "g6_s2_pinyin_01",
         "speak_text": "缝补",
         "speak_lang": "zh-CN",
         "phonetic": "提示：这里表示用针线连接",
@@ -130,7 +130,7 @@
       },
       {
         "id": "g6s2_py_06",
-        "node_id": "g6s2_pinyin_01",
+        "node_id": "g6_s2_pinyin_01",
         "speak_text": "划船",
         "speak_lang": "zh-CN",
         "phonetic": "提示：这里表示用桨拨水前进",
@@ -154,7 +154,7 @@
       },
       {
         "id": "g6s2_py_07",
-        "node_id": "g6s2_pinyin_01",
+        "node_id": "g6_s2_pinyin_01",
         "speak_text": "更新",
         "speak_lang": "zh-CN",
         "phonetic": "提示：这里表示改变、更换",
@@ -178,7 +178,7 @@
       },
       {
         "id": "g6s2_py_08",
-        "node_id": "g6s2_pinyin_01",
+        "node_id": "g6_s2_pinyin_01",
         "speak_text": "咽喉",
         "speak_lang": "zh-CN",
         "phonetic": "提示：这里指口腔和食道之间的部位",
@@ -202,7 +202,7 @@
       },
       {
         "id": "g6s2_py_09",
-        "node_id": "g6s2_pinyin_01",
+        "node_id": "g6_s2_pinyin_01",
         "speak_text": "着火",
         "speak_lang": "zh-CN",
         "phonetic": "听力提示：着火 zháo huǒ",
@@ -226,7 +226,7 @@
       },
       {
         "id": "g6s2_py_10",
-        "node_id": "g6s2_pinyin_01",
+        "node_id": "g6_s2_pinyin_01",
         "speak_text": "单薄",
         "speak_lang": "zh-CN",
         "phonetic": "跟读提示：单薄 dān bó（“薄”读 bó）",
@@ -246,7 +246,7 @@
     ]
   },
   {
-    "id": "g6s2_pinyin_02",
+    "id": "g6_s2_pinyin_02",
     "subject": "pinyin",
     "grade": 6,
     "semester": 2,
@@ -256,7 +256,7 @@
     "questions": [
       {
         "id": "g6s2_py_11",
-        "node_id": "g6s2_pinyin_02",
+        "node_id": "g6_s2_pinyin_02",
         "speak_text": "锲而不舍",
         "speak_lang": "zh-CN",
         "phonetic": "提示：这个词表示雕刻不停，比喻坚持",
@@ -280,7 +280,7 @@
       },
       {
         "id": "g6s2_py_12",
-        "node_id": "g6s2_pinyin_02",
+        "node_id": "g6_s2_pinyin_02",
         "speak_text": "见微知著",
         "speak_lang": "zh-CN",
         "phonetic": "提示：这里表示明显、显著",
@@ -304,7 +304,7 @@
       },
       {
         "id": "g6s2_py_13",
-        "node_id": "g6s2_pinyin_02",
+        "node_id": "g6_s2_pinyin_02",
         "speak_text": "司空见惯",
         "speak_lang": "zh-CN",
         "phonetic": "提示：这个词表示看惯了就不觉得奇怪",
@@ -328,7 +328,7 @@
       },
       {
         "id": "g6s2_py_14",
-        "node_id": "g6s2_pinyin_02",
+        "node_id": "g6_s2_pinyin_02",
         "speak_text": "旖旎",
         "speak_lang": "zh-CN",
         "phonetic": "提示：这个词形容风景柔美",
@@ -352,7 +352,7 @@
       },
       {
         "id": "g6s2_py_15",
-        "node_id": "g6s2_pinyin_02",
+        "node_id": "g6_s2_pinyin_02",
         "speak_text": "婆娑",
         "speak_lang": "zh-CN",
         "phonetic": "提示：这个词形容枝叶或舞姿盘旋的样子",
@@ -376,7 +376,7 @@
       },
       {
         "id": "g6s2_py_16",
-        "node_id": "g6s2_pinyin_02",
+        "node_id": "g6_s2_pinyin_02",
         "speak_text": "追根求源",
         "speak_lang": "zh-CN",
         "phonetic": "提示：这个词表示追问事情的根源",
@@ -400,7 +400,7 @@
       },
       {
         "id": "g6s2_py_17",
-        "node_id": "g6s2_pinyin_02",
+        "node_id": "g6_s2_pinyin_02",
         "speak_text": "专心致志",
         "speak_lang": "zh-CN",
         "phonetic": "提示：这个词表示一心一意",
@@ -424,7 +424,7 @@
       },
       {
         "id": "g6s2_py_18",
-        "node_id": "g6s2_pinyin_02",
+        "node_id": "g6_s2_pinyin_02",
         "speak_text": "清澈",
         "speak_lang": "zh-CN",
         "phonetic": "提示：这个词形容水清而透明",
@@ -448,7 +448,7 @@
       },
       {
         "id": "g6s2_py_19",
-        "node_id": "g6s2_pinyin_02",
+        "node_id": "g6_s2_pinyin_02",
         "speak_text": "锲而不舍",
         "speak_lang": "zh-CN",
         "phonetic": "听力提示：锲而不舍 qiè ér bù shě",
@@ -472,7 +472,7 @@
       },
       {
         "id": "g6s2_py_20",
-        "node_id": "g6s2_pinyin_02",
+        "node_id": "g6_s2_pinyin_02",
         "speak_text": "见微知著",
         "speak_lang": "zh-CN",
         "phonetic": "跟读提示：见微知著 jiàn wēi zhī zhù",
@@ -492,7 +492,7 @@
     ]
   },
   {
-    "id": "g6s2_chinese_01",
+    "id": "g6_s2_chinese_01",
     "subject": "chinese",
     "grade": 6,
     "semester": 2,
@@ -502,7 +502,7 @@
     "questions": [
       {
         "id": "g6s2_zh_01",
-        "node_id": "g6s2_chinese_01",
+        "node_id": "g6_s2_chinese_01",
         "speak_text": "韩翃",
         "speak_lang": "zh-CN",
         "phonetic": "提示：他是唐代诗人，“春城无处不飞花”出自他笔下",
@@ -526,7 +526,7 @@
       },
       {
         "id": "g6s2_zh_02",
-        "node_id": "g6s2_chinese_01",
+        "node_id": "g6_s2_chinese_01",
         "speak_text": "春城无处不飞花，寒食东风御柳斜",
         "speak_lang": "zh-CN",
         "phonetic": "提示：长安是唐朝的都城",
@@ -550,7 +550,7 @@
       },
       {
         "id": "g6s2_zh_03",
-        "node_id": "g6s2_chinese_01",
+        "node_id": "g6_s2_chinese_01",
         "speak_text": "《迢迢牵牛星》",
         "speak_lang": "zh-CN",
         "phonetic": "提示：这是汉代的一组五言诗",
@@ -574,7 +574,7 @@
       },
       {
         "id": "g6s2_zh_04",
-        "node_id": "g6s2_chinese_01",
+        "node_id": "g6_s2_chinese_01",
         "speak_text": "盈盈一水间，脉脉不得语",
         "speak_lang": "zh-CN",
         "phonetic": "提示：诗题中有“牵牛星”",
@@ -598,7 +598,7 @@
       },
       {
         "id": "g6s2_zh_05",
-        "node_id": "g6s2_chinese_01",
+        "node_id": "g6_s2_chinese_01",
         "speak_text": "王建",
         "speak_lang": "zh-CN",
         "phonetic": "提示：他是唐代诗人，这首诗写中秋月夜",
@@ -622,7 +622,7 @@
       },
       {
         "id": "g6s2_zh_06",
-        "node_id": "g6s2_chinese_01",
+        "node_id": "g6_s2_chinese_01",
         "speak_text": "老舍",
         "speak_lang": "zh-CN",
         "phonetic": "提示：他还写了《草原》《猫》",
@@ -646,7 +646,7 @@
       },
       {
         "id": "g6s2_zh_07",
-        "node_id": "g6s2_chinese_01",
+        "node_id": "g6_s2_chinese_01",
         "speak_text": "沈从文",
         "speak_lang": "zh-CN",
         "phonetic": "提示：他创作了《边城》",
@@ -670,7 +670,7 @@
       },
       {
         "id": "g6s2_zh_08",
-        "node_id": "g6s2_chinese_01",
+        "node_id": "g6_s2_chinese_01",
         "speak_text": "春城无处不飞花",
         "speak_lang": "zh-CN",
         "phonetic": "读音提示：chūn chéng wú chù bù fēi huā",
@@ -697,7 +697,7 @@
       },
       {
         "id": "g6s2_zh_09",
-        "node_id": "g6s2_chinese_01",
+        "node_id": "g6_s2_chinese_01",
         "speak_text": "迢迢牵牛星",
         "speak_lang": "zh-CN",
         "phonetic": "听力提示：迢迢牵牛星",
@@ -721,7 +721,7 @@
       },
       {
         "id": "g6s2_zh_10",
-        "node_id": "g6s2_chinese_01",
+        "node_id": "g6_s2_chinese_01",
         "speak_text": "今夜月明人尽望",
         "speak_lang": "zh-CN",
         "phonetic": "读音提示：jīn yè yuè míng rén jìn wàng",
@@ -749,7 +749,7 @@
     ]
   },
   {
-    "id": "g6s2_chinese_02",
+    "id": "g6_s2_chinese_02",
     "subject": "chinese",
     "grade": 6,
     "semester": 2,
@@ -759,7 +759,7 @@
     "questions": [
       {
         "id": "g6s2_zh_11",
-        "node_id": "g6s2_chinese_02",
+        "node_id": "g6_s2_chinese_02",
         "speak_text": "使弈秋诲二人弈",
         "speak_lang": "zh-CN",
         "phonetic": "提示：弈秋是全国最擅长下棋的人，让他来教两个人",
@@ -783,7 +783,7 @@
       },
       {
         "id": "g6s2_zh_12",
-        "node_id": "g6s2_chinese_02",
+        "node_id": "g6_s2_chinese_02",
         "speak_text": "学弈",
         "speak_lang": "zh-CN",
         "phonetic": "提示：两个人跟同一位老师学，结果却不同",
@@ -807,7 +807,7 @@
       },
       {
         "id": "g6s2_zh_13",
-        "node_id": "g6s2_chinese_02",
+        "node_id": "g6_s2_chinese_02",
         "speak_text": "两小儿辩日",
         "speak_lang": "zh-CN",
         "phonetic": "提示：这则寓言与孔子有关",
@@ -831,7 +831,7 @@
       },
       {
         "id": "g6s2_zh_14",
-        "node_id": "g6s2_chinese_02",
+        "node_id": "g6_s2_chinese_02",
         "speak_text": "孔子不能决也",
         "speak_lang": "zh-CN",
         "phonetic": "提示：两个小孩各有各的道理，孔子也无法判断谁对",
@@ -855,7 +855,7 @@
       },
       {
         "id": "g6s2_zh_15",
-        "node_id": "g6s2_chinese_02",
+        "node_id": "g6_s2_chinese_02",
         "speak_text": "朱自清",
         "speak_lang": "zh-CN",
         "phonetic": "提示：他还写了《背影》",
@@ -879,7 +879,7 @@
       },
       {
         "id": "g6s2_zh_16",
-        "node_id": "g6s2_chinese_02",
+        "node_id": "g6_s2_chinese_02",
         "speak_text": "史铁生",
         "speak_lang": "zh-CN",
         "phonetic": "提示：他是一位当代作家，代表作有《我与地坛》",
@@ -903,7 +903,7 @@
       },
       {
         "id": "g6s2_zh_17",
-        "node_id": "g6s2_chinese_02",
+        "node_id": "g6_s2_chinese_02",
         "speak_text": "毛泽东",
         "speak_lang": "zh-CN",
         "phonetic": "提示：这是他在纪念张思德同志大会上的演讲",
@@ -927,7 +927,7 @@
       },
       {
         "id": "g6s2_zh_18",
-        "node_id": "g6s2_chinese_02",
+        "node_id": "g6_s2_chinese_02",
         "speak_text": "人固有一死，或重于泰山，或轻于鸿毛",
         "speak_lang": "zh-CN",
         "phonetic": "提示：这句话在说有的人死得有价值，有的人死得毫无价值",
@@ -951,7 +951,7 @@
       },
       {
         "id": "g6s2_zh_19",
-        "node_id": "g6s2_chinese_02",
+        "node_id": "g6_s2_chinese_02",
         "speak_text": "弈秋，通国之善弈者也",
         "speak_lang": "zh-CN",
         "phonetic": "听力提示：弈秋，通国之善弈者也",
@@ -975,7 +975,7 @@
       },
       {
         "id": "g6s2_zh_20",
-        "node_id": "g6s2_chinese_02",
+        "node_id": "g6_s2_chinese_02",
         "speak_text": "一心以为有鸿鹄将至",
         "speak_lang": "zh-CN",
         "phonetic": "读音提示：yī xīn yǐ wéi yǒu hóng hú jiāng zhì",
@@ -1007,7 +1007,7 @@
     ]
   },
   {
-    "id": "g6s2_english_01",
+    "id": "g6_s2_english_01",
     "subject": "english",
     "grade": 6,
     "semester": 2,
@@ -1017,7 +1017,7 @@
     "questions": [
       {
         "id": "g6s2_en_01",
-        "node_id": "g6s2_english_01",
+        "node_id": "g6_s2_english_01",
         "speak_text": "How tall are you?",
         "speak_lang": "en-US",
         "phonetic": "提示：tall 问身高",
@@ -1041,7 +1041,7 @@
       },
       {
         "id": "g6s2_en_02",
-        "node_id": "g6s2_english_01",
+        "node_id": "g6_s2_english_01",
         "speak_text": "What size are your shoes?",
         "speak_lang": "en-US",
         "phonetic": "提示：问鞋的尺码",
@@ -1065,7 +1065,7 @@
       },
       {
         "id": "g6s2_en_03",
-        "node_id": "g6s2_english_01",
+        "node_id": "g6_s2_english_01",
         "speak_text": "heavier",
         "speak_lang": "en-US",
         "phonetic": "提示：它表示“更重的”",
@@ -1089,7 +1089,7 @@
       },
       {
         "id": "g6s2_en_04",
-        "node_id": "g6s2_english_01",
+        "node_id": "g6_s2_english_01",
         "speak_text": "stronger",
         "speak_lang": "en-US",
         "phonetic": "提示：strong 是“强壮的”",
@@ -1113,7 +1113,7 @@
       },
       {
         "id": "g6s2_en_05",
-        "node_id": "g6s2_english_01",
+        "node_id": "g6_s2_english_01",
         "speak_text": "In China, I'm taller than my cousin.",
         "speak_lang": "en-US",
         "phonetic": "提示：taller than 表示“比……高”",
@@ -1137,7 +1137,7 @@
       },
       {
         "id": "g6s2_en_06",
-        "node_id": "g6s2_english_01",
+        "node_id": "g6_s2_english_01",
         "speak_text": "older",
         "speak_lang": "en-US",
         "phonetic": "提示：old 是“年老的、旧的”",
@@ -1161,7 +1161,7 @@
       },
       {
         "id": "g6s2_en_07",
-        "node_id": "g6s2_english_01",
+        "node_id": "g6_s2_english_01",
         "speak_text": "How heavy are you?",
         "speak_lang": "en-US",
         "phonetic": "提示：heavy 问体重",
@@ -1185,7 +1185,7 @@
       },
       {
         "id": "g6s2_en_08",
-        "node_id": "g6s2_english_01",
+        "node_id": "g6_s2_english_01",
         "speak_text": "I'm taller than you.",
         "speak_lang": "en-US",
         "phonetic": "提示：比较级 + than 表示“比……更……”",
@@ -1214,7 +1214,7 @@
       },
       {
         "id": "g6s2_en_09",
-        "node_id": "g6s2_english_01",
+        "node_id": "g6_s2_english_01",
         "speak_text": "younger",
         "speak_lang": "en-US",
         "phonetic": "听力提示：younger /ˈjʌŋɡə(r)/（更年轻的）",
@@ -1238,7 +1238,7 @@
       },
       {
         "id": "g6s2_en_10",
-        "node_id": "g6s2_english_01",
+        "node_id": "g6_s2_english_01",
         "speak_text": "How tall are you?",
         "speak_lang": "en-US",
         "phonetic": "跟读提示：How tall are you?（你有多高？）",
@@ -1258,7 +1258,7 @@
     ]
   },
   {
-    "id": "g6s2_english_02",
+    "id": "g6_s2_english_02",
     "subject": "english",
     "grade": 6,
     "semester": 2,
@@ -1268,7 +1268,7 @@
     "questions": [
       {
         "id": "g6s2_en_11",
-        "node_id": "g6s2_english_02",
+        "node_id": "g6_s2_english_02",
         "speak_text": "Before, I was quiet. Now, I'm very active.",
         "speak_lang": "en-US",
         "phonetic": "提示：before 是“以前”，now 是“现在”",
@@ -1292,7 +1292,7 @@
       },
       {
         "id": "g6s2_en_12",
-        "node_id": "g6s2_english_02",
+        "node_id": "g6_s2_english_02",
         "speak_text": "There was no library in my school before.",
         "speak_lang": "en-US",
         "phonetic": "提示：There was no... 表示“以前没有……”",
@@ -1316,7 +1316,7 @@
       },
       {
         "id": "g6s2_en_13",
-        "node_id": "g6s2_english_02",
+        "node_id": "g6_s2_english_02",
         "speak_text": "could not",
         "speak_lang": "en-US",
         "phonetic": "提示：could not 的缩写是 couldn't",
@@ -1340,7 +1340,7 @@
       },
       {
         "id": "g6s2_en_14",
-        "node_id": "g6s2_english_02",
+        "node_id": "g6_s2_english_02",
         "speak_text": "go cycling",
         "speak_lang": "en-US",
         "phonetic": "提示：cycling 和 bicycle 有关",
@@ -1364,7 +1364,7 @@
       },
       {
         "id": "g6s2_en_15",
-        "node_id": "g6s2_english_02",
+        "node_id": "g6_s2_english_02",
         "speak_text": "Before, he couldn't swim.",
         "speak_lang": "en-US",
         "phonetic": "提示：couldn't 是“不能、不会”的过去式",
@@ -1388,7 +1388,7 @@
       },
       {
         "id": "g6s2_en_16",
-        "node_id": "g6s2_english_02",
+        "node_id": "g6_s2_english_02",
         "speak_text": "What was your school like before?",
         "speak_lang": "en-US",
         "phonetic": "提示：问的是过去的样子，要用 was",
@@ -1412,7 +1412,7 @@
       },
       {
         "id": "g6s2_en_17",
-        "node_id": "g6s2_english_02",
+        "node_id": "g6_s2_english_02",
         "speak_text": "There are two books on the desk.",
         "speak_lang": "en-US",
         "phonetic": "提示：复数用 were，不是 was",
@@ -1436,7 +1436,7 @@
       },
       {
         "id": "g6s2_en_18",
-        "node_id": "g6s2_english_02",
+        "node_id": "g6_s2_english_02",
         "speak_text": "I was quiet before.",
         "speak_lang": "en-US",
         "phonetic": "提示：was 是 is 的过去式",
@@ -1465,7 +1465,7 @@
       },
       {
         "id": "g6s2_en_19",
-        "node_id": "g6s2_english_02",
+        "node_id": "g6_s2_english_02",
         "speak_text": "cycling",
         "speak_lang": "en-US",
         "phonetic": "听力提示：cycling /ˈsaɪklɪŋ/（骑行）",
@@ -1489,7 +1489,7 @@
       },
       {
         "id": "g6s2_en_20",
-        "node_id": "g6s2_english_02",
+        "node_id": "g6_s2_english_02",
         "speak_text": "Before, I was quiet.",
         "speak_lang": "en-US",
         "phonetic": "跟读提示：Before, I was quiet.（以前我很安静。）",
@@ -1509,7 +1509,7 @@
     ]
   },
   {
-    "id": "g6s2_math_01",
+    "id": "g6_s2_math_01",
     "subject": "math",
     "grade": 6,
     "semester": 2,
@@ -1519,7 +1519,7 @@
     "questions": [
       {
         "id": "g6s2_ma_01",
-        "node_id": "g6s2_math_01",
+        "node_id": "g6_s2_math_01",
         "speak_text": "下面哪个数是负数？",
         "speak_lang": "zh-CN",
         "phonetic": "提示：负数小于 0，前面有负号",
@@ -1543,7 +1543,7 @@
       },
       {
         "id": "g6s2_ma_02",
-        "node_id": "g6s2_math_01",
+        "node_id": "g6_s2_math_01",
         "speak_text": "在数轴上，负二在零的哪边？",
         "speak_lang": "zh-CN",
         "phonetic": "提示：数轴上负数都在 0 的左侧",
@@ -1567,7 +1567,7 @@
       },
       {
         "id": "g6s2_ma_03",
-        "node_id": "g6s2_math_01",
+        "node_id": "g6_s2_math_01",
         "speak_text": "负三和负五哪个大？",
         "speak_lang": "zh-CN",
         "phonetic": "提示：在数轴上越靠右的数越大",
@@ -1591,7 +1591,7 @@
       },
       {
         "id": "g6s2_ma_04",
-        "node_id": "g6s2_math_01",
+        "node_id": "g6_s2_math_01",
         "speak_text": "圆柱的侧面积公式是什么？",
         "speak_lang": "zh-CN",
         "phonetic": "提示：把圆柱侧面展开是一个长方形",
@@ -1615,7 +1615,7 @@
       },
       {
         "id": "g6s2_ma_05",
-        "node_id": "g6s2_math_01",
+        "node_id": "g6_s2_math_01",
         "speak_text": "一个圆柱的底面积是 10 平方厘米，高是 6 厘米，体积是多少？",
         "speak_lang": "zh-CN",
         "phonetic": "提示：圆柱体积 = 底面积 × 高",
@@ -1639,7 +1639,7 @@
       },
       {
         "id": "g6s2_ma_06",
-        "node_id": "g6s2_math_01",
+        "node_id": "g6_s2_math_01",
         "speak_text": "圆锥的体积公式是什么？",
         "speak_lang": "zh-CN",
         "phonetic": "提示：等底等高的圆锥体积是圆柱的 1/3",
@@ -1663,7 +1663,7 @@
       },
       {
         "id": "g6s2_ma_07",
-        "node_id": "g6s2_math_01",
+        "node_id": "g6_s2_math_01",
         "speak_text": "一个圆锥的底面积是 12 平方厘米，高是 5 厘米，体积是多少？",
         "speak_lang": "zh-CN",
         "phonetic": "提示：先算底面积乘高，再除以 3",
@@ -1687,7 +1687,7 @@
       },
       {
         "id": "g6s2_ma_08",
-        "node_id": "g6s2_math_01",
+        "node_id": "g6_s2_math_01",
         "speak_text": "在比例 2 比 5 等于 4 比 10 中，比例的基本性质是什么？",
         "speak_lang": "zh-CN",
         "phonetic": "提示：两个外项的积和两个内项的积有什么关系",
@@ -1711,7 +1711,7 @@
       },
       {
         "id": "g6s2_ma_09",
-        "node_id": "g6s2_math_01",
+        "node_id": "g6_s2_math_01",
         "speak_text": "一个圆柱的底面半径是 2 厘米，高是 5 厘米，体积是多少立方厘米？圆周率取 3.14。",
         "speak_lang": "zh-CN",
         "phonetic": "听力提示：半径 2 厘米，高 5 厘米",
@@ -1735,7 +1735,7 @@
       },
       {
         "id": "g6s2_ma_10",
-        "node_id": "g6s2_math_01",
+        "node_id": "g6_s2_math_01",
         "speak_text": "如果 3 比 4 等于 x 比 8，那么 x 是多少？",
         "speak_lang": "zh-CN",
         "phonetic": "提示：根据比例的基本性质，4x = 3 × 8",
@@ -1760,7 +1760,7 @@
     ]
   },
   {
-    "id": "g6s2_math_02",
+    "id": "g6_s2_math_02",
     "subject": "math",
     "grade": 6,
     "semester": 2,
@@ -1770,7 +1770,7 @@
     "questions": [
       {
         "id": "g6s2_ma_11",
-        "node_id": "g6s2_math_02",
+        "node_id": "g6_s2_math_02",
         "speak_text": "一件衣服打七五折，表示现价是原价的百分之几？",
         "speak_lang": "zh-CN",
         "phonetic": "提示：几折就是十分之几，也就是百分之几十",
@@ -1794,7 +1794,7 @@
       },
       {
         "id": "g6s2_ma_12",
-        "node_id": "g6s2_math_02",
+        "node_id": "g6_s2_math_02",
         "speak_text": "某商品原价 200 元，先涨价百分之十，现价是多少元？",
         "speak_lang": "zh-CN",
         "phonetic": "提示：涨价后的价格是原价的 110%",
@@ -1818,7 +1818,7 @@
       },
       {
         "id": "g6s2_ma_13",
-        "node_id": "g6s2_math_02",
+        "node_id": "g6_s2_math_02",
         "speak_text": "存入银行 1000 元，年利率百分之二，一年后的利息是多少元？",
         "speak_lang": "zh-CN",
         "phonetic": "提示：利息 = 本金 × 利率 × 时间",
@@ -1842,7 +1842,7 @@
       },
       {
         "id": "g6s2_ma_14",
-        "node_id": "g6s2_math_02",
+        "node_id": "g6_s2_math_02",
         "speak_text": "一列火车 3 小时行驶 360 千米，这列火车的速度是多少？",
         "speak_lang": "zh-CN",
         "phonetic": "提示：速度 = 路程 ÷ 时间",
@@ -1866,7 +1866,7 @@
       },
       {
         "id": "g6s2_ma_15",
-        "node_id": "g6s2_math_02",
+        "node_id": "g6_s2_math_02",
         "speak_text": "比例尺是 1 比 1000，图上 1 厘米表示实际距离多少米？",
         "speak_lang": "zh-CN",
         "phonetic": "提示：1 厘米对应实际 1000 厘米",
@@ -1890,7 +1890,7 @@
       },
       {
         "id": "g6s2_ma_16",
-        "node_id": "g6s2_math_02",
+        "node_id": "g6_s2_math_02",
         "speak_text": "在比例尺是 1 比 5000000 的地图上，图上 2 厘米表示实际距离多少千米？",
         "speak_lang": "zh-CN",
         "phonetic": "提示：实际距离 = 图上距离 ÷ 比例尺",
@@ -1914,7 +1914,7 @@
       },
       {
         "id": "g6s2_ma_17",
-        "node_id": "g6s2_math_02",
+        "node_id": "g6_s2_math_02",
         "speak_text": "把一个圆柱削成最大的圆锥，削去部分的体积是圆柱体积的几分之几？",
         "speak_lang": "zh-CN",
         "phonetic": "提示：等底等高的圆锥体积是圆柱的 1/3",
@@ -1938,7 +1938,7 @@
       },
       {
         "id": "g6s2_ma_18",
-        "node_id": "g6s2_math_02",
+        "node_id": "g6_s2_math_02",
         "speak_text": "甲、乙两数的比是 3 比 5，甲数占两数之和的几分之几？",
         "speak_lang": "zh-CN",
         "phonetic": "提示：把甲看作 3 份，乙看作 5 份，一共 8 份",
@@ -1962,7 +1962,7 @@
       },
       {
         "id": "g6s2_ma_19",
-        "node_id": "g6s2_math_02",
+        "node_id": "g6_s2_math_02",
         "speak_text": "20 米的百分之二十五是多少米？",
         "speak_lang": "zh-CN",
         "phonetic": "听力提示：20 米的 25%",
@@ -1986,7 +1986,7 @@
       },
       {
         "id": "g6s2_ma_20",
-        "node_id": "g6s2_math_02",
+        "node_id": "g6_s2_math_02",
         "speak_text": "成反比例的两个量，它们的关系是什么？",
         "speak_lang": "zh-CN",
         "phonetic": "提示：正比例是比值一定，反比例呢",
