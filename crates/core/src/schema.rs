@@ -91,6 +91,21 @@ pub enum QuestionPayload {
         choices: Vec<i32>,
         answer: i32,
     },
+    /// 听力选择题：音频本身就是题目，作答前播放音频。
+    ListeningChoice {
+        prompt: String,
+        #[serde(default)]
+        hint_emoji: Option<String>,
+        options: Vec<String>,
+        correct_index: usize,
+    },
+    /// 跟读题：朗读 target_text，用语音识别评分。
+    ReadAloud {
+        prompt: String,
+        target_text: String,
+        #[serde(default = "default_min_score")]
+        min_score: u8,
+    },
 }
 
 impl QuestionPayload {
@@ -99,7 +114,9 @@ impl QuestionPayload {
             QuestionPayload::MultipleChoice { prompt, .. }
             | QuestionPayload::PinyinBuild { prompt, .. }
             | QuestionPayload::WordOrder { prompt, .. }
-            | QuestionPayload::MathInput { prompt, .. } => prompt,
+            | QuestionPayload::MathInput { prompt, .. }
+            | QuestionPayload::ListeningChoice { prompt, .. }
+            | QuestionPayload::ReadAloud { prompt, .. } => prompt,
         }
     }
 }
@@ -116,12 +133,21 @@ pub struct Question {
     pub phonetic: Option<String>,
     #[serde(default)]
     pub audio_key: Option<String>,
+    /// 音频是否就是题目本身（如拼音听音题、听力选择题）：true 时作答前播放，
+    /// false 时音频包含答案，提交答案后才揭示。
+    pub audio_only: bool,
+    /// phonetic 提示是否只在作答后展示，避免作答前剧透答案。
+    pub hint_after_answer: bool,
     pub payload: QuestionPayload,
     pub explanation: String,
 }
 
 fn default_lang() -> String {
     "zh-CN".to_string()
+}
+
+fn default_min_score() -> u8 {
+    60
 }
 
 #[derive(Debug, Clone, PartialEq, Eq, Serialize, Deserialize)]

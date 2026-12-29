@@ -1,7 +1,7 @@
 pub mod engine;
 pub mod schema;
 
-pub use engine::{Answer, LessonSession, LessonSummary, QueuedQuestion, UserProgress};
+pub use engine::{speech_score, Answer, LessonSession, LessonSummary, QueuedQuestion, UserProgress};
 pub use schema::{compose_pinyin, Lesson, MathVisual, Question, QuestionPayload, Subject};
 
 /// 从 JSON 字符串解析课程列表
@@ -18,7 +18,7 @@ mod tests {
         let raw = include_str!("../../../assets/curriculum/g1_s1.json");
         let lessons = load_lessons_from_json(raw).expect("g1_s1.json should parse cleanly");
         assert_eq!(lessons.len(), 8);
-        assert_eq!(lessons.iter().map(|l| l.questions.len()).sum::<usize>(), 48);
+        assert_eq!(lessons.iter().map(|l| l.questions.len()).sum::<usize>(), 60);
 
         let mut session = LessonSession::new(lessons[0].clone());
         let first_id = session.current().unwrap().question.id.clone();
@@ -31,7 +31,7 @@ mod tests {
         };
         assert_eq!(session.check_answer(&wrong), Some(false));
         session.advance(false);
-        assert_eq!(session.remaining(), 6);
+        assert_eq!(session.remaining(), lessons[0].questions.len());
         assert_ne!(session.current().unwrap().question.id, first_id);
     }
 
@@ -58,6 +58,12 @@ mod tests {
                 if lesson.subject != Subject::Math {
                     continue;
                 }
+                if matches!(
+                    &q.payload,
+                    QuestionPayload::ListeningChoice { .. } | QuestionPayload::ReadAloud { .. }
+                ) {
+                    continue;
+                }
                 math_count += 1;
                 let visual = match &q.payload {
                     QuestionPayload::MathInput { hint_visual, .. } => hint_visual.as_ref(),
@@ -75,6 +81,47 @@ mod tests {
             }
         }
         assert_eq!(math_count, 12);
+    }
+
+    #[test]
+    fn speech_score_handles_punctuation_and_near_matches() {
+        assert_eq!(speech_score("good morning!", "Good morning!"), 100);
+        assert_eq!(speech_score("I like red apple", "I like red apples"), 92);
+        assert!(speech_score("hello", "good morning") < 60);
+        assert_eq!(speech_score("", "hello"), 0);
+    }
+
+    #[test]
+    fn read_aloud_payload_passes_only_when_score_reaches_threshold() {
+        let raw = include_str!("../../../assets/curriculum/g1_s1.json");
+        let lessons = load_lessons_from_json(raw).unwrap();
+        let lesson = lessons
+            .iter()
+            .find(|l| l.questions.iter().any(|q| matches!(q.payload, QuestionPayload::ReadAloud { .. })))
+            .expect("题库应包含跟读题")
+            .clone();
+        let read_aloud_questions: Vec<_> = lesson
+            .questions
+            .iter()
+            .filter(|q| matches!(q.payload, QuestionPayload::ReadAloud { .. }))
+            .cloned()
+            .collect();
+        let mut session = LessonSession::new(Lesson {
+            questions: read_aloud_questions,
+            ..lesson
+        });
+        let queued = session.current().unwrap();
+        let target = queued.question.speak_text.clone().unwrap();
+        assert_eq!(
+            session.check_answer(&Answer::ReadAloud { transcript: target }),
+            Some(true)
+        );
+        assert_eq!(
+            session.check_answer(&Answer::ReadAloud {
+                transcript: "zzzz".to_string()
+            }),
+            Some(false)
+        );
     }
 
     #[test]

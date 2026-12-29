@@ -42,7 +42,9 @@
           "answer_tone": 1
         },
         "explanation": "“八”读一声（阴平），声母是 b，韵母是 a，合起来是 bā。",
-        "audio_key": "audio/py_01.mp3"
+        "audio_key": "audio/py_01.mp3",
+        "audio_only": true,
+        "hint_after_answer": true
       },
       {
         "id": "py_02",
@@ -63,7 +65,9 @@
           "correct_index": 2
         },
         "explanation": "“马”是三声（上声），声调符号像一个小勾钩：mǎ。",
-        "audio_key": "audio/py_02.mp3"
+        "audio_key": "audio/py_02.mp3",
+        "audio_only": false,
+        "hint_after_answer": true
       },
       {
         "id": "py_03",
@@ -99,7 +103,9 @@
           "answer_tone": 4
         },
         "explanation": "“大”读四声（去声），往下降落：d + à → dà。",
-        "audio_key": "audio/py_03.mp3"
+        "audio_key": "audio/py_03.mp3",
+        "audio_only": false,
+        "hint_after_answer": true
       },
       {
         "id": "py_04",
@@ -135,7 +141,9 @@
           "answer_tone": 3
         },
         "explanation": "“米”读 mǐ，注意声调标在 i 上时要把小圆点去掉。",
-        "audio_key": "audio/py_04.mp3"
+        "audio_key": "audio/py_04.mp3",
+        "audio_only": false,
+        "hint_after_answer": true
       },
       {
         "id": "py_05",
@@ -156,7 +164,9 @@
           "correct_index": 1
         },
         "explanation": "称呼叠词第二个字通常读轻声，所以“爸爸”读 bà ba。",
-        "audio_key": "audio/py_05.mp3"
+        "audio_key": "audio/py_05.mp3",
+        "audio_only": false,
+        "hint_after_answer": true
       },
       {
         "id": "py_06",
@@ -192,7 +202,49 @@
           "answer_tone": 4
         },
         "explanation": "“兔”读四声 tù，声母是 t，韵母是 u。",
-        "audio_key": "audio/py_06.mp3"
+        "audio_key": "audio/py_06.mp3",
+        "audio_only": false,
+        "hint_after_answer": true
+      },
+      {
+        "id": "py_13",
+        "node_id": "g1_s1_pinyin_01",
+        "speak_text": "八，数字的八",
+        "speak_lang": "zh-CN",
+        "phonetic": "听力提示：bā（八，一声）",
+        "audio_key": "audio/py_13.mp3",
+        "audio_only": true,
+        "hint_after_answer": true,
+        "payload": {
+          "kind": "listening_choice",
+          "prompt": "听一听，选出你听到的音节。",
+          "hint_emoji": "🎧",
+          "options": [
+            "bā",
+            "pā",
+            "mǎ",
+            "dā"
+          ],
+          "correct_index": 0
+        },
+        "explanation": "听到的是 bā（八），声母 b，韵母 a，一声。"
+      },
+      {
+        "id": "py_14",
+        "node_id": "g1_s1_pinyin_01",
+        "speak_text": "爸爸",
+        "speak_lang": "zh-CN",
+        "phonetic": "跟读提示：爸爸 bà ba（第二个字读轻声）",
+        "audio_key": "audio/py_14.mp3",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "payload": {
+          "kind": "read_aloud",
+          "prompt": "跟读这个词语：爸爸（bà ba），第二个字读轻声。",
+          "target_text": "爸爸",
+          "min_score": 60
+        },
+        "explanation": "爸爸读 bà ba，第二个“爸”读轻声。"
       }
     ]
   },
@@ -224,7 +276,9 @@
           "correct_index": 1
         },
         "explanation": "“日”最初就像画了一个圆圆的太阳，中间有一点代表光芒。",
-        "audio_key": "audio/zh_01.mp3"
+        "audio_key": "audio/zh_01.mp3",
+        "audio_only": false,
+        "hint_after_answer": true
       },
       {
         "id": "zh_02",
@@ -247,7 +301,9 @@
           ]
         },
         "explanation": "正确诗句是：“白毛浮绿水，红掌拨清波。”",
-        "audio_key": "audio/zh_02.mp3"
+        "audio_key": "audio/zh_02.mp3",
+        "audio_only": false,
+        "hint_after_answer": true
       },
       {
         "id": "zh_03",
@@ -267,7 +323,9 @@
           "correct_index": 1
         },
         "explanation": "带有“氵（三点水）”的字大多和水有关，比如江、河、海、洗。",
-        "audio_key": "audio/zh_03.mp3"
+        "audio_key": "audio/zh_03.mp3",
+        "audio_only": false,
+        "hint_after_answer": true
       },
       {
         "id": "zh_04",
@@ -287,7 +345,9 @@
           "correct_index": 1
         },
         "explanation": "大和小相反，多和少相反，长和短相反，上和下相反。",
-        "audio_key": "audio/zh_04.mp3"
+        "audio_key": "audio/zh_04.mp3",
+        "audio_only": false,
+        "hint_after_answer": true
       },
       {
         "id": "zh_05",
@@ -308,7 +368,9 @@
           "correct_index": 1
         },
         "explanation": "体型较大的牲畜常用“头”，比如一头牛、一头大象。",
-        "audio_key": "audio/zh_05.mp3"
+        "audio_key": "audio/zh_05.mp3",
+        "audio_only": false,
+        "hint_after_answer": true
       },
       {
         "id": "zh_06",
@@ -329,7 +391,32 @@
           ]
         },
         "explanation": "《静夜思》前两句是：“床前明月光，疑是地上霜。”",
-        "audio_key": "audio/zh_06.mp3"
+        "audio_key": "audio/zh_06.mp3",
+        "audio_only": false,
+        "hint_after_answer": true
+      },
+      {
+        "id": "zh_13",
+        "node_id": "g1_s1_chinese_01",
+        "speak_text": "太阳，日出的日",
+        "speak_lang": "zh-CN",
+        "phonetic": "听力提示：rì（日）",
+        "audio_key": "audio/zh_13.mp3",
+        "audio_only": true,
+        "hint_after_answer": true,
+        "payload": {
+          "kind": "listening_choice",
+          "prompt": "听一听，选出你听到的字。",
+          "hint_emoji": "🎧",
+          "options": [
+            "日",
+            "目",
+            "白",
+            "田"
+          ],
+          "correct_index": 0
+        },
+        "explanation": "听到的是“日”，太阳的“日”。"
       }
     ]
   },
@@ -361,7 +448,9 @@
           "correct_index": 1
         },
         "explanation": "apple 是“苹果”，banana 是“香蕉”，orange 是“橙子”。",
-        "audio_key": "audio/en_01.mp3"
+        "audio_key": "audio/en_01.mp3",
+        "audio_only": false,
+        "hint_after_answer": true
       },
       {
         "id": "en_02",
@@ -386,7 +475,9 @@
           ]
         },
         "explanation": "英文顺序是：I（我）+ like（喜欢）+ red（红色的）+ apples（苹果）。",
-        "audio_key": "audio/en_02.mp3"
+        "audio_key": "audio/en_02.mp3",
+        "audio_only": false,
+        "hint_after_answer": true
       },
       {
         "id": "en_03",
@@ -407,7 +498,9 @@
           "correct_index": 1
         },
         "explanation": "Good morning! 是“早上好！”，Good night! 是“晚安！”。",
-        "audio_key": "audio/en_03.mp3"
+        "audio_key": "audio/en_03.mp3",
+        "audio_only": false,
+        "hint_after_answer": true
       },
       {
         "id": "en_04",
@@ -428,7 +521,9 @@
           "correct_index": 2
         },
         "explanation": "yellow 是黄色，blue 是蓝色，green 是绿色，black 是黑色。",
-        "audio_key": "audio/en_04.mp3"
+        "audio_key": "audio/en_04.mp3",
+        "audio_only": false,
+        "hint_after_answer": true
       },
       {
         "id": "en_05",
@@ -449,7 +544,9 @@
           "correct_index": 0
         },
         "explanation": "表示感谢说 Thank you!（谢谢你！）。",
-        "audio_key": "audio/en_05.mp3"
+        "audio_key": "audio/en_05.mp3",
+        "audio_only": false,
+        "hint_after_answer": true
       },
       {
         "id": "en_06",
@@ -474,7 +571,49 @@
           ]
         },
         "explanation": "The sky（天空）+ is（是）+ blue（蓝色的）。",
-        "audio_key": "audio/en_06.mp3"
+        "audio_key": "audio/en_06.mp3",
+        "audio_only": false,
+        "hint_after_answer": true
+      },
+      {
+        "id": "en_13",
+        "node_id": "g1_s1_english_01",
+        "speak_text": "apple",
+        "speak_lang": "en-US",
+        "phonetic": "听力提示：apple /ˈæp.əl/（苹果）",
+        "audio_key": "audio/en_13.mp3",
+        "audio_only": true,
+        "hint_after_answer": true,
+        "payload": {
+          "kind": "listening_choice",
+          "prompt": "听一听，选出你听到的单词。",
+          "hint_emoji": "🎧",
+          "options": [
+            "banana",
+            "apple",
+            "orange",
+            "pear"
+          ],
+          "correct_index": 1
+        },
+        "explanation": "听到的是 apple（苹果），banana 是香蕉，orange 是橙子，pear 是梨。"
+      },
+      {
+        "id": "en_14",
+        "node_id": "g1_s1_english_01",
+        "speak_text": "Good morning!",
+        "speak_lang": "en-US",
+        "phonetic": "跟读提示：Good morning! /ɡʊd ˈmɔːrnɪŋ/（早上好！）",
+        "audio_key": "audio/en_14.mp3",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "payload": {
+          "kind": "read_aloud",
+          "prompt": "大声跟读下面的句子，读清楚每个单词。",
+          "target_text": "Good morning!",
+          "min_score": 60
+        },
+        "explanation": "Good morning! 是早上见面时的问候语，注意 morning 的发音。"
       }
     ]
   },
@@ -512,7 +651,9 @@
           "answer": 5
         },
         "explanation": "3 + 2 = 5，从 3 往后数 2 下：4、5！",
-        "audio_key": "audio/ma_01.mp3"
+        "audio_key": "audio/ma_01.mp3",
+        "audio_only": false,
+        "hint_after_answer": true
       },
       {
         "id": "ma_02",
@@ -539,7 +680,9 @@
           "answer": 4
         },
         "explanation": "7 - 3 = 4，还剩下 4 颗星星。",
-        "audio_key": "audio/ma_02.mp3"
+        "audio_key": "audio/ma_02.mp3",
+        "audio_only": false,
+        "hint_after_answer": true
       },
       {
         "id": "ma_03",
@@ -566,7 +709,9 @@
           }
         },
         "explanation": "4 + 4 = 8，2 + 6 也等于 8！其他分别是 7、7、9。",
-        "audio_key": "audio/ma_03.mp3"
+        "audio_key": "audio/ma_03.mp3",
+        "audio_only": false,
+        "hint_after_answer": true
       },
       {
         "id": "ma_04",
@@ -593,7 +738,9 @@
           "answer": 9
         },
         "explanation": "5 + 4 = 9，一共有 9 只小鸭子。",
-        "audio_key": "audio/ma_04.mp3"
+        "audio_key": "audio/ma_04.mp3",
+        "audio_only": false,
+        "hint_after_answer": true
       },
       {
         "id": "ma_05",
@@ -619,7 +766,9 @@
           }
         },
         "explanation": "记住口诀“大口朝大数，尖尖朝小数”，8 比 5 大，填 > 。",
-        "audio_key": "audio/ma_05.mp3"
+        "audio_key": "audio/ma_05.mp3",
+        "audio_only": false,
+        "hint_after_answer": true
       },
       {
         "id": "ma_06",
@@ -646,7 +795,32 @@
           "answer": 4
         },
         "explanation": "6 + 4 = 10，所以 10 - 6 = 4！",
-        "audio_key": "audio/ma_06.mp3"
+        "audio_key": "audio/ma_06.mp3",
+        "audio_only": false,
+        "hint_after_answer": true
+      },
+      {
+        "id": "ma_13",
+        "node_id": "g1_s1_math_01",
+        "speak_text": "3 加 2 等于几？",
+        "speak_lang": "zh-CN",
+        "phonetic": "听力提示：3 + 2",
+        "audio_key": "audio/ma_13.mp3",
+        "audio_only": true,
+        "hint_after_answer": true,
+        "payload": {
+          "kind": "listening_choice",
+          "prompt": "听一听，选出正确的答案。",
+          "hint_emoji": "🎧",
+          "options": [
+            "4",
+            "5",
+            "6",
+            "7"
+          ],
+          "correct_index": 1
+        },
+        "explanation": "3 加 2 等于 5。"
       }
     ]
   },
@@ -693,7 +867,9 @@
           "answer_tone": 1
         },
         "explanation": "“歌”读一声 gē，声母是 g，韵母是 e。",
-        "audio_key": "audio/py_07.mp3"
+        "audio_key": "audio/py_07.mp3",
+        "audio_only": false,
+        "hint_after_answer": true
       },
       {
         "id": "py_08",
@@ -729,7 +905,9 @@
           "answer_tone": 3
         },
         "explanation": "“苦”读三声 kǔ，声母 k 发音时要送气。",
-        "audio_key": "audio/py_08.mp3"
+        "audio_key": "audio/py_08.mp3",
+        "audio_only": false,
+        "hint_after_answer": true
       },
       {
         "id": "py_09",
@@ -765,7 +943,9 @@
           "answer_tone": 2
         },
         "explanation": "“河”读二声（阳平）hé，声调往上扬。",
-        "audio_key": "audio/py_09.mp3"
+        "audio_key": "audio/py_09.mp3",
+        "audio_only": false,
+        "hint_after_answer": true
       },
       {
         "id": "py_10",
@@ -786,7 +966,9 @@
           "correct_index": 1
         },
         "explanation": "“山”读 shān（翘舌），“三”才读 sān（平舌）。",
-        "audio_key": "audio/py_10.mp3"
+        "audio_key": "audio/py_10.mp3",
+        "audio_only": false,
+        "hint_after_answer": true
       },
       {
         "id": "py_11",
@@ -807,7 +989,9 @@
           "correct_index": 2
         },
         "explanation": "zhi, chi, shi, ri, zi, ci, si, yi, wu, yu 等都是整体认读音节，直接读出不拼读。",
-        "audio_key": "audio/py_11.mp3"
+        "audio_key": "audio/py_11.mp3",
+        "audio_only": false,
+        "hint_after_answer": true
       },
       {
         "id": "py_12",
@@ -828,7 +1012,49 @@
           "correct_index": 1
         },
         "explanation": "有 a 不放过！三拼音节 huā 声调标在 a 上。",
-        "audio_key": "audio/py_12.mp3"
+        "audio_key": "audio/py_12.mp3",
+        "audio_only": false,
+        "hint_after_answer": true
+      },
+      {
+        "id": "py_15",
+        "node_id": "g1_s1_pinyin_02",
+        "speak_text": "山，大山",
+        "speak_lang": "zh-CN",
+        "phonetic": "听力提示：shān（山，翘舌音）",
+        "audio_key": "audio/py_15.mp3",
+        "audio_only": true,
+        "hint_after_answer": true,
+        "payload": {
+          "kind": "listening_choice",
+          "prompt": "听一听，选出你听到的音节。",
+          "hint_emoji": "🎧",
+          "options": [
+            "shān",
+            "sān",
+            "shāng",
+            "sāng"
+          ],
+          "correct_index": 0
+        },
+        "explanation": "听到的是 shān（山），声母 sh 是翘舌音。"
+      },
+      {
+        "id": "py_16",
+        "node_id": "g1_s1_pinyin_02",
+        "speak_text": "花朵",
+        "speak_lang": "zh-CN",
+        "phonetic": "跟读提示：花朵 huā duǒ（三拼音节）",
+        "audio_key": "audio/py_16.mp3",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "payload": {
+          "kind": "read_aloud",
+          "prompt": "跟读这个词语：花朵（huā duǒ），注意 huā 是三拼音节。",
+          "target_text": "花朵",
+          "min_score": 60
+        },
+        "explanation": "花朵读 huā duǒ，huā 是三拼音节。"
       }
     ]
   },
@@ -860,7 +1086,9 @@
           "correct_index": 1
         },
         "explanation": "这些字都带“木字旁”，和树木、木材有关。",
-        "audio_key": "audio/zh_07.mp3"
+        "audio_key": "audio/zh_07.mp3",
+        "audio_only": false,
+        "hint_after_answer": true
       },
       {
         "id": "zh_08",
@@ -883,7 +1111,9 @@
           ]
         },
         "explanation": "“我爱我的祖国。”主谓宾顺序非常清晰！",
-        "audio_key": "audio/zh_08.mp3"
+        "audio_key": "audio/zh_08.mp3",
+        "audio_only": false,
+        "hint_after_answer": true
       },
       {
         "id": "zh_09",
@@ -903,7 +1133,9 @@
           "correct_index": 1
         },
         "explanation": "黑对白，高对矮，来对去，开对关。",
-        "audio_key": "audio/zh_09.mp3"
+        "audio_key": "audio/zh_09.mp3",
+        "audio_only": false,
+        "hint_after_answer": true
       },
       {
         "id": "zh_10",
@@ -924,7 +1156,9 @@
           "correct_index": 1
         },
         "explanation": "书本通常用“本”作量词：一本书、一本画册。",
-        "audio_key": "audio/zh_10.mp3"
+        "audio_key": "audio/zh_10.mp3",
+        "audio_only": false,
+        "hint_after_answer": true
       },
       {
         "id": "zh_11",
@@ -947,7 +1181,9 @@
           ]
         },
         "explanation": "谁（小鱼）+ 在哪里（在水里）+ 做什么（游）。",
-        "audio_key": "audio/zh_11.mp3"
+        "audio_key": "audio/zh_11.mp3",
+        "audio_only": false,
+        "hint_after_answer": true
       },
       {
         "id": "zh_12",
@@ -968,7 +1204,32 @@
           "correct_index": 1
         },
         "explanation": "太阳和月亮都在一起，非常明亮，就是“明”！",
-        "audio_key": "audio/zh_12.mp3"
+        "audio_key": "audio/zh_12.mp3",
+        "audio_only": false,
+        "hint_after_answer": true
+      },
+      {
+        "id": "zh_14",
+        "node_id": "g1_s1_chinese_02",
+        "speak_text": "明，光明的明",
+        "speak_lang": "zh-CN",
+        "phonetic": "听力提示：míng（明）",
+        "audio_key": "audio/zh_14.mp3",
+        "audio_only": true,
+        "hint_after_answer": true,
+        "payload": {
+          "kind": "listening_choice",
+          "prompt": "听一听，选出你听到的字。",
+          "hint_emoji": "🎧",
+          "options": [
+            "明",
+            "朋",
+            "晴",
+            "睛"
+          ],
+          "correct_index": 0
+        },
+        "explanation": "听到的是“明”，日字旁加月。"
       }
     ]
   },
@@ -1000,7 +1261,9 @@
           "correct_index": 1
         },
         "explanation": "cat 是小猫，dog 是小狗，bird 是小鸟，fish 是鱼。",
-        "audio_key": "audio/en_07.mp3"
+        "audio_key": "audio/en_07.mp3",
+        "audio_only": false,
+        "hint_after_answer": true
       },
       {
         "id": "en_08",
@@ -1021,7 +1284,9 @@
           "correct_index": 2
         },
         "explanation": "one(1), two(2), three(3), four(4), five(5)！",
-        "audio_key": "audio/en_08.mp3"
+        "audio_key": "audio/en_08.mp3",
+        "audio_only": false,
+        "hint_after_answer": true
       },
       {
         "id": "en_09",
@@ -1046,7 +1311,9 @@
           ]
         },
         "explanation": "It is（它是）+ a cute dog（一只可爱的小狗）。",
-        "audio_key": "audio/en_09.mp3"
+        "audio_key": "audio/en_09.mp3",
+        "audio_only": false,
+        "hint_after_answer": true
       },
       {
         "id": "en_10",
@@ -1067,7 +1334,9 @@
           "correct_index": 1
         },
         "explanation": "book 是书，pencil 是铅笔，ruler 是尺子，eraser 是橡皮。",
-        "audio_key": "audio/en_10.mp3"
+        "audio_key": "audio/en_10.mp3",
+        "audio_only": false,
+        "hint_after_answer": true
       },
       {
         "id": "en_11",
@@ -1087,7 +1356,9 @@
           "correct_index": 0
         },
         "explanation": "How are you?（你好吗？）常用 I am fine, thank you!（我很好，谢谢！）回答。",
-        "audio_key": "audio/en_11.mp3"
+        "audio_key": "audio/en_11.mp3",
+        "audio_only": false,
+        "hint_after_answer": true
       },
       {
         "id": "en_12",
@@ -1108,7 +1379,49 @@
           "correct_index": 3
         },
         "explanation": "2 + 8 = 10，英文 10 是 ten！",
-        "audio_key": "audio/en_12.mp3"
+        "audio_key": "audio/en_12.mp3",
+        "audio_only": false,
+        "hint_after_answer": true
+      },
+      {
+        "id": "en_15",
+        "node_id": "g1_s1_english_02",
+        "speak_text": "cat",
+        "speak_lang": "en-US",
+        "phonetic": "听力提示：cat /kæt/（小猫）",
+        "audio_key": "audio/en_15.mp3",
+        "audio_only": true,
+        "hint_after_answer": true,
+        "payload": {
+          "kind": "listening_choice",
+          "prompt": "听一听，选出你听到的单词。",
+          "hint_emoji": "🎧",
+          "options": [
+            "dog",
+            "bird",
+            "cat",
+            "fish"
+          ],
+          "correct_index": 2
+        },
+        "explanation": "听到的是 cat（小猫），dog 是小狗，bird 是小鸟，fish 是鱼。"
+      },
+      {
+        "id": "en_16",
+        "node_id": "g1_s1_english_02",
+        "speak_text": "It is a cute dog.",
+        "speak_lang": "en-US",
+        "phonetic": "跟读提示：It is a cute dog. /ɪt ɪz ə kjuːt dɔːɡ/（它是一只可爱的小狗。）",
+        "audio_key": "audio/en_16.mp3",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "payload": {
+          "kind": "read_aloud",
+          "prompt": "大声跟读下面的句子，读清楚每个单词。",
+          "target_text": "It is a cute dog.",
+          "min_score": 60
+        },
+        "explanation": "It is a cute dog. 意思是“它是一只可爱的小狗”，cute 读 /kjuːt/。"
       }
     ]
   },
@@ -1146,7 +1459,9 @@
           }
         },
         "explanation": "把 4 拆成 1 和 3：先算 9 + 1 = 10，再算 10 + 3 = 13！",
-        "audio_key": "audio/ma_07.mp3"
+        "audio_key": "audio/ma_07.mp3",
+        "audio_only": false,
+        "hint_after_answer": true
       },
       {
         "id": "ma_08",
@@ -1179,7 +1494,9 @@
           }
         },
         "explanation": "这是双数规律，每个数比前一个多 2：8 + 2 = 10！",
-        "audio_key": "audio/ma_08.mp3"
+        "audio_key": "audio/ma_08.mp3",
+        "audio_only": false,
+        "hint_after_answer": true
       },
       {
         "id": "ma_09",
@@ -1206,7 +1523,9 @@
           }
         },
         "explanation": "8 + 2 = 10，10 + 3 = 13。",
-        "audio_key": "audio/ma_09.mp3"
+        "audio_key": "audio/ma_09.mp3",
+        "audio_only": false,
+        "hint_after_answer": true
       },
       {
         "id": "ma_10",
@@ -1233,7 +1552,9 @@
           "answer": 12
         },
         "explanation": "6 + 6 = 12，一共 12 支铅笔。",
-        "audio_key": "audio/ma_10.mp3"
+        "audio_key": "audio/ma_10.mp3",
+        "audio_only": false,
+        "hint_after_answer": true
       },
       {
         "id": "ma_11",
@@ -1260,7 +1581,9 @@
           }
         },
         "explanation": "十位上的 1 代表 1 个十，个位上的 5 代表 5 个一。",
-        "audio_key": "audio/ma_11.mp3"
+        "audio_key": "audio/ma_11.mp3",
+        "audio_only": false,
+        "hint_after_answer": true
       },
       {
         "id": "ma_12",
@@ -1287,7 +1610,32 @@
           }
         },
         "explanation": "17 去掉个位上的 7，就只剩下 1 个十，等于 10！",
-        "audio_key": "audio/ma_12.mp3"
+        "audio_key": "audio/ma_12.mp3",
+        "audio_only": false,
+        "hint_after_answer": true
+      },
+      {
+        "id": "ma_14",
+        "node_id": "g1_s1_math_02",
+        "speak_text": "9 加 4 等于几？",
+        "speak_lang": "zh-CN",
+        "phonetic": "听力提示：9 加 4",
+        "audio_key": "audio/ma_14.mp3",
+        "audio_only": true,
+        "hint_after_answer": true,
+        "payload": {
+          "kind": "listening_choice",
+          "prompt": "听一听，选出正确的答案。",
+          "hint_emoji": "🎧",
+          "options": [
+            "12",
+            "13",
+            "14",
+            "15"
+          ],
+          "correct_index": 1
+        },
+        "explanation": "9 + 4 = 13，用凑十法：9 + 1 = 10，10 + 3 = 13。"
       }
     ]
   }

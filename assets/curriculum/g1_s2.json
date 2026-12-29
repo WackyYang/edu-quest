@@ -42,7 +42,9 @@
           "answer_final": "en",
           "answer_tone": 2
         },
-        "explanation": "“门”读二声（阳平），声母 m，韵母 en，合起来是 mén。"
+        "explanation": "“门”读二声（阳平），声母 m，韵母 en，合起来是 mén。",
+        "audio_only": false,
+        "hint_after_answer": true
       },
       {
         "id": "g1s2_py_02",
@@ -63,7 +65,9 @@
           ],
           "correct_index": 1
         },
-        "explanation": "“风”是后鼻音，读 fēng，韵母是 eng。"
+        "explanation": "“风”是后鼻音，读 fēng，韵母是 eng。",
+        "audio_only": false,
+        "hint_after_answer": true
       },
       {
         "id": "g1s2_py_03",
@@ -99,7 +103,9 @@
           "answer_final": "in",
           "answer_tone": 2
         },
-        "explanation": "“林”读 lín，声母 l，前鼻韵母 in，读二声。"
+        "explanation": "“林”读 lín，声母 l，前鼻韵母 in，读二声。",
+        "audio_only": false,
+        "hint_after_answer": true
       },
       {
         "id": "g1s2_py_04",
@@ -120,7 +126,9 @@
           ],
           "correct_index": 1
         },
-        "explanation": "“星”读 xīng，韵母是后鼻音 ing。"
+        "explanation": "“星”读 xīng，韵母是后鼻音 ing。",
+        "audio_only": false,
+        "hint_after_answer": true
       },
       {
         "id": "g1s2_py_05",
@@ -141,7 +149,9 @@
           ],
           "correct_index": 1
         },
-        "explanation": "si 是整体认读音节，不用拼读，直接读出来。"
+        "explanation": "si 是整体认读音节，不用拼读，直接读出来。",
+        "audio_only": false,
+        "hint_after_answer": true
       },
       {
         "id": "g1s2_py_06",
@@ -177,7 +187,49 @@
           "answer_final": "un",
           "answer_tone": 1
         },
-        "explanation": "“春”读一声，声母 ch，韵母 un，合起来是 chūn。"
+        "explanation": "“春”读一声，声母 ch，韵母 un，合起来是 chūn。",
+        "audio_only": false,
+        "hint_after_answer": true
+      },
+      {
+        "id": "g1s2_py_13",
+        "node_id": "g1_s2_pinyin_01",
+        "speak_text": "门，大门的门",
+        "speak_lang": "zh-CN",
+        "phonetic": "听力提示：mén（门，前鼻韵母 en）",
+        "audio_key": "audio/g1s2_py_13.mp3",
+        "audio_only": true,
+        "hint_after_answer": true,
+        "payload": {
+          "kind": "listening_choice",
+          "prompt": "听一听，选出你听到的音节。",
+          "hint_emoji": "🎧",
+          "options": [
+            "mén",
+            "mēn",
+            "mín",
+            "máng"
+          ],
+          "correct_index": 0
+        },
+        "explanation": "听到的是 mén（门），前鼻韵母 en。"
+      },
+      {
+        "id": "g1s2_py_14",
+        "node_id": "g1_s2_pinyin_01",
+        "speak_text": "春天",
+        "speak_lang": "zh-CN",
+        "phonetic": "跟读提示：春天 chūn tiān（前鼻韵母 en）",
+        "audio_key": "audio/g1s2_py_14.mp3",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "payload": {
+          "kind": "read_aloud",
+          "prompt": "跟读这个词语：春天（chūn tiān）。",
+          "target_text": "春天",
+          "min_score": 60
+        },
+        "explanation": "春天读 chūn tiān，注意 chūn 是翘舌音。"
       }
     ]
   },
@@ -209,7 +261,9 @@
           ],
           "correct_index": 1
         },
-        "explanation": "花 huā 由声母 h、介母 u 和韵母 a 组成，声母是 h。"
+        "explanation": "花 huā 由声母 h、介母 u 和韵母 a 组成，声母是 h。",
+        "audio_only": false,
+        "hint_after_answer": true
       },
       {
         "id": "g1s2_py_08",
@@ -230,7 +284,9 @@
           ],
           "correct_index": 1
         },
-        "explanation": "“家”读 jiā，声母 j，介母 i，韵母 a。"
+        "explanation": "“家”读 jiā，声母 j，介母 i，韵母 a。",
+        "audio_only": false,
+        "hint_after_answer": true
       },
       {
         "id": "g1s2_py_09",
@@ -251,7 +307,9 @@
           ],
           "correct_index": 0
         },
-        "explanation": "“水”读 shuǐ。i、u 并列时，声调标在后面的字母上，所以标在 i 上。"
+        "explanation": "“水”读 shuǐ。i、u 并列时，声调标在后面的字母上，所以标在 i 上。",
+        "audio_only": false,
+        "hint_after_answer": true
       },
       {
         "id": "g1s2_py_10",
@@ -272,7 +330,9 @@
           ],
           "correct_index": 0
         },
-        "explanation": "音序查字法看拼音的第一个字母，chūn 的第一个字母是 c，大写为 C。"
+        "explanation": "音序查字法看拼音的第一个字母，chūn 的第一个字母是 c，大写为 C。",
+        "audio_only": false,
+        "hint_after_answer": true
       },
       {
         "id": "g1s2_py_11",
@@ -293,7 +353,9 @@
           ],
           "correct_index": 0
         },
-        "explanation": "j、q、x、y 和 ü 相拼时，ü 上的两点要省略，写成 yue。"
+        "explanation": "j、q、x、y 和 ü 相拼时，ü 上的两点要省略，写成 yue。",
+        "audio_only": false,
+        "hint_after_answer": true
       },
       {
         "id": "g1s2_py_12",
@@ -314,7 +376,49 @@
           ],
           "correct_index": 1
         },
-        "explanation": "“云”读 yún，声调符号向上扬，是第二声。"
+        "explanation": "“云”读 yún，声调符号向上扬，是第二声。",
+        "audio_only": false,
+        "hint_after_answer": true
+      },
+      {
+        "id": "g1s2_py_15",
+        "node_id": "g1_s2_pinyin_02",
+        "speak_text": "花，花朵的花",
+        "speak_lang": "zh-CN",
+        "phonetic": "听力提示：huā（花，三拼音节）",
+        "audio_key": "audio/g1s2_py_15.mp3",
+        "audio_only": true,
+        "hint_after_answer": true,
+        "payload": {
+          "kind": "listening_choice",
+          "prompt": "听一听，选出你听到的音节。",
+          "hint_emoji": "🎧",
+          "options": [
+            "huā",
+            "hā",
+            "huá",
+            "fā"
+          ],
+          "correct_index": 0
+        },
+        "explanation": "听到的是 huā（花），声母 h、介母 u、韵母 a。"
+      },
+      {
+        "id": "g1s2_py_16",
+        "node_id": "g1_s2_pinyin_02",
+        "speak_text": "月亮",
+        "speak_lang": "zh-CN",
+        "phonetic": "跟读提示：月亮 yuè liang（ü 上两点省写）",
+        "audio_key": "audio/g1s2_py_16.mp3",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "payload": {
+          "kind": "read_aloud",
+          "prompt": "跟读这个词语：月亮（yuè liang）。",
+          "target_text": "月亮",
+          "min_score": 60
+        },
+        "explanation": "月亮读 yuè liang，yuè 中 ü 的两点省略。"
       }
     ]
   },
@@ -346,7 +450,9 @@
           ],
           "correct_index": 2
         },
-        "explanation": "“秋”表示秋天，是收获的季节。"
+        "explanation": "“秋”表示秋天，是收获的季节。",
+        "audio_only": false,
+        "hint_after_answer": true
       },
       {
         "id": "g1s2_zh_02",
@@ -367,7 +473,9 @@
           ],
           "correct_index": 0
         },
-        "explanation": "清、晴、睛都是“青”字家族的字，加上不同偏旁表示不同意思。"
+        "explanation": "清、晴、睛都是“青”字家族的字，加上不同偏旁表示不同意思。",
+        "audio_only": false,
+        "hint_after_answer": true
       },
       {
         "id": "g1s2_zh_03",
@@ -388,7 +496,9 @@
           ],
           "correct_index": 1
         },
-        "explanation": "“蜻”是虫字旁，表示它是一种小昆虫。"
+        "explanation": "“蜻”是虫字旁，表示它是一种小昆虫。",
+        "audio_only": false,
+        "hint_after_answer": true
       },
       {
         "id": "g1s2_zh_04",
@@ -411,7 +521,9 @@
             0
           ]
         },
-        "explanation": "按“谁 + 在哪里 + 做什么”的顺序：小鸟在树上唱歌。"
+        "explanation": "按“谁 + 在哪里 + 做什么”的顺序：小鸟在树上唱歌。",
+        "audio_only": false,
+        "hint_after_answer": true
       },
       {
         "id": "g1s2_zh_05",
@@ -432,7 +544,9 @@
           ],
           "correct_index": 0
         },
-        "explanation": "“早”和“晚”是一对反义词，表示时间相反。"
+        "explanation": "“早”和“晚”是一对反义词，表示时间相反。",
+        "audio_only": false,
+        "hint_after_answer": true
       },
       {
         "id": "g1s2_zh_06",
@@ -453,7 +567,32 @@
           ],
           "correct_index": 1
         },
-        "explanation": "“活泼”和“机灵”都形容有生气、灵活，意思相近。"
+        "explanation": "“活泼”和“机灵”都形容有生气、灵活，意思相近。",
+        "audio_only": false,
+        "hint_after_answer": true
+      },
+      {
+        "id": "g1s2_zh_13",
+        "node_id": "g1_s2_chinese_01",
+        "speak_text": "秋天，秋天的秋",
+        "speak_lang": "zh-CN",
+        "phonetic": "听力提示：qiū（秋）",
+        "audio_key": "audio/g1s2_zh_13.mp3",
+        "audio_only": true,
+        "hint_after_answer": true,
+        "payload": {
+          "kind": "listening_choice",
+          "prompt": "听一听，选出你听到的词语。",
+          "hint_emoji": "🎧",
+          "options": [
+            "秋",
+            "春",
+            "夏",
+            "冬"
+          ],
+          "correct_index": 0
+        },
+        "explanation": "听到的是“秋”，秋天的秋。"
       }
     ]
   },
@@ -489,7 +628,9 @@
             0
           ]
         },
-        "explanation": "《小池》诗句：泉眼无声惜细流。"
+        "explanation": "《小池》诗句：泉眼无声惜细流。",
+        "audio_only": false,
+        "hint_after_answer": true
       },
       {
         "id": "g1s2_zh_08",
@@ -510,7 +651,9 @@
           ],
           "correct_index": 0
         },
-        "explanation": "“艇”是小船，“小艇”就是小小的船。"
+        "explanation": "“艇”是小船，“小艇”就是小小的船。",
+        "audio_only": false,
+        "hint_after_answer": true
       },
       {
         "id": "g1s2_zh_09",
@@ -531,7 +674,9 @@
           ],
           "correct_index": 0
         },
-        "explanation": "“圆圆的”写的是荷叶的形状，“绿绿的”写的是颜色。"
+        "explanation": "“圆圆的”写的是荷叶的形状，“绿绿的”写的是颜色。",
+        "audio_only": false,
+        "hint_after_answer": true
       },
       {
         "id": "g1s2_zh_10",
@@ -556,7 +701,9 @@
             0
           ]
         },
-        "explanation": "按“谁和谁做什么”的顺序：小公鸡和小鸭子一起玩。"
+        "explanation": "按“谁和谁做什么”的顺序：小公鸡和小鸭子一起玩。",
+        "audio_only": false,
+        "hint_after_answer": true
       },
       {
         "id": "g1s2_zh_11",
@@ -577,7 +724,9 @@
           ],
           "correct_index": 1
         },
-        "explanation": "要下雨时空气潮湿，小虫子翅膀沾了水飞不高，燕子为了吃虫子就飞得很低。"
+        "explanation": "要下雨时空气潮湿，小虫子翅膀沾了水飞不高，燕子为了吃虫子就飞得很低。",
+        "audio_only": false,
+        "hint_after_answer": true
       },
       {
         "id": "g1s2_zh_12",
@@ -598,7 +747,32 @@
           ],
           "correct_index": 0
         },
-        "explanation": "彩虹是长条形状的，用“一条彩虹”最合适。"
+        "explanation": "彩虹是长条形状的，用“一条彩虹”最合适。",
+        "audio_only": false,
+        "hint_after_answer": true
+      },
+      {
+        "id": "g1s2_zh_14",
+        "node_id": "g1_s2_chinese_02",
+        "speak_text": "彩虹，一道彩虹",
+        "speak_lang": "zh-CN",
+        "phonetic": "听力提示：cǎi hóng（彩虹）",
+        "audio_key": "audio/g1s2_zh_14.mp3",
+        "audio_only": true,
+        "hint_after_answer": true,
+        "payload": {
+          "kind": "listening_choice",
+          "prompt": "听一听，选出你听到的词语。",
+          "hint_emoji": "🎧",
+          "options": [
+            "彩虹",
+            "荷叶",
+            "池塘",
+            "小溪"
+          ],
+          "correct_index": 0
+        },
+        "explanation": "听到的是“彩虹”，一道彩虹。"
       }
     ]
   },
@@ -630,7 +804,9 @@
           ],
           "correct_index": 1
         },
-        "explanation": "mother 是“妈妈”，father 是“爸爸”。"
+        "explanation": "mother 是“妈妈”，father 是“爸爸”。",
+        "audio_only": false,
+        "hint_after_answer": true
       },
       {
         "id": "g1s2_en_02",
@@ -651,7 +827,9 @@
           ],
           "correct_index": 1
         },
-        "explanation": "father 是“爸爸”，grandma 是“奶奶/外婆”。"
+        "explanation": "father 是“爸爸”，grandma 是“奶奶/外婆”。",
+        "audio_only": false,
+        "hint_after_answer": true
       },
       {
         "id": "g1s2_en_03",
@@ -676,7 +854,9 @@
             3
           ]
         },
-        "explanation": "英语句子顺序：This is my mother."
+        "explanation": "英语句子顺序：This is my mother.",
+        "audio_only": false,
+        "hint_after_answer": true
       },
       {
         "id": "g1s2_en_04",
@@ -697,7 +877,9 @@
           ],
           "correct_index": 0
         },
-        "explanation": "grandpa 是“爷爷/外公”，grandma 是“奶奶/外婆”。"
+        "explanation": "grandpa 是“爷爷/外公”，grandma 是“奶奶/外婆”。",
+        "audio_only": false,
+        "hint_after_answer": true
       },
       {
         "id": "g1s2_en_05",
@@ -718,7 +900,9 @@
           ],
           "correct_index": 1
         },
-        "explanation": "eye 是“眼睛”，ear 是“耳朵”。"
+        "explanation": "eye 是“眼睛”，ear 是“耳朵”。",
+        "audio_only": false,
+        "hint_after_answer": true
       },
       {
         "id": "g1s2_en_06",
@@ -741,7 +925,49 @@
             2
           ]
         },
-        "explanation": "祈使句以动词开头：Touch your nose."
+        "explanation": "祈使句以动词开头：Touch your nose.",
+        "audio_only": false,
+        "hint_after_answer": true
+      },
+      {
+        "id": "g1s2_en_13",
+        "node_id": "g1_s2_english_01",
+        "speak_text": "mother",
+        "speak_lang": "en-US",
+        "phonetic": "听力提示：mother /ˈmʌð.ər/（妈妈）",
+        "audio_key": "audio/g1s2_en_13.mp3",
+        "audio_only": true,
+        "hint_after_answer": true,
+        "payload": {
+          "kind": "listening_choice",
+          "prompt": "听一听，选出你听到的单词。",
+          "hint_emoji": "🎧",
+          "options": [
+            "father",
+            "brother",
+            "mother",
+            "sister"
+          ],
+          "correct_index": 2
+        },
+        "explanation": "听到的是 mother（妈妈），father 是爸爸，brother 是哥哥/弟弟，sister 是姐姐/妹妹。"
+      },
+      {
+        "id": "g1s2_en_14",
+        "node_id": "g1_s2_english_01",
+        "speak_text": "This is my mother.",
+        "speak_lang": "en-US",
+        "phonetic": "跟读提示：This is my mother. /ðɪs ɪz maɪ ˈmʌð.ər/（这是我的妈妈。）",
+        "audio_key": "audio/g1s2_en_14.mp3",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "payload": {
+          "kind": "read_aloud",
+          "prompt": "大声跟读下面的句子，读清楚每个单词。",
+          "target_text": "This is my mother.",
+          "min_score": 60
+        },
+        "explanation": "This is my mother. 意思是“这是我的妈妈”，注意 this 的发音。"
       }
     ]
   },
@@ -773,7 +999,9 @@
           ],
           "correct_index": 1
         },
-        "explanation": "milk 是“牛奶”，rice 是“米饭”。"
+        "explanation": "milk 是“牛奶”，rice 是“米饭”。",
+        "audio_only": false,
+        "hint_after_answer": true
       },
       {
         "id": "g1s2_en_08",
@@ -794,7 +1022,9 @@
           ],
           "correct_index": 0
         },
-        "explanation": "egg 是“鸡蛋”。"
+        "explanation": "egg 是“鸡蛋”。",
+        "audio_only": false,
+        "hint_after_answer": true
       },
       {
         "id": "g1s2_en_09",
@@ -815,7 +1045,9 @@
           ],
           "correct_index": 0
         },
-        "explanation": "bread 是“面包”，juice 是“果汁”。"
+        "explanation": "bread 是“面包”，juice 是“果汁”。",
+        "audio_only": false,
+        "hint_after_answer": true
       },
       {
         "id": "g1s2_en_10",
@@ -838,7 +1070,9 @@
             0
           ]
         },
-        "explanation": "主语 I 在前，动词 like 在后：I like juice."
+        "explanation": "主语 I 在前，动词 like 在后：I like juice.",
+        "audio_only": false,
+        "hint_after_answer": true
       },
       {
         "id": "g1s2_en_11",
@@ -859,7 +1093,9 @@
           ],
           "correct_index": 1
         },
-        "explanation": "open 是“打开”，book 是“书”。"
+        "explanation": "open 是“打开”，book 是“书”。",
+        "audio_only": false,
+        "hint_after_answer": true
       },
       {
         "id": "g1s2_en_12",
@@ -880,7 +1116,49 @@
           ],
           "correct_index": 1
         },
-        "explanation": "sit down 是“坐下”，please 表示礼貌的“请”。"
+        "explanation": "sit down 是“坐下”，please 表示礼貌的“请”。",
+        "audio_only": false,
+        "hint_after_answer": true
+      },
+      {
+        "id": "g1s2_en_15",
+        "node_id": "g1_s2_english_02",
+        "speak_text": "milk",
+        "speak_lang": "en-US",
+        "phonetic": "听力提示：milk /mɪlk/（牛奶）",
+        "audio_key": "audio/g1s2_en_15.mp3",
+        "audio_only": true,
+        "hint_after_answer": true,
+        "payload": {
+          "kind": "listening_choice",
+          "prompt": "听一听，选出你听到的单词。",
+          "hint_emoji": "🎧",
+          "options": [
+            "bread",
+            "milk",
+            "rice",
+            "juice"
+          ],
+          "correct_index": 1
+        },
+        "explanation": "听到的是 milk（牛奶），bread 是面包，rice 是米饭，juice 是果汁。"
+      },
+      {
+        "id": "g1s2_en_16",
+        "node_id": "g1_s2_english_02",
+        "speak_text": "I like juice.",
+        "speak_lang": "en-US",
+        "phonetic": "跟读提示：I like juice. /aɪ laɪk dʒuːs/（我喜欢果汁。）",
+        "audio_key": "audio/g1s2_en_16.mp3",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "payload": {
+          "kind": "read_aloud",
+          "prompt": "大声跟读下面的句子，读清楚每个单词。",
+          "target_text": "I like juice.",
+          "min_score": 60
+        },
+        "explanation": "I like juice. 意思是“我喜欢果汁”，juice 读 /dʒuːs/。"
       }
     ]
   },
@@ -912,7 +1190,9 @@
           ],
           "correct_index": 1
         },
-        "explanation": "13 - 9 用破十法：10 - 9 = 1，1 + 3 = 4。"
+        "explanation": "13 - 9 用破十法：10 - 9 = 1，1 + 3 = 4。",
+        "audio_only": false,
+        "hint_after_answer": true
       },
       {
         "id": "g1s2_ma_02",
@@ -932,7 +1212,9 @@
           ],
           "answer": 7
         },
-        "explanation": "12 - 5 用破十法：10 - 5 = 5，5 + 2 = 7，还剩 7 只。"
+        "explanation": "12 - 5 用破十法：10 - 5 = 5，5 + 2 = 7，还剩 7 只。",
+        "audio_only": false,
+        "hint_after_answer": true
       },
       {
         "id": "g1s2_ma_03",
@@ -953,7 +1235,9 @@
           ],
           "correct_index": 1
         },
-        "explanation": "10 - 8 = 2，2 + 6 = 8，所以 16 - 8 = 8。"
+        "explanation": "10 - 8 = 2，2 + 6 = 8，所以 16 - 8 = 8。",
+        "audio_only": false,
+        "hint_after_answer": true
       },
       {
         "id": "g1s2_ma_04",
@@ -974,7 +1258,9 @@
           ],
           "correct_index": 1
         },
-        "explanation": "14 - 6 = 8，可以想 6 + 8 = 14。"
+        "explanation": "14 - 6 = 8，可以想 6 + 8 = 14。",
+        "audio_only": false,
+        "hint_after_answer": true
       },
       {
         "id": "g1s2_ma_05",
@@ -995,7 +1281,9 @@
           ],
           "correct_index": 1
         },
-        "explanation": "11 - 7 = 4，因为 7 + 4 = 11。"
+        "explanation": "11 - 7 = 4，因为 7 + 4 = 11。",
+        "audio_only": false,
+        "hint_after_answer": true
       },
       {
         "id": "g1s2_ma_06",
@@ -1016,7 +1304,32 @@
           ],
           "correct_index": 0
         },
-        "explanation": "17 - 8 = 9；16 - 8 = 8；15 - 7 = 8；14 - 6 = 8。"
+        "explanation": "17 - 8 = 9；16 - 8 = 8；15 - 7 = 8；14 - 6 = 8。",
+        "audio_only": false,
+        "hint_after_answer": true
+      },
+      {
+        "id": "g1s2_ma_13",
+        "node_id": "g1_s2_math_01",
+        "speak_text": "13 减 9 等于几？",
+        "speak_lang": "zh-CN",
+        "phonetic": "听力提示：13 - 9",
+        "audio_key": "audio/g1s2_ma_13.mp3",
+        "audio_only": true,
+        "hint_after_answer": true,
+        "payload": {
+          "kind": "listening_choice",
+          "prompt": "听一听，选出正确的答案。",
+          "hint_emoji": "🎧",
+          "options": [
+            "2",
+            "3",
+            "4",
+            "5"
+          ],
+          "correct_index": 2
+        },
+        "explanation": "13 - 9 = 4，把 13 分成 10 和 3，10 - 9 = 1，1 + 3 = 4。"
       }
     ]
   },
@@ -1048,7 +1361,9 @@
           ],
           "correct_index": 0
         },
-        "explanation": "56 的十位是 5，表示 5 个十；个位是 6，表示 6 个一。"
+        "explanation": "56 的十位是 5，表示 5 个十；个位是 6，表示 6 个一。",
+        "audio_only": false,
+        "hint_after_answer": true
       },
       {
         "id": "g1s2_ma_08",
@@ -1069,7 +1384,9 @@
           ],
           "correct_index": 1
         },
-        "explanation": "39 的前面是 38，后面是 40。"
+        "explanation": "39 的前面是 38，后面是 40。",
+        "audio_only": false,
+        "hint_after_answer": true
       },
       {
         "id": "g1s2_ma_09",
@@ -1090,7 +1407,9 @@
           ],
           "correct_index": 1
         },
-        "explanation": "49 和 50 都在 48 和 51 之间，选项中只有 49 符合。"
+        "explanation": "49 和 50 都在 48 和 51 之间，选项中只有 49 符合。",
+        "audio_only": false,
+        "hint_after_answer": true
       },
       {
         "id": "g1s2_ma_10",
@@ -1111,7 +1430,9 @@
           ],
           "correct_index": 1
         },
-        "explanation": "数位从右边起：第一位是个位，第二位是十位，第三位是百位。"
+        "explanation": "数位从右边起：第一位是个位，第二位是十位，第三位是百位。",
+        "audio_only": false,
+        "hint_after_answer": true
       },
       {
         "id": "g1s2_ma_11",
@@ -1132,7 +1453,9 @@
           ],
           "correct_index": 0
         },
-        "explanation": "7 个十是 70，8 个一是 8，合起来是 78。"
+        "explanation": "7 个十是 70，8 个一是 8，合起来是 78。",
+        "audio_only": false,
+        "hint_after_answer": true
       },
       {
         "id": "g1s2_ma_12",
@@ -1153,7 +1476,32 @@
           ],
           "correct_index": 1
         },
-        "explanation": "每次多 5：35 + 5 = 40。"
+        "explanation": "每次多 5：35 + 5 = 40。",
+        "audio_only": false,
+        "hint_after_answer": true
+      },
+      {
+        "id": "g1s2_ma_14",
+        "node_id": "g1_s2_math_02",
+        "speak_text": "7 个十和 8 个一合起来是多少？",
+        "speak_lang": "zh-CN",
+        "phonetic": "听力提示：7 个十 8 个一",
+        "audio_key": "audio/g1s2_ma_14.mp3",
+        "audio_only": true,
+        "hint_after_answer": true,
+        "payload": {
+          "kind": "listening_choice",
+          "prompt": "听一听，选出正确的答案。",
+          "hint_emoji": "🎧",
+          "options": [
+            "70",
+            "78",
+            "87",
+            "15"
+          ],
+          "correct_index": 1
+        },
+        "explanation": "7 个十和 8 个一合起来是 78。"
       }
     ]
   }
