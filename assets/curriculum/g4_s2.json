@@ -1,0 +1,2025 @@
+[
+  {
+    "id": "g4s2_pinyin_01",
+    "subject": "pinyin",
+    "grade": 4,
+    "semester": 2,
+    "title": "多音字辨析（下册）",
+    "subtitle": "四年级下册常见多音字：剥、冠、强、模、塞等",
+    "xp": 25,
+    "questions": [
+      {
+        "id": "g4s2_py_01",
+        "node_id": "g4s2_pinyin_01",
+        "speak_text": "剥莲蓬",
+        "speak_lang": "zh-CN",
+        "phonetic": "提示：这里指用手或工具去掉外面的皮或壳，文读用这个音",
+        "audio_key": "audio/g4s2_py_01.mp3",
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "“剥莲蓬”的“剥”读作？",
+          "options": [
+            "bāo",
+            "bó",
+            "bō",
+            "pō"
+          ],
+          "correct_index": 2
+        },
+        "explanation": "“剥莲蓬”读 bō lián peng；“剥皮”口语中常读 bāo pí。",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "prompt_audio_key": "audio/prompt/g4s2_py_01.mp3"
+      },
+      {
+        "id": "g4s2_py_02",
+        "node_id": "g4s2_pinyin_01",
+        "speak_text": "鸡冠花",
+        "speak_lang": "zh-CN",
+        "phonetic": "提示：这里指像帽子一样长在顶上的部分",
+        "audio_key": "audio/g4s2_py_02.mp3",
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "“鸡冠花”的“冠”读作？",
+          "options": [
+            "guàn",
+            "kuān",
+            "guǎn",
+            "guān"
+          ],
+          "correct_index": 3
+        },
+        "explanation": "“鸡冠花”读 jī guān huā；“冠军”读 guàn jūn。",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "prompt_audio_key": "audio/prompt/g4s2_py_02.mp3"
+      },
+      {
+        "id": "g4s2_py_03",
+        "node_id": "g4s2_pinyin_01",
+        "speak_text": "倔强",
+        "speak_lang": "zh-CN",
+        "phonetic": "提示：这个词形容性格固执",
+        "audio_key": "audio/g4s2_py_03.mp3",
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "“倔强”的“强”读作？",
+          "options": [
+            "jiàng",
+            "jiāng",
+            "qiǎng",
+            "qiáng"
+          ],
+          "correct_index": 0
+        },
+        "explanation": "“倔强”读 jué jiàng。",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "prompt_audio_key": "audio/prompt/g4s2_py_03.mp3"
+      },
+      {
+        "id": "g4s2_py_04",
+        "node_id": "g4s2_pinyin_01",
+        "speak_text": "模样",
+        "speak_lang": "zh-CN",
+        "phonetic": "提示：这个词指人的长相或样子",
+        "audio_key": "audio/g4s2_py_04.mp3",
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "“模样”的“模”读作？",
+          "options": [
+            "mó",
+            "mú",
+            "mù",
+            "mō"
+          ],
+          "correct_index": 1
+        },
+        "explanation": "“模样”读 mú yàng；“模仿”读 mó fǎng。",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "prompt_audio_key": "audio/prompt/g4s2_py_04.mp3"
+      },
+      {
+        "id": "g4s2_py_05",
+        "node_id": "g4s2_pinyin_01",
+        "speak_text": "堵塞",
+        "speak_lang": "zh-CN",
+        "phonetic": "提示：这里表示把东西堵住，是书面语读音",
+        "audio_key": "audio/g4s2_py_05.mp3",
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "“堵塞”的“塞”读作？",
+          "options": [
+            "sāi",
+            "sài",
+            "sě",
+            "sè"
+          ],
+          "correct_index": 3
+        },
+        "explanation": "“堵塞”读 dǔ sè；“塞住”读 sāi zhù。",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "prompt_audio_key": "audio/prompt/g4s2_py_05.mp3"
+      },
+      {
+        "id": "g4s2_py_06",
+        "node_id": "g4s2_pinyin_01",
+        "speak_text": "率领",
+        "speak_lang": "zh-CN",
+        "phonetic": "提示：这里表示带领",
+        "audio_key": "audio/g4s2_py_06.mp3",
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "“率领”的“率”读作？",
+          "options": [
+            "shuái",
+            "lǜ",
+            "shuài",
+            "lù"
+          ],
+          "correct_index": 2
+        },
+        "explanation": "“率领”读 shuài lǐng；“效率”读 xiào lǜ。",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "prompt_audio_key": "audio/prompt/g4s2_py_06.mp3"
+      },
+      {
+        "id": "g4s2_py_07",
+        "node_id": "g4s2_pinyin_01",
+        "speak_text": "重荷",
+        "speak_lang": "zh-CN",
+        "phonetic": "提示：这里表示沉重的负担",
+        "audio_key": "audio/g4s2_py_07.mp3",
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "“重荷”的“荷”读作？",
+          "options": [
+            "hè",
+            "hē",
+            "huo",
+            "hé"
+          ],
+          "correct_index": 0
+        },
+        "explanation": "“重荷”读 zhòng hè；“荷花”读 hé huā。",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "prompt_audio_key": "audio/prompt/g4s2_py_07.mp3"
+      },
+      {
+        "id": "g4s2_py_08",
+        "node_id": "g4s2_pinyin_01",
+        "speak_text": "可恶",
+        "speak_lang": "zh-CN",
+        "phonetic": "提示：这个词表示令人讨厌",
+        "audio_key": "audio/g4s2_py_08.mp3",
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "“可恶”的“恶”读作？",
+          "options": [
+            "ě",
+            "wù",
+            "wū",
+            "è"
+          ],
+          "correct_index": 1
+        },
+        "explanation": "“可恶”读 kě wù；“凶恶”读 xiōng è。",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "prompt_audio_key": "audio/prompt/g4s2_py_08.mp3"
+      },
+      {
+        "id": "g4s2_py_09",
+        "node_id": "g4s2_pinyin_01",
+        "speak_text": "剥莲蓬",
+        "speak_lang": "zh-CN",
+        "phonetic": "听力提示：剥莲蓬 bō lián peng",
+        "audio_key": "audio/g4s2_py_09.mp3",
+        "payload": {
+          "kind": "listening_choice",
+          "prompt": "听一听，选出正确的答案。",
+          "hint_emoji": "🎧",
+          "options": [
+            "bāo lián peng",
+            "bō lián pén",
+            "bō lián peng",
+            "bó lián peng"
+          ],
+          "correct_index": 2
+        },
+        "explanation": "听到的是 bō lián peng（剥莲蓬）。",
+        "audio_only": true,
+        "hint_after_answer": true,
+        "play_after_answer": true
+      },
+      {
+        "id": "g4s2_py_10",
+        "node_id": "g4s2_pinyin_01",
+        "speak_text": "倔强",
+        "speak_lang": "zh-CN",
+        "phonetic": "跟读提示：倔强 jué jiàng（“强”读 jiàng）",
+        "audio_key": "audio/g4s2_py_10.mp3",
+        "payload": {
+          "kind": "read_aloud",
+          "prompt": "跟读这个词语：倔强（jué jiàng）。",
+          "target_text": "倔强",
+          "min_score": 60
+        },
+        "explanation": "“倔强”读 jué jiàng。",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "prompt_audio_key": "audio/prompt/g4s2_py_10.mp3"
+      }
+    ]
+  },
+  {
+    "id": "g4s2_pinyin_02",
+    "subject": "pinyin",
+    "grade": 4,
+    "semester": 2,
+    "title": "易错字音",
+    "subtitle": "四年级下册易读错的字音",
+    "xp": 25,
+    "questions": [
+      {
+        "id": "g4s2_py_11",
+        "node_id": "g4s2_pinyin_02",
+        "speak_text": "琥珀",
+        "speak_lang": "zh-CN",
+        "phonetic": "提示：这个字是左右结构，王字旁",
+        "audio_key": "audio/g4s2_py_11.mp3",
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "“琥珀”的“珀”读作？",
+          "options": [
+            "bó",
+            "pài",
+            "pó",
+            "pò"
+          ],
+          "correct_index": 3
+        },
+        "explanation": "“琥珀”读 hǔ pò。",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "prompt_audio_key": "audio/prompt/g4s2_py_11.mp3"
+      },
+      {
+        "id": "g4s2_py_12",
+        "node_id": "g4s2_pinyin_02",
+        "speak_text": "澎湃",
+        "speak_lang": "zh-CN",
+        "phonetic": "提示：这个词形容波浪互相撞击",
+        "audio_key": "audio/g4s2_py_12.mp3",
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "“澎湃”的“湃”读作？",
+          "options": [
+            "bài",
+            "pāi",
+            "pēn",
+            "pài"
+          ],
+          "correct_index": 3
+        },
+        "explanation": "“澎湃”读 péng pài。",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "prompt_audio_key": "audio/prompt/g4s2_py_12.mp3"
+      },
+      {
+        "id": "g4s2_py_13",
+        "node_id": "g4s2_pinyin_02",
+        "speak_text": "蜿蜒",
+        "speak_lang": "zh-CN",
+        "phonetic": "提示：这个词形容弯弯曲曲地延伸",
+        "audio_key": "audio/g4s2_py_13.mp3",
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "“蜿蜒”的“蜒”读作？",
+          "options": [
+            "tíng",
+            "yán",
+            "dàn",
+            "yǎn"
+          ],
+          "correct_index": 1
+        },
+        "explanation": "“蜿蜒”读 wān yán。",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "prompt_audio_key": "audio/prompt/g4s2_py_13.mp3"
+      },
+      {
+        "id": "g4s2_py_14",
+        "node_id": "g4s2_pinyin_02",
+        "speak_text": "哺育",
+        "speak_lang": "zh-CN",
+        "phonetic": "提示：这个词表示喂养、养育",
+        "audio_key": "audio/g4s2_py_14.mp3",
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "“哺育”的“哺”读作？",
+          "options": [
+            "pǔ",
+            "bǔ",
+            "fǔ",
+            "bù"
+          ],
+          "correct_index": 1
+        },
+        "explanation": "“哺育”读 bǔ yù。",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "prompt_audio_key": "audio/prompt/g4s2_py_14.mp3"
+      },
+      {
+        "id": "g4s2_py_15",
+        "node_id": "g4s2_pinyin_02",
+        "speak_text": "突兀",
+        "speak_lang": "zh-CN",
+        "phonetic": "提示：这个词形容高耸、突然",
+        "audio_key": "audio/g4s2_py_15.mp3",
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "“突兀”的“兀”读作？",
+          "options": [
+            "wū",
+            "wú",
+            "wù",
+            "tū"
+          ],
+          "correct_index": 2
+        },
+        "explanation": "“突兀”读 tū wù。",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "prompt_audio_key": "audio/prompt/g4s2_py_15.mp3"
+      },
+      {
+        "id": "g4s2_py_16",
+        "node_id": "g4s2_pinyin_02",
+        "speak_text": "俏丽",
+        "speak_lang": "zh-CN",
+        "phonetic": "提示：这个词形容俊俏美丽",
+        "audio_key": "audio/g4s2_py_16.mp3",
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "“俏丽”的“俏”读作？",
+          "options": [
+            "qiáo",
+            "qiāo",
+            "qiào",
+            "xiào"
+          ],
+          "correct_index": 2
+        },
+        "explanation": "“俏丽”读 qiào lì。",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "prompt_audio_key": "audio/prompt/g4s2_py_16.mp3"
+      },
+      {
+        "id": "g4s2_py_17",
+        "node_id": "g4s2_pinyin_02",
+        "speak_text": "凶恶",
+        "speak_lang": "zh-CN",
+        "phonetic": "提示：这个字表示不吉利、凶狠",
+        "audio_key": "audio/g4s2_py_17.mp3",
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "“凶恶”的“凶”读作？",
+          "options": [
+            "xiōng",
+            "xiǒng",
+            "xùn",
+            "xōng"
+          ],
+          "correct_index": 0
+        },
+        "explanation": "“凶恶”读 xiōng è。",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "prompt_audio_key": "audio/prompt/g4s2_py_17.mp3"
+      },
+      {
+        "id": "g4s2_py_18",
+        "node_id": "g4s2_pinyin_02",
+        "speak_text": "喜讯",
+        "speak_lang": "zh-CN",
+        "phonetic": "提示：这个词表示好消息",
+        "audio_key": "audio/g4s2_py_18.mp3",
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "“喜讯”的“讯”读作？",
+          "options": [
+            "xòng",
+            "xìn",
+            "shùn",
+            "xùn"
+          ],
+          "correct_index": 3
+        },
+        "explanation": "“喜讯”读 xǐ xùn。",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "prompt_audio_key": "audio/prompt/g4s2_py_18.mp3"
+      },
+      {
+        "id": "g4s2_py_19",
+        "node_id": "g4s2_pinyin_02",
+        "speak_text": "纳米技术",
+        "speak_lang": "zh-CN",
+        "phonetic": "听力提示：纳米技术 nà mǐ jì shù",
+        "audio_key": "audio/g4s2_py_19.mp3",
+        "payload": {
+          "kind": "listening_choice",
+          "prompt": "听一听，选出正确的答案。",
+          "hint_emoji": "🎧",
+          "options": [
+            "là mǐ jì shù",
+            "nà mí jì shù",
+            "nà mǐ jì shù",
+            "nà mǐ jì sù"
+          ],
+          "correct_index": 2
+        },
+        "explanation": "听到的是 nà mǐ jì shù（纳米技术）。",
+        "audio_only": true,
+        "hint_after_answer": true,
+        "play_after_answer": true
+      },
+      {
+        "id": "g4s2_py_20",
+        "node_id": "g4s2_pinyin_02",
+        "speak_text": "琥珀",
+        "speak_lang": "zh-CN",
+        "phonetic": "跟读提示：琥珀 hǔ pò",
+        "audio_key": "audio/g4s2_py_20.mp3",
+        "payload": {
+          "kind": "read_aloud",
+          "prompt": "跟读这个词语：琥珀（hǔ pò）。",
+          "target_text": "琥珀",
+          "min_score": 60
+        },
+        "explanation": "“琥珀”读 hǔ pò。",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "prompt_audio_key": "audio/prompt/g4s2_py_20.mp3"
+      }
+    ]
+  },
+  {
+    "id": "g4s2_chinese_01",
+    "subject": "chinese",
+    "grade": 4,
+    "semester": 2,
+    "title": "古诗与田园",
+    "subtitle": "《宿新市徐公店》《四时田园杂兴》《清平乐·村居》",
+    "xp": 25,
+    "questions": [
+      {
+        "id": "g4s2_zh_01",
+        "node_id": "g4s2_chinese_01",
+        "speak_text": "杨万里",
+        "speak_lang": "zh-CN",
+        "phonetic": "提示：他是南宋诗人，曾写过“小荷才露尖尖角”",
+        "audio_key": "audio/g4s2_zh_01.mp3",
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "《宿新市徐公店》的作者是？",
+          "options": [
+            "李白",
+            "杨万里",
+            "辛弃疾",
+            "范成大"
+          ],
+          "correct_index": 1
+        },
+        "explanation": "《宿新市徐公店》是宋代杨万里的作品。",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "prompt_audio_key": "audio/prompt/g4s2_zh_01.mp3"
+      },
+      {
+        "id": "g4s2_zh_02",
+        "node_id": "g4s2_chinese_01",
+        "speak_text": "篱落疏疏一径深，树头新绿未成阴",
+        "speak_lang": "zh-CN",
+        "phonetic": "提示：它围在院子或菜地旁边",
+        "audio_key": "audio/g4s2_zh_02.mp3",
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "“篱落疏疏一径深，树头新绿未成阴。”中“篱落”指的是？",
+          "options": [
+            "小路",
+            "菜园",
+            "村庄",
+            "篱笆"
+          ],
+          "correct_index": 3
+        },
+        "explanation": "“篱落”就是篱笆。",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "prompt_audio_key": "audio/prompt/g4s2_zh_02.mp3"
+      },
+      {
+        "id": "g4s2_zh_03",
+        "node_id": "g4s2_chinese_01",
+        "speak_text": "儿童急走追黄蝶，飞入菜花无处寻",
+        "speak_lang": "zh-CN",
+        "phonetic": "提示：古文中有些词的意思和现在不同",
+        "audio_key": "audio/g4s2_zh_03.mp3",
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "“儿童急走追黄蝶，飞入菜花无处寻。”中“走”的意思是？",
+          "options": [
+            "走路",
+            "跑",
+            "行走",
+            "离开"
+          ],
+          "correct_index": 1
+        },
+        "explanation": "“走”在古文里是“跑”的意思。",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "prompt_audio_key": "audio/prompt/g4s2_zh_03.mp3"
+      },
+      {
+        "id": "g4s2_zh_04",
+        "node_id": "g4s2_chinese_01",
+        "speak_text": "范成大",
+        "speak_lang": "zh-CN",
+        "phonetic": "提示：他是南宋诗人，写过一组描写田园四季的诗",
+        "audio_key": "audio/g4s2_zh_04.mp3",
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "《四时田园杂兴（其二十五）》的作者是？",
+          "options": [
+            "杨万里",
+            "苏轼",
+            "范成大",
+            "辛弃疾"
+          ],
+          "correct_index": 2
+        },
+        "explanation": "《四时田园杂兴》是宋代范成大的作品。",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "prompt_audio_key": "audio/prompt/g4s2_zh_04.mp3"
+      },
+      {
+        "id": "g4s2_zh_05",
+        "node_id": "g4s2_chinese_01",
+        "speak_text": "梅子金黄杏子肥，麦花雪白菜花稀",
+        "speak_lang": "zh-CN",
+        "phonetic": "提示：梅子黄熟、麦花开放是在什么季节",
+        "audio_key": "audio/g4s2_zh_05.mp3",
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "“梅子金黄杏子肥，麦花雪白菜花稀。”描写的季节是？",
+          "options": [
+            "寒冬",
+            "早春",
+            "初夏",
+            "深秋"
+          ],
+          "correct_index": 2
+        },
+        "explanation": "诗中梅子黄熟、麦花雪白，描写的是初夏景色。",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "prompt_audio_key": "audio/prompt/g4s2_zh_05.mp3"
+      },
+      {
+        "id": "g4s2_zh_06",
+        "node_id": "g4s2_chinese_01",
+        "speak_text": "清平乐·村居",
+        "speak_lang": "zh-CN",
+        "phonetic": "提示：词的前面部分常常是固定的曲调名称",
+        "audio_key": "audio/g4s2_zh_06.mp3",
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "《清平乐·村居》中“清平乐”是？",
+          "options": [
+            "作者",
+            "地名",
+            "词牌名",
+            "题目"
+          ],
+          "correct_index": 2
+        },
+        "explanation": "“清平乐”是词牌名，“村居”才是题目。",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "prompt_audio_key": "audio/prompt/g4s2_zh_06.mp3"
+      },
+      {
+        "id": "g4s2_zh_07",
+        "node_id": "g4s2_chinese_01",
+        "speak_text": "最喜小儿亡赖，溪头卧剥莲蓬",
+        "speak_lang": "zh-CN",
+        "phonetic": "提示：诗人用喜爱的语气写小儿子",
+        "audio_key": "audio/g4s2_zh_07.mp3",
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "“最喜小儿亡赖，溪头卧剥莲蓬。”中“亡赖”的意思是？",
+          "options": [
+            "没有依赖",
+            "顽皮、淘气",
+            "不听话",
+            "生活困难"
+          ],
+          "correct_index": 1
+        },
+        "explanation": "“亡赖”在这里指顽皮、淘气，带有喜爱之情。",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "prompt_audio_key": "audio/prompt/g4s2_zh_07.mp3"
+      },
+      {
+        "id": "g4s2_zh_08",
+        "node_id": "g4s2_chinese_01",
+        "speak_text": "儿童急走追黄蝶，飞入菜花无处寻。",
+        "speak_lang": "zh-CN",
+        "phonetic": "读音提示：ér tóng jí zǒu zhuī huáng dié fēi rù cài huā wú chù xún",
+        "audio_key": "audio/g4s2_zh_08.mp3",
+        "payload": {
+          "kind": "word_order",
+          "prompt": "把《宿新市徐公店》的诗句按顺序排好",
+          "tokens": [
+            "儿童",
+            "菜花",
+            "飞入",
+            "无处寻",
+            "追黄蝶",
+            "急走"
+          ],
+          "correct_order": [
+            0,
+            5,
+            4,
+            2,
+            1,
+            3
+          ]
+        },
+        "explanation": "这是《宿新市徐公店》的后两句。",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "prompt_audio_key": "audio/prompt/g4s2_zh_08.mp3"
+      },
+      {
+        "id": "g4s2_zh_09",
+        "node_id": "g4s2_chinese_01",
+        "speak_text": "梅子金黄杏子肥",
+        "speak_lang": "zh-CN",
+        "phonetic": "听力提示：梅子金黄杏子肥",
+        "audio_key": "audio/g4s2_zh_09.mp3",
+        "payload": {
+          "kind": "listening_choice",
+          "prompt": "听一听，选出正确的答案。",
+          "hint_emoji": "🎧",
+          "options": [
+            "麦花雪白菜花稀",
+            "日长篱落无人过",
+            "梅子金黄杏子肥",
+            "惟有蜻蜓蛱蝶飞"
+          ],
+          "correct_index": 2
+        },
+        "explanation": "听到的是《四时田园杂兴》中的“梅子金黄杏子肥”。",
+        "audio_only": true,
+        "hint_after_answer": true,
+        "play_after_answer": true
+      },
+      {
+        "id": "g4s2_zh_10",
+        "node_id": "g4s2_chinese_01",
+        "speak_text": "小小的天窗是你唯一的慰藉。",
+        "speak_lang": "zh-CN",
+        "phonetic": "读音提示：xiǎo xiǎo de tiān chuāng shì nǐ wéi yī de wèi jiè",
+        "audio_key": "audio/g4s2_zh_10.mp3",
+        "payload": {
+          "kind": "word_order",
+          "prompt": "把《天窗》中的句子按顺序排好",
+          "tokens": [
+            "你",
+            "天窗",
+            "唯一的",
+            "慰藉",
+            "是",
+            "小小的"
+          ],
+          "correct_order": [
+            5,
+            1,
+            4,
+            0,
+            2,
+            3
+          ]
+        },
+        "explanation": "这是《天窗》中表达情感的句子。",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "prompt_audio_key": "audio/prompt/g4s2_zh_10.mp3"
+      }
+    ]
+  },
+  {
+    "id": "g4s2_chinese_02",
+    "subject": "chinese",
+    "grade": 4,
+    "semester": 2,
+    "title": "科普与人物",
+    "subtitle": "《琥珀》《小英雄雨来》《囊萤夜读》《铁杵成针》",
+    "xp": 25,
+    "questions": [
+      {
+        "id": "g4s2_zh_11",
+        "node_id": "g4s2_chinese_02",
+        "speak_text": "琥珀",
+        "speak_lang": "zh-CN",
+        "phonetic": "提示：科学家看到琥珀里的小虫，想象了它形成的过程",
+        "audio_key": "audio/g4s2_zh_11.mp3",
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "《琥珀》一文中，科学家根据琥珀的样子推测出了？",
+          "options": [
+            "琥珀的市场价格",
+            "琥珀的制作方法",
+            "琥珀的化学成分",
+            "故事发生的经过"
+          ],
+          "correct_index": 3
+        },
+        "explanation": "科学家根据琥珀的样子推测出了很久以前故事发生的经过。",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "prompt_audio_key": "audio/prompt/g4s2_zh_11.mp3"
+      },
+      {
+        "id": "g4s2_zh_12",
+        "node_id": "g4s2_chinese_02",
+        "speak_text": "飞向蓝天的恐龙",
+        "speak_lang": "zh-CN",
+        "phonetic": "提示：课文标题就给出了线索",
+        "audio_key": "audio/g4s2_zh_12.mp3",
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "《飞向蓝天的恐龙》中，科学家认为鸟类是由哪类动物演化而来的？",
+          "options": [
+            "鱼类",
+            "恐龙",
+            "昆虫",
+            "两栖动物"
+          ],
+          "correct_index": 1
+        },
+        "explanation": "科学家认为鸟类是由恐龙中的一支演化而来的。",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "prompt_audio_key": "audio/prompt/g4s2_zh_12.mp3"
+      },
+      {
+        "id": "g4s2_zh_13",
+        "node_id": "g4s2_chinese_02",
+        "speak_text": "纳米",
+        "speak_lang": "zh-CN",
+        "phonetic": "提示：纳米比毫米还要小得多得多",
+        "audio_key": "audio/g4s2_zh_13.mp3",
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "“纳米”是一个非常小的长度单位，1 纳米等于多少米？",
+          "options": [
+            "一百分之一米",
+            "十亿分之一米",
+            "一百万分之一米",
+            "一万分之一米"
+          ],
+          "correct_index": 1
+        },
+        "explanation": "1 纳米等于十亿分之一米，即 10⁻⁹ 米。",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "prompt_audio_key": "audio/prompt/g4s2_zh_13.mp3"
+      },
+      {
+        "id": "g4s2_zh_14",
+        "node_id": "g4s2_chinese_02",
+        "speak_text": "小英雄雨来",
+        "speak_lang": "zh-CN",
+        "phonetic": "提示：雨来是抗日战争时期晋察冀边区的少年",
+        "audio_key": "audio/g4s2_zh_14.mp3",
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "《小英雄雨来》的故事发生在哪里？",
+          "options": [
+            "陕北延安",
+            "东北雪原",
+            "晋察冀边区芦花村",
+            "江南水乡"
+          ],
+          "correct_index": 2
+        },
+        "explanation": "故事发生在晋察冀边区的芦花村。",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "prompt_audio_key": "audio/prompt/g4s2_zh_14.mp3"
+      },
+      {
+        "id": "g4s2_zh_15",
+        "node_id": "g4s2_chinese_02",
+        "speak_text": "黄继光",
+        "speak_lang": "zh-CN",
+        "phonetic": "提示：他参加了抗美援朝战争",
+        "audio_key": "audio/g4s2_zh_15.mp3",
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "《黄继光》中，黄继光是一位？",
+          "options": [
+            "志愿军战士",
+            "解放军战士",
+            "少先队员",
+            "民兵"
+          ],
+          "correct_index": 0
+        },
+        "explanation": "黄继光是中国人民志愿军战士。",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "prompt_audio_key": "audio/prompt/g4s2_zh_15.mp3"
+      },
+      {
+        "id": "g4s2_zh_16",
+        "node_id": "g4s2_chinese_02",
+        "speak_text": "囊萤夜读",
+        "speak_lang": "zh-CN",
+        "phonetic": "提示：古人晚上读书没有灯，会想什么办法",
+        "audio_key": "audio/g4s2_zh_16.mp3",
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "“囊萤夜读”中，“囊萤”指的是？",
+          "options": [
+            "在萤火虫下玩耍",
+            "把萤火虫放进水里",
+            "用萤火虫做灯笼卖",
+            "用袋子装萤火虫照明"
+          ],
+          "correct_index": 3
+        },
+        "explanation": "“囊萤”指用袋子装萤火虫来照明读书。",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "prompt_audio_key": "audio/prompt/g4s2_zh_16.mp3"
+      },
+      {
+        "id": "g4s2_zh_17",
+        "node_id": "g4s2_chinese_02",
+        "speak_text": "铁杵成针",
+        "speak_lang": "zh-CN",
+        "phonetic": "提示：这个故事赞美坚持不懈的精神",
+        "audio_key": "audio/g4s2_zh_17.mp3",
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "“铁杵成针”的故事告诉我们？",
+          "options": [
+            "只要功夫深，铁杵磨成针",
+            "做事要讲究速度",
+            "要多交朋友",
+            "要爱惜工具"
+          ],
+          "correct_index": 0
+        },
+        "explanation": "铁杵成针比喻只要有毅力，肯下功夫，就能成功。",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "prompt_audio_key": "audio/prompt/g4s2_zh_17.mp3"
+      },
+      {
+        "id": "g4s2_zh_18",
+        "node_id": "g4s2_chinese_02",
+        "speak_text": "铁杵成针",
+        "speak_lang": "zh-CN",
+        "phonetic": "提示：老妇人手里的东西又粗又长",
+        "audio_key": "audio/g4s2_zh_18.mp3",
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "《铁杵成针》中，李白在溪边遇到一位老妇人正在？",
+          "options": [
+            "种菜",
+            "洗衣服",
+            "钓鱼",
+            "磨铁杵"
+          ],
+          "correct_index": 3
+        },
+        "explanation": "李白遇到老妇人正在磨一根铁杵。",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "prompt_audio_key": "audio/prompt/g4s2_zh_18.mp3"
+      },
+      {
+        "id": "g4s2_zh_19",
+        "node_id": "g4s2_chinese_02",
+        "speak_text": "囊萤夜读",
+        "speak_lang": "zh-CN",
+        "phonetic": "听力提示：囊萤夜读 náng yíng yè dú",
+        "audio_key": "audio/g4s2_zh_19.mp3",
+        "payload": {
+          "kind": "listening_choice",
+          "prompt": "听一听，选出正确的答案。",
+          "hint_emoji": "🎧",
+          "options": [
+            "凿壁偷光",
+            "囊萤夜读",
+            "闻鸡起舞",
+            "悬梁刺股"
+          ],
+          "correct_index": 1
+        },
+        "explanation": "听到的是成语“囊萤夜读”。",
+        "audio_only": true,
+        "hint_after_answer": true,
+        "play_after_answer": true
+      },
+      {
+        "id": "g4s2_zh_20",
+        "node_id": "g4s2_chinese_02",
+        "speak_text": "太白感其意，还卒业。",
+        "speak_lang": "zh-CN",
+        "phonetic": "读音提示：tài bái gǎn qí yì huán zú yè",
+        "audio_key": "audio/g4s2_zh_20.mp3",
+        "payload": {
+          "kind": "word_order",
+          "prompt": "把文言句子按顺序排好",
+          "tokens": [
+            "感其意",
+            "卒业",
+            "还",
+            "太白"
+          ],
+          "correct_order": [
+            3,
+            0,
+            2,
+            1
+          ]
+        },
+        "explanation": "这是《铁杵成针》的结尾句，意思是李白被她的精神感动，回去完成了学业。",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "prompt_audio_key": "audio/prompt/g4s2_zh_20.mp3"
+      }
+    ]
+  },
+  {
+    "id": "g4s2_english_01",
+    "subject": "english",
+    "grade": 4,
+    "semester": 2,
+    "title": "My School & Weather",
+    "subtitle": "四年级下册 Unit 1–3：学校、时间与天气",
+    "xp": 25,
+    "questions": [
+      {
+        "id": "g4s2_en_01",
+        "node_id": "g4s2_english_01",
+        "speak_text": "teachers' office",
+        "speak_lang": "en-US",
+        "phonetic": "提示：teachers 是“老师们”",
+        "audio_key": "audio/g4s2_en_01.mp3",
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "“teachers' office” 的意思是？",
+          "options": [
+            "音乐教室",
+            "图书馆",
+            "教室",
+            "教师办公室"
+          ],
+          "correct_index": 3
+        },
+        "explanation": "teachers' office 意为“教师办公室”。",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "prompt_audio_key": "audio/prompt/g4s2_en_01.mp3"
+      },
+      {
+        "id": "g4s2_en_02",
+        "node_id": "g4s2_english_01",
+        "speak_text": "Where is the teachers' office? It's on the second floor.",
+        "speak_lang": "en-US",
+        "phonetic": "提示：问地点用 It's on the... floor",
+        "audio_key": "audio/g4s2_en_02.mp3",
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "“Where is the teachers' office?” 的正确回答是？",
+          "options": [
+            "It's a teachers' office.",
+            "It's on the second floor.",
+            "Yes, it is.",
+            "They're on the second floor."
+          ],
+          "correct_index": 1
+        },
+        "explanation": "问办公室在哪里，用 It's on the second floor. 回答。",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "prompt_audio_key": "audio/prompt/g4s2_en_02.mp3"
+      },
+      {
+        "id": "g4s2_en_03",
+        "node_id": "g4s2_english_01",
+        "speak_text": "first floor",
+        "speak_lang": "en-US",
+        "phonetic": "提示：first 是“第一”",
+        "audio_key": "audio/g4s2_en_03.mp3",
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "“first floor” 指的是？",
+          "options": [
+            "顶楼",
+            "二楼",
+            "三楼",
+            "一楼"
+          ],
+          "correct_index": 3
+        },
+        "explanation": "first floor 在美式英语中指一楼。",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "prompt_audio_key": "audio/prompt/g4s2_en_03.mp3"
+      },
+      {
+        "id": "g4s2_en_04",
+        "node_id": "g4s2_english_01",
+        "speak_text": "This is our library.",
+        "speak_lang": "en-US",
+        "phonetic": "提示：介绍某处时用 This is...",
+        "audio_key": "audio/g4s2_en_04.mp3",
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "想表达“这是我们的图书馆”，可以说？",
+          "options": [
+            "Is this a library?",
+            "Where is the library?",
+            "That is a classroom.",
+            "This is our library."
+          ],
+          "correct_index": 3
+        },
+        "explanation": "“这是我们的图书馆”英文是 This is our library.",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "prompt_audio_key": "audio/prompt/g4s2_en_04.mp3"
+      },
+      {
+        "id": "g4s2_en_05",
+        "node_id": "g4s2_english_01",
+        "speak_text": "music room",
+        "speak_lang": "en-US",
+        "phonetic": "提示：music 是“音乐”",
+        "audio_key": "audio/g4s2_en_05.mp3",
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "“music room” 的意思是？",
+          "options": [
+            "音乐教室",
+            "计算机房",
+            "体育馆",
+            "美术教室"
+          ],
+          "correct_index": 0
+        },
+        "explanation": "music room 意为“音乐教室”。",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "prompt_audio_key": "audio/prompt/g4s2_en_05.mp3"
+      },
+      {
+        "id": "g4s2_en_06",
+        "node_id": "g4s2_english_01",
+        "speak_text": "Do you have a library?",
+        "speak_lang": "en-US",
+        "phonetic": "提示：问句用 do 提问，就用 do 回答",
+        "audio_key": "audio/g4s2_en_06.mp3",
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "“Do you have a library?” 的肯定回答是？",
+          "options": [
+            "Yes, I am.",
+            "Yes, they do.",
+            "Yes, it is.",
+            "Yes, we do."
+          ],
+          "correct_index": 3
+        },
+        "explanation": "Do you...? 的肯定回答是 Yes, we do.（或 Yes, I do.）。",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "prompt_audio_key": "audio/prompt/g4s2_en_06.mp3"
+      },
+      {
+        "id": "g4s2_en_07",
+        "node_id": "g4s2_english_01",
+        "speak_text": "next to",
+        "speak_lang": "en-US",
+        "phonetic": "提示：next 表示“紧挨着”",
+        "audio_key": "audio/g4s2_en_07.mp3",
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "“next to” 的意思是？",
+          "options": [
+            "在……下面",
+            "在……上面",
+            "在……旁边",
+            "在……里面"
+          ],
+          "correct_index": 2
+        },
+        "explanation": "next to 意为“在……旁边”。",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "prompt_audio_key": "audio/prompt/g4s2_en_07.mp3"
+      },
+      {
+        "id": "g4s2_en_08",
+        "node_id": "g4s2_english_01",
+        "speak_text": "It is on the second floor.",
+        "speak_lang": "en-US",
+        "phonetic": "提示：on the second floor 表示“在二楼”",
+        "audio_key": "audio/g4s2_en_08.mp3",
+        "payload": {
+          "kind": "word_order",
+          "prompt": "按顺序拼出句子：“它在二楼。”",
+          "tokens": [
+            "is",
+            "on",
+            "floor",
+            "the",
+            "second",
+            "It"
+          ],
+          "correct_order": [
+            5,
+            0,
+            1,
+            3,
+            4,
+            2
+          ]
+        },
+        "explanation": "“它在二楼。”的英文是 It is on the second floor.",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "prompt_audio_key": "audio/prompt/g4s2_en_08.mp3"
+      },
+      {
+        "id": "g4s2_en_09",
+        "node_id": "g4s2_english_01",
+        "speak_text": "library",
+        "speak_lang": "en-US",
+        "phonetic": "听力提示：library /ˈlaɪbrəri/（图书馆）",
+        "audio_key": "audio/g4s2_en_09.mp3",
+        "payload": {
+          "kind": "listening_choice",
+          "prompt": "听一听，选出正确的答案。",
+          "hint_emoji": "🎧",
+          "options": [
+            "library",
+            "playground",
+            "art room",
+            "teachers' office"
+          ],
+          "correct_index": 0
+        },
+        "explanation": "听到的是 library（图书馆）。",
+        "audio_only": true,
+        "hint_after_answer": true,
+        "play_after_answer": true
+      },
+      {
+        "id": "g4s2_en_10",
+        "node_id": "g4s2_english_01",
+        "speak_text": "Where is the teachers' office?",
+        "speak_lang": "en-US",
+        "phonetic": "跟读提示：Where is the teachers' office?（教师办公室在哪里？）",
+        "audio_key": "audio/g4s2_en_10.mp3",
+        "payload": {
+          "kind": "read_aloud",
+          "prompt": "大声跟读这个句子：Where is the teachers' office?",
+          "target_text": "Where is the teachers' office?",
+          "min_score": 60
+        },
+        "explanation": "Where is the teachers' office? 意为“教师办公室在哪里？”。",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "prompt_audio_key": "audio/prompt/g4s2_en_10.mp3"
+      }
+    ]
+  },
+  {
+    "id": "g4s2_english_02",
+    "subject": "english",
+    "grade": 4,
+    "semester": 2,
+    "title": "At the Farm & Shopping",
+    "subtitle": "四年级下册 Unit 4–6：农场、衣服与购物",
+    "xp": 25,
+    "questions": [
+      {
+        "id": "g4s2_en_11",
+        "node_id": "g4s2_english_02",
+        "speak_text": "tomatoes",
+        "speak_lang": "en-US",
+        "phonetic": "提示：tomato 的复数形式",
+        "audio_key": "audio/g4s2_en_11.mp3",
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "“tomatoes” 的意思是？",
+          "options": [
+            "胡萝卜",
+            "豆角",
+            "土豆",
+            "西红柿"
+          ],
+          "correct_index": 3
+        },
+        "explanation": "tomatoes 意为“西红柿”。",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "prompt_audio_key": "audio/prompt/g4s2_en_11.mp3"
+      },
+      {
+        "id": "g4s2_en_12",
+        "node_id": "g4s2_english_02",
+        "speak_text": "Are these carrots?",
+        "speak_lang": "en-US",
+        "phonetic": "提示：these 是复数，回答用 they",
+        "audio_key": "audio/g4s2_en_12.mp3",
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "“Are these carrots?” 的正确回答是？",
+          "options": [
+            "Yes, it is.",
+            "No, these aren't.",
+            "Yes, these are.",
+            "Yes, they are."
+          ],
+          "correct_index": 3
+        },
+        "explanation": "Are these...? 的肯定回答是 Yes, they are.",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "prompt_audio_key": "audio/prompt/g4s2_en_12.mp3"
+      },
+      {
+        "id": "g4s2_en_13",
+        "node_id": "g4s2_english_02",
+        "speak_text": "What are these?",
+        "speak_lang": "en-US",
+        "phonetic": "提示：问复数物体是什么，用 They're...",
+        "audio_key": "audio/g4s2_en_13.mp3",
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "“What are these?” 的正确回答是？",
+          "options": [
+            "These are horse.",
+            "It's a horse.",
+            "Yes, they are.",
+            "They're horses."
+          ],
+          "correct_index": 3
+        },
+        "explanation": "What are these? 用 They're... 回答。",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "prompt_audio_key": "audio/prompt/g4s2_en_13.mp3"
+      },
+      {
+        "id": "g4s2_en_14",
+        "node_id": "g4s2_english_02",
+        "speak_text": "green beans",
+        "speak_lang": "en-US",
+        "phonetic": "提示：green 是“绿色”，beans 是“豆”",
+        "audio_key": "audio/g4s2_en_14.mp3",
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "“green beans” 指的是？",
+          "options": [
+            "豆角",
+            "绿豆",
+            "豌豆",
+            "青豆"
+          ],
+          "correct_index": 0
+        },
+        "explanation": "green beans 意为“豆角”。",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "prompt_audio_key": "audio/prompt/g4s2_en_14.mp3"
+      },
+      {
+        "id": "g4s2_en_15",
+        "node_id": "g4s2_english_02",
+        "speak_text": "How many horses do you have?",
+        "speak_lang": "en-US",
+        "phonetic": "提示：How many 用来问数量",
+        "audio_key": "audio/g4s2_en_15.mp3",
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "“How many horses do you have?” 的意思是？",
+          "options": [
+            "这些马怎么样？",
+            "你有马吗？",
+            "马在哪儿？",
+            "你有多少匹马？"
+          ],
+          "correct_index": 3
+        },
+        "explanation": "How many horses do you have? 意为“你有多少匹马？”。",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "prompt_audio_key": "audio/prompt/g4s2_en_15.mp3"
+      },
+      {
+        "id": "g4s2_en_16",
+        "node_id": "g4s2_english_02",
+        "speak_text": "The potatoes are big.",
+        "speak_lang": "en-US",
+        "phonetic": "提示：potato 是土豆，big 是大",
+        "audio_key": "audio/g4s2_en_16.mp3",
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "“The potatoes are big.” 的意思是？",
+          "options": [
+            "这些西红柿很大。",
+            "这些土豆很大。",
+            "这些土豆很小。",
+            "这些土豆很好吃。"
+          ],
+          "correct_index": 1
+        },
+        "explanation": "The potatoes are big. 意为“这些土豆很大”。",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "prompt_audio_key": "audio/prompt/g4s2_en_16.mp3"
+      },
+      {
+        "id": "g4s2_en_17",
+        "node_id": "g4s2_english_02",
+        "speak_text": "hen",
+        "speak_lang": "en-US",
+        "phonetic": "提示：农场里下蛋的家禽",
+        "audio_key": "audio/g4s2_en_17.mp3",
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "“hen” 指的是？",
+          "options": [
+            "鹅",
+            "母鸡",
+            "公鸡",
+            "鸭子"
+          ],
+          "correct_index": 1
+        },
+        "explanation": "hen 意为“母鸡”。",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "prompt_audio_key": "audio/prompt/g4s2_en_17.mp3"
+      },
+      {
+        "id": "g4s2_en_18",
+        "node_id": "g4s2_english_02",
+        "speak_text": "Are these tomatoes?",
+        "speak_lang": "en-US",
+        "phonetic": "提示：一般疑问句把 Are 放在句首",
+        "audio_key": "audio/g4s2_en_18.mp3",
+        "payload": {
+          "kind": "word_order",
+          "prompt": "按顺序拼出句子：“这些是西红柿吗？”",
+          "tokens": [
+            "these",
+            "tomatoes",
+            "Are"
+          ],
+          "correct_order": [
+            2,
+            0,
+            1
+          ]
+        },
+        "explanation": "“这些是西红柿吗？”的英文是 Are these tomatoes?",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "prompt_audio_key": "audio/prompt/g4s2_en_18.mp3"
+      },
+      {
+        "id": "g4s2_en_19",
+        "node_id": "g4s2_english_02",
+        "speak_text": "carrot",
+        "speak_lang": "en-US",
+        "phonetic": "听力提示：carrot /ˈkærət/（胡萝卜）",
+        "audio_key": "audio/g4s2_en_19.mp3",
+        "payload": {
+          "kind": "listening_choice",
+          "prompt": "听一听，选出正确的答案。",
+          "hint_emoji": "🎧",
+          "options": [
+            "onion",
+            "tomato",
+            "potato",
+            "carrot"
+          ],
+          "correct_index": 3
+        },
+        "explanation": "听到的是 carrot（胡萝卜）。",
+        "audio_only": true,
+        "hint_after_answer": true,
+        "play_after_answer": true
+      },
+      {
+        "id": "g4s2_en_20",
+        "node_id": "g4s2_english_02",
+        "speak_text": "Are these carrots?",
+        "speak_lang": "en-US",
+        "phonetic": "跟读提示：Are these carrots?（这些是胡萝卜吗？）",
+        "audio_key": "audio/g4s2_en_20.mp3",
+        "payload": {
+          "kind": "read_aloud",
+          "prompt": "大声跟读这个句子：Are these carrots?",
+          "target_text": "Are these carrots?",
+          "min_score": 60
+        },
+        "explanation": "Are these carrots? 意为“这些是胡萝卜吗？”。",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "prompt_audio_key": "audio/prompt/g4s2_en_20.mp3"
+      }
+    ]
+  },
+  {
+    "id": "g4s2_math_01",
+    "subject": "math",
+    "grade": 4,
+    "semester": 2,
+    "title": "四则运算与运算定律",
+    "subtitle": "四则混合运算、运算定律与解决问题",
+    "xp": 25,
+    "questions": [
+      {
+        "id": "g4s2_ma_01",
+        "node_id": "g4s2_math_01",
+        "speak_text": "120 减 30 乘 2 等于多少？",
+        "speak_lang": "zh-CN",
+        "phonetic": "提示：先算乘法，再算减法",
+        "audio_key": "audio/g4s2_ma_01.mp3",
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "计算：120 - 30 × 2 = ?",
+          "options": [
+            "120",
+            "180",
+            "90",
+            "60"
+          ],
+          "correct_index": 3
+        },
+        "explanation": "先算 30 × 2 = 60，再算 120 - 60 = 60。",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": false,
+        "prompt_audio_key": "audio/prompt/g4s2_ma_01.mp3"
+      },
+      {
+        "id": "g4s2_ma_02",
+        "node_id": "g4s2_math_01",
+        "speak_text": "括号里 36 加 64，再除以 4，等于多少？",
+        "speak_lang": "zh-CN",
+        "phonetic": "提示：有括号要先算括号里面的",
+        "audio_key": "audio/g4s2_ma_02.mp3",
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "计算：(36 + 64) ÷ 4 = ?",
+          "options": [
+            "16",
+            "36",
+            "100",
+            "25"
+          ],
+          "correct_index": 3
+        },
+        "explanation": "先算 36 + 64 = 100，再算 100 ÷ 4 = 25。",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": false,
+        "prompt_audio_key": "audio/prompt/g4s2_ma_02.mp3"
+      },
+      {
+        "id": "g4s2_ma_03",
+        "node_id": "g4s2_math_01",
+        "speak_text": "25 乘 17 乘 4 等于多少？",
+        "speak_lang": "zh-CN",
+        "phonetic": "提示：先算 25 × 4 = 100 更简便",
+        "audio_key": "audio/g4s2_ma_03.mp3",
+        "payload": {
+          "kind": "math_input",
+          "prompt": "25 × 17 × 4 = ?",
+          "choices": [
+            1700,
+            1500,
+            170,
+            1600
+          ],
+          "answer": 1700
+        },
+        "explanation": "25 × 17 × 4 = (25 × 4) × 17 = 100 × 17 = 1700。",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": false,
+        "prompt_audio_key": "audio/prompt/g4s2_ma_03.mp3"
+      },
+      {
+        "id": "g4s2_ma_04",
+        "node_id": "g4s2_math_01",
+        "speak_text": "102 乘 45 等于多少？",
+        "speak_lang": "zh-CN",
+        "phonetic": "提示：把 102 看成 100 + 2",
+        "audio_key": "audio/g4s2_ma_04.mp3",
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "102 × 45 = ?",
+          "options": [
+            "4590",
+            "4690",
+            "4950",
+            "4500"
+          ],
+          "correct_index": 0
+        },
+        "explanation": "102 × 45 = 100 × 45 + 2 × 45 = 4500 + 90 = 4590。",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": false,
+        "prompt_audio_key": "audio/prompt/g4s2_ma_04.mp3"
+      },
+      {
+        "id": "g4s2_ma_05",
+        "node_id": "g4s2_math_01",
+        "speak_text": "下面哪个算式运用了乘法分配律？",
+        "speak_lang": "zh-CN",
+        "phonetic": "提示：乘法分配律是一个数乘两个数的和",
+        "audio_key": "audio/g4s2_ma_05.mp3",
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "下面哪个算式运用了乘法分配律？",
+          "options": [
+            "25 × 4 × 8 = 25 × 8 × 4",
+            "25 + 4 + 8 = 25 + 8 + 4",
+            "25 × (4 + 8) = 25 × 4 + 25 × 8",
+            "25 × (4 + 8) = 25 × 4 + 8"
+          ],
+          "correct_index": 2
+        },
+        "explanation": "乘法分配律：a × (b + c) = a × b + a × c。",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": false,
+        "prompt_audio_key": "audio/prompt/g4s2_ma_05.mp3"
+      },
+      {
+        "id": "g4s2_ma_06",
+        "node_id": "g4s2_math_01",
+        "speak_text": "学校组织 12 个班去春游，每班 45 人，一共有多少人？",
+        "speak_lang": "zh-CN",
+        "phonetic": "提示：求 12 个 45 是多少，用乘法",
+        "audio_key": "audio/g4s2_ma_06.mp3",
+        "payload": {
+          "kind": "math_input",
+          "prompt": "学校组织 12 个班去春游，每班 45 人，一共有多少人？",
+          "choices": [
+            450,
+            504,
+            540,
+            560
+          ],
+          "answer": 540
+        },
+        "explanation": "45 × 12 = 540（人）。",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": false,
+        "prompt_audio_key": "audio/prompt/g4s2_ma_06.mp3"
+      },
+      {
+        "id": "g4s2_ma_07",
+        "node_id": "g4s2_math_01",
+        "speak_text": "一本书有 240 页，小明每天看 15 页，多少天可以看完？",
+        "speak_lang": "zh-CN",
+        "phonetic": "提示：用总页数除以每天看的页数",
+        "audio_key": "audio/g4s2_ma_07.mp3",
+        "payload": {
+          "kind": "math_input",
+          "prompt": "一本书有 240 页，小明每天看 15 页，多少天可以看完？",
+          "choices": [
+            15,
+            17,
+            14,
+            16
+          ],
+          "answer": 16
+        },
+        "explanation": "240 ÷ 15 = 16（天）。",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": false,
+        "prompt_audio_key": "audio/prompt/g4s2_ma_07.mp3"
+      },
+      {
+        "id": "g4s2_ma_08",
+        "node_id": "g4s2_math_01",
+        "speak_text": "0 除以任何不是 0 的数，商是多少？",
+        "speak_lang": "zh-CN",
+        "phonetic": "提示：0 个东西平均分，每份还是 0",
+        "audio_key": "audio/g4s2_ma_08.mp3",
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "0 除以任何不是 0 的数，商是？",
+          "options": [
+            "1",
+            "不能计算",
+            "任何数",
+            "0"
+          ],
+          "correct_index": 3
+        },
+        "explanation": "0 除以任何不是 0 的数都得 0。",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": false,
+        "prompt_audio_key": "audio/prompt/g4s2_ma_08.mp3"
+      },
+      {
+        "id": "g4s2_ma_09",
+        "node_id": "g4s2_math_01",
+        "speak_text": "300 除以 25 等于多少？",
+        "speak_lang": "zh-CN",
+        "phonetic": "听力提示：300 ÷ 25",
+        "audio_key": "audio/g4s2_ma_09.mp3",
+        "payload": {
+          "kind": "listening_choice",
+          "prompt": "听一听，选出正确的答案。",
+          "hint_emoji": "🎧",
+          "options": [
+            "12",
+            "10",
+            "20",
+            "15"
+          ],
+          "correct_index": 0
+        },
+        "explanation": "300 ÷ 25 = 12。",
+        "audio_only": true,
+        "hint_after_answer": true,
+        "play_after_answer": true
+      },
+      {
+        "id": "g4s2_ma_10",
+        "node_id": "g4s2_math_01",
+        "speak_text": "没有括号的加减算式要按什么顺序计算？",
+        "speak_lang": "zh-CN",
+        "phonetic": "提示：同级运算的顺序",
+        "audio_key": "audio/g4s2_ma_10.mp3",
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "在一个没有括号的算式里，如果只有加、减法，要（ ）计算。",
+          "options": [
+            "从右往左",
+            "先算加法",
+            "任意顺序",
+            "从左往右"
+          ],
+          "correct_index": 3
+        },
+        "explanation": "只有加减法或只有乘除法时，要从左往右依次计算。",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": false,
+        "prompt_audio_key": "audio/prompt/g4s2_ma_10.mp3"
+      }
+    ]
+  },
+  {
+    "id": "g4s2_math_02",
+    "subject": "math",
+    "grade": 4,
+    "semester": 2,
+    "title": "小数与三角形",
+    "subtitle": "小数的意义和性质、小数加减法、三角形",
+    "xp": 25,
+    "questions": [
+      {
+        "id": "g4s2_ma_11",
+        "node_id": "g4s2_math_02",
+        "speak_text": "零点五表示几个零点一？",
+        "speak_lang": "zh-CN",
+        "phonetic": "提示：一位小数的计数单位是 0.1",
+        "audio_key": "audio/g4s2_ma_11.mp3",
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "0.5 表示（ ）个 0.1",
+          "options": [
+            "1",
+            "50",
+            "5",
+            "0.5"
+          ],
+          "correct_index": 2
+        },
+        "explanation": "0.5 表示 5 个 0.1。",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": false,
+        "prompt_audio_key": "audio/prompt/g4s2_ma_11.mp3"
+      },
+      {
+        "id": "g4s2_ma_12",
+        "node_id": "g4s2_math_02",
+        "speak_text": "3.25 和 3.205 哪个大？",
+        "speak_lang": "zh-CN",
+        "phonetic": "提示：先比较整数部分，再比较十分位、百分位",
+        "audio_key": "audio/g4s2_ma_12.mp3",
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "比较大小：3.25 ○ 3.205",
+          "options": [
+            ">",
+            "=",
+            "无法比较",
+            "<"
+          ],
+          "correct_index": 0
+        },
+        "explanation": "3.25 的百分位是 5，3.205 的百分位是 0，所以 3.25 > 3.205。",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": false,
+        "prompt_audio_key": "audio/prompt/g4s2_ma_12.mp3"
+      },
+      {
+        "id": "g4s2_ma_13",
+        "node_id": "g4s2_math_02",
+        "speak_text": "把 3.6 扩大到原来的 10 倍是多少？",
+        "speak_lang": "zh-CN",
+        "phonetic": "提示：小数点向右移动一位",
+        "audio_key": "audio/g4s2_ma_13.mp3",
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "把 3.6 扩大到原来的 10 倍，结果是？",
+          "options": [
+            "0.36",
+            "36",
+            "3.60",
+            "360"
+          ],
+          "correct_index": 1
+        },
+        "explanation": "3.6 × 10 = 36。",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": false,
+        "prompt_audio_key": "audio/prompt/g4s2_ma_13.mp3"
+      },
+      {
+        "id": "g4s2_ma_14",
+        "node_id": "g4s2_math_02",
+        "speak_text": "2.4 加 1.35 等于多少？",
+        "speak_lang": "zh-CN",
+        "phonetic": "提示：把小数点对齐再相加",
+        "audio_key": "audio/g4s2_ma_14.mp3",
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "计算：2.4 + 1.35 = ?",
+          "options": [
+            "4.75",
+            "3.39",
+            "3.75",
+            "2.59"
+          ],
+          "correct_index": 2
+        },
+        "explanation": "2.40 + 1.35 = 3.75。",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": false,
+        "prompt_audio_key": "audio/prompt/g4s2_ma_14.mp3"
+      },
+      {
+        "id": "g4s2_ma_15",
+        "node_id": "g4s2_math_02",
+        "speak_text": "4.8 减 1.2 等于多少？",
+        "speak_lang": "zh-CN",
+        "phonetic": "提示：小数点对齐，从末位减起",
+        "audio_key": "audio/g4s2_ma_15.mp3",
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "4.8 减去 1.2 的差是？",
+          "options": [
+            "3.6",
+            "4.0",
+            "3.4",
+            "2.6"
+          ],
+          "correct_index": 0
+        },
+        "explanation": "4.8 - 1.2 = 3.6。",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": false,
+        "prompt_audio_key": "audio/prompt/g4s2_ma_15.mp3"
+      },
+      {
+        "id": "g4s2_ma_16",
+        "node_id": "g4s2_math_02",
+        "speak_text": "三角形三个内角的和是多少度？",
+        "speak_lang": "zh-CN",
+        "phonetic": "提示：把三角形三个角拼在一起正好是一个平角",
+        "audio_key": "audio/g4s2_ma_16.mp3",
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "三角形三个内角的和是？",
+          "options": [
+            "90°",
+            "180°",
+            "270°",
+            "360°"
+          ],
+          "correct_index": 1
+        },
+        "explanation": "三角形内角和是 180°。",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": false,
+        "prompt_audio_key": "audio/prompt/g4s2_ma_16.mp3"
+      },
+      {
+        "id": "g4s2_ma_17",
+        "node_id": "g4s2_math_02",
+        "speak_text": "一个三角形有两个角都是 60 度，它是什么三角形？",
+        "speak_lang": "zh-CN",
+        "phonetic": "提示：先算出第三个角也是 60°",
+        "audio_key": "audio/g4s2_ma_17.mp3",
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "一个三角形有两个角都是 60°，这个三角形是？",
+          "options": [
+            "直角三角形",
+            "钝角三角形",
+            "等边三角形",
+            "等腰直角三角形"
+          ],
+          "correct_index": 2
+        },
+        "explanation": "第三个角是 180° - 60° - 60° = 60°，三个角都相等，是等边三角形。",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": false,
+        "prompt_audio_key": "audio/prompt/g4s2_ma_17.mp3"
+      },
+      {
+        "id": "g4s2_ma_18",
+        "node_id": "g4s2_math_02",
+        "speak_text": "小于 90 度的角叫什么角？",
+        "speak_lang": "zh-CN",
+        "phonetic": "提示：按角的大小分类",
+        "audio_key": "audio/g4s2_ma_18.mp3",
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "小于 90° 的角叫做？",
+          "options": [
+            "直角",
+            "平角",
+            "锐角",
+            "钝角"
+          ],
+          "correct_index": 2
+        },
+        "explanation": "小于 90° 的角叫做锐角。",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": false,
+        "prompt_audio_key": "audio/prompt/g4s2_ma_18.mp3"
+      },
+      {
+        "id": "g4s2_ma_19",
+        "node_id": "g4s2_math_02",
+        "speak_text": "1.2 加 0.8 等于多少？",
+        "speak_lang": "zh-CN",
+        "phonetic": "听力提示：1.2 + 0.8",
+        "audio_key": "audio/g4s2_ma_19.mp3",
+        "payload": {
+          "kind": "listening_choice",
+          "prompt": "听一听，选出正确的答案。",
+          "hint_emoji": "🎧",
+          "options": [
+            "20",
+            "1.4",
+            "2",
+            "0.10"
+          ],
+          "correct_index": 2
+        },
+        "explanation": "1.2 + 0.8 = 2。",
+        "audio_only": true,
+        "hint_after_answer": true,
+        "play_after_answer": true
+      },
+      {
+        "id": "g4s2_ma_20",
+        "node_id": "g4s2_math_02",
+        "speak_text": "小数加减法计算时要把什么对齐？",
+        "speak_lang": "zh-CN",
+        "phonetic": "提示：相同数位要对齐",
+        "audio_key": "audio/g4s2_ma_20.mp3",
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "小数加减法计算时，要把（ ）对齐。",
+          "options": [
+            "第一个数字",
+            "最高位",
+            "末位",
+            "小数点"
+          ],
+          "correct_index": 3
+        },
+        "explanation": "小数加减法要把小数点对齐，也就是相同数位对齐。",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": false,
+        "prompt_audio_key": "audio/prompt/g4s2_ma_20.mp3"
+      }
+    ]
+  }
+]

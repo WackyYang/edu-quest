@@ -46,4 +46,4 @@ jobs:
           bytes=$(find "$PUB" -name '*.wasm' -exec stat -c%s {} \; | awk '{sum+=$1} END {print sum}')
           echo "total wasm bytes: $bytes"
           echo "static audio files: $(find "$PUB/audio" -type f | wc -l)"
-          test "$bytes" -lt 3145728
+          test "$bytes" -lt 4194304

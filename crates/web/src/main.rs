@@ -60,6 +60,42 @@ const BANKS: &[Bank] = &[
         emoji: "🌾",
         json: include_str!("../../../assets/curriculum/g3_s2.json"),
     },
+    Bank {
+        id: "g4_s1",
+        label: "四年级上册",
+        emoji: "🍂",
+        json: include_str!("../../../assets/curriculum/g4_s1.json"),
+    },
+    Bank {
+        id: "g4_s2",
+        label: "四年级下册",
+        emoji: "🌼",
+        json: include_str!("../../../assets/curriculum/g4_s2.json"),
+    },
+    Bank {
+        id: "g5_s1",
+        label: "五年级上册",
+        emoji: "🌲",
+        json: include_str!("../../../assets/curriculum/g5_s1.json"),
+    },
+    Bank {
+        id: "g5_s2",
+        label: "五年级下册",
+        emoji: "⛰️",
+        json: include_str!("../../../assets/curriculum/g5_s2.json"),
+    },
+    Bank {
+        id: "g6_s1",
+        label: "六年级上册",
+        emoji: "🚀",
+        json: include_str!("../../../assets/curriculum/g6_s1.json"),
+    },
+    Bank {
+        id: "g6_s2",
+        label: "六年级下册",
+        emoji: "🎓",
+        json: include_str!("../../../assets/curriculum/g6_s2.json"),
+    },
 ];
 
 fn load_bank_index() -> usize {
@@ -443,22 +479,32 @@ fn App() -> Element {
                                         div { class: "text-sm font-extrabold text-slate-700", "🎒 选择课本" }
                                         span { class: "text-xs font-bold text-slate-400", "每册进度分别保存" }
                                     }
-                                    div { class: "grid grid-cols-2 sm:grid-cols-3 gap-2.5",
-                                        for (idx, b) in BANKS.iter().enumerate() {
-                                            {
-                                                let selected = *bank_index.read() == idx;
-                                                let cls = if selected {
-                                                    "py-3.5 px-3 rounded-2xl border-2 border-[#1cb0f6] bg-sky-50 text-[#0284c7] font-extrabold flex flex-col items-center gap-1 shadow-sm cursor-pointer"
-                                                } else {
-                                                    "py-3.5 px-3 rounded-2xl border-2 border-slate-200 bg-white hover:bg-slate-50 text-slate-600 font-extrabold flex flex-col items-center gap-1 cursor-pointer"
-                                                };
-                                                rsx! {
-                                                    button {
-                                                        key: "{b.id}",
-                                                        class: "{cls}",
-                                                        onclick: move |_| switch_bank(idx),
-                                                        span { class: "text-2xl", "{b.emoji}" }
-                                                        span { class: "text-sm", "{b.label}" }
+                                    div { class: "space-y-2",
+                                        for (gi, pair) in BANKS.chunks(2).enumerate() {
+                                            div { key: "grade-{gi}", class: "flex items-center gap-2",
+                                                span { class: "w-14 shrink-0 text-center text-xs font-extrabold text-slate-400", "{gi + 1}年级" }
+                                                div { class: "grid grid-cols-2 gap-2 flex-1",
+                                                    for (offset, b) in pair.iter().enumerate() {
+                                                        {
+                                                            let idx = gi * 2 + offset;
+                                                            let selected = *bank_index.read() == idx;
+                                                            let cls = if selected {
+                                                                "py-2.5 px-3 rounded-2xl border-2 border-[#1cb0f6] bg-sky-50 text-[#0284c7] font-extrabold flex items-center justify-center gap-1.5 shadow-sm cursor-pointer"
+                                                            } else {
+                                                                "py-2.5 px-3 rounded-2xl border-2 border-slate-200 bg-white hover:bg-slate-50 text-slate-600 font-extrabold flex items-center justify-center gap-1.5 cursor-pointer"
+                                                            };
+                                                            let sem = if offset == 0 { "上册" } else { "下册" };
+                                                            rsx! {
+                                                                button {
+                                                                    key: "{b.id}",
+                                                                    class: "{cls}",
+                                                                    title: "{b.label}",
+                                                                    onclick: move |_| switch_bank(idx),
+                                                                    span { class: "text-xl", "{b.emoji}" }
+                                                                    span { class: "text-sm", "{sem}" }
+                                                                }
+                                                            }
+                                                        }
                                                     }
                                                 }
                                             }

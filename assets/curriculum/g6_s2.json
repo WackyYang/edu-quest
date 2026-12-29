@@ -1,0 +1,2013 @@
+[
+  {
+    "id": "g6s2_pinyin_01",
+    "subject": "pinyin",
+    "grade": 6,
+    "semester": 2,
+    "title": "多音字辨析（下册）",
+    "subtitle": "六年级下册常见多音字：薄、着、折、散、缝等",
+    "xp": 25,
+    "questions": [
+      {
+        "id": "g6s2_py_01",
+        "node_id": "g6s2_pinyin_01",
+        "speak_text": "单薄",
+        "speak_lang": "zh-CN",
+        "phonetic": "提示：这里表示身体瘦弱或力量不雄厚",
+        "audio_key": "audio/g6s2_py_01.mp3",
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "“单薄”的“薄”读作？",
+          "options": [
+            "bò",
+            "báo",
+            "bō",
+            "bó"
+          ],
+          "correct_index": 3
+        },
+        "explanation": "“单薄”读 dān bó；“薄纸”读 báo zhǐ。",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "prompt_audio_key": "audio/prompt/g6s2_py_01.mp3"
+      },
+      {
+        "id": "g6s2_py_02",
+        "node_id": "g6s2_pinyin_01",
+        "speak_text": "着火",
+        "speak_lang": "zh-CN",
+        "phonetic": "提示：这里表示燃烧起来",
+        "audio_key": "audio/g6s2_py_02.mp3",
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "“着火”的“着”读作？",
+          "options": [
+            "zhe",
+            "zháo",
+            "zhāo",
+            "zhuó"
+          ],
+          "correct_index": 1
+        },
+        "explanation": "“着火”读 zháo huǒ；“穿着”读 chuān zhuó。",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "prompt_audio_key": "audio/prompt/g6s2_py_02.mp3"
+      },
+      {
+        "id": "g6s2_py_03",
+        "node_id": "g6s2_pinyin_01",
+        "speak_text": "折本",
+        "speak_lang": "zh-CN",
+        "phonetic": "提示：这里表示亏本、赔钱",
+        "audio_key": "audio/g6s2_py_03.mp3",
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "“折本”的“折”读作？",
+          "options": [
+            "zhē",
+            "shé",
+            "shē",
+            "zhé"
+          ],
+          "correct_index": 1
+        },
+        "explanation": "“折本”读 shé běn；“折断”读 zhé duàn。",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "prompt_audio_key": "audio/prompt/g6s2_py_03.mp3"
+      },
+      {
+        "id": "g6s2_py_04",
+        "node_id": "g6s2_pinyin_01",
+        "speak_text": "散步",
+        "speak_lang": "zh-CN",
+        "phonetic": "提示：这里表示分开、分散",
+        "audio_key": "audio/g6s2_py_04.mp3",
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "“散步”的“散”读作？",
+          "options": [
+            "sǎn",
+            "sān",
+            "sàn",
+            "shàn"
+          ],
+          "correct_index": 2
+        },
+        "explanation": "“散步”读 sàn bù；“松散”读 sōng sǎn。",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "prompt_audio_key": "audio/prompt/g6s2_py_04.mp3"
+      },
+      {
+        "id": "g6s2_py_05",
+        "node_id": "g6s2_pinyin_01",
+        "speak_text": "缝补",
+        "speak_lang": "zh-CN",
+        "phonetic": "提示：这里表示用针线连接",
+        "audio_key": "audio/g6s2_py_05.mp3",
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "“缝补”的“缝”读作？",
+          "options": [
+            "fèng",
+            "fěn",
+            "fēng",
+            "féng"
+          ],
+          "correct_index": 3
+        },
+        "explanation": "“缝补”读 féng bǔ；“门缝”读 mén fèng。",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "prompt_audio_key": "audio/prompt/g6s2_py_05.mp3"
+      },
+      {
+        "id": "g6s2_py_06",
+        "node_id": "g6s2_pinyin_01",
+        "speak_text": "划船",
+        "speak_lang": "zh-CN",
+        "phonetic": "提示：这里表示用桨拨水前进",
+        "audio_key": "audio/g6s2_py_06.mp3",
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "“划船”的“划”读作？",
+          "options": [
+            "huá",
+            "huā",
+            "huà",
+            "huǎ"
+          ],
+          "correct_index": 0
+        },
+        "explanation": "“划船”读 huá chuán；“计划”读 jì huà。",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "prompt_audio_key": "audio/prompt/g6s2_py_06.mp3"
+      },
+      {
+        "id": "g6s2_py_07",
+        "node_id": "g6s2_pinyin_01",
+        "speak_text": "更新",
+        "speak_lang": "zh-CN",
+        "phonetic": "提示：这里表示改变、更换",
+        "audio_key": "audio/g6s2_py_07.mp3",
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "“更新”的“更”读作？",
+          "options": [
+            "gěng",
+            "gèng",
+            "jīng",
+            "gēng"
+          ],
+          "correct_index": 3
+        },
+        "explanation": "“更新”读 gēng xīn；“更好”读 gèng hǎo。",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "prompt_audio_key": "audio/prompt/g6s2_py_07.mp3"
+      },
+      {
+        "id": "g6s2_py_08",
+        "node_id": "g6s2_pinyin_01",
+        "speak_text": "咽喉",
+        "speak_lang": "zh-CN",
+        "phonetic": "提示：这里指口腔和食道之间的部位",
+        "audio_key": "audio/g6s2_py_08.mp3",
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "“咽喉”的“咽”读作？",
+          "options": [
+            "yuān",
+            "yè",
+            "yān",
+            "yàn"
+          ],
+          "correct_index": 2
+        },
+        "explanation": "“咽喉”读 yān hóu；“吞咽”读 tūn yàn。",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "prompt_audio_key": "audio/prompt/g6s2_py_08.mp3"
+      },
+      {
+        "id": "g6s2_py_09",
+        "node_id": "g6s2_pinyin_01",
+        "speak_text": "着火",
+        "speak_lang": "zh-CN",
+        "phonetic": "听力提示：着火 zháo huǒ",
+        "audio_key": "audio/g6s2_py_09.mp3",
+        "payload": {
+          "kind": "listening_choice",
+          "prompt": "听一听，选出正确的答案。",
+          "hint_emoji": "🎧",
+          "options": [
+            "zhāo huǒ",
+            "zhe huǒ",
+            "zhuó huǒ",
+            "zháo huǒ"
+          ],
+          "correct_index": 3
+        },
+        "explanation": "听到的是 zháo huǒ（着火）。",
+        "audio_only": true,
+        "hint_after_answer": true,
+        "play_after_answer": true
+      },
+      {
+        "id": "g6s2_py_10",
+        "node_id": "g6s2_pinyin_01",
+        "speak_text": "单薄",
+        "speak_lang": "zh-CN",
+        "phonetic": "跟读提示：单薄 dān bó（“薄”读 bó）",
+        "audio_key": "audio/g6s2_py_10.mp3",
+        "payload": {
+          "kind": "read_aloud",
+          "prompt": "跟读这个词语：单薄（dān bó）。",
+          "target_text": "单薄",
+          "min_score": 60
+        },
+        "explanation": "“单薄”读 dān bó。",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "prompt_audio_key": "audio/prompt/g6s2_py_10.mp3"
+      }
+    ]
+  },
+  {
+    "id": "g6s2_pinyin_02",
+    "subject": "pinyin",
+    "grade": 6,
+    "semester": 2,
+    "title": "易错字音与成语",
+    "subtitle": "六年级下册易读错的字音与成语",
+    "xp": 25,
+    "questions": [
+      {
+        "id": "g6s2_py_11",
+        "node_id": "g6s2_pinyin_02",
+        "speak_text": "锲而不舍",
+        "speak_lang": "zh-CN",
+        "phonetic": "提示：这个词表示雕刻不停，比喻坚持",
+        "audio_key": "audio/g6s2_py_11.mp3",
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "“锲而不舍”的“锲”读作？",
+          "options": [
+            "qì",
+            "qiè",
+            "jiè",
+            "xiē"
+          ],
+          "correct_index": 1
+        },
+        "explanation": "“锲而不舍”读 qiè ér bù shě。",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "prompt_audio_key": "audio/prompt/g6s2_py_11.mp3"
+      },
+      {
+        "id": "g6s2_py_12",
+        "node_id": "g6s2_pinyin_02",
+        "speak_text": "见微知著",
+        "speak_lang": "zh-CN",
+        "phonetic": "提示：这里表示明显、显著",
+        "audio_key": "audio/g6s2_py_12.mp3",
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "“见微知著”的“著”读作？",
+          "options": [
+            "zháo",
+            "zhù",
+            "zhuó",
+            "zhe"
+          ],
+          "correct_index": 1
+        },
+        "explanation": "“见微知著”读 jiàn wēi zhī zhù。",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "prompt_audio_key": "audio/prompt/g6s2_py_12.mp3"
+      },
+      {
+        "id": "g6s2_py_13",
+        "node_id": "g6s2_pinyin_02",
+        "speak_text": "司空见惯",
+        "speak_lang": "zh-CN",
+        "phonetic": "提示：这个词表示看惯了就不觉得奇怪",
+        "audio_key": "audio/g6s2_py_13.mp3",
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "“司空见惯”的“惯”读作？",
+          "options": [
+            "kuàn",
+            "guān",
+            "guàn",
+            "guǎn"
+          ],
+          "correct_index": 2
+        },
+        "explanation": "“司空见惯”读 sī kōng jiàn guàn。",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "prompt_audio_key": "audio/prompt/g6s2_py_13.mp3"
+      },
+      {
+        "id": "g6s2_py_14",
+        "node_id": "g6s2_pinyin_02",
+        "speak_text": "旖旎",
+        "speak_lang": "zh-CN",
+        "phonetic": "提示：这个词形容风景柔美",
+        "audio_key": "audio/g6s2_py_14.mp3",
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "“旖旎”的“旎”读作？",
+          "options": [
+            "ní",
+            "nǐ",
+            "yǐ",
+            "nì"
+          ],
+          "correct_index": 1
+        },
+        "explanation": "“旖旎”读 yǐ nǐ。",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "prompt_audio_key": "audio/prompt/g6s2_py_14.mp3"
+      },
+      {
+        "id": "g6s2_py_15",
+        "node_id": "g6s2_pinyin_02",
+        "speak_text": "婆娑",
+        "speak_lang": "zh-CN",
+        "phonetic": "提示：这个词形容枝叶或舞姿盘旋的样子",
+        "audio_key": "audio/g6s2_py_15.mp3",
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "“婆娑”的“娑”读作？",
+          "options": [
+            "shā",
+            "cuō",
+            "sā",
+            "suō"
+          ],
+          "correct_index": 3
+        },
+        "explanation": "“婆娑”读 pó suō。",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "prompt_audio_key": "audio/prompt/g6s2_py_15.mp3"
+      },
+      {
+        "id": "g6s2_py_16",
+        "node_id": "g6s2_pinyin_02",
+        "speak_text": "追根求源",
+        "speak_lang": "zh-CN",
+        "phonetic": "提示：这个词表示追问事情的根源",
+        "audio_key": "audio/g6s2_py_16.mp3",
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "“追根求源”的“源”读作？",
+          "options": [
+            "yuǎn",
+            "yuán",
+            "huán",
+            "yán"
+          ],
+          "correct_index": 1
+        },
+        "explanation": "“追根求源”读 zhuī gēn qiú yuán。",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "prompt_audio_key": "audio/prompt/g6s2_py_16.mp3"
+      },
+      {
+        "id": "g6s2_py_17",
+        "node_id": "g6s2_pinyin_02",
+        "speak_text": "专心致志",
+        "speak_lang": "zh-CN",
+        "phonetic": "提示：这个词表示一心一意",
+        "audio_key": "audio/g6s2_py_17.mp3",
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "“专心致志”的“致”读作？",
+          "options": [
+            "zì",
+            "zhǐ",
+            "zhì",
+            "zhí"
+          ],
+          "correct_index": 2
+        },
+        "explanation": "“专心致志”读 zhuān xīn zhì zhì。",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "prompt_audio_key": "audio/prompt/g6s2_py_17.mp3"
+      },
+      {
+        "id": "g6s2_py_18",
+        "node_id": "g6s2_pinyin_02",
+        "speak_text": "清澈",
+        "speak_lang": "zh-CN",
+        "phonetic": "提示：这个词形容水清而透明",
+        "audio_key": "audio/g6s2_py_18.mp3",
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "“清澈”的“澈”读作？",
+          "options": [
+            "zhé",
+            "chè",
+            "chē",
+            "cè"
+          ],
+          "correct_index": 1
+        },
+        "explanation": "“清澈”读 qīng chè。",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "prompt_audio_key": "audio/prompt/g6s2_py_18.mp3"
+      },
+      {
+        "id": "g6s2_py_19",
+        "node_id": "g6s2_pinyin_02",
+        "speak_text": "锲而不舍",
+        "speak_lang": "zh-CN",
+        "phonetic": "听力提示：锲而不舍 qiè ér bù shě",
+        "audio_key": "audio/g6s2_py_19.mp3",
+        "payload": {
+          "kind": "listening_choice",
+          "prompt": "听一听，选出正确的答案。",
+          "hint_emoji": "🎧",
+          "options": [
+            "qiè ér bù shě",
+            "xiè ér bù shě",
+            "qì ér bù shě",
+            "qiè ér bù shé"
+          ],
+          "correct_index": 0
+        },
+        "explanation": "听到的是 qiè ér bù shě（锲而不舍）。",
+        "audio_only": true,
+        "hint_after_answer": true,
+        "play_after_answer": true
+      },
+      {
+        "id": "g6s2_py_20",
+        "node_id": "g6s2_pinyin_02",
+        "speak_text": "见微知著",
+        "speak_lang": "zh-CN",
+        "phonetic": "跟读提示：见微知著 jiàn wēi zhī zhù",
+        "audio_key": "audio/g6s2_py_20.mp3",
+        "payload": {
+          "kind": "read_aloud",
+          "prompt": "跟读这个词语：见微知著（jiàn wēi zhī zhù）。",
+          "target_text": "见微知著",
+          "min_score": 60
+        },
+        "explanation": "“见微知著”读 jiàn wēi zhī zhù。",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "prompt_audio_key": "audio/prompt/g6s2_py_20.mp3"
+      }
+    ]
+  },
+  {
+    "id": "g6s2_chinese_01",
+    "subject": "chinese",
+    "grade": 6,
+    "semester": 2,
+    "title": "古诗与民俗",
+    "subtitle": "《寒食》《迢迢牵牛星》《十五夜望月》与《北京的春节》等",
+    "xp": 25,
+    "questions": [
+      {
+        "id": "g6s2_zh_01",
+        "node_id": "g6s2_chinese_01",
+        "speak_text": "韩翃",
+        "speak_lang": "zh-CN",
+        "phonetic": "提示：他是唐代诗人，“春城无处不飞花”出自他笔下",
+        "audio_key": "audio/g6s2_zh_01.mp3",
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "《寒食》的作者是？",
+          "options": [
+            "杜甫",
+            "韩翃",
+            "王建",
+            "韩愈"
+          ],
+          "correct_index": 1
+        },
+        "explanation": "《寒食》是唐代韩翃的作品。",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "prompt_audio_key": "audio/prompt/g6s2_zh_01.mp3"
+      },
+      {
+        "id": "g6s2_zh_02",
+        "node_id": "g6s2_chinese_01",
+        "speak_text": "春城无处不飞花，寒食东风御柳斜",
+        "speak_lang": "zh-CN",
+        "phonetic": "提示：长安是唐朝的都城",
+        "audio_key": "audio/g6s2_zh_02.mp3",
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "“春城无处不飞花，寒食东风御柳斜。”中“春城”指的是？",
+          "options": [
+            "边塞小城",
+            "一个叫春城的地方",
+            "春天的京城",
+            "春天的城市"
+          ],
+          "correct_index": 2
+        },
+        "explanation": "“春城”指春天的京城（长安）。",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "prompt_audio_key": "audio/prompt/g6s2_zh_02.mp3"
+      },
+      {
+        "id": "g6s2_zh_03",
+        "node_id": "g6s2_chinese_01",
+        "speak_text": "《迢迢牵牛星》",
+        "speak_lang": "zh-CN",
+        "phonetic": "提示：这是汉代的一组五言诗",
+        "audio_key": "audio/g6s2_zh_03.mp3",
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "《迢迢牵牛星》选自？",
+          "options": [
+            "《古诗十九首》",
+            "《乐府诗集》",
+            "《诗经》",
+            "《楚辞》"
+          ],
+          "correct_index": 0
+        },
+        "explanation": "《迢迢牵牛星》选自《古诗十九首》。",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "prompt_audio_key": "audio/prompt/g6s2_zh_03.mp3"
+      },
+      {
+        "id": "g6s2_zh_04",
+        "node_id": "g6s2_chinese_01",
+        "speak_text": "盈盈一水间，脉脉不得语",
+        "speak_lang": "zh-CN",
+        "phonetic": "提示：诗题中有“牵牛星”",
+        "audio_key": "audio/g6s2_zh_04.mp3",
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "“盈盈一水间，脉脉不得语。”写的是哪两个人物？",
+          "options": [
+            "梁山伯和祝英台",
+            "牛郎和织女",
+            "许仙和白娘子",
+            "嫦娥和后羿"
+          ],
+          "correct_index": 1
+        },
+        "explanation": "这两句写的是隔着银河相望的牛郎和织女。",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "prompt_audio_key": "audio/prompt/g6s2_zh_04.mp3"
+      },
+      {
+        "id": "g6s2_zh_05",
+        "node_id": "g6s2_chinese_01",
+        "speak_text": "王建",
+        "speak_lang": "zh-CN",
+        "phonetic": "提示：他是唐代诗人，这首诗写中秋月夜",
+        "audio_key": "audio/g6s2_zh_05.mp3",
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "《十五夜望月》的作者是？",
+          "options": [
+            "杜甫",
+            "王建",
+            "韩翃",
+            "苏轼"
+          ],
+          "correct_index": 1
+        },
+        "explanation": "《十五夜望月》是唐代王建的作品。",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "prompt_audio_key": "audio/prompt/g6s2_zh_05.mp3"
+      },
+      {
+        "id": "g6s2_zh_06",
+        "node_id": "g6s2_chinese_01",
+        "speak_text": "老舍",
+        "speak_lang": "zh-CN",
+        "phonetic": "提示：他还写了《草原》《猫》",
+        "audio_key": "audio/g6s2_zh_06.mp3",
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "《北京的春节》的作者是？",
+          "options": [
+            "冰心",
+            "沈从文",
+            "叶圣陶",
+            "老舍"
+          ],
+          "correct_index": 3
+        },
+        "explanation": "《北京的春节》是老舍的散文。",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "prompt_audio_key": "audio/prompt/g6s2_zh_06.mp3"
+      },
+      {
+        "id": "g6s2_zh_07",
+        "node_id": "g6s2_chinese_01",
+        "speak_text": "沈从文",
+        "speak_lang": "zh-CN",
+        "phonetic": "提示：他创作了《边城》",
+        "audio_key": "audio/g6s2_zh_07.mp3",
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "《腊八粥》的作者是？",
+          "options": [
+            "汪曾祺",
+            "沈从文",
+            "萧红",
+            "老舍"
+          ],
+          "correct_index": 1
+        },
+        "explanation": "《腊八粥》是沈从文的作品。",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "prompt_audio_key": "audio/prompt/g6s2_zh_07.mp3"
+      },
+      {
+        "id": "g6s2_zh_08",
+        "node_id": "g6s2_chinese_01",
+        "speak_text": "春城无处不飞花",
+        "speak_lang": "zh-CN",
+        "phonetic": "读音提示：chūn chéng wú chù bù fēi huā",
+        "audio_key": "audio/g6s2_zh_08.mp3",
+        "payload": {
+          "kind": "word_order",
+          "prompt": "把《寒食》的诗句按顺序排好",
+          "tokens": [
+            "春城",
+            "不飞花",
+            "无处"
+          ],
+          "correct_order": [
+            0,
+            2,
+            1
+          ]
+        },
+        "explanation": "这是《寒食》的第一句。",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "prompt_audio_key": "audio/prompt/g6s2_zh_08.mp3"
+      },
+      {
+        "id": "g6s2_zh_09",
+        "node_id": "g6s2_chinese_01",
+        "speak_text": "迢迢牵牛星",
+        "speak_lang": "zh-CN",
+        "phonetic": "听力提示：迢迢牵牛星",
+        "audio_key": "audio/g6s2_zh_09.mp3",
+        "payload": {
+          "kind": "listening_choice",
+          "prompt": "听一听，选出正确的答案。",
+          "hint_emoji": "🎧",
+          "options": [
+            "迢迢牵牛星",
+            "皎皎河汉女",
+            "纤纤擢素手",
+            "札札弄机杼"
+          ],
+          "correct_index": 0
+        },
+        "explanation": "听到的是《迢迢牵牛星》的开头一句。",
+        "audio_only": true,
+        "hint_after_answer": true,
+        "play_after_answer": true
+      },
+      {
+        "id": "g6s2_zh_10",
+        "node_id": "g6s2_chinese_01",
+        "speak_text": "今夜月明人尽望",
+        "speak_lang": "zh-CN",
+        "phonetic": "读音提示：jīn yè yuè míng rén jìn wàng",
+        "audio_key": "audio/g6s2_zh_10.mp3",
+        "payload": {
+          "kind": "word_order",
+          "prompt": "把《十五夜望月》的诗句按顺序排好",
+          "tokens": [
+            "人尽望",
+            "今夜",
+            "月明"
+          ],
+          "correct_order": [
+            1,
+            2,
+            0
+          ]
+        },
+        "explanation": "这是《十五夜望月》中的名句。",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "prompt_audio_key": "audio/prompt/g6s2_zh_10.mp3"
+      }
+    ]
+  },
+  {
+    "id": "g6s2_chinese_02",
+    "subject": "chinese",
+    "grade": 6,
+    "semester": 2,
+    "title": "文言与名篇",
+    "subtitle": "《学弈》《两小儿辩日》《匆匆》《为人民服务》等",
+    "xp": 25,
+    "questions": [
+      {
+        "id": "g6s2_zh_11",
+        "node_id": "g6s2_chinese_02",
+        "speak_text": "使弈秋诲二人弈",
+        "speak_lang": "zh-CN",
+        "phonetic": "提示：弈秋是全国最擅长下棋的人，让他来教两个人",
+        "audio_key": "audio/g6s2_zh_11.mp3",
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "《学弈》中，“使弈秋诲二人弈”的“诲”意思是？",
+          "options": [
+            "后悔",
+            "悔恨",
+            "教导",
+            "诽谤"
+          ],
+          "correct_index": 2
+        },
+        "explanation": "“诲”是教导的意思。",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "prompt_audio_key": "audio/prompt/g6s2_zh_11.mp3"
+      },
+      {
+        "id": "g6s2_zh_12",
+        "node_id": "g6s2_chinese_02",
+        "speak_text": "学弈",
+        "speak_lang": "zh-CN",
+        "phonetic": "提示：两个人跟同一位老师学，结果却不同",
+        "audio_key": "audio/g6s2_zh_12.mp3",
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "《学弈》告诉我们？",
+          "options": [
+            "下棋要靠天赋",
+            "学弈很容易",
+            "学习要专心致志，不能三心二意",
+            "两个人一起学更好"
+          ],
+          "correct_index": 2
+        },
+        "explanation": "《学弈》告诉我们学习要专心致志，不能三心二意。",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "prompt_audio_key": "audio/prompt/g6s2_zh_12.mp3"
+      },
+      {
+        "id": "g6s2_zh_13",
+        "node_id": "g6s2_chinese_02",
+        "speak_text": "两小儿辩日",
+        "speak_lang": "zh-CN",
+        "phonetic": "提示：这则寓言与孔子有关",
+        "audio_key": "audio/g6s2_zh_13.mp3",
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "《两小儿辩日》选自？",
+          "options": [
+            "《列子》",
+            "《庄子》",
+            "《孟子》",
+            "《论语》"
+          ],
+          "correct_index": 0
+        },
+        "explanation": "《两小儿辩日》选自《列子·汤问》。",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "prompt_audio_key": "audio/prompt/g6s2_zh_13.mp3"
+      },
+      {
+        "id": "g6s2_zh_14",
+        "node_id": "g6s2_chinese_02",
+        "speak_text": "孔子不能决也",
+        "speak_lang": "zh-CN",
+        "phonetic": "提示：两个小孩各有各的道理，孔子也无法判断谁对",
+        "audio_key": "audio/g6s2_zh_14.mp3",
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "“孔子不能决也”中“决”的意思是？",
+          "options": [
+            "决定离开",
+            "绝不",
+            "决心",
+            "判断、决定"
+          ],
+          "correct_index": 3
+        },
+        "explanation": "“决”在这里是判断、决定的意思。",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "prompt_audio_key": "audio/prompt/g6s2_zh_14.mp3"
+      },
+      {
+        "id": "g6s2_zh_15",
+        "node_id": "g6s2_chinese_02",
+        "speak_text": "朱自清",
+        "speak_lang": "zh-CN",
+        "phonetic": "提示：他还写了《背影》",
+        "audio_key": "audio/g6s2_zh_15.mp3",
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "《匆匆》的作者是？",
+          "options": [
+            "史铁生",
+            "朱自清",
+            "老舍",
+            "鲁迅"
+          ],
+          "correct_index": 1
+        },
+        "explanation": "《匆匆》是朱自清的散文。",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "prompt_audio_key": "audio/prompt/g6s2_zh_15.mp3"
+      },
+      {
+        "id": "g6s2_zh_16",
+        "node_id": "g6s2_chinese_02",
+        "speak_text": "史铁生",
+        "speak_lang": "zh-CN",
+        "phonetic": "提示：他是一位当代作家，代表作有《我与地坛》",
+        "audio_key": "audio/g6s2_zh_16.mp3",
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "《那个星期天》的作者是？",
+          "options": [
+            "朱自清",
+            "沈从文",
+            "史铁生",
+            "老舍"
+          ],
+          "correct_index": 2
+        },
+        "explanation": "《那个星期天》的作者是史铁生。",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "prompt_audio_key": "audio/prompt/g6s2_zh_16.mp3"
+      },
+      {
+        "id": "g6s2_zh_17",
+        "node_id": "g6s2_chinese_02",
+        "speak_text": "毛泽东",
+        "speak_lang": "zh-CN",
+        "phonetic": "提示：这是他在纪念张思德同志大会上的演讲",
+        "audio_key": "audio/g6s2_zh_17.mp3",
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "《为人民服务》的作者是？",
+          "options": [
+            "周恩来",
+            "刘少奇",
+            "毛泽东",
+            "朱德"
+          ],
+          "correct_index": 2
+        },
+        "explanation": "《为人民服务》是毛泽东的演讲。",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "prompt_audio_key": "audio/prompt/g6s2_zh_17.mp3"
+      },
+      {
+        "id": "g6s2_zh_18",
+        "node_id": "g6s2_chinese_02",
+        "speak_text": "人固有一死，或重于泰山，或轻于鸿毛",
+        "speak_lang": "zh-CN",
+        "phonetic": "提示：这句话在说有的人死得有价值，有的人死得毫无价值",
+        "audio_key": "audio/g6s2_zh_18.mp3",
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "“人固有一死，或重于泰山，或轻于鸿毛。”中“或”的意思是？",
+          "options": [
+            "有的",
+            "有时",
+            "或者",
+            "或许"
+          ],
+          "correct_index": 0
+        },
+        "explanation": "“或”在这里是“有的”的意思。",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "prompt_audio_key": "audio/prompt/g6s2_zh_18.mp3"
+      },
+      {
+        "id": "g6s2_zh_19",
+        "node_id": "g6s2_chinese_02",
+        "speak_text": "弈秋，通国之善弈者也",
+        "speak_lang": "zh-CN",
+        "phonetic": "听力提示：弈秋，通国之善弈者也",
+        "audio_key": "audio/g6s2_zh_19.mp3",
+        "payload": {
+          "kind": "listening_choice",
+          "prompt": "听一听，选出正确的答案。",
+          "hint_emoji": "🎧",
+          "options": [
+            "使弈秋诲二人弈",
+            "其一人专心致志",
+            "弈秋，通国之善弈者也",
+            "一人虽听之"
+          ],
+          "correct_index": 2
+        },
+        "explanation": "听到的是《学弈》中的“弈秋，通国之善弈者也”。",
+        "audio_only": true,
+        "hint_after_answer": true,
+        "play_after_answer": true
+      },
+      {
+        "id": "g6s2_zh_20",
+        "node_id": "g6s2_chinese_02",
+        "speak_text": "一心以为有鸿鹄将至",
+        "speak_lang": "zh-CN",
+        "phonetic": "读音提示：yī xīn yǐ wéi yǒu hóng hú jiāng zhì",
+        "audio_key": "audio/g6s2_zh_20.mp3",
+        "payload": {
+          "kind": "word_order",
+          "prompt": "把文言句子按顺序排好",
+          "tokens": [
+            "有",
+            "一心",
+            "将至",
+            "鸿鹄",
+            "以为"
+          ],
+          "correct_order": [
+            1,
+            4,
+            0,
+            3,
+            2
+          ]
+        },
+        "explanation": "这是《学弈》中描写三心二意那个人的句子。",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "prompt_audio_key": "audio/prompt/g6s2_zh_20.mp3"
+      }
+    ]
+  },
+  {
+    "id": "g6s2_english_01",
+    "subject": "english",
+    "grade": 6,
+    "semester": 2,
+    "title": "How Tall Are You?",
+    "subtitle": "六年级下册 Unit 1–3：比较级、上周末与假期",
+    "xp": 25,
+    "questions": [
+      {
+        "id": "g6s2_en_01",
+        "node_id": "g6s2_english_01",
+        "speak_text": "How tall are you?",
+        "speak_lang": "en-US",
+        "phonetic": "提示：tall 问身高",
+        "audio_key": "audio/g6s2_en_01.mp3",
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "“How tall are you?” 的正确回答是？",
+          "options": [
+            "I'm twelve years old.",
+            "I'm 45 kilograms.",
+            "I'm fine.",
+            "I'm 1.65 metres tall."
+          ],
+          "correct_index": 3
+        },
+        "explanation": "How tall are you? 用身高回答：I'm 1.65 metres tall.",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "prompt_audio_key": "audio/prompt/g6s2_en_01.mp3"
+      },
+      {
+        "id": "g6s2_en_02",
+        "node_id": "g6s2_english_01",
+        "speak_text": "What size are your shoes?",
+        "speak_lang": "en-US",
+        "phonetic": "提示：问鞋的尺码",
+        "audio_key": "audio/g6s2_en_02.mp3",
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "“What size are your shoes?” 的正确回答是？",
+          "options": [
+            "I'm 37.",
+            "Size 37.",
+            "Yes, they are.",
+            "They're 37 yuan."
+          ],
+          "correct_index": 1
+        },
+        "explanation": "问尺码用 Size + 数字 回答。",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "prompt_audio_key": "audio/prompt/g6s2_en_02.mp3"
+      },
+      {
+        "id": "g6s2_en_03",
+        "node_id": "g6s2_english_01",
+        "speak_text": "heavier",
+        "speak_lang": "en-US",
+        "phonetic": "提示：它表示“更重的”",
+        "audio_key": "audio/g6s2_en_03.mp3",
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "“heavier” 的原形是？",
+          "options": [
+            "heavy",
+            "heaviest",
+            "heavily",
+            "heavier"
+          ],
+          "correct_index": 0
+        },
+        "explanation": "heavier 是 heavy 的比较级。",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "prompt_audio_key": "audio/prompt/g6s2_en_03.mp3"
+      },
+      {
+        "id": "g6s2_en_04",
+        "node_id": "g6s2_english_01",
+        "speak_text": "stronger",
+        "speak_lang": "en-US",
+        "phonetic": "提示：strong 是“强壮的”",
+        "audio_key": "audio/g6s2_en_04.mp3",
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "“stronger” 的中文意思是？",
+          "options": [
+            "更强壮的",
+            "更高的",
+            "更年长的",
+            "更瘦的"
+          ],
+          "correct_index": 0
+        },
+        "explanation": "stronger 意为“更强壮的”。",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "prompt_audio_key": "audio/prompt/g6s2_en_04.mp3"
+      },
+      {
+        "id": "g6s2_en_05",
+        "node_id": "g6s2_english_01",
+        "speak_text": "In China, I'm taller than my cousin.",
+        "speak_lang": "en-US",
+        "phonetic": "提示：taller than 表示“比……高”",
+        "audio_key": "audio/g6s2_en_05.mp3",
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "“In China, I'm taller than my cousin.” 的意思是？",
+          "options": [
+            "我在中国长高了。",
+            "我和表弟一样高。",
+            "在中国，我的表弟比我高。",
+            "在中国，我比我的表弟高。"
+          ],
+          "correct_index": 3
+        },
+        "explanation": "I'm taller than my cousin. 意为“我比表弟高”。",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "prompt_audio_key": "audio/prompt/g6s2_en_05.mp3"
+      },
+      {
+        "id": "g6s2_en_06",
+        "node_id": "g6s2_english_01",
+        "speak_text": "older",
+        "speak_lang": "en-US",
+        "phonetic": "提示：old 是“年老的、旧的”",
+        "audio_key": "audio/g6s2_en_06.mp3",
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "“older” 指的是？",
+          "options": [
+            "更高的",
+            "更长的",
+            "更重的",
+            "年龄更大的"
+          ],
+          "correct_index": 3
+        },
+        "explanation": "older 意为“年龄更大的”。",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "prompt_audio_key": "audio/prompt/g6s2_en_06.mp3"
+      },
+      {
+        "id": "g6s2_en_07",
+        "node_id": "g6s2_english_01",
+        "speak_text": "How heavy are you?",
+        "speak_lang": "en-US",
+        "phonetic": "提示：heavy 问体重",
+        "audio_key": "audio/g6s2_en_07.mp3",
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "“How heavy are you?” 的正确回答是？",
+          "options": [
+            "I'm 11 years old.",
+            "Size 35.",
+            "I'm 1.5 metres.",
+            "I'm 40 kilograms."
+          ],
+          "correct_index": 3
+        },
+        "explanation": "How heavy are you? 用体重回答：I'm 40 kilograms.",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "prompt_audio_key": "audio/prompt/g6s2_en_07.mp3"
+      },
+      {
+        "id": "g6s2_en_08",
+        "node_id": "g6s2_english_01",
+        "speak_text": "I'm taller than you.",
+        "speak_lang": "en-US",
+        "phonetic": "提示：比较级 + than 表示“比……更……”",
+        "audio_key": "audio/g6s2_en_08.mp3",
+        "payload": {
+          "kind": "word_order",
+          "prompt": "按顺序拼出句子：“我比你高。”",
+          "tokens": [
+            "than",
+            "taller",
+            "you",
+            "I'm"
+          ],
+          "correct_order": [
+            3,
+            1,
+            0,
+            2
+          ]
+        },
+        "explanation": "“我比你高。”的英文是 I'm taller than you.",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "prompt_audio_key": "audio/prompt/g6s2_en_08.mp3"
+      },
+      {
+        "id": "g6s2_en_09",
+        "node_id": "g6s2_english_01",
+        "speak_text": "younger",
+        "speak_lang": "en-US",
+        "phonetic": "听力提示：younger /ˈjʌŋɡə(r)/（更年轻的）",
+        "audio_key": "audio/g6s2_en_09.mp3",
+        "payload": {
+          "kind": "listening_choice",
+          "prompt": "听一听，选出正确的答案。",
+          "hint_emoji": "🎧",
+          "options": [
+            "更瘦的",
+            "更年轻的",
+            "更年长的",
+            "更高的"
+          ],
+          "correct_index": 1
+        },
+        "explanation": "younger 意为“更年轻的”。",
+        "audio_only": true,
+        "hint_after_answer": true,
+        "play_after_answer": true
+      },
+      {
+        "id": "g6s2_en_10",
+        "node_id": "g6s2_english_01",
+        "speak_text": "How tall are you?",
+        "speak_lang": "en-US",
+        "phonetic": "跟读提示：How tall are you?（你有多高？）",
+        "audio_key": "audio/g6s2_en_10.mp3",
+        "payload": {
+          "kind": "read_aloud",
+          "prompt": "大声跟读这个句子：How tall are you?",
+          "target_text": "How tall are you?",
+          "min_score": 60
+        },
+        "explanation": "How tall are you? 意为“你有多高？”。",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "prompt_audio_key": "audio/prompt/g6s2_en_10.mp3"
+      }
+    ]
+  },
+  {
+    "id": "g6s2_english_02",
+    "subject": "english",
+    "grade": 6,
+    "semester": 2,
+    "title": "Then and Now",
+    "subtitle": "六年级下册 Unit 4 与小学阶段综合复习",
+    "xp": 25,
+    "questions": [
+      {
+        "id": "g6s2_en_11",
+        "node_id": "g6s2_english_02",
+        "speak_text": "Before, I was quiet. Now, I'm very active.",
+        "speak_lang": "en-US",
+        "phonetic": "提示：before 是“以前”，now 是“现在”",
+        "audio_key": "audio/g6s2_en_11.mp3",
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "“Before, I was quiet. Now, I'm very active.” 的意思是？",
+          "options": [
+            "我现在很安静。",
+            "以前我很安静，现在我很活跃。",
+            "我一直很安静。",
+            "我以前很活跃，现在很安静。"
+          ],
+          "correct_index": 1
+        },
+        "explanation": "Before, I was quiet. Now, I'm very active. 意为“以前我很安静，现在我很活跃”。",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "prompt_audio_key": "audio/prompt/g6s2_en_11.mp3"
+      },
+      {
+        "id": "g6s2_en_12",
+        "node_id": "g6s2_english_02",
+        "speak_text": "There was no library in my school before.",
+        "speak_lang": "en-US",
+        "phonetic": "提示：There was no... 表示“以前没有……”",
+        "audio_key": "audio/g6s2_en_12.mp3",
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "“There was no library in my school before.” 的意思是？",
+          "options": [
+            "我们学校以前有图书馆。",
+            "以前我们学校没有图书馆。",
+            "我们学校没有图书馆。",
+            "我们学校现在有图书馆。"
+          ],
+          "correct_index": 1
+        },
+        "explanation": "There was no library in my school before. 意为“以前我们学校没有图书馆”。",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "prompt_audio_key": "audio/prompt/g6s2_en_12.mp3"
+      },
+      {
+        "id": "g6s2_en_13",
+        "node_id": "g6s2_english_02",
+        "speak_text": "could not",
+        "speak_lang": "en-US",
+        "phonetic": "提示：could not 的缩写是 couldn't",
+        "audio_key": "audio/g6s2_en_13.mp3",
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "“could not” 的肯定形式是？",
+          "options": [
+            "could",
+            "couldn't",
+            "can't",
+            "can"
+          ],
+          "correct_index": 0
+        },
+        "explanation": "could not 的肯定形式是 could。",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "prompt_audio_key": "audio/prompt/g6s2_en_13.mp3"
+      },
+      {
+        "id": "g6s2_en_14",
+        "node_id": "g6s2_english_02",
+        "speak_text": "go cycling",
+        "speak_lang": "en-US",
+        "phonetic": "提示：cycling 和 bicycle 有关",
+        "audio_key": "audio/g6s2_en_14.mp3",
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "“go cycling” 的意思是？",
+          "options": [
+            "骑自行车",
+            "去比赛",
+            "去运动",
+            "去露营"
+          ],
+          "correct_index": 0
+        },
+        "explanation": "go cycling 意为“骑自行车”。",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "prompt_audio_key": "audio/prompt/g6s2_en_14.mp3"
+      },
+      {
+        "id": "g6s2_en_15",
+        "node_id": "g6s2_english_02",
+        "speak_text": "Before, he couldn't swim.",
+        "speak_lang": "en-US",
+        "phonetic": "提示：couldn't 是“不能、不会”的过去式",
+        "audio_key": "audio/g6s2_en_15.mp3",
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "“Before, he couldn't swim.” 的意思是？",
+          "options": [
+            "以前他不会游泳。",
+            "他现在在游泳。",
+            "现在他不会游泳。",
+            "以前他会游泳。"
+          ],
+          "correct_index": 0
+        },
+        "explanation": "Before, he couldn't swim. 意为“以前他不会游泳”。",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "prompt_audio_key": "audio/prompt/g6s2_en_15.mp3"
+      },
+      {
+        "id": "g6s2_en_16",
+        "node_id": "g6s2_english_02",
+        "speak_text": "What was your school like before?",
+        "speak_lang": "en-US",
+        "phonetic": "提示：问的是过去的样子，要用 was",
+        "audio_key": "audio/g6s2_en_16.mp3",
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "“What was your school like before?” 的正确回答是？",
+          "options": [
+            "It is small.",
+            "It was small.",
+            "I liked it.",
+            "Yes, it was."
+          ],
+          "correct_index": 1
+        },
+        "explanation": "问过去的样子，用 It was... 回答。",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "prompt_audio_key": "audio/prompt/g6s2_en_16.mp3"
+      },
+      {
+        "id": "g6s2_en_17",
+        "node_id": "g6s2_english_02",
+        "speak_text": "There are two books on the desk.",
+        "speak_lang": "en-US",
+        "phonetic": "提示：复数用 were，不是 was",
+        "audio_key": "audio/g6s2_en_17.mp3",
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "“There are two books on the desk.” 改为过去时是？",
+          "options": [
+            "There are two books on the desk.",
+            "There is two books on the desk.",
+            "There was two books on the desk.",
+            "There were two books on the desk."
+          ],
+          "correct_index": 3
+        },
+        "explanation": "There are 的过去式是 There were。",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "prompt_audio_key": "audio/prompt/g6s2_en_17.mp3"
+      },
+      {
+        "id": "g6s2_en_18",
+        "node_id": "g6s2_english_02",
+        "speak_text": "I was quiet before.",
+        "speak_lang": "en-US",
+        "phonetic": "提示：was 是 is 的过去式",
+        "audio_key": "audio/g6s2_en_18.mp3",
+        "payload": {
+          "kind": "word_order",
+          "prompt": "按顺序拼出句子：“我以前很安静。”",
+          "tokens": [
+            "quiet",
+            "I",
+            "was",
+            "before"
+          ],
+          "correct_order": [
+            1,
+            2,
+            0,
+            3
+          ]
+        },
+        "explanation": "“我以前很安静。”的英文是 I was quiet before.",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "prompt_audio_key": "audio/prompt/g6s2_en_18.mp3"
+      },
+      {
+        "id": "g6s2_en_19",
+        "node_id": "g6s2_english_02",
+        "speak_text": "cycling",
+        "speak_lang": "en-US",
+        "phonetic": "听力提示：cycling /ˈsaɪklɪŋ/（骑行）",
+        "audio_key": "audio/g6s2_en_19.mp3",
+        "payload": {
+          "kind": "listening_choice",
+          "prompt": "听一听，选出正确的答案。",
+          "hint_emoji": "🎧",
+          "options": [
+            "游泳",
+            "爬山",
+            "跑步",
+            "骑行"
+          ],
+          "correct_index": 3
+        },
+        "explanation": "cycling 意为“骑行”。",
+        "audio_only": true,
+        "hint_after_answer": true,
+        "play_after_answer": true
+      },
+      {
+        "id": "g6s2_en_20",
+        "node_id": "g6s2_english_02",
+        "speak_text": "Before, I was quiet.",
+        "speak_lang": "en-US",
+        "phonetic": "跟读提示：Before, I was quiet.（以前我很安静。）",
+        "audio_key": "audio/g6s2_en_20.mp3",
+        "payload": {
+          "kind": "read_aloud",
+          "prompt": "大声跟读这个句子：Before, I was quiet.",
+          "target_text": "Before, I was quiet.",
+          "min_score": 60
+        },
+        "explanation": "Before, I was quiet. 意为“以前我很安静”。",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "prompt_audio_key": "audio/prompt/g6s2_en_20.mp3"
+      }
+    ]
+  },
+  {
+    "id": "g6s2_math_01",
+    "subject": "math",
+    "grade": 6,
+    "semester": 2,
+    "title": "负数、圆柱圆锥与比例",
+    "subtitle": "负数、圆柱与圆锥、比例的基本性质",
+    "xp": 25,
+    "questions": [
+      {
+        "id": "g6s2_ma_01",
+        "node_id": "g6s2_math_01",
+        "speak_text": "下面哪个数是负数？",
+        "speak_lang": "zh-CN",
+        "phonetic": "提示：负数小于 0，前面有负号",
+        "audio_key": "audio/g6s2_ma_01.mp3",
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "下面哪个数是负数？",
+          "options": [
+            "+2",
+            "0",
+            "3",
+            "-5"
+          ],
+          "correct_index": 3
+        },
+        "explanation": "-5 是负数。",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": false,
+        "prompt_audio_key": "audio/prompt/g6s2_ma_01.mp3"
+      },
+      {
+        "id": "g6s2_ma_02",
+        "node_id": "g6s2_math_01",
+        "speak_text": "在数轴上，负二在零的哪边？",
+        "speak_lang": "zh-CN",
+        "phonetic": "提示：数轴上负数都在 0 的左侧",
+        "audio_key": "audio/g6s2_ma_02.mp3",
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "在数轴上，-2 在 0 的？",
+          "options": [
+            "右边",
+            "左边",
+            "下面",
+            "上面"
+          ],
+          "correct_index": 1
+        },
+        "explanation": "数轴上负数都在 0 的左边。",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": false,
+        "prompt_audio_key": "audio/prompt/g6s2_ma_02.mp3"
+      },
+      {
+        "id": "g6s2_ma_03",
+        "node_id": "g6s2_math_01",
+        "speak_text": "负三和负五哪个大？",
+        "speak_lang": "zh-CN",
+        "phonetic": "提示：在数轴上越靠右的数越大",
+        "audio_key": "audio/g6s2_ma_03.mp3",
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "比较大小：-3 ○ -5",
+          "options": [
+            "无法比较",
+            ">",
+            "<",
+            "="
+          ],
+          "correct_index": 1
+        },
+        "explanation": "-3 在 -5 的右边，所以 -3 > -5。",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": false,
+        "prompt_audio_key": "audio/prompt/g6s2_ma_03.mp3"
+      },
+      {
+        "id": "g6s2_ma_04",
+        "node_id": "g6s2_math_01",
+        "speak_text": "圆柱的侧面积公式是什么？",
+        "speak_lang": "zh-CN",
+        "phonetic": "提示：把圆柱侧面展开是一个长方形",
+        "audio_key": "audio/g6s2_ma_04.mp3",
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "圆柱的侧面积公式是？",
+          "options": [
+            "底面积 × 高",
+            "底面周长 × 高",
+            "底面积 × 2",
+            "πr² × 2"
+          ],
+          "correct_index": 1
+        },
+        "explanation": "圆柱侧面积 = 底面周长 × 高。",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": false,
+        "prompt_audio_key": "audio/prompt/g6s2_ma_04.mp3"
+      },
+      {
+        "id": "g6s2_ma_05",
+        "node_id": "g6s2_math_01",
+        "speak_text": "一个圆柱的底面积是 10 平方厘米，高是 6 厘米，体积是多少？",
+        "speak_lang": "zh-CN",
+        "phonetic": "提示：圆柱体积 = 底面积 × 高",
+        "audio_key": "audio/g6s2_ma_05.mp3",
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "一个圆柱的底面积是 10 平方厘米，高是 6 厘米，体积是？",
+          "options": [
+            "60 立方厘米",
+            "30 立方厘米",
+            "360 立方厘米",
+            "16 立方厘米"
+          ],
+          "correct_index": 0
+        },
+        "explanation": "10 × 6 = 60（立方厘米）。",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": false,
+        "prompt_audio_key": "audio/prompt/g6s2_ma_05.mp3"
+      },
+      {
+        "id": "g6s2_ma_06",
+        "node_id": "g6s2_math_01",
+        "speak_text": "圆锥的体积公式是什么？",
+        "speak_lang": "zh-CN",
+        "phonetic": "提示：等底等高的圆锥体积是圆柱的 1/3",
+        "audio_key": "audio/g6s2_ma_06.mp3",
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "圆锥的体积公式是？",
+          "options": [
+            "底面积 × 高",
+            "πr² × 高",
+            "1/2 × 底面积 × 高",
+            "1/3 × 底面积 × 高"
+          ],
+          "correct_index": 3
+        },
+        "explanation": "圆锥体积 = 1/3 × 底面积 × 高。",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": false,
+        "prompt_audio_key": "audio/prompt/g6s2_ma_06.mp3"
+      },
+      {
+        "id": "g6s2_ma_07",
+        "node_id": "g6s2_math_01",
+        "speak_text": "一个圆锥的底面积是 12 平方厘米，高是 5 厘米，体积是多少？",
+        "speak_lang": "zh-CN",
+        "phonetic": "提示：先算底面积乘高，再除以 3",
+        "audio_key": "audio/g6s2_ma_07.mp3",
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "一个圆锥的底面积是 12 平方厘米，高是 5 厘米，体积是？",
+          "options": [
+            "60 立方厘米",
+            "30 立方厘米",
+            "10 立方厘米",
+            "20 立方厘米"
+          ],
+          "correct_index": 3
+        },
+        "explanation": "12 × 5 ÷ 3 = 20（立方厘米）。",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": false,
+        "prompt_audio_key": "audio/prompt/g6s2_ma_07.mp3"
+      },
+      {
+        "id": "g6s2_ma_08",
+        "node_id": "g6s2_math_01",
+        "speak_text": "在比例 2 比 5 等于 4 比 10 中，比例的基本性质是什么？",
+        "speak_lang": "zh-CN",
+        "phonetic": "提示：两个外项的积和两个内项的积有什么关系",
+        "audio_key": "audio/g6s2_ma_08.mp3",
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "在比例 2:5 = 4:10 中，比例的基本性质是？",
+          "options": [
+            "内项之商等于外项之商",
+            "内项之和等于外项之和",
+            "内项之差等于外项之差",
+            "内项之积等于外项之积"
+          ],
+          "correct_index": 3
+        },
+        "explanation": "比例的基本性质：两个内项之积等于两个外项之积（5 × 4 = 2 × 10）。",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": false,
+        "prompt_audio_key": "audio/prompt/g6s2_ma_08.mp3"
+      },
+      {
+        "id": "g6s2_ma_09",
+        "node_id": "g6s2_math_01",
+        "speak_text": "一个圆柱的底面半径是 2 厘米，高是 5 厘米，体积是多少立方厘米？圆周率取 3.14。",
+        "speak_lang": "zh-CN",
+        "phonetic": "听力提示：半径 2 厘米，高 5 厘米",
+        "audio_key": "audio/g6s2_ma_09.mp3",
+        "payload": {
+          "kind": "listening_choice",
+          "prompt": "听一听，选出正确的答案。",
+          "hint_emoji": "🎧",
+          "options": [
+            "20",
+            "31.4",
+            "62.8",
+            "125.6"
+          ],
+          "correct_index": 2
+        },
+        "explanation": "3.14 × 2² × 5 = 3.14 × 4 × 5 = 62.8（立方厘米）。",
+        "audio_only": true,
+        "hint_after_answer": true,
+        "play_after_answer": true
+      },
+      {
+        "id": "g6s2_ma_10",
+        "node_id": "g6s2_math_01",
+        "speak_text": "如果 3 比 4 等于 x 比 8，那么 x 是多少？",
+        "speak_lang": "zh-CN",
+        "phonetic": "提示：根据比例的基本性质，4x = 3 × 8",
+        "audio_key": "audio/g6s2_ma_10.mp3",
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "如果 3:4 = x:8，那么 x = ?",
+          "options": [
+            "8",
+            "4",
+            "12",
+            "6"
+          ],
+          "correct_index": 3
+        },
+        "explanation": "4x = 24，解得 x = 6。",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": false,
+        "prompt_audio_key": "audio/prompt/g6s2_ma_10.mp3"
+      }
+    ]
+  },
+  {
+    "id": "g6s2_math_02",
+    "subject": "math",
+    "grade": 6,
+    "semester": 2,
+    "title": "百分数、比例尺与综合复习",
+    "subtitle": "折扣、利率、比例尺与小学阶段综合复习",
+    "xp": 25,
+    "questions": [
+      {
+        "id": "g6s2_ma_11",
+        "node_id": "g6s2_math_02",
+        "speak_text": "一件衣服打七五折，表示现价是原价的百分之几？",
+        "speak_lang": "zh-CN",
+        "phonetic": "提示：几折就是十分之几，也就是百分之几十",
+        "audio_key": "audio/g6s2_ma_11.mp3",
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "一件衣服打七五折，表示现价是原价的？",
+          "options": [
+            "7.5%",
+            "75%",
+            "175%",
+            "25%"
+          ],
+          "correct_index": 1
+        },
+        "explanation": "七五折就是原价的 75%。",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": false,
+        "prompt_audio_key": "audio/prompt/g6s2_ma_11.mp3"
+      },
+      {
+        "id": "g6s2_ma_12",
+        "node_id": "g6s2_math_02",
+        "speak_text": "某商品原价 200 元，先涨价百分之十，现价是多少元？",
+        "speak_lang": "zh-CN",
+        "phonetic": "提示：涨价后的价格是原价的 110%",
+        "audio_key": "audio/g6s2_ma_12.mp3",
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "某商品原价 200 元，先涨价 10%，现价是？",
+          "options": [
+            "210 元",
+            "2200 元",
+            "180 元",
+            "220 元"
+          ],
+          "correct_index": 3
+        },
+        "explanation": "200 × (1 + 10%) = 220（元）。",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": false,
+        "prompt_audio_key": "audio/prompt/g6s2_ma_12.mp3"
+      },
+      {
+        "id": "g6s2_ma_13",
+        "node_id": "g6s2_math_02",
+        "speak_text": "存入银行 1000 元，年利率百分之二，一年后的利息是多少元？",
+        "speak_lang": "zh-CN",
+        "phonetic": "提示：利息 = 本金 × 利率 × 时间",
+        "audio_key": "audio/g6s2_ma_13.mp3",
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "存入银行 1000 元，年利率 2%，一年后的利息是？",
+          "options": [
+            "200 元",
+            "2 元",
+            "20 元",
+            "1020 元"
+          ],
+          "correct_index": 2
+        },
+        "explanation": "1000 × 2% × 1 = 20（元）。",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": false,
+        "prompt_audio_key": "audio/prompt/g6s2_ma_13.mp3"
+      },
+      {
+        "id": "g6s2_ma_14",
+        "node_id": "g6s2_math_02",
+        "speak_text": "一列火车 3 小时行驶 360 千米，这列火车的速度是多少？",
+        "speak_lang": "zh-CN",
+        "phonetic": "提示：速度 = 路程 ÷ 时间",
+        "audio_key": "audio/g6s2_ma_14.mp3",
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "一列火车 3 小时行驶 360 千米，这列火车的速度是？",
+          "options": [
+            "120 千米/分",
+            "1080 千米/时",
+            "363 千米/时",
+            "120 千米/时"
+          ],
+          "correct_index": 3
+        },
+        "explanation": "360 ÷ 3 = 120（千米/时）。",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": false,
+        "prompt_audio_key": "audio/prompt/g6s2_ma_14.mp3"
+      },
+      {
+        "id": "g6s2_ma_15",
+        "node_id": "g6s2_math_02",
+        "speak_text": "比例尺是 1 比 1000，图上 1 厘米表示实际距离多少米？",
+        "speak_lang": "zh-CN",
+        "phonetic": "提示：1 厘米对应实际 1000 厘米",
+        "audio_key": "audio/g6s2_ma_15.mp3",
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "把 1:1000 的比例尺改写成线段比例尺，图上 1 厘米表示实际距离？",
+          "options": [
+            "1 米",
+            "100 米",
+            "10 米",
+            "1000 米"
+          ],
+          "correct_index": 2
+        },
+        "explanation": "1000 厘米 = 10 米。",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": false,
+        "prompt_audio_key": "audio/prompt/g6s2_ma_15.mp3"
+      },
+      {
+        "id": "g6s2_ma_16",
+        "node_id": "g6s2_math_02",
+        "speak_text": "在比例尺是 1 比 5000000 的地图上，图上 2 厘米表示实际距离多少千米？",
+        "speak_lang": "zh-CN",
+        "phonetic": "提示：实际距离 = 图上距离 ÷ 比例尺",
+        "audio_key": "audio/g6s2_ma_16.mp3",
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "在比例尺是 1:5000000 的地图上，图上距离 2 厘米表示实际距离？",
+          "options": [
+            "100 千米",
+            "1000 千米",
+            "50 千米",
+            "10 千米"
+          ],
+          "correct_index": 0
+        },
+        "explanation": "2 × 5000000 = 10000000 厘米 = 100 千米。",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": false,
+        "prompt_audio_key": "audio/prompt/g6s2_ma_16.mp3"
+      },
+      {
+        "id": "g6s2_ma_17",
+        "node_id": "g6s2_math_02",
+        "speak_text": "把一个圆柱削成最大的圆锥，削去部分的体积是圆柱体积的几分之几？",
+        "speak_lang": "zh-CN",
+        "phonetic": "提示：等底等高的圆锥体积是圆柱的 1/3",
+        "audio_key": "audio/g6s2_ma_17.mp3",
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "把一个圆柱削成最大的圆锥，削去部分的体积是圆柱体积的？",
+          "options": [
+            "2/3",
+            "1/3",
+            "1/2",
+            "3/4"
+          ],
+          "correct_index": 0
+        },
+        "explanation": "圆锥体积占 1/3，削去部分占 1 - 1/3 = 2/3。",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": false,
+        "prompt_audio_key": "audio/prompt/g6s2_ma_17.mp3"
+      },
+      {
+        "id": "g6s2_ma_18",
+        "node_id": "g6s2_math_02",
+        "speak_text": "甲、乙两数的比是 3 比 5，甲数占两数之和的几分之几？",
+        "speak_lang": "zh-CN",
+        "phonetic": "提示：把甲看作 3 份，乙看作 5 份，一共 8 份",
+        "audio_key": "audio/g6s2_ma_18.mp3",
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "甲、乙两数的比是 3:5，甲数占两数之和的？",
+          "options": [
+            "3/2",
+            "3/5",
+            "5/8",
+            "3/8"
+          ],
+          "correct_index": 3
+        },
+        "explanation": "甲占两数之和的 3/(3+5) = 3/8。",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": false,
+        "prompt_audio_key": "audio/prompt/g6s2_ma_18.mp3"
+      },
+      {
+        "id": "g6s2_ma_19",
+        "node_id": "g6s2_math_02",
+        "speak_text": "20 米的百分之二十五是多少米？",
+        "speak_lang": "zh-CN",
+        "phonetic": "听力提示：20 米的 25%",
+        "audio_key": "audio/g6s2_ma_19.mp3",
+        "payload": {
+          "kind": "listening_choice",
+          "prompt": "听一听，选出正确的答案。",
+          "hint_emoji": "🎧",
+          "options": [
+            "15",
+            "4",
+            "5",
+            "25"
+          ],
+          "correct_index": 2
+        },
+        "explanation": "20 × 25% = 5（米）。",
+        "audio_only": true,
+        "hint_after_answer": true,
+        "play_after_answer": true
+      },
+      {
+        "id": "g6s2_ma_20",
+        "node_id": "g6s2_math_02",
+        "speak_text": "成反比例的两个量，它们的关系是什么？",
+        "speak_lang": "zh-CN",
+        "phonetic": "提示：正比例是比值一定，反比例呢",
+        "audio_key": "audio/g6s2_ma_20.mp3",
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "成反比例的两个量，它们的关系是？",
+          "options": [
+            "比值一定",
+            "乘积一定",
+            "差一定",
+            "和一定"
+          ],
+          "correct_index": 1
+        },
+        "explanation": "成反比例的两个量，乘积一定。",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": false,
+        "prompt_audio_key": "audio/prompt/g6s2_ma_20.mp3"
+      }
+    ]
+  }
+]

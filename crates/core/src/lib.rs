@@ -156,6 +156,41 @@ mod tests {
     }
 
     #[test]
+    fn grade4_to_6_banks_parse_with_expected_counts() {
+        for (raw, expected_grade) in [
+            (include_str!("../../../assets/curriculum/g4_s1.json"), 4u8),
+            (include_str!("../../../assets/curriculum/g4_s2.json"), 4u8),
+            (include_str!("../../../assets/curriculum/g5_s1.json"), 5u8),
+            (include_str!("../../../assets/curriculum/g5_s2.json"), 5u8),
+            (include_str!("../../../assets/curriculum/g6_s1.json"), 6u8),
+            (include_str!("../../../assets/curriculum/g6_s2.json"), 6u8),
+        ] {
+            let lessons = load_lessons_from_json(raw).expect("grade 4-6 bank should parse cleanly");
+            assert_eq!(lessons.len(), 8);
+            assert_eq!(lessons.iter().map(|l| l.questions.len()).sum::<usize>(), 80);
+            assert!(lessons.iter().all(|l| l.grade == expected_grade));
+            for lesson in &lessons {
+                for q in &lesson.questions {
+                    let audio_key = q.audio_key.as_deref().unwrap_or("");
+                    assert!(
+                        audio_key.starts_with("audio/") && audio_key.ends_with(".mp3"),
+                        "题目 {} 缺少可用的 audio_key",
+                        q.id
+                    );
+                    if !q.audio_only {
+                        let prompt_key = q.prompt_audio_key.as_deref().unwrap_or("");
+                        assert!(
+                            prompt_key.starts_with("audio/prompt/") && prompt_key.ends_with(".mp3"),
+                            "题目 {} 缺少可用的 prompt_audio_key",
+                            q.id
+                        );
+                    }
+                }
+            }
+        }
+    }
+
+    #[test]
     fn progress_stops_when_all_lessons_completed() {
         let raw = include_str!("../../../assets/curriculum/g1_s1.json");
         let lessons = load_lessons_from_json(raw).unwrap();
