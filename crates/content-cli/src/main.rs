@@ -575,6 +575,7 @@ mod tests {
                     QuestionPayload::MultipleChoice {
                         prompt: "p".to_string(),
                         hint_emoji: None,
+                        hint_visual: None,
                         options: vec!["a".into(), "a".into()],
                         correct_index: 5,
                     },
