@@ -6,4 +6,5 @@ license.workspace = true
 
 [dependencies]
 edu-quest-core.workspace = true
+serde.workspace = true
 serde_json.workspace = true

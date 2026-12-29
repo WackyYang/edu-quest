@@ -15,7 +15,9 @@ jobs:
           targets: wasm32-unknown-unknown
       - name: Run core unit tests
         run: cargo test -p edu-quest-core
-      - name: Validate curriculum JSON bank
-        run: cargo run -p edu-quest-content-cli -- assets/curriculum/g1_s1.json
+      - name: Run content-cli unit tests
+        run: cargo test -p edu-quest-content-cli
+      - name: Validate all curriculum JSON banks (dedupe + coverage report)
+        run: cargo run -p edu-quest-content-cli -- --all assets/curriculum
       - name: Check web crate compiles to Wasm
         run: cargo check -p edu-quest-web --target wasm32-unknown-unknown

@@ -1,0 +1,322 @@
+[
+  {
+    "id": "g1_s1_pinyin_01",
+    "subject": "pinyin",
+    "grade": 1,
+    "semester": 1,
+    "title": "声韵拼读入门",
+    "subtitle": "单韵母 a o e i u 与四声",
+    "source": "curated",
+    "keywords": ["单韵母", "声调", "四声"]
+  },
+  {
+    "id": "g1_s1_pinyin_02",
+    "subject": "pinyin",
+    "grade": 1,
+    "semester": 1,
+    "title": "两拼进阶与辨音",
+    "subtitle": "g k h 与平翘舌辨析",
+    "source": "curated",
+    "keywords": ["声母", "平舌音", "翘舌音", "整体认读"]
+  },
+  {
+    "id": "g1_s1_chinese_01",
+    "subject": "chinese",
+    "grade": 1,
+    "semester": 1,
+    "title": "象形识字与诗句",
+    "subtitle": "常见汉字、偏旁与古诗",
+    "source": "kg+curated",
+    "keywords": ["象形", "日月水火", "偏旁", "咏鹅", "静夜思", "识字"]
+  },
+  {
+    "id": "g1_s1_chinese_02",
+    "subject": "chinese",
+    "grade": 1,
+    "semester": 1,
+    "title": "四季词语与句子",
+    "subtitle": "偏旁归类、反义词与语序",
+    "source": "kg+curated",
+    "keywords": ["四季", "反义词", "量词", "偏旁", "句子"]
+  },
+  {
+    "id": "g1_s1_english_01",
+    "subject": "english",
+    "grade": 1,
+    "semester": 1,
+    "title": "Colors & Greetings",
+    "subtitle": "水果颜色与日常打招呼",
+    "source": "curated",
+    "keywords": ["color", "greeting", "颜色", "问候"]
+  },
+  {
+    "id": "g1_s1_english_02",
+    "subject": "english",
+    "grade": 1,
+    "semester": 1,
+    "title": "Numbers & Animals",
+    "subtitle": "数字 1–10 与可爱小动物",
+    "source": "curated",
+    "keywords": ["number", "animal", "数字", "动物"]
+  },
+  {
+    "id": "g1_s1_math_01",
+    "subject": "math",
+    "grade": 1,
+    "semester": 1,
+    "title": "10 以内可视化加减",
+    "subtitle": "看图数一数，轻松算口算",
+    "source": "kg+curated",
+    "keywords": ["10以内", "5以内的加法", "5以内的减法", "加减法", "数一数"]
+  },
+  {
+    "id": "g1_s1_math_02",
+    "subject": "math",
+    "grade": 1,
+    "semester": 1,
+    "title": "凑十法与找规律",
+    "subtitle": "20 以内进位加与数列小侦探",
+    "source": "kg+curated",
+    "keywords": ["20以内的进位加法", "凑十法", "找规律", "11~20", "认识钟表"]
+  },
+  {
+    "id": "g1_s2_pinyin_01",
+    "subject": "pinyin",
+    "grade": 1,
+    "semester": 2,
+    "title": "复韵母与鼻韵母",
+    "subtitle": "前鼻韵母 an en in un 与后鼻韵母 ang eng ing ong",
+    "source": "curated",
+    "keywords": ["复韵母", "鼻韵母", "整体认读"]
+  },
+  {
+    "id": "g1_s2_pinyin_02",
+    "subject": "pinyin",
+    "grade": 1,
+    "semester": 2,
+    "title": "三拼音节与查字典",
+    "subtitle": "三拼音节、标调规则与音序查字法",
+    "source": "curated",
+    "keywords": ["三拼音节", "标调", "音序", "查字典"]
+  },
+  {
+    "id": "g1_s2_chinese_01",
+    "subject": "chinese",
+    "grade": 1,
+    "semester": 2,
+    "title": "识字与春天词语",
+    "subtitle": "春夏秋冬、字族识字与词语运用",
+    "source": "kg+curated",
+    "keywords": ["春夏秋冬", "姓氏歌", "小青蛙", "猜字谜", "青字族", "反义词"]
+  },
+  {
+    "id": "g1_s2_chinese_02",
+    "subject": "chinese",
+    "grade": 1,
+    "semester": 2,
+    "title": "古诗与阅读",
+    "subtitle": "《池上》《小池》与课文阅读理解",
+    "source": "kg+curated",
+    "keywords": ["池上", "小池", "荷叶圆圆", "要下雨了", "量词", "彩虹"]
+  },
+  {
+    "id": "g1_s2_english_01",
+    "subject": "english",
+    "grade": 1,
+    "semester": 2,
+    "title": "Family & Body",
+    "subtitle": "家庭成员与身体部位",
+    "source": "curated",
+    "keywords": ["family", "body", "家庭", "身体"]
+  },
+  {
+    "id": "g1_s2_english_02",
+    "subject": "english",
+    "grade": 1,
+    "semester": 2,
+    "title": "Food & Classroom",
+    "subtitle": "常见食物与课堂用语",
+    "source": "curated",
+    "keywords": ["food", "classroom", "食物", "课堂"]
+  },
+  {
+    "id": "g1_s2_math_01",
+    "subject": "math",
+    "grade": 1,
+    "semester": 2,
+    "title": "20 以内的退位减法",
+    "subtitle": "十几减 9、8、7、6 的口算",
+    "source": "kg+curated",
+    "keywords": ["20以内的退位减法", "十几减", "退位减法", "破十法"]
+  },
+  {
+    "id": "g1_s2_math_02",
+    "subject": "math",
+    "grade": 1,
+    "semester": 2,
+    "title": "100 以内数的认识",
+    "subtitle": "数位、数的组成、比较大小与找规律",
+    "source": "kg+curated",
+    "keywords": ["100以内数的认识", "数数", "数的组成", "比较大小", "认识图形", "找规律"]
+  },
+  {
+    "id": "g2_s1_pinyin_01",
+    "subject": "pinyin",
+    "grade": 2,
+    "semester": 1,
+    "title": "多音字与轻声",
+    "subtitle": "常见多音字辨析与轻声读法",
+    "source": "curated",
+    "keywords": ["多音字", "轻声"]
+  },
+  {
+    "id": "g2_s1_pinyin_02",
+    "subject": "pinyin",
+    "grade": 2,
+    "semester": 1,
+    "title": "同音字与音序查字",
+    "subtitle": "同音字辨析、变调与查字典",
+    "source": "curated",
+    "keywords": ["同音字", "变调", "音序"]
+  },
+  {
+    "id": "g2_s1_chinese_01",
+    "subject": "chinese",
+    "grade": 2,
+    "semester": 1,
+    "title": "识字与词语",
+    "subtitle": "树之歌、量词与课文理解",
+    "source": "kg+curated",
+    "keywords": ["树之歌", "田家四季歌", "量词", "植物妈妈有办法", "小蝌蚪找妈妈", "识字"]
+  },
+  {
+    "id": "g2_s1_chinese_02",
+    "subject": "chinese",
+    "grade": 2,
+    "semester": 1,
+    "title": "古诗与句子",
+    "subtitle": "《登鹳雀楼》《望庐山瀑布》与句子练习",
+    "source": "kg+curated",
+    "keywords": ["登鹳雀楼", "望庐山瀑布", "敕勒歌", "比喻", "标点", "句子"]
+  },
+  {
+    "id": "g2_s1_english_01",
+    "subject": "english",
+    "grade": 2,
+    "semester": 1,
+    "title": "Family & Friends",
+    "subtitle": "家人、朋友与介绍他人",
+    "source": "curated",
+    "keywords": ["family", "friend", "家人", "朋友"]
+  },
+  {
+    "id": "g2_s1_english_02",
+    "subject": "english",
+    "grade": 2,
+    "semester": 1,
+    "title": "Body & Actions",
+    "subtitle": "身体部位与动作指令",
+    "source": "curated",
+    "keywords": ["body", "action", "身体", "动作"]
+  },
+  {
+    "id": "g2_s1_math_01",
+    "subject": "math",
+    "grade": 2,
+    "semester": 1,
+    "title": "100 以内加减法（二）",
+    "subtitle": "两位数加减两位数的进位与退位",
+    "source": "kg+curated",
+    "keywords": ["100以内的加法和减法", "进位加", "退位减", "连加", "连减", "解决问题"]
+  },
+  {
+    "id": "g2_s1_math_02",
+    "subject": "math",
+    "grade": 2,
+    "semester": 1,
+    "title": "表内乘法与口诀",
+    "subtitle": "2～5 的乘法口诀与简单应用",
+    "source": "kg+curated",
+    "keywords": ["表内乘法", "乘法的初步认识", "乘法口诀", "2~6", "1~6", "认识时间"]
+  },
+  {
+    "id": "g2_s2_pinyin_01",
+    "subject": "pinyin",
+    "grade": 2,
+    "semester": 2,
+    "title": "易错音与多音字",
+    "subtitle": "易读错的字音与多音字辨析",
+    "source": "curated",
+    "keywords": ["易错音", "多音字", "字音"]
+  },
+  {
+    "id": "g2_s2_pinyin_02",
+    "subject": "pinyin",
+    "grade": 2,
+    "semester": 2,
+    "title": "字音综合与查字",
+    "subtitle": "韵母、声调与同音字综合练习",
+    "source": "curated",
+    "keywords": ["韵母", "声调", "同音字", "音序"]
+  },
+  {
+    "id": "g2_s2_chinese_01",
+    "subject": "chinese",
+    "grade": 2,
+    "semester": 2,
+    "title": "春天与古诗",
+    "subtitle": "《村居》《咏柳》与春天词语",
+    "source": "kg+curated",
+    "keywords": ["村居", "咏柳", "春天", "古诗", "春花", "小草"]
+  },
+  {
+    "id": "g2_s2_chinese_02",
+    "subject": "chinese",
+    "grade": 2,
+    "semester": 2,
+    "title": "童话与句子",
+    "subtitle": "童话故事理解与标点、造句",
+    "source": "kg+curated",
+    "keywords": ["大象的耳朵", "蜘蛛开店", "小毛虫", "青蛙卖泥塘", "句子", "标点"]
+  },
+  {
+    "id": "g2_s2_english_01",
+    "subject": "english",
+    "grade": 2,
+    "semester": 2,
+    "title": "Weather & Clothes",
+    "subtitle": "天气与衣物",
+    "source": "curated",
+    "keywords": ["weather", "clothes", "天气", "衣物"]
+  },
+  {
+    "id": "g2_s2_english_02",
+    "subject": "english",
+    "grade": 2,
+    "semester": 2,
+    "title": "Food & Time",
+    "subtitle": "一日三餐与日常作息",
+    "source": "curated",
+    "keywords": ["food", "time", "食物", "时间"]
+  },
+  {
+    "id": "g2_s2_math_01",
+    "subject": "math",
+    "grade": 2,
+    "semester": 2,
+    "title": "表内除法与有余数除法",
+    "subtitle": "用乘法口诀求商、余数的认识",
+    "source": "kg+curated",
+    "keywords": ["表内除法", "有余数的除法", "余数", "用乘法口诀求商", "解决问题"]
+  },
+  {
+    "id": "g2_s2_math_02",
+    "subject": "math",
+    "grade": 2,
+    "semester": 2,
+    "title": "万以内数的认识",
+    "subtitle": "千以内数的读写、组成与比较大小",
+    "source": "kg+curated",
+    "keywords": ["万以内数的认识", "1000以内数的认识", "10000以内数的认识", "数位顺序", "比较大小", "克和千克"]
+  }
+]

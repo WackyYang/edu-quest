@@ -1,0 +1,1114 @@
+[
+  {
+    "id": "g2_s1_pinyin_01",
+    "subject": "pinyin",
+    "grade": 2,
+    "semester": 1,
+    "title": "多音字与轻声",
+    "subtitle": "常见多音字辨析与轻声读法",
+    "xp": 25,
+    "questions": [
+      {
+        "id": "g2s1_py_01",
+        "node_id": "g2_s1_pinyin_01",
+        "speak_text": "长大",
+        "speak_lang": "zh-CN",
+        "phonetic": "读音提示：zhǎng dà（长大）",
+        "audio_key": "audio/g2s1_py_01.mp3",
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "“长大”的 “长” 读什么？",
+          "hint_emoji": "🌱",
+          "options": [
+            "cháng",
+            "zhǎng",
+            "zhàng",
+            "chāng"
+          ],
+          "correct_index": 1
+        },
+        "explanation": "表示生长、长大时读 zhǎng；表示长短时读 cháng。"
+      },
+      {
+        "id": "g2s1_py_02",
+        "node_id": "g2_s1_pinyin_01",
+        "speak_text": "音乐",
+        "speak_lang": "zh-CN",
+        "phonetic": "读音提示：yīn yuè（音乐）",
+        "audio_key": "audio/g2s1_py_02.mp3",
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "“音乐”的 “乐” 读什么？",
+          "hint_emoji": "🎵",
+          "options": [
+            "lè",
+            "yuè",
+            "yào",
+            "luò"
+          ],
+          "correct_index": 1
+        },
+        "explanation": "“音乐”读 yīn yuè；“快乐”读 kuài lè。"
+      },
+      {
+        "id": "g2s1_py_03",
+        "node_id": "g2_s1_pinyin_01",
+        "speak_text": "觉得",
+        "speak_lang": "zh-CN",
+        "phonetic": "读音提示：jué de（觉得）",
+        "audio_key": "audio/g2s1_py_03.mp3",
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "“觉得”的 “觉” 读什么？",
+          "hint_emoji": "💭",
+          "options": [
+            "jué",
+            "jiào",
+            "jiě",
+            "xiào"
+          ],
+          "correct_index": 0
+        },
+        "explanation": "“觉得”读 jué de；“睡觉”读 shuì jiào。"
+      },
+      {
+        "id": "g2s1_py_04",
+        "node_id": "g2_s1_pinyin_01",
+        "speak_text": "孩子",
+        "speak_lang": "zh-CN",
+        "phonetic": "读音提示：hái zi（“子”读轻声）",
+        "audio_key": "audio/g2s1_py_04.mp3",
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "下面哪个词语中的 “子” 读轻声？",
+          "hint_emoji": "🧒",
+          "options": [
+            "子女",
+            "孩子",
+            "子孙",
+            "子夜"
+          ],
+          "correct_index": 1
+        },
+        "explanation": "“孩子”的“子”读轻声 zi，其他几个词中的“子”读 zǐ。"
+      },
+      {
+        "id": "g2s1_py_05",
+        "node_id": "g2_s1_pinyin_01",
+        "speak_text": "种子",
+        "speak_lang": "zh-CN",
+        "phonetic": "读音提示：zhǒng zi（种子）",
+        "audio_key": "audio/g2s1_py_05.mp3",
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "“种子”的 “种” 读什么？",
+          "hint_emoji": "🌰",
+          "options": [
+            "zhěng",
+            "zhòng",
+            "zhǒng",
+            "chóng"
+          ],
+          "correct_index": 2
+        },
+        "explanation": "“种子”读 zhǒng zi；表示种植时读 zhòng。"
+      },
+      {
+        "id": "g2s1_py_06",
+        "node_id": "g2_s1_pinyin_01",
+        "speak_text": "还是",
+        "speak_lang": "zh-CN",
+        "phonetic": "读音提示：hái shì（还是）",
+        "audio_key": "audio/g2s1_py_06.mp3",
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "“还是”的 “还” 读什么？",
+          "hint_emoji": "🤔",
+          "options": [
+            "huán",
+            "hái",
+            "hán",
+            "huài"
+          ],
+          "correct_index": 1
+        },
+        "explanation": "“还是”读 hái shì；表示归还时读 huán。"
+      }
+    ]
+  },
+  {
+    "id": "g2_s1_pinyin_02",
+    "subject": "pinyin",
+    "grade": 2,
+    "semester": 1,
+    "title": "同音字与音序查字",
+    "subtitle": "同音字辨析、变调与查字典",
+    "xp": 25,
+    "questions": [
+      {
+        "id": "g2s1_py_07",
+        "node_id": "g2_s1_pinyin_02",
+        "speak_text": "晴，晴天",
+        "speak_lang": "zh-CN",
+        "phonetic": "读音提示：qíng（晴）与“情”同音",
+        "audio_key": "audio/g2s1_py_07.mp3",
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "与 “晴 (qíng)” 读音相同的字是？",
+          "hint_emoji": "☀️",
+          "options": [
+            "情",
+            "清",
+            "请",
+            "睛"
+          ],
+          "correct_index": 0
+        },
+        "explanation": "情读 qíng，与“晴”同音；清读 qīng，请读 qǐng，睛读 jīng。"
+      },
+      {
+        "id": "g2s1_py_08",
+        "node_id": "g2_s1_pinyin_02",
+        "speak_text": "一会儿",
+        "speak_lang": "zh-CN",
+        "phonetic": "读音提示：yí huìr（“一”变读二声）",
+        "audio_key": "audio/g2s1_py_08.mp3",
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "“一会儿” 中的 “一” 读作？",
+          "hint_emoji": "⏱️",
+          "options": [
+            "yī",
+            "yí",
+            "yǐ",
+            "yì"
+          ],
+          "correct_index": 1
+        },
+        "explanation": "“一”在第四声前变读第二声：一会儿读 yí huìr。"
+      },
+      {
+        "id": "g2s1_py_09",
+        "node_id": "g2_s1_pinyin_02",
+        "speak_text": "不对",
+        "speak_lang": "zh-CN",
+        "phonetic": "读音提示：bú duì（“不”变读二声）",
+        "audio_key": "audio/g2s1_py_09.mp3",
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "“不对” 中的 “不” 是第几声？",
+          "hint_emoji": "❌",
+          "options": [
+            "一声",
+            "二声",
+            "三声",
+            "四声"
+          ],
+          "correct_index": 1
+        },
+        "explanation": "“不”在第四声前变读第二声：不对读 bú duì。"
+      },
+      {
+        "id": "g2s1_py_10",
+        "node_id": "g2_s1_pinyin_02",
+        "speak_text": "鹅",
+        "speak_lang": "zh-CN",
+        "phonetic": "读音提示：é，首字母 E",
+        "audio_key": "audio/g2s1_py_10.mp3",
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "音序查字法查 “鹅 (é)”，应查哪个大写字母？",
+          "hint_emoji": "🦢",
+          "options": [
+            "E",
+            "A",
+            "O",
+            "W"
+          ],
+          "correct_index": 0
+        },
+        "explanation": "“鹅”的拼音是 é，第一个字母 e 的大写是 E。"
+      },
+      {
+        "id": "g2s1_py_11",
+        "node_id": "g2_s1_pinyin_02",
+        "speak_text": "银行",
+        "speak_lang": "zh-CN",
+        "phonetic": "读音提示：yín háng（银行）",
+        "audio_key": "audio/g2s1_py_11.mp3",
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "“银行” 中的 “行” 读什么？",
+          "hint_emoji": "🏦",
+          "options": [
+            "xíng",
+            "háng",
+            "xìng",
+            "hàng"
+          ],
+          "correct_index": 1
+        },
+        "explanation": "“银行”读 yín háng；“行走”读 xíng zǒu。"
+      },
+      {
+        "id": "g2s1_py_12",
+        "node_id": "g2_s1_pinyin_02",
+        "speak_text": "音乐和快乐",
+        "speak_lang": "zh-CN",
+        "phonetic": "读音提示：yuè / lè",
+        "audio_key": "audio/g2s1_py_12.mp3",
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "“音乐”和“快乐”中的 “乐” 分别读？",
+          "hint_emoji": "🎶",
+          "options": [
+            "lè / yuè",
+            "yuè / lè",
+            "yuè / yuè",
+            "lè / lè"
+          ],
+          "correct_index": 1
+        },
+        "explanation": "音乐读 yīn yuè，快乐读 kuài lè。"
+      }
+    ]
+  },
+  {
+    "id": "g2_s1_chinese_01",
+    "subject": "chinese",
+    "grade": 2,
+    "semester": 1,
+    "title": "识字与词语",
+    "subtitle": "树之歌、量词与课文理解",
+    "xp": 25,
+    "questions": [
+      {
+        "id": "g2s1_zh_01",
+        "node_id": "g2_s1_chinese_01",
+        "speak_text": "树之歌",
+        "speak_lang": "zh-CN",
+        "phonetic": "读音提示：yáng shù、róng shù、wú tóng shù",
+        "audio_key": "audio/g2s1_zh_01.mp3",
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "《树之歌》里，杨树、榕树、梧桐树都属于什么？",
+          "hint_emoji": "🌳",
+          "options": [
+            "果树",
+            "树木",
+            "花草",
+            "蔬菜"
+          ],
+          "correct_index": 1
+        },
+        "explanation": "杨树、榕树、梧桐树都是树木的名称。"
+      },
+      {
+        "id": "g2s1_zh_02",
+        "node_id": "g2_s1_chinese_01",
+        "speak_text": "蜻蜓蝴蝶孔雀",
+        "speak_lang": "zh-CN",
+        "phonetic": "读音提示：dòng wù（动物）",
+        "audio_key": "audio/g2s1_zh_02.mp3",
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "“蜻蜓、蝴蝶、孔雀”这些词语大都和什么有关？",
+          "hint_emoji": "🦋",
+          "options": [
+            "动物",
+            "植物",
+            "天气",
+            "文具"
+          ],
+          "correct_index": 0
+        },
+        "explanation": "蜻蜓、蝴蝶、孔雀都是动物的名称。"
+      },
+      {
+        "id": "g2s1_zh_03",
+        "node_id": "g2_s1_chinese_01",
+        "speak_text": "田家四季歌",
+        "speak_lang": "zh-CN",
+        "phonetic": "读音提示：sì jì（四季）",
+        "audio_key": "audio/g2s1_zh_03.mp3",
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "《田家四季歌》里的 “四季” 指哪四个季节？",
+          "hint_emoji": "🌾",
+          "options": [
+            "春夏秋冬",
+            "东西南北",
+            "早中晚",
+            "风雨雷电"
+          ],
+          "correct_index": 0
+        },
+        "explanation": "“四季”就是春、夏、秋、冬四个季节。"
+      },
+      {
+        "id": "g2s1_zh_04",
+        "node_id": "g2_s1_chinese_01",
+        "speak_text": "一条鱼",
+        "speak_lang": "zh-CN",
+        "phonetic": "读音提示：yì tiáo yú（一条鱼）",
+        "audio_key": "audio/g2s1_zh_04.mp3",
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "“一（  ）鱼” 应该填什么量词？",
+          "hint_emoji": "🐟",
+          "options": [
+            "条",
+            "朵",
+            "本",
+            "座"
+          ],
+          "correct_index": 0
+        },
+        "explanation": "鱼是长条形的，用“一条鱼”。"
+      },
+      {
+        "id": "g2s1_zh_05",
+        "node_id": "g2_s1_chinese_01",
+        "speak_text": "小蝌蚪在池塘里游来游去。",
+        "speak_lang": "zh-CN",
+        "phonetic": "读音提示：xiǎo kē dǒu zài chí táng lǐ yóu lái yóu qù",
+        "audio_key": "audio/g2s1_zh_05.mp3",
+        "payload": {
+          "kind": "word_order",
+          "prompt": "把词语连成一句通顺的话",
+          "tokens": [
+            "游来游去",
+            "小蝌蚪",
+            "在池塘里"
+          ],
+          "correct_order": [
+            1,
+            2,
+            0
+          ]
+        },
+        "explanation": "按“谁 + 在哪里 + 做什么”的顺序：小蝌蚪在池塘里游来游去。"
+      },
+      {
+        "id": "g2s1_zh_06",
+        "node_id": "g2_s1_chinese_01",
+        "speak_text": "植物妈妈有办法",
+        "speak_lang": "zh-CN",
+        "phonetic": "读音提示：pú gōng yīng（蒲公英）",
+        "audio_key": "audio/g2s1_zh_06.mp3",
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "《植物妈妈有办法》中，蒲公英靠什么传播种子？",
+          "hint_emoji": "🌱",
+          "options": [
+            "风",
+            "水",
+            "动物皮毛",
+            "太阳"
+          ],
+          "correct_index": 0
+        },
+        "explanation": "蒲公英的种子像小降落伞，靠风把种子吹到远方。"
+      }
+    ]
+  },
+  {
+    "id": "g2_s1_chinese_02",
+    "subject": "chinese",
+    "grade": 2,
+    "semester": 1,
+    "title": "古诗与句子",
+    "subtitle": "《登鹳雀楼》《望庐山瀑布》与句子练习",
+    "xp": 25,
+    "questions": [
+      {
+        "id": "g2s1_zh_07",
+        "node_id": "g2_s1_chinese_02",
+        "speak_text": "白日依山尽",
+        "speak_lang": "zh-CN",
+        "phonetic": "读音提示：bái rì yī shān jìn",
+        "audio_key": "audio/g2s1_zh_07.mp3",
+        "payload": {
+          "kind": "word_order",
+          "prompt": "把《登鹳雀楼》的这一句排好",
+          "tokens": [
+            "山尽",
+            "白日",
+            "依"
+          ],
+          "correct_order": [
+            1,
+            2,
+            0
+          ]
+        },
+        "explanation": "《登鹳雀楼》诗句：白日依山尽。"
+      },
+      {
+        "id": "g2s1_zh_08",
+        "node_id": "g2_s1_chinese_02",
+        "speak_text": "飞流直下三千尺",
+        "speak_lang": "zh-CN",
+        "phonetic": "读音提示：yí shì yín hé luò jiǔ tiān",
+        "audio_key": "audio/g2s1_zh_08.mp3",
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "《望庐山瀑布》中 “飞流直下三千尺” 的下一句是？",
+          "hint_emoji": "🏞️",
+          "options": [
+            "疑是银河落九天",
+            "低头思故乡",
+            "处处闻啼鸟",
+            "春风吹又生"
+          ],
+          "correct_index": 0
+        },
+        "explanation": "“飞流直下三千尺，疑是银河落九天。”"
+      },
+      {
+        "id": "g2s1_zh_09",
+        "node_id": "g2_s1_chinese_02",
+        "speak_text": "谷像黄金粒粒香",
+        "speak_lang": "zh-CN",
+        "phonetic": "读音提示：bǐ yù（比喻）",
+        "audio_key": "audio/g2s1_zh_09.mp3",
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "“谷像黄金粒粒香” 使用了什么修辞手法？",
+          "hint_emoji": "🌾",
+          "options": [
+            "比喻",
+            "拟人",
+            "夸张",
+            "反问"
+          ],
+          "correct_index": 0
+        },
+        "explanation": "句子把稻谷比作黄金，是比喻。"
+      },
+      {
+        "id": "g2s1_zh_10",
+        "node_id": "g2_s1_chinese_02",
+        "speak_text": "弯弯的月亮像小船。",
+        "speak_lang": "zh-CN",
+        "phonetic": "读音提示：wān wān de yuè liang xiàng xiǎo chuán",
+        "audio_key": "audio/g2s1_zh_10.mp3",
+        "payload": {
+          "kind": "word_order",
+          "prompt": "把词语排成一句通顺的话",
+          "tokens": [
+            "像小船",
+            "弯弯的",
+            "月亮"
+          ],
+          "correct_order": [
+            1,
+            2,
+            0
+          ]
+        },
+        "explanation": "按“什么样的 + 什么 + 像什么”的顺序：弯弯的月亮像小船。"
+      },
+      {
+        "id": "g2s1_zh_11",
+        "node_id": "g2_s1_chinese_02",
+        "speak_text": "敕勒歌",
+        "speak_lang": "zh-CN",
+        "phonetic": "读音提示：tiān cāng cāng，yě máng máng",
+        "audio_key": "audio/g2s1_zh_11.mp3",
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "《敕勒歌》中 “天苍苍，野茫茫” 描写的是哪里的景色？",
+          "hint_emoji": "🐎",
+          "options": [
+            "江南水乡",
+            "草原",
+            "海边",
+            "沙漠"
+          ],
+          "correct_index": 1
+        },
+        "explanation": "《敕勒歌》描写的是辽阔的草原风光。"
+      },
+      {
+        "id": "g2s1_zh_12",
+        "node_id": "g2_s1_chinese_02",
+        "speak_text": "你今年几岁了",
+        "speak_lang": "zh-CN",
+        "phonetic": "读音提示：yí wèn jù yòng wèn hào（疑问句用问号）",
+        "audio_key": "audio/g2s1_zh_12.mp3",
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "给句子加上合适的标点：“你今年几岁了（  ）”",
+          "hint_emoji": "❓",
+          "options": [
+            "。",
+            "？",
+            "！",
+            "，"
+          ],
+          "correct_index": 1
+        },
+        "explanation": "这是在提问，句末要用问号。"
+      }
+    ]
+  },
+  {
+    "id": "g2_s1_english_01",
+    "subject": "english",
+    "grade": 2,
+    "semester": 1,
+    "title": "Family & Friends",
+    "subtitle": "家人、朋友与介绍他人",
+    "xp": 25,
+    "questions": [
+      {
+        "id": "g2s1_en_01",
+        "node_id": "g2_s1_english_01",
+        "speak_text": "grandma",
+        "speak_lang": "en-US",
+        "phonetic": "音标提示：grandma /ˈɡræn.mɑː/（奶奶）",
+        "audio_key": "audio/g2s1_en_01.mp3",
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "“奶奶”的英文是哪一个？",
+          "hint_emoji": "👵",
+          "options": [
+            "grandpa",
+            "grandma",
+            "mother",
+            "aunt"
+          ],
+          "correct_index": 1
+        },
+        "explanation": "grandma 是“奶奶/外婆”，grandpa 是“爷爷/外公”。"
+      },
+      {
+        "id": "g2s1_en_02",
+        "node_id": "g2_s1_english_01",
+        "speak_text": "brother",
+        "speak_lang": "en-US",
+        "phonetic": "音标提示：brother /ˈbrʌð.ər/（哥哥/弟弟）",
+        "audio_key": "audio/g2s1_en_02.mp3",
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "“He is my brother.” 中 “brother” 是什么意思？",
+          "hint_emoji": "👦",
+          "options": [
+            "哥哥/弟弟",
+            "姐姐/妹妹",
+            "爷爷",
+            "老师"
+          ],
+          "correct_index": 0
+        },
+        "explanation": "brother 指哥哥或弟弟，sister 指姐姐或妹妹。"
+      },
+      {
+        "id": "g2s1_en_03",
+        "node_id": "g2_s1_english_01",
+        "speak_text": "She is my good friend.",
+        "speak_lang": "en-US",
+        "phonetic": "音标提示：She is my good friend. /ʃiː ɪz maɪ ɡʊd frend/",
+        "audio_key": "audio/g2s1_en_03.mp3",
+        "payload": {
+          "kind": "word_order",
+          "prompt": "按顺序拼出句子：“她是我的好朋友。”",
+          "tokens": [
+            "my",
+            "She",
+            "good",
+            "is",
+            "friend"
+          ],
+          "correct_order": [
+            1,
+            3,
+            2,
+            0,
+            4
+          ]
+        },
+        "explanation": "英语句子顺序：She is my good friend."
+      },
+      {
+        "id": "g2s1_en_04",
+        "node_id": "g2_s1_english_01",
+        "speak_text": "teacher",
+        "speak_lang": "en-US",
+        "phonetic": "音标提示：teacher /ˈtiː.tʃər/（老师）",
+        "audio_key": "audio/g2s1_en_04.mp3",
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "“teacher” 的意思是？",
+          "hint_emoji": "👩‍🏫",
+          "options": [
+            "学生",
+            "老师",
+            "医生",
+            "司机"
+          ],
+          "correct_index": 1
+        },
+        "explanation": "teacher 是“老师”，student 是“学生”。"
+      },
+      {
+        "id": "g2s1_en_05",
+        "node_id": "g2_s1_english_01",
+        "speak_text": "This is my friend.",
+        "speak_lang": "en-US",
+        "phonetic": "音标提示：This is my friend. /ðɪs ɪz maɪ frend/",
+        "audio_key": "audio/g2s1_en_05.mp3",
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "向别人介绍 “This is my friend.”，它的意思是？",
+          "hint_emoji": "🤝",
+          "options": [
+            "这是我的朋友。",
+            "这是我的妈妈。",
+            "那是我的老师。",
+            "他是我的哥哥。"
+          ],
+          "correct_index": 0
+        },
+        "explanation": "This is ... 用来介绍身边的人，friend 是“朋友”。"
+      },
+      {
+        "id": "g2s1_en_06",
+        "node_id": "g2_s1_english_01",
+        "speak_text": "I love my family.",
+        "speak_lang": "en-US",
+        "phonetic": "音标提示：I love my family. /aɪ lʌv maɪ ˈfæm.əl.i/",
+        "audio_key": "audio/g2s1_en_06.mp3",
+        "payload": {
+          "kind": "word_order",
+          "prompt": "按顺序拼出句子：“我爱我的家人。”",
+          "tokens": [
+            "my",
+            "I",
+            "family",
+            "love"
+          ],
+          "correct_order": [
+            1,
+            3,
+            0,
+            2
+          ]
+        },
+        "explanation": "英语句子顺序：I love my family."
+      }
+    ]
+  },
+  {
+    "id": "g2_s1_english_02",
+    "subject": "english",
+    "grade": 2,
+    "semester": 1,
+    "title": "Body & Actions",
+    "subtitle": "身体部位与动作指令",
+    "xp": 25,
+    "questions": [
+      {
+        "id": "g2s1_en_07",
+        "node_id": "g2_s1_english_02",
+        "speak_text": "hand",
+        "speak_lang": "en-US",
+        "phonetic": "音标提示：hand /hænd/（手）",
+        "audio_key": "audio/g2s1_en_07.mp3",
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "“hand” 的意思是？",
+          "hint_emoji": "✋",
+          "options": [
+            "手",
+            "脚",
+            "头",
+            "耳朵"
+          ],
+          "correct_index": 0
+        },
+        "explanation": "hand 是“手”，foot 是“脚”。"
+      },
+      {
+        "id": "g2s1_en_08",
+        "node_id": "g2_s1_english_02",
+        "speak_text": "mouth",
+        "speak_lang": "en-US",
+        "phonetic": "音标提示：mouth /maʊθ/（嘴巴）",
+        "audio_key": "audio/g2s1_en_08.mp3",
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "“mouth” 指的是身体的哪个部位？",
+          "hint_emoji": "👄",
+          "options": [
+            "眼睛",
+            "嘴巴",
+            "鼻子",
+            "头发"
+          ],
+          "correct_index": 1
+        },
+        "explanation": "mouth 是“嘴巴”，nose 是“鼻子”，eye 是“眼睛”。"
+      },
+      {
+        "id": "g2s1_en_09",
+        "node_id": "g2_s1_english_02",
+        "speak_text": "Clap your hands.",
+        "speak_lang": "en-US",
+        "phonetic": "音标提示：Clap your hands. /klæp jɔːr hændz/",
+        "audio_key": "audio/g2s1_en_09.mp3",
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "“Clap your hands.” 的意思是？",
+          "hint_emoji": "👏",
+          "options": [
+            "拍拍手",
+            "跺跺脚",
+            "摸摸头",
+            "眨眨眼"
+          ],
+          "correct_index": 0
+        },
+        "explanation": "clap 是“拍”，hands 是“手”，所以是“拍拍手”。"
+      },
+      {
+        "id": "g2s1_en_10",
+        "node_id": "g2_s1_english_02",
+        "speak_text": "Wash your hands.",
+        "speak_lang": "en-US",
+        "phonetic": "音标提示：Wash your hands. /wɒʃ jɔːr hændz/",
+        "audio_key": "audio/g2s1_en_10.mp3",
+        "payload": {
+          "kind": "word_order",
+          "prompt": "按顺序拼出句子：“洗洗你的手。”",
+          "tokens": [
+            "your",
+            "Wash",
+            "hands"
+          ],
+          "correct_order": [
+            1,
+            0,
+            2
+          ]
+        },
+        "explanation": "祈使句以动词开头：Wash your hands."
+      },
+      {
+        "id": "g2s1_en_11",
+        "node_id": "g2_s1_english_02",
+        "speak_text": "foot",
+        "speak_lang": "en-US",
+        "phonetic": "音标提示：foot /fʊt/，复数 feet /fiːt/",
+        "audio_key": "audio/g2s1_en_11.mp3",
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "“foot” 的复数形式是哪一个？",
+          "hint_emoji": "🦶",
+          "options": [
+            "foots",
+            "feet",
+            "footes",
+            "foot"
+          ],
+          "correct_index": 1
+        },
+        "explanation": "foot 的复数是不规则变化：feet。"
+      },
+      {
+        "id": "g2s1_en_12",
+        "node_id": "g2_s1_english_02",
+        "speak_text": "I can see with my eyes.",
+        "speak_lang": "en-US",
+        "phonetic": "音标提示：I can see with my eyes. /aɪ kæn siː wɪð maɪ aɪz/",
+        "audio_key": "audio/g2s1_en_12.mp3",
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "“I can see with my ____.” 横线上应该填哪个词？",
+          "hint_emoji": "👀",
+          "options": [
+            "ears",
+            "eyes",
+            "hands",
+            "feet"
+          ],
+          "correct_index": 1
+        },
+        "explanation": "see 是“看”，用眼睛看，所以填 eyes。"
+      }
+    ]
+  },
+  {
+    "id": "g2_s1_math_01",
+    "subject": "math",
+    "grade": 2,
+    "semester": 1,
+    "title": "100 以内加减法（二）",
+    "subtitle": "两位数加减两位数的进位与退位",
+    "xp": 25,
+    "questions": [
+      {
+        "id": "g2s1_ma_01",
+        "node_id": "g2_s1_math_01",
+        "speak_text": "36 加 28 等于多少？",
+        "speak_lang": "zh-CN",
+        "phonetic": "口诀提示：个位 6 + 8 = 14，向十位进 1",
+        "audio_key": "audio/g2s1_ma_01.mp3",
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "计算：36 + 28 = ?",
+          "hint_emoji": "🧮",
+          "options": [
+            "54",
+            "62",
+            "64",
+            "74"
+          ],
+          "correct_index": 2
+        },
+        "explanation": "个位 6 + 8 = 14，写 4 进 1；十位 3 + 2 + 1 = 6，所以是 64。"
+      },
+      {
+        "id": "g2s1_ma_02",
+        "node_id": "g2_s1_math_01",
+        "speak_text": "72 减 38 等于多少？",
+        "speak_lang": "zh-CN",
+        "phonetic": "口诀提示：个位 2 不够减 8，向十位借 1",
+        "audio_key": "audio/g2s1_ma_02.mp3",
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "计算：72 - 38 = ?",
+          "hint_emoji": "➖",
+          "options": [
+            "34",
+            "44",
+            "42",
+            "36"
+          ],
+          "correct_index": 0
+        },
+        "explanation": "个位 12 - 8 = 4，十位 6 - 3 = 3，所以是 34。"
+      },
+      {
+        "id": "g2s1_ma_03",
+        "node_id": "g2_s1_math_01",
+        "speak_text": "图书角有 45 本书，借出 18 本，还剩多少本？",
+        "speak_lang": "zh-CN",
+        "phonetic": "口诀提示：个位 5 不够减 8，向十位借 1",
+        "audio_key": "audio/g2s1_ma_03.mp3",
+        "payload": {
+          "kind": "math_input",
+          "prompt": "图书角有 45 本书，借出 18 本，还剩多少本？",
+          "choices": [
+            26,
+            27,
+            28,
+            29
+          ],
+          "answer": 27
+        },
+        "explanation": "45 - 18：个位 15 - 8 = 7，十位 3 - 1 = 2，所以是 27。"
+      },
+      {
+        "id": "g2s1_ma_04",
+        "node_id": "g2_s1_math_01",
+        "speak_text": "46 加 27 的竖式计算",
+        "speak_lang": "zh-CN",
+        "phonetic": "口诀提示：个位相加满十要向十位进 1",
+        "audio_key": "audio/g2s1_ma_04.mp3",
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "竖式计算 46 + 27 时，个位 6 + 7 = 13，应该怎么写？",
+          "hint_emoji": "✍️",
+          "options": [
+            "个位写 3，向十位进 1",
+            "个位写 1，向十位进 3",
+            "个位写 3，不进位",
+            "个位写 0，向十位进 1"
+          ],
+          "correct_index": 0
+        },
+        "explanation": "个位满十，写 3 向十位进 1；十位 4 + 2 + 1 = 7，结果是 73。"
+      },
+      {
+        "id": "g2s1_ma_05",
+        "node_id": "g2_s1_math_01",
+        "speak_text": "哪道算式的结果是 50？",
+        "speak_lang": "zh-CN",
+        "phonetic": "口诀提示：逐题算一算",
+        "audio_key": "audio/g2s1_ma_05.mp3",
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "下面哪道算式的结果是 50？",
+          "hint_emoji": "🔍",
+          "options": [
+            "25 + 26",
+            "26 + 24",
+            "30 + 15",
+            "24 + 25"
+          ],
+          "correct_index": 1
+        },
+        "explanation": "26 + 24 = 50，其他算式的结果分别是 51、45、49。"
+      },
+      {
+        "id": "g2s1_ma_06",
+        "node_id": "g2_s1_math_01",
+        "speak_text": "54 减 26 等于多少？",
+        "speak_lang": "zh-CN",
+        "phonetic": "口诀提示：个位 4 不够减 6，向十位借 1",
+        "audio_key": "audio/g2s1_ma_06.mp3",
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "计算：54 - 26 = ?",
+          "hint_emoji": "🔢",
+          "options": [
+            "28",
+            "38",
+            "27",
+            "18"
+          ],
+          "correct_index": 0
+        },
+        "explanation": "个位 14 - 6 = 8，十位 4 - 2 = 2，所以是 28。"
+      }
+    ]
+  },
+  {
+    "id": "g2_s1_math_02",
+    "subject": "math",
+    "grade": 2,
+    "semester": 1,
+    "title": "表内乘法与口诀",
+    "subtitle": "2～5 的乘法口诀与简单应用",
+    "xp": 25,
+    "questions": [
+      {
+        "id": "g2s1_ma_07",
+        "node_id": "g2_s1_math_02",
+        "speak_text": "3 乘 4 等于多少？",
+        "speak_lang": "zh-CN",
+        "phonetic": "口诀提示：三四十二",
+        "audio_key": "audio/g2s1_ma_07.mp3",
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "3 × 4 = ?",
+          "hint_emoji": "✖️",
+          "options": [
+            "7",
+            "9",
+            "12",
+            "16"
+          ],
+          "correct_index": 2
+        },
+        "explanation": "乘法口诀“三四十二”，所以 3 × 4 = 12。"
+      },
+      {
+        "id": "g2s1_ma_08",
+        "node_id": "g2_s1_math_02",
+        "speak_text": "二五一十",
+        "speak_lang": "zh-CN",
+        "phonetic": "口诀提示：二五一十表示 2 × 5 = 10",
+        "audio_key": "audio/g2s1_ma_08.mp3",
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "口诀 “二五一十” 对应的乘法算式是？",
+          "hint_emoji": "📖",
+          "options": [
+            "2 + 5 = 7",
+            "2 × 5 = 10",
+            "5 - 2 = 3",
+            "2 × 10 = 20"
+          ],
+          "correct_index": 1
+        },
+        "explanation": "“二五一十”就是 2 个 5 相加，写成 2 × 5 = 10。"
+      },
+      {
+        "id": "g2s1_ma_09",
+        "node_id": "g2_s1_math_02",
+        "speak_text": "每个篮子装 4 个苹果，3 个篮子一共装几个苹果？",
+        "speak_lang": "zh-CN",
+        "phonetic": "口诀提示：三四十二",
+        "audio_key": "audio/g2s1_ma_09.mp3",
+        "payload": {
+          "kind": "math_input",
+          "prompt": "每个篮子装 4 个苹果，3 个篮子一共装几个苹果？",
+          "choices": [
+            8,
+            10,
+            12,
+            14
+          ],
+          "answer": 12
+        },
+        "explanation": "求 3 个 4 是多少，用乘法：4 × 3 = 12。"
+      },
+      {
+        "id": "g2s1_ma_10",
+        "node_id": "g2_s1_math_02",
+        "speak_text": "4 乘 4 等于多少？",
+        "speak_lang": "zh-CN",
+        "phonetic": "口诀提示：四四十六",
+        "audio_key": "audio/g2s1_ma_10.mp3",
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "4 × 4 等于多少？",
+          "hint_emoji": "🧮",
+          "options": [
+            "8",
+            "12",
+            "16",
+            "20"
+          ],
+          "correct_index": 2
+        },
+        "explanation": "乘法口诀“四四十六”，所以 4 × 4 = 16。"
+      },
+      {
+        "id": "g2s1_ma_11",
+        "node_id": "g2_s1_math_02",
+        "speak_text": "三五十五",
+        "speak_lang": "zh-CN",
+        "phonetic": "口诀提示：三五十五，3 × 5 = 15",
+        "audio_key": "audio/g2s1_ma_11.mp3",
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "根据 “三五十五”，15 ÷ 3 = ?",
+          "hint_emoji": "➗",
+          "options": [
+            "3",
+            "5",
+            "6",
+            "10"
+          ],
+          "correct_index": 1
+        },
+        "explanation": "3 × 5 = 15，所以 15 ÷ 3 = 5。"
+      },
+      {
+        "id": "g2s1_ma_12",
+        "node_id": "g2_s1_math_02",
+        "speak_text": "每天读 5 页书，4 天读多少页？",
+        "speak_lang": "zh-CN",
+        "phonetic": "口诀提示：四五二十",
+        "audio_key": "audio/g2s1_ma_12.mp3",
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "小明每天读 5 页书，4 天一共读了多少页？",
+          "hint_emoji": "📚",
+          "options": [
+            "9",
+            "15",
+            "20",
+            "25"
+          ],
+          "correct_index": 2
+        },
+        "explanation": "求 4 个 5 是多少，用乘法：5 × 4 = 20。"
+      }
+    ]
+  }
+]
