@@ -1,119 +1,616 @@
-use std::collections::HashSet;
+use std::collections::{BTreeMap, HashSet};
 use std::env;
 use std::fs;
+use std::path::{Path, PathBuf};
 use std::process;
 
-use edu_quest_core::{load_lessons_from_json, QuestionPayload};
+use edu_quest_core::{load_lessons_from_json, Lesson, QuestionPayload};
+use serde::Deserialize;
+use serde_json::Value;
 
-fn main() {
-    let path = env::args()
-        .nth(1)
-        .unwrap_or_else(|| "assets/curriculum/g1_s1.json".to_string());
+#[derive(Default)]
+struct Args {
+    paths: Vec<PathBuf>,
+    all_dir: Option<PathBuf>,
+    skeleton: Option<PathBuf>,
+    audio_dir: Option<PathBuf>,
+}
 
-    let raw = match fs::read_to_string(&path) {
-        Ok(content) => content,
-        Err(err) => {
-            eprintln!("无法读取题库文件 `{}`: {}", path, err);
-            process::exit(1);
+fn parse_args() -> Result<Args, String> {
+    let mut args = Args::default();
+    let mut iter = env::args().skip(1);
+    while let Some(arg) = iter.next() {
+        match arg.as_str() {
+            "--all" => {
+                let dir = iter.next().ok_or("--all 需要一个目录参数")?;
+                args.all_dir = Some(PathBuf::from(dir));
+            }
+            "--skeleton" => {
+                let path = iter.next().ok_or("--skeleton 需要一个文件参数")?;
+                args.skeleton = Some(PathBuf::from(path));
+            }
+            "--audio-dir" => {
+                let dir = iter.next().ok_or("--audio-dir 需要一个目录参数")?;
+                args.audio_dir = Some(PathBuf::from(dir));
+            }
+            "-h" | "--help" => {
+                println!(
+                    "用法：\n  edu-quest-content-cli [题库.json ...]\n  edu-quest-content-cli --all <curriculum 目录> [--skeleton <骨架.json>] [--audio-dir <音频目录>]"
+                );
+                process::exit(0);
+            }
+            other => args.paths.push(PathBuf::from(other)),
         }
-    };
+    }
+    if args.paths.is_empty() && args.all_dir.is_none() {
+        args.paths.push(PathBuf::from("assets/curriculum/g1_s1.json"));
+    }
+    Ok(args)
+}
 
-    let lessons = match load_lessons_from_json(&raw) {
-        Ok(data) => data,
-        Err(err) => {
-            eprintln!("JSON 解析失败: {}", err);
-            process::exit(1);
+fn collect_json_files(dir: &Path, out: &mut Vec<PathBuf>) -> Result<(), String> {
+    let entries = fs::read_dir(dir)
+        .map_err(|err| format!("无法读取目录 `{}`: {}", dir.display(), err))?;
+    let mut paths: Vec<PathBuf> = entries
+        .filter_map(|entry| entry.ok().map(|e| e.path()))
+        .collect();
+    paths.sort();
+    for path in paths {
+        if path.is_dir() {
+            collect_json_files(&path, out)?;
+        } else if path.extension().and_then(|e| e.to_str()) == Some("json") {
+            out.push(path);
         }
+    }
+    Ok(())
+}
+
+fn looks_like_metadata(path: &Path, value: &Value) -> bool {
+    let Some(items) = value.as_array() else {
+        return false;
     };
+    let first_has_questions = items
+        .first()
+        .map(|item| item.get("questions").is_some())
+        .unwrap_or(false);
+    if first_has_questions {
+        return false;
+    }
+    let name = path
+        .file_name()
+        .and_then(|n| n.to_str())
+        .unwrap_or_default();
+    name.starts_with("kg_") || name.starts_with("outline_") || items.is_empty()
+}
 
-    let mut errors = Vec::new();
-    let mut lesson_ids = HashSet::new();
-    let mut question_ids = HashSet::new();
-    let mut total_questions = 0usize;
+struct Validator {
+    errors: Vec<String>,
+    warnings: Vec<String>,
+    lesson_ids: HashSet<String>,
+    question_ids: HashSet<String>,
+    audio_keys: HashSet<String>,
+    total_lessons: usize,
+    total_questions: usize,
+}
 
-    for lesson in &lessons {
-        if !lesson_ids.insert(&lesson.id) {
-            errors.push(format!("重复的关卡 ID: {}", lesson.id));
+impl Validator {
+    fn new() -> Self {
+        Self {
+            errors: Vec::new(),
+            warnings: Vec::new(),
+            lesson_ids: HashSet::new(),
+            question_ids: HashSet::new(),
+            audio_keys: HashSet::new(),
+            total_lessons: 0,
+            total_questions: 0,
+        }
+    }
+
+    fn validate_lesson(
+        &mut self,
+        file: &Path,
+        lesson: &Lesson,
+        audio_dir: &Path,
+        missing_audio: &mut Vec<String>,
+    ) {
+        let file_name = file.display();
+        self.total_lessons += 1;
+        if !self.lesson_ids.insert(lesson.id.clone()) {
+            self.errors
+                .push(format!("重复的关卡 ID: {}（{}）", lesson.id, file_name));
         }
         if lesson.questions.is_empty() {
-            errors.push(format!("关卡 `{}` 没有题目", lesson.id));
+            self.errors.push(format!("关卡 `{}` 没有题目", lesson.id));
         }
+        if !(1..=6).contains(&lesson.grade) {
+            self.errors
+                .push(format!("关卡 `{}` 的 grade ({}) 不在 1–6 范围内", lesson.id, lesson.grade));
+        }
+        if !(1..=2).contains(&lesson.semester) {
+            self.errors.push(format!(
+                "关卡 `{}` 的 semester ({}) 不在 1–2 范围内",
+                lesson.id, lesson.semester
+            ));
+        }
+
         for q in &lesson.questions {
-            total_questions += 1;
-            if !question_ids.insert(&q.id) {
-                errors.push(format!("重复的题目 ID: {}", q.id));
+            self.total_questions += 1;
+            if !self.question_ids.insert(q.id.clone()) {
+                self.errors
+                    .push(format!("重复的题目 ID: {}（{}）", q.id, file_name));
             }
             if q.node_id != lesson.id {
-                errors.push(format!(
+                self.errors.push(format!(
                     "题目 `{}` 的 node_id ({}) 与所属关卡 ({}) 不一致",
                     q.id, q.node_id, lesson.id
                 ));
             }
             if q.phonetic.as_deref().unwrap_or("").trim().is_empty() {
-                errors.push(format!("题目 `{}` 缺少 phonetic 发音提示", q.id));
+                self.errors
+                    .push(format!("题目 `{}` 缺少 phonetic 发音提示", q.id));
             }
-            match &q.payload {
-                QuestionPayload::MultipleChoice {
-                    options,
-                    correct_index,
-                    ..
-                } => {
-                    if *correct_index >= options.len() {
-                        errors.push(format!("题目 `{}` 的 correct_index 越界", q.id));
+            if q.speak_text.as_deref().unwrap_or("").trim().is_empty() {
+                self.errors.push(format!("题目 `{}` 缺少 speak_text", q.id));
+            }
+            if q.speak_lang.trim().is_empty() {
+                self.errors.push(format!("题目 `{}` 缺少 speak_lang", q.id));
+            }
+            match q.audio_key.as_deref() {
+                Some(key) if !key.trim().is_empty() => {
+                    if !self.audio_keys.insert(key.to_string()) {
+                        self.errors
+                            .push(format!("重复的 audio_key: {}（题目 `{}`）", key, q.id));
+                    }
+                    let file_part = key.strip_prefix("audio/").unwrap_or(key);
+                    let audio_path = audio_dir.join(file_part);
+                    if !audio_path.exists() {
+                        missing_audio.push(format!("{} -> {}", q.id, audio_path.display()));
                     }
                 }
-                QuestionPayload::PinyinBuild {
-                    initials,
-                    finals,
-                    tones,
-                    answer_initial,
-                    answer_final,
-                    answer_tone,
-                    ..
-                } => {
-                    if !initials.contains(answer_initial)
-                        || !finals.contains(answer_final)
-                        || !tones.contains(answer_tone)
-                    {
-                        errors.push(format!("题目 `{}` 的拼音答案不在候选项中", q.id));
-                    }
+                _ => self.errors.push(format!("题目 `{}` 缺少 audio_key", q.id)),
+            }
+            self.validate_payload(q);
+        }
+    }
+
+    fn validate_payload(&mut self, q: &edu_quest_core::Question) {
+        match &q.payload {
+            QuestionPayload::MultipleChoice {
+                options,
+                correct_index,
+                ..
+            } => {
+                if options.len() < 2 {
+                    self.errors
+                        .push(format!("题目 `{}` 的选择题至少需要 2 个选项", q.id));
                 }
-                QuestionPayload::WordOrder {
-                    tokens,
-                    correct_order,
-                    ..
-                } => {
-                    let unique: HashSet<_> = correct_order.iter().collect();
-                    if correct_order.len() != tokens.len()
-                        || unique.len() != tokens.len()
-                        || correct_order.iter().any(|&i| i >= tokens.len())
-                    {
-                        errors.push(format!("题目 `{}` 的词块顺序答案不合法", q.id));
-                    }
+                if *correct_index >= options.len() {
+                    self.errors
+                        .push(format!("题目 `{}` 的 correct_index 越界", q.id));
                 }
-                QuestionPayload::MathInput {
-                    choices, answer, ..
-                } => {
-                    if !choices.contains(answer) {
-                        errors.push(format!("题目 `{}` 的数学答案不在选项中", q.id));
-                    }
+                if has_duplicates(options) {
+                    self.errors
+                        .push(format!("题目 `{}` 的选项有重复", q.id));
+                }
+                if options.iter().any(|o| o.trim().is_empty()) {
+                    self.errors
+                        .push(format!("题目 `{}` 存在空选项", q.id));
+                }
+            }
+            QuestionPayload::PinyinBuild {
+                target_syllable,
+                initials,
+                finals,
+                tones,
+                answer_initial,
+                answer_final,
+                answer_tone,
+                ..
+            } => {
+                if target_syllable.trim().is_empty() {
+                    self.errors
+                        .push(format!("题目 `{}` 缺少 target_syllable", q.id));
+                }
+                if initials.is_empty() || finals.is_empty() || tones.is_empty() {
+                    self.errors
+                        .push(format!("题目 `{}` 的拼音候选项为空", q.id));
+                }
+                if has_duplicates(initials) || has_duplicates(finals) || has_duplicates(tones) {
+                    self.errors
+                        .push(format!("题目 `{}` 的拼音候选项有重复", q.id));
+                }
+                if !initials.contains(answer_initial)
+                    || !finals.contains(answer_final)
+                    || !tones.contains(answer_tone)
+                {
+                    self.errors
+                        .push(format!("题目 `{}` 的拼音答案不在候选项中", q.id));
+                }
+            }
+            QuestionPayload::WordOrder {
+                tokens,
+                correct_order,
+                ..
+            } => {
+                let unique: HashSet<_> = correct_order.iter().collect();
+                if tokens.is_empty()
+                    || correct_order.len() != tokens.len()
+                    || unique.len() != tokens.len()
+                    || correct_order.iter().any(|&i| i >= tokens.len())
+                {
+                    self.errors
+                        .push(format!("题目 `{}` 的词块顺序答案不合法", q.id));
+                }
+            }
+            QuestionPayload::MathInput {
+                choices, answer, ..
+            } => {
+                if choices.len() < 2 {
+                    self.errors
+                        .push(format!("题目 `{}` 的数学题至少需要 2 个选项", q.id));
+                }
+                if !choices.contains(answer) {
+                    self.errors
+                        .push(format!("题目 `{}` 的数学答案不在选项中", q.id));
+                }
+                if has_duplicates(choices) {
+                    self.errors
+                        .push(format!("题目 `{}` 的数学选项有重复", q.id));
                 }
             }
         }
     }
+}
+
+fn has_duplicates<T: Eq + std::hash::Hash + Clone>(items: &[T]) -> bool {
+    let mut seen = HashSet::new();
+    items.iter().any(|item| !seen.insert(item.clone()))
+}
+
+#[derive(Debug, Deserialize)]
+struct SkeletonNode {
+    id: String,
+    subject: String,
+    grade: u8,
+    semester: u8,
+    #[serde(default)]
+    title: String,
+    #[serde(default)]
+    knowledge_points: Vec<String>,
+}
+
+fn subject_label(raw: &str) -> String {
+    match raw {
+        "pinyin" => "拼音".to_string(),
+        "chinese" => "语文".to_string(),
+        "english" => "英语".to_string(),
+        "math" => "数学".to_string(),
+        other => other.to_string(),
+    }
+}
+
+fn load_skeleton(path: &Path) -> Result<Vec<SkeletonNode>, String> {
+    let raw = fs::read_to_string(path)
+        .map_err(|err| format!("无法读取骨架文件 `{}`: {}", path.display(), err))?;
+    serde_json::from_str(&raw)
+        .map_err(|err| format!("骨架文件 `{}` 解析失败: {}", path.display(), err))
+}
+
+fn print_coverage(
+    skeleton: &[SkeletonNode],
+    bank_lessons: &BTreeMap<String, usize>,
+    warnings: &mut Vec<String>,
+) {
+    if skeleton.is_empty() {
+        return;
+    }
+    let mut groups: BTreeMap<(u8, u8, String), (usize, usize)> = BTreeMap::new();
+    let mut missing: Vec<&SkeletonNode> = Vec::new();
+    let mut covered = 0usize;
+    for node in skeleton {
+        let key = (node.grade, node.semester, subject_label(&node.subject));
+        let entry = groups.entry(key).or_insert((0, 0));
+        entry.1 += 1;
+        if bank_lessons.contains_key(&node.id) {
+            entry.0 += 1;
+            covered += 1;
+        } else {
+            missing.push(node);
+        }
+    }
+
+    println!(
+        "骨架覆盖率：{}/{} 个单元已有题目（骨架 {} 个单元）",
+        covered,
+        skeleton.len(),
+        skeleton.len()
+    );
+    for ((grade, semester, subject), (done, total)) in &groups {
+        println!(
+            "  {}年级{}学期 {:<2}：{}/{}",
+            grade,
+            if *semester == 1 { "上" } else { "下" },
+            subject,
+            done,
+            total
+        );
+    }
+    if !missing.is_empty() {
+        println!("骨架漏项（{} 个单元暂无题目）：", missing.len());
+        for node in &missing {
+            let kp_note = if node.knowledge_points.is_empty() {
+                String::new()
+            } else {
+                format!("（知识点：{}）", node.knowledge_points.join("、"))
+            };
+            println!(
+                "  - {} {}年级{}学期 {} {} {}",
+                node.id,
+                node.grade,
+                if node.semester == 1 { "上" } else { "下" },
+                subject_label(&node.subject),
+                node.title,
+                kp_note
+            );
+        }
+        warnings.push(format!("骨架中有 {} 个单元尚未出题", missing.len()));
+    }
+
+    let skeleton_ids: HashSet<&str> = skeleton.iter().map(|n| n.id.as_str()).collect();
+    let extra: Vec<&String> = bank_lessons
+        .keys()
+        .filter(|id| !skeleton_ids.contains(id.as_str()))
+        .collect();
+    if !extra.is_empty() {
+        println!("题库中不在骨架内的关卡（{} 个）：", extra.len());
+        for id in extra {
+            println!("  - {}", id);
+        }
+    }
+}
+
+fn main() {
+    let args = match parse_args() {
+        Ok(args) => args,
+        Err(err) => {
+            eprintln!("参数错误: {}", err);
+            process::exit(1);
+        }
+    };
+
+    let audio_dir = args
+        .audio_dir
+        .clone()
+        .unwrap_or_else(|| PathBuf::from("assets/audio"));
+
+    let mut bank_files: Vec<PathBuf> = Vec::new();
+    let mut errors: Vec<String> = Vec::new();
+    let mut skeleton_path = args.skeleton.clone();
+
+    if let Some(dir) = &args.all_dir {
+        let mut found = Vec::new();
+        if let Err(err) = collect_json_files(dir, &mut found) {
+            eprintln!("{}", err);
+            process::exit(1);
+        }
+        for path in found {
+            let raw = match fs::read_to_string(&path) {
+                Ok(raw) => raw,
+                Err(err) => {
+                    errors.push(format!("无法读取 `{}`: {}", path.display(), err));
+                    continue;
+                }
+            };
+            let value: Value = match serde_json::from_str(&raw) {
+                Ok(value) => value,
+                Err(err) => {
+                    errors.push(format!("JSON 解析失败 `{}`: {}", path.display(), err));
+                    continue;
+                }
+            };
+            if looks_like_metadata(&path, &value) {
+                if path.file_name().and_then(|n| n.to_str()) == Some("kg_skeleton.json")
+                    && skeleton_path.is_none()
+                {
+                    skeleton_path = Some(path);
+                }
+                continue;
+            }
+            bank_files.push(path);
+        }
+        if skeleton_path.is_none() {
+            let candidate = dir.join("kg_skeleton.json");
+            if candidate.exists() {
+                skeleton_path = Some(candidate);
+            }
+        }
+    }
+    bank_files.extend(args.paths.iter().cloned());
+
+    let mut validator = Validator::new();
+    let mut missing_audio: Vec<String> = Vec::new();
+    let mut bank_lessons: BTreeMap<String, usize> = BTreeMap::new();
+    let mut parsed_files = 0usize;
+
+    for path in &bank_files {
+        let raw = match fs::read_to_string(path) {
+            Ok(raw) => raw,
+            Err(err) => {
+                errors.push(format!("无法读取题库文件 `{}`: {}", path.display(), err));
+                continue;
+            }
+        };
+        let lessons = match load_lessons_from_json(&raw) {
+            Ok(lessons) => lessons,
+            Err(err) => {
+                errors.push(format!("题库 `{}` 解析失败: {}", path.display(), err));
+                continue;
+            }
+        };
+        parsed_files += 1;
+        for lesson in &lessons {
+            bank_lessons.insert(lesson.id.clone(), lesson.questions.len());
+            validator.validate_lesson(path, lesson, &audio_dir, &mut missing_audio);
+        }
+    }
+
+    errors.extend(validator.errors.drain(..));
+
+    if !missing_audio.is_empty() {
+        let preview: Vec<&String> = missing_audio.iter().take(3).collect();
+        eprintln!(
+            "警告：{} 道题的音频文件暂缺（缺失仅告警，可用 scripts/generate_audio.py 后补），例如：{}",
+            missing_audio.len(),
+            preview
+                .iter()
+                .map(|s| s.as_str())
+                .collect::<Vec<_>>()
+                .join("；")
+        );
+    }
+
+    let mut coverage_warnings = Vec::new();
+    if let Some(path) = &skeleton_path {
+        match load_skeleton(path) {
+            Ok(skeleton) => {
+                println!("已加载骨架：{}（{} 个单元）", path.display(), skeleton.len());
+                print_coverage(&skeleton, &bank_lessons, &mut coverage_warnings);
+            }
+            Err(err) => errors.push(err),
+        }
+    } else if args.all_dir.is_some() {
+        println!("提示：未找到课程骨架 JSON，跳过覆盖率报告（可传入 --skeleton）");
+    }
 
     if !errors.is_empty() {
-        eprintln!("校验发现 {} 个问题：", errors.len());
-        for err in errors {
+        eprintln!("校验发现 {} 个错误：", errors.len());
+        for err in &errors {
             eprintln!("  - {}", err);
+        }
+        for warn in &validator.warnings {
+            eprintln!("警告：{}", warn);
         }
         process::exit(1);
     }
 
     println!(
-        "校验通过：{} 个微关卡，共 {} 道题（文件：{}）",
-        lessons.len(),
-        total_questions,
-        path
+        "校验通过：{} 个题库文件，{} 个微关卡，共 {} 道题；{} 条告警（音频暂缺 {} 道）",
+        parsed_files,
+        validator.total_lessons,
+        validator.total_questions,
+        missing_audio.len() + coverage_warnings.len(),
+        missing_audio.len()
     );
+}
+
+#[cfg(test)]
+mod tests {
+    use super::*;
+    use edu_quest_core::{Question, Subject};
+
+    fn sample_question(id: &str, payload: QuestionPayload) -> Question {
+        Question {
+            id: id.to_string(),
+            node_id: "g1_s1_math_01".to_string(),
+            speak_text: Some("测试".to_string()),
+            speak_lang: "zh-CN".to_string(),
+            phonetic: Some("提示".to_string()),
+            audio_key: Some(format!("audio/{}.mp3", id)),
+            payload,
+            explanation: "解析".to_string(),
+        }
+    }
+
+    #[test]
+    fn detects_duplicate_options_and_out_of_range_answer() {
+        let mut validator = Validator::new();
+        let lesson = Lesson {
+            id: "g1_s1_math_01".to_string(),
+            subject: Subject::Math,
+            grade: 1,
+            semester: 1,
+            title: "测试".to_string(),
+            subtitle: "测试".to_string(),
+            xp: 25,
+            questions: vec![
+                sample_question(
+                    "q1",
+                    QuestionPayload::MultipleChoice {
+                        prompt: "p".to_string(),
+                        hint_emoji: None,
+                        options: vec!["a".into(), "a".into()],
+                        correct_index: 5,
+                    },
+                ),
+                sample_question(
+                    "q1",
+                    QuestionPayload::MathInput {
+                        prompt: "p".to_string(),
+                        hint_visual: None,
+                        choices: vec![1, 1],
+                        answer: 2,
+                    },
+                ),
+            ],
+        };
+        let mut missing = Vec::new();
+        validator.validate_lesson(
+            Path::new("test.json"),
+            &lesson,
+            Path::new("assets/audio"),
+            &mut missing,
+        );
+        let joined = validator.errors.join("\n");
+        assert!(joined.contains("correct_index 越界"));
+        assert!(joined.contains("选项有重复"));
+        assert!(joined.contains("重复的题目 ID"));
+        assert!(joined.contains("数学答案不在选项中"));
+        assert!(joined.contains("数学选项有重复"));
+    }
+
+    #[test]
+    fn accepts_valid_pinyin_and_word_order() {
+        let mut validator = Validator::new();
+        let lesson = Lesson {
+            id: "g1_s1_math_01".to_string(),
+            subject: Subject::Pinyin,
+            grade: 1,
+            semester: 1,
+            title: "测试".to_string(),
+            subtitle: "测试".to_string(),
+            xp: 25,
+            questions: vec![
+                sample_question(
+                    "q1",
+                    QuestionPayload::PinyinBuild {
+                        prompt: "p".to_string(),
+                        target_syllable: "mā".to_string(),
+                        hint_emoji: None,
+                        initials: vec!["m".into(), "b".into()],
+                        finals: vec!["a".into(), "o".into()],
+                        tones: vec![1, 2],
+                        answer_initial: "m".into(),
+                        answer_final: "a".into(),
+                        answer_tone: 1,
+                    },
+                ),
+                sample_question(
+                    "q2",
+                    QuestionPayload::WordOrder {
+                        prompt: "p".to_string(),
+                        tokens: vec!["a".into(), "b".into()],
+                        correct_order: vec![1, 0],
+                    },
+                ),
+            ],
+        };
+        let mut missing = Vec::new();
+        validator.validate_lesson(
+            Path::new("test.json"),
+            &lesson,
+            Path::new("assets/audio"),
+            &mut missing,
+        );
+        assert!(validator.errors.is_empty(), "{:?}", validator.errors);
+    }
 }

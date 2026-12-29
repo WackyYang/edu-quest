@@ -13,14 +13,17 @@ edu_quest/
 │   │       ├── schema.rs       # 四科统一题型 Schema + 拼音声调合成
 │   │       ├── engine.rs       # 微关卡引擎（错题重排、连胜、XP、防通关循环）
 │   │       └── lib.rs          # JSON 加载与单元测试
-│   ├── content-cli/            # 题库校验工具（检查重 ID、答案越界、缺失发音提示）
+│   ├── content-cli/            # 题库校验工具（单文件 / 批量查重查漏 + 骨架覆盖率报告）
 │   └── web/                    # Dioxus 0.6 前端（Wasm）
 │       ├── Dioxus.toml
 │       └── src/main.rs
 ├── assets/
-│   ├── curriculum/g1_s1.json   # 一年级上册 8 个微关卡 × 6 题 = 48 题
+│   ├── curriculum/             # g1_s1 / g1_s2 / g2_s1 / g2_s2（各 8 关 × 6 题 = 48 题，共 192 题）
+│   │   ├── kg_skeleton.json    # 一、二年级四科课程骨架（由 import_k12_kg.py 生成）
+│   │   └── outline_g1_g2.json  # 人工整理的一、二年级单元大纲（含知识点匹配关键词）
 │   └── audio/                  # 预生成的标准发音 MP3 存放目录
 └── scripts/
+    ├── import_k12_kg.py        # 开源 K12 知识点 → 课程骨架 + 单元知识点匹配
     └── generate_audio.py       # 批量预生成标准发音脚本（edge-tts）
 ```
 
@@ -30,7 +33,20 @@ edu_quest/
 
 ```bash
 cargo test -p edu-quest-core
-cargo run -p edu-quest-content-cli
+cargo test -p edu-quest-content-cli
+cargo run -p edu-quest-content-cli -- --all assets/curriculum
+```
+
+批量校验会递归检查所有题库：跨文件重复的关卡 ID / 题目 ID / audio_key、缺失字段（phonetic / speak_text / speak_lang / audio_key）、答案越界、选项重复、node_id 不一致，并对照 `assets/curriculum/kg_skeleton.json` 输出各年级学期的覆盖率与漏项。`audio_key` 对应的 MP3 暂缺时只告警不失败。
+
+重新生成课程骨架（需要先拉取开源知识点仓库）：
+
+```bash
+git clone --depth 1 https://github.com/mmlong818/k12-knowledge-points.git /tmp/k12
+python3 scripts/import_k12_kg.py \
+  --input /tmp/k12/split/小学 \
+  --outline assets/curriculum/outline_g1_g2.json \
+  --output assets/curriculum/kg_skeleton.json
 ```
 
 ### 2. 启动网页端（Dioxus）
@@ -62,9 +78,11 @@ pip install edge-tts
 python3 scripts/generate_audio.py
 ```
 
-## 后续扩展开源教材知识图谱
+## 开源教材知识图谱与课程骨架
 
-参考 GitHub 上的结构化开源数据集（避免直接分发教材 PDF 原书内容）：
-- `mmlong818/k12-knowledge-points`（K12 知识点与前置关系）
-- `xiaoyang111222/cn-math-taxonomy`（JSON 学科知识图谱）
+课程骨架 `assets/curriculum/kg_skeleton.json` 来自 GitHub 开源数据集，避免直接分发教材 PDF 原书内容：
+- `mmlong818/k12-knowledge-points`（K12 知识点与前置关系，许可证 PolyForm Noncommercial 1.0.0，仅限非商业使用）
+- `xiaoyang111222/cn-math-taxonomy`（JSON 学科知识图谱，用于核对数学单元顺序）
 - `NBrangerF/China-Textbook-New`（仅用于核对最新单元顺序与课标版本）
+
+当前骨架覆盖一、二年级四个学期、四科共 32 个单元。`scripts/import_k12_kg.py` 从 `mmlong818/k12-knowledge-points` 的 `split/小学` 中按年级学期和关键词为语文/数学单元挂载真实知识点；该数据集的小学英语从三年级开始、且不含拼音学科，因此一、二年级英语与拼音单元在 `outline_g1_g2.json` 中标记为 `curated`，按人教版单元顺序人工整理。

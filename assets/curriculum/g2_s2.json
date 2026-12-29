@@ -1,0 +1,1113 @@
+[
+  {
+    "id": "g2_s2_pinyin_01",
+    "subject": "pinyin",
+    "grade": 2,
+    "semester": 2,
+    "title": "易错音与多音字",
+    "subtitle": "易读错的字音与多音字辨析",
+    "xp": 25,
+    "questions": [
+      {
+        "id": "g2s2_py_01",
+        "node_id": "g2_s2_pinyin_01",
+        "speak_text": "美丽",
+        "speak_lang": "zh-CN",
+        "phonetic": "读音提示：měi lì（美丽）",
+        "audio_key": "audio/g2s2_py_01.mp3",
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "“美丽”的 “丽” 读作？",
+          "hint_emoji": "🌷",
+          "options": [
+            "lì",
+            "lí",
+            "lǐ",
+            "lī"
+          ],
+          "correct_index": 0
+        },
+        "explanation": "“美丽”读 měi lì，“丽”是第四声。"
+      },
+      {
+        "id": "g2s2_py_02",
+        "node_id": "g2_s2_pinyin_01",
+        "speak_text": "应该",
+        "speak_lang": "zh-CN",
+        "phonetic": "读音提示：yīng gāi（应该）",
+        "audio_key": "audio/g2s2_py_02.mp3",
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "“应该”的 “应” 读作？",
+          "hint_emoji": "✅",
+          "options": [
+            "yìng",
+            "yīng",
+            "yíng",
+            "yǐng"
+          ],
+          "correct_index": 1
+        },
+        "explanation": "“应该”读 yīng gāi，“应”是后鼻音第一声。"
+      },
+      {
+        "id": "g2s2_py_03",
+        "node_id": "g2_s2_pinyin_01",
+        "speak_text": "干净",
+        "speak_lang": "zh-CN",
+        "phonetic": "读音提示：gān jìng（干净）",
+        "audio_key": "audio/g2s2_py_03.mp3",
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "“干净”的 “干” 读作？",
+          "hint_emoji": "🧹",
+          "options": [
+            "gān",
+            "gàn",
+            "gǎn",
+            "hán"
+          ],
+          "correct_index": 0
+        },
+        "explanation": "“干净”读 gān jìng，“干”是第一声。"
+      },
+      {
+        "id": "g2s2_py_04",
+        "node_id": "g2_s2_pinyin_01",
+        "speak_text": "银行和行走",
+        "speak_lang": "zh-CN",
+        "phonetic": "读音提示：yín háng / xíng zǒu",
+        "audio_key": "audio/g2s2_py_04.mp3",
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "“银行” 和 “行走” 中 “行” 的读音分别是？",
+          "hint_emoji": "🏦",
+          "options": [
+            "xíng / háng",
+            "háng / xíng",
+            "xíng / xíng",
+            "háng / háng"
+          ],
+          "correct_index": 1
+        },
+        "explanation": "银行读 yín háng，行走读 xíng zǒu。"
+      },
+      {
+        "id": "g2s2_py_05",
+        "node_id": "g2_s2_pinyin_01",
+        "speak_text": "露珠",
+        "speak_lang": "zh-CN",
+        "phonetic": "读音提示：lù zhū（露珠）",
+        "audio_key": "audio/g2s2_py_05.mp3",
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "“露珠”的 “露” 读作？",
+          "hint_emoji": "💧",
+          "options": [
+            "lòu",
+            "lù",
+            "lǔ",
+            "lǜ"
+          ],
+          "correct_index": 1
+        },
+        "explanation": "“露珠”读 lù zhū；口语“露脸”读 lòu。"
+      },
+      {
+        "id": "g2s2_py_06",
+        "node_id": "g2_s2_pinyin_01",
+        "speak_text": "跑得快",
+        "speak_lang": "zh-CN",
+        "phonetic": "读音提示：pǎo de kuài（“得”读轻声）",
+        "audio_key": "audio/g2s2_py_06.mp3",
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "下面哪个词语中的 “得” 读轻声？",
+          "hint_emoji": "🏃",
+          "options": [
+            "得到",
+            "跑得快",
+            "得意",
+            "取得"
+          ],
+          "correct_index": 1
+        },
+        "explanation": "“跑得快”的“得”读轻声 de，表示程度；其余读 dé。"
+      }
+    ]
+  },
+  {
+    "id": "g2_s2_pinyin_02",
+    "subject": "pinyin",
+    "grade": 2,
+    "semester": 2,
+    "title": "字音综合与查字",
+    "subtitle": "韵母、声调与同音字综合练习",
+    "xp": 25,
+    "questions": [
+      {
+        "id": "g2s2_py_07",
+        "node_id": "g2_s2_pinyin_02",
+        "speak_text": "柳",
+        "speak_lang": "zh-CN",
+        "phonetic": "读音提示：liǔ，首字母 L",
+        "audio_key": "audio/g2s2_py_07.mp3",
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "音序查字法查 “柳 (liǔ)”，应查哪个大写字母？",
+          "hint_emoji": "🌿",
+          "options": [
+            "N",
+            "L",
+            "I",
+            "U"
+          ],
+          "correct_index": 1
+        },
+        "explanation": "“柳”的拼音是 liǔ，第一个字母 l 的大写是 L。"
+      },
+      {
+        "id": "g2s2_py_08",
+        "node_id": "g2_s2_pinyin_02",
+        "speak_text": "村",
+        "speak_lang": "zh-CN",
+        "phonetic": "读音提示：cūn（韵母 un）",
+        "audio_key": "audio/g2s2_py_08.mp3",
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "“村 (cūn)” 的韵母是？",
+          "hint_emoji": "🏘️",
+          "options": [
+            "un",
+            "en",
+            "cun",
+            "u"
+          ],
+          "correct_index": 0
+        },
+        "explanation": "“村”的拼音是 cūn，声母是 c，韵母是 un。"
+      },
+      {
+        "id": "g2s2_py_09",
+        "node_id": "g2_s2_pinyin_02",
+        "speak_text": "醉",
+        "speak_lang": "zh-CN",
+        "phonetic": "读音提示：zuì（四声）",
+        "audio_key": "audio/g2s2_py_09.mp3",
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "“醉 (zuì)” 的声调是？",
+          "hint_emoji": "🍇",
+          "options": [
+            "一声",
+            "二声",
+            "三声",
+            "四声"
+          ],
+          "correct_index": 3
+        },
+        "explanation": "“醉”读 zuì，声调往下降，是第四声。"
+      },
+      {
+        "id": "g2s2_py_10",
+        "node_id": "g2_s2_pinyin_02",
+        "speak_text": "原",
+        "speak_lang": "zh-CN",
+        "phonetic": "读音提示：yuán，与“圆”同音",
+        "audio_key": "audio/g2s2_py_10.mp3",
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "与 “原 (yuán)” 读音完全相同的字是？",
+          "hint_emoji": "⭕",
+          "options": [
+            "圆",
+            "远",
+            "愿",
+            "院"
+          ],
+          "correct_index": 0
+        },
+        "explanation": "圆读 yuán，与“原”同音；远读 yuǎn，愿和院读 yuàn。"
+      },
+      {
+        "id": "g2s2_py_11",
+        "node_id": "g2_s2_pinyin_02",
+        "speak_text": "暖和",
+        "speak_lang": "zh-CN",
+        "phonetic": "读音提示：nuǎn huo（“和”读轻声）",
+        "audio_key": "audio/g2s2_py_11.mp3",
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "“暖和”的 “和” 读作？",
+          "hint_emoji": "☀️",
+          "options": [
+            "hé",
+            "hè",
+            "huo",
+            "huó"
+          ],
+          "correct_index": 2
+        },
+        "explanation": "“暖和”读 nuǎn huo，“和”在这里读轻声 huo。"
+      },
+      {
+        "id": "g2s2_py_12",
+        "node_id": "g2_s2_pinyin_02",
+        "speak_text": "了不起",
+        "speak_lang": "zh-CN",
+        "phonetic": "读音提示：liǎo bu qǐ（了不起）",
+        "audio_key": "audio/g2s2_py_12.mp3",
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "“了不起”的 “了” 读作？",
+          "hint_emoji": "👍",
+          "options": [
+            "le",
+            "liǎo",
+            "liào",
+            "liáo"
+          ],
+          "correct_index": 1
+        },
+        "explanation": "“了不起”读 liǎo bu qǐ，“了”在这里读第三声 liǎo。"
+      }
+    ]
+  },
+  {
+    "id": "g2_s2_chinese_01",
+    "subject": "chinese",
+    "grade": 2,
+    "semester": 2,
+    "title": "春天与古诗",
+    "subtitle": "《村居》《咏柳》与春天词语",
+    "xp": 25,
+    "questions": [
+      {
+        "id": "g2s2_zh_01",
+        "node_id": "g2_s2_chinese_01",
+        "speak_text": "草长莺飞二月天",
+        "speak_lang": "zh-CN",
+        "phonetic": "读音提示：cǎo zhǎng yīng fēi èr yuè tiān",
+        "audio_key": "audio/g2s2_zh_01.mp3",
+        "payload": {
+          "kind": "word_order",
+          "prompt": "把《村居》的这一句按顺序排好",
+          "tokens": [
+            "莺飞",
+            "草长",
+            "二月天"
+          ],
+          "correct_order": [
+            1,
+            0,
+            2
+          ]
+        },
+        "explanation": "《村居》诗句：草长莺飞二月天。"
+      },
+      {
+        "id": "g2s2_zh_02",
+        "node_id": "g2_s2_chinese_01",
+        "speak_text": "不知细叶谁裁出",
+        "speak_lang": "zh-CN",
+        "phonetic": "读音提示：èr yuè chūn fēng sì jiǎn dāo",
+        "audio_key": "audio/g2s2_zh_02.mp3",
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "《咏柳》中 “不知细叶谁裁出” 的下一句是？",
+          "hint_emoji": "🌿",
+          "options": [
+            "二月春风似剪刀",
+            "万条垂下绿丝绦",
+            "忙趁东风放纸鸢",
+            "春风吹又生"
+          ],
+          "correct_index": 0
+        },
+        "explanation": "“不知细叶谁裁出，二月春风似剪刀。”"
+      },
+      {
+        "id": "g2s2_zh_03",
+        "node_id": "g2_s2_chinese_01",
+        "speak_text": "碧玉妆成一树高",
+        "speak_lang": "zh-CN",
+        "phonetic": "读音提示：bì yù zhuāng chéng yí shù gāo",
+        "audio_key": "audio/g2s2_zh_03.mp3",
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "“碧玉妆成一树高” 描写的是什么？",
+          "hint_emoji": "🌳",
+          "options": [
+            "柳树",
+            "桃花",
+            "小草",
+            "竹子"
+          ],
+          "correct_index": 0
+        },
+        "explanation": "《咏柳》把春天的柳树比作用碧玉打扮成的高高的一棵树。"
+      },
+      {
+        "id": "g2s2_zh_04",
+        "node_id": "g2_s2_chinese_01",
+        "speak_text": "野火烧不尽",
+        "speak_lang": "zh-CN",
+        "phonetic": "读音提示：chūn fēng chuī yòu shēng",
+        "audio_key": "audio/g2s2_zh_04.mp3",
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "“野火烧不尽，春风吹又生” 赞美了什么的顽强生命力？",
+          "hint_emoji": "🌱",
+          "options": [
+            "小草",
+            "大树",
+            "花朵",
+            "小鸟"
+          ],
+          "correct_index": 0
+        },
+        "explanation": "这两句诗出自《赋得古原草送别》，赞美小草的生命力顽强。"
+      },
+      {
+        "id": "g2s2_zh_05",
+        "node_id": "g2_s2_chinese_01",
+        "speak_text": "小朋友在公园里放风筝。",
+        "speak_lang": "zh-CN",
+        "phonetic": "读音提示：xiǎo péng yǒu zài gōng yuán lǐ fàng fēng zheng",
+        "audio_key": "audio/g2s2_zh_05.mp3",
+        "payload": {
+          "kind": "word_order",
+          "prompt": "把词语连成一句通顺的话",
+          "tokens": [
+            "放风筝",
+            "小朋友",
+            "在公园里"
+          ],
+          "correct_order": [
+            1,
+            2,
+            0
+          ]
+        },
+        "explanation": "按“谁 + 在哪里 + 做什么”的顺序：小朋友在公园里放风筝。"
+      },
+      {
+        "id": "g2s2_zh_06",
+        "node_id": "g2_s2_chinese_01",
+        "speak_text": "寻找",
+        "speak_lang": "zh-CN",
+        "phonetic": "读音提示：xún mì（寻觅）",
+        "audio_key": "audio/g2s2_zh_06.mp3",
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "“寻找” 的近义词是哪一个？",
+          "hint_emoji": "🔍",
+          "options": [
+            "寻觅",
+            "丢失",
+            "发现",
+            "等待"
+          ],
+          "correct_index": 0
+        },
+        "explanation": "“寻找”和“寻觅”都表示找，意思相近。"
+      }
+    ]
+  },
+  {
+    "id": "g2_s2_chinese_02",
+    "subject": "chinese",
+    "grade": 2,
+    "semester": 2,
+    "title": "童话与句子",
+    "subtitle": "童话故事理解与标点、造句",
+    "xp": 25,
+    "questions": [
+      {
+        "id": "g2s2_zh_07",
+        "node_id": "g2_s2_chinese_02",
+        "speak_text": "大象的耳朵",
+        "speak_lang": "zh-CN",
+        "phonetic": "读音提示：shì hé zì jǐ de cái shì zuì hǎo de",
+        "audio_key": "audio/g2s2_zh_07.mp3",
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "《大象的耳朵》中，大象最后明白了什么？",
+          "hint_emoji": "🐘",
+          "options": [
+            "别人的话都要听",
+            "适合自己的才是最好的",
+            "耳朵越大越好",
+            "应该把耳朵竖起来"
+          ],
+          "correct_index": 1
+        },
+        "explanation": "大象明白了：人家是人家，我是我，适合自己的才是最好的。"
+      },
+      {
+        "id": "g2s2_zh_08",
+        "node_id": "g2_s2_chinese_02",
+        "speak_text": "蜘蛛开店",
+        "speak_lang": "zh-CN",
+        "phonetic": "读音提示：sì shí èr zhī jiǎo de wú gōng",
+        "audio_key": "audio/g2s2_zh_08.mp3",
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "《蜘蛛开店》中，蜘蛛最后为什么跑回网上？",
+          "hint_emoji": "🕷️",
+          "options": [
+            "因为来了一只 42 只脚的蜈蚣",
+            "因为天气太冷",
+            "因为店被拆了",
+            "因为没人来买东西"
+          ],
+          "correct_index": 0
+        },
+        "explanation": "蜈蚣有四十二只脚，蜘蛛要织四十二只袜子，太难了，所以跑回网上。"
+      },
+      {
+        "id": "g2s2_zh_09",
+        "node_id": "g2_s2_chinese_02",
+        "speak_text": "小毛虫",
+        "speak_lang": "zh-CN",
+        "phonetic": "读音提示：hú dié（蝴蝶）",
+        "audio_key": "audio/g2s2_zh_09.mp3",
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "“小毛虫”最后变成了什么？",
+          "hint_emoji": "🦋",
+          "options": [
+            "蝴蝶",
+            "蜜蜂",
+            "小鸟",
+            "蜘蛛"
+          ],
+          "correct_index": 0
+        },
+        "explanation": "小毛虫努力成长，最后变成了美丽的蝴蝶。"
+      },
+      {
+        "id": "g2s2_zh_10",
+        "node_id": "g2_s2_chinese_02",
+        "speak_text": "小毛虫笨拙地爬着。",
+        "speak_lang": "zh-CN",
+        "phonetic": "读音提示：xiǎo máo chóng bèn zhuō de pá zhe",
+        "audio_key": "audio/g2s2_zh_10.mp3",
+        "payload": {
+          "kind": "word_order",
+          "prompt": "把词语连成一句通顺的话",
+          "tokens": [
+            "爬着",
+            "小毛虫",
+            "笨拙地"
+          ],
+          "correct_order": [
+            1,
+            2,
+            0
+          ]
+        },
+        "explanation": "按“谁 + 怎么样 + 做什么”的顺序：小毛虫笨拙地爬着。"
+      },
+      {
+        "id": "g2s2_zh_11",
+        "node_id": "g2_s2_chinese_02",
+        "speak_text": "人家是人家我是我",
+        "speak_lang": "zh-CN",
+        "phonetic": "读音提示：rén jiā shì rén jiā，wǒ shì wǒ",
+        "audio_key": "audio/g2s2_zh_11.mp3",
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "“人家是人家，我是我。” 这句话告诉我们什么道理？",
+          "hint_emoji": "💡",
+          "options": [
+            "要跟别人一样",
+            "不要盲目模仿别人，要做自己",
+            "不要理别人",
+            "要听别人的话"
+          ],
+          "correct_index": 1
+        },
+        "explanation": "每个人都有自己的特点，不要盲目模仿别人，要做最好的自己。"
+      },
+      {
+        "id": "g2s2_zh_12",
+        "node_id": "g2_s2_chinese_02",
+        "speak_text": "多美的春天啊",
+        "speak_lang": "zh-CN",
+        "phonetic": "读音提示：gǎn tàn jù yòng gǎn tàn hào（感叹句用叹号）",
+        "audio_key": "audio/g2s2_zh_12.mp3",
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "给句子加上合适的标点：“多美的春天啊（  ）”",
+          "hint_emoji": "🌸",
+          "options": [
+            "。",
+            "？",
+            "！",
+            "，"
+          ],
+          "correct_index": 2
+        },
+        "explanation": "表示赞美、感叹的句子，句末用感叹号。"
+      }
+    ]
+  },
+  {
+    "id": "g2_s2_english_01",
+    "subject": "english",
+    "grade": 2,
+    "semester": 2,
+    "title": "Weather & Clothes",
+    "subtitle": "天气与衣物",
+    "xp": 25,
+    "questions": [
+      {
+        "id": "g2s2_en_01",
+        "node_id": "g2_s2_english_01",
+        "speak_text": "sunny",
+        "speak_lang": "en-US",
+        "phonetic": "音标提示：sunny /ˈsʌn.i/（晴朗的）",
+        "audio_key": "audio/g2s2_en_01.mp3",
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "“晴天”的英文是哪一个？",
+          "hint_emoji": "☀️",
+          "options": [
+            "sunny",
+            "rainy",
+            "windy",
+            "snowy"
+          ],
+          "correct_index": 0
+        },
+        "explanation": "sunny 是“晴朗的”，来自 sun（太阳）。"
+      },
+      {
+        "id": "g2s2_en_02",
+        "node_id": "g2_s2_english_01",
+        "speak_text": "It is rainy today.",
+        "speak_lang": "en-US",
+        "phonetic": "音标提示：It is rainy today. /ɪt ɪz ˈreɪ.ni təˈdeɪ/",
+        "audio_key": "audio/g2s2_en_02.mp3",
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "“It's rainy today.” 是什么意思？",
+          "hint_emoji": "🌧️",
+          "options": [
+            "今天下雨。",
+            "今天晴朗。",
+            "今天刮风。",
+            "今天下雪。"
+          ],
+          "correct_index": 0
+        },
+        "explanation": "rainy 是“下雨的”，today 是“今天”。"
+      },
+      {
+        "id": "g2s2_en_03",
+        "node_id": "g2_s2_english_01",
+        "speak_text": "coat",
+        "speak_lang": "en-US",
+        "phonetic": "音标提示：coat /kəʊt/（外套）",
+        "audio_key": "audio/g2s2_en_03.mp3",
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "“coat” 的意思是？",
+          "hint_emoji": "🧥",
+          "options": [
+            "外套",
+            "帽子",
+            "鞋子",
+            "裤子"
+          ],
+          "correct_index": 0
+        },
+        "explanation": "coat 是“外套”，hat 是“帽子”，shoes 是“鞋子”。"
+      },
+      {
+        "id": "g2s2_en_04",
+        "node_id": "g2_s2_english_01",
+        "speak_text": "It is cold today.",
+        "speak_lang": "en-US",
+        "phonetic": "音标提示：It is cold today. /ɪt ɪz kəʊld təˈdeɪ/",
+        "audio_key": "audio/g2s2_en_04.mp3",
+        "payload": {
+          "kind": "word_order",
+          "prompt": "按顺序拼出句子：“今天天气很冷。”",
+          "tokens": [
+            "cold",
+            "It",
+            "is",
+            "today"
+          ],
+          "correct_order": [
+            1,
+            2,
+            0,
+            3
+          ]
+        },
+        "explanation": "英语句子顺序：It is cold today."
+      },
+      {
+        "id": "g2s2_en_05",
+        "node_id": "g2_s2_english_01",
+        "speak_text": "How's the weather?",
+        "speak_lang": "en-US",
+        "phonetic": "音标提示：How's the weather? /haʊz ðə ˈweð.ər/",
+        "audio_key": "audio/g2s2_en_05.mp3",
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "“How's the weather?” 是在问什么？",
+          "hint_emoji": "🌦️",
+          "options": [
+            "天气怎么样",
+            "现在几点",
+            "你叫什么名字",
+            "你几岁了"
+          ],
+          "correct_index": 0
+        },
+        "explanation": "weather 是“天气”，这句话用来询问天气情况。"
+      },
+      {
+        "id": "g2s2_en_06",
+        "node_id": "g2_s2_english_01",
+        "speak_text": "Put on your coat.",
+        "speak_lang": "en-US",
+        "phonetic": "音标提示：Put on your coat. /pʊt ɒn jɔːr kəʊt/",
+        "audio_key": "audio/g2s2_en_06.mp3",
+        "payload": {
+          "kind": "word_order",
+          "prompt": "按顺序拼出句子：“穿上你的外套。”",
+          "tokens": [
+            "on",
+            "Put",
+            "your",
+            "coat"
+          ],
+          "correct_order": [
+            1,
+            0,
+            2,
+            3
+          ]
+        },
+        "explanation": "祈使句以动词开头：Put on your coat."
+      }
+    ]
+  },
+  {
+    "id": "g2_s2_english_02",
+    "subject": "english",
+    "grade": 2,
+    "semester": 2,
+    "title": "Food & Time",
+    "subtitle": "一日三餐与日常作息",
+    "xp": 25,
+    "questions": [
+      {
+        "id": "g2s2_en_07",
+        "node_id": "g2_s2_english_02",
+        "speak_text": "breakfast",
+        "speak_lang": "en-US",
+        "phonetic": "音标提示：breakfast /ˈbrek.fəst/（早餐）",
+        "audio_key": "audio/g2s2_en_07.mp3",
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "“早餐”的英文是哪一个？",
+          "hint_emoji": "🍳",
+          "options": [
+            "breakfast",
+            "lunch",
+            "dinner",
+            "supper"
+          ],
+          "correct_index": 0
+        },
+        "explanation": "breakfast 是“早餐”，lunch 是“午餐”，dinner 是“晚餐”。"
+      },
+      {
+        "id": "g2s2_en_08",
+        "node_id": "g2_s2_english_02",
+        "speak_text": "I like noodles.",
+        "speak_lang": "en-US",
+        "phonetic": "音标提示：I like noodles. /aɪ laɪk ˈnuː.dəlz/",
+        "audio_key": "audio/g2s2_en_08.mp3",
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "“I like noodles.” 是什么意思？",
+          "hint_emoji": "🍜",
+          "options": [
+            "我喜欢面条。",
+            "我喜欢米饭。",
+            "我不喜欢面条。",
+            "我要喝水。"
+          ],
+          "correct_index": 0
+        },
+        "explanation": "like 是“喜欢”，noodles 是“面条”。"
+      },
+      {
+        "id": "g2s2_en_09",
+        "node_id": "g2_s2_english_02",
+        "speak_text": "go to school",
+        "speak_lang": "en-US",
+        "phonetic": "音标提示：go to school /ɡəʊ tuː skuːl/",
+        "audio_key": "audio/g2s2_en_09.mp3",
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "“go to school” 的意思是？",
+          "hint_emoji": "🏫",
+          "options": [
+            "去上学",
+            "去睡觉",
+            "回家",
+            "起床"
+          ],
+          "correct_index": 0
+        },
+        "explanation": "go 是“去”，school 是“学校”，go to school 是“去上学”。"
+      },
+      {
+        "id": "g2s2_en_10",
+        "node_id": "g2_s2_english_02",
+        "speak_text": "I get up at seven.",
+        "speak_lang": "en-US",
+        "phonetic": "音标提示：I get up at seven. /aɪ ɡet ʌp æt ˈsev.ən/",
+        "audio_key": "audio/g2s2_en_10.mp3",
+        "payload": {
+          "kind": "word_order",
+          "prompt": "按顺序拼出句子：“我七点起床。”",
+          "tokens": [
+            "at seven",
+            "I",
+            "get up"
+          ],
+          "correct_order": [
+            1,
+            2,
+            0
+          ]
+        },
+        "explanation": "英语句子顺序：I get up at seven."
+      },
+      {
+        "id": "g2s2_en_11",
+        "node_id": "g2_s2_english_02",
+        "speak_text": "dinner",
+        "speak_lang": "en-US",
+        "phonetic": "音标提示：dinner /ˈdɪn.ər/（晚餐）",
+        "audio_key": "audio/g2s2_en_11.mp3",
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "“dinner” 通常指哪一餐？",
+          "hint_emoji": "🍽️",
+          "options": [
+            "早餐",
+            "午餐",
+            "晚餐",
+            "点心"
+          ],
+          "correct_index": 2
+        },
+        "explanation": "dinner 是“晚餐”，breakfast 是“早餐”，lunch 是“午餐”。"
+      },
+      {
+        "id": "g2s2_en_12",
+        "node_id": "g2_s2_english_02",
+        "speak_text": "What time is it?",
+        "speak_lang": "en-US",
+        "phonetic": "音标提示：What time is it? /wɒt taɪm ɪz ɪt/",
+        "audio_key": "audio/g2s2_en_12.mp3",
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "“What time is it?” 是在问什么？",
+          "hint_emoji": "⏰",
+          "options": [
+            "现在几点",
+            "天气怎么样",
+            "吃什么",
+            "你住哪里"
+          ],
+          "correct_index": 0
+        },
+        "explanation": "time 是“时间”，这句话用来询问时间。"
+      }
+    ]
+  },
+  {
+    "id": "g2_s2_math_01",
+    "subject": "math",
+    "grade": 2,
+    "semester": 2,
+    "title": "表内除法与有余数除法",
+    "subtitle": "用乘法口诀求商、余数的认识",
+    "xp": 25,
+    "questions": [
+      {
+        "id": "g2s2_ma_01",
+        "node_id": "g2_s2_math_01",
+        "speak_text": "24 除以 6 等于多少？",
+        "speak_lang": "zh-CN",
+        "phonetic": "口诀提示：四六二十四",
+        "audio_key": "audio/g2s2_ma_01.mp3",
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "计算：24 ÷ 6 = ?",
+          "hint_emoji": "➗",
+          "options": [
+            "3",
+            "4",
+            "5",
+            "6"
+          ],
+          "correct_index": 1
+        },
+        "explanation": "四六二十四，所以 24 ÷ 6 = 4。"
+      },
+      {
+        "id": "g2s2_ma_02",
+        "node_id": "g2_s2_math_01",
+        "speak_text": "三六十八",
+        "speak_lang": "zh-CN",
+        "phonetic": "口诀提示：三六十八，3 × 6 = 18",
+        "audio_key": "audio/g2s2_ma_02.mp3",
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "用口诀 “三六十八” 计算：18 ÷ 3 = ?",
+          "hint_emoji": "🧮",
+          "options": [
+            "3",
+            "6",
+            "9",
+            "12"
+          ],
+          "correct_index": 1
+        },
+        "explanation": "3 × 6 = 18，所以 18 ÷ 3 = 6。"
+      },
+      {
+        "id": "g2s2_ma_03",
+        "node_id": "g2_s2_math_01",
+        "speak_text": "20 个苹果平均分给 4 个小朋友",
+        "speak_lang": "zh-CN",
+        "phonetic": "口诀提示：四五二十",
+        "audio_key": "audio/g2s2_ma_03.mp3",
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "把 20 个苹果平均分给 4 个小朋友，每人分几个？",
+          "hint_emoji": "🍎",
+          "options": [
+            "4",
+            "5",
+            "6",
+            "8"
+          ],
+          "correct_index": 1
+        },
+        "explanation": "20 ÷ 4 = 5，因为 4 × 5 = 20。"
+      },
+      {
+        "id": "g2s2_ma_04",
+        "node_id": "g2_s2_math_01",
+        "speak_text": "17 除以 5 的余数",
+        "speak_lang": "zh-CN",
+        "phonetic": "口诀提示：5 × 3 = 15，17 - 15 = 2",
+        "audio_key": "audio/g2s2_ma_04.mp3",
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "17 ÷ 5 = 3 …… 2，这里的余数是？",
+          "hint_emoji": "🔢",
+          "options": [
+            "2",
+            "3",
+            "5",
+            "17"
+          ],
+          "correct_index": 0
+        },
+        "explanation": "17 里面最多有 3 个 5，5 × 3 = 15，余下 17 - 15 = 2。"
+      },
+      {
+        "id": "g2s2_ma_05",
+        "node_id": "g2_s2_math_01",
+        "speak_text": "19 朵花每 4 朵扎一束",
+        "speak_lang": "zh-CN",
+        "phonetic": "口诀提示：4 × 4 = 16，19 - 16 = 3",
+        "audio_key": "audio/g2s2_ma_05.mp3",
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "有 19 朵花，每 4 朵扎一束，最多能扎几束？还剩几朵？",
+          "hint_emoji": "💐",
+          "options": [
+            "4 束剩 3 朵",
+            "5 束剩 0 朵",
+            "3 束剩 7 朵",
+            "4 束剩 5 朵"
+          ],
+          "correct_index": 0
+        },
+        "explanation": "4 × 4 = 16，19 - 16 = 3，所以能扎 4 束，还剩 3 朵。"
+      },
+      {
+        "id": "g2s2_ma_06",
+        "node_id": "g2_s2_math_01",
+        "speak_text": "23 除以 6 的除数",
+        "speak_lang": "zh-CN",
+        "phonetic": "口诀提示：除号后面的数是除数",
+        "audio_key": "audio/g2s2_ma_06.mp3",
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "在算式 23 ÷ 6 = 3 …… 5 中，除数是？",
+          "hint_emoji": "➗",
+          "options": [
+            "23",
+            "6",
+            "3",
+            "5"
+          ],
+          "correct_index": 1
+        },
+        "explanation": "除号 ÷ 后面的数是除数，所以除数是 6。"
+      }
+    ]
+  },
+  {
+    "id": "g2_s2_math_02",
+    "subject": "math",
+    "grade": 2,
+    "semester": 2,
+    "title": "万以内数的认识",
+    "subtitle": "千以内数的读写、组成与比较大小",
+    "xp": 25,
+    "questions": [
+      {
+        "id": "g2s2_ma_07",
+        "node_id": "g2_s2_math_02",
+        "speak_text": "345 读作什么？",
+        "speak_lang": "zh-CN",
+        "phonetic": "口诀提示：三百四十五",
+        "audio_key": "audio/g2s2_ma_07.mp3",
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "345 读作？",
+          "hint_emoji": "🔢",
+          "options": [
+            "三百四十五",
+            "三百五十四",
+            "三千四百五十",
+            "三十四十五"
+          ],
+          "correct_index": 0
+        },
+        "explanation": "345 的百位是 3，十位是 4，个位是 5，读作三百四十五。"
+      },
+      {
+        "id": "g2s2_ma_08",
+        "node_id": "g2_s2_math_02",
+        "speak_text": "3 个千 5 个百 2 个一",
+        "speak_lang": "zh-CN",
+        "phonetic": "口诀提示：千位 3，百位 5，个位 2",
+        "audio_key": "audio/g2s2_ma_08.mp3",
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "3 个千、5 个百和 2 个一组成的数是？",
+          "hint_emoji": "🧮",
+          "options": [
+            "352",
+            "3502",
+            "5302",
+            "3520"
+          ],
+          "correct_index": 1
+        },
+        "explanation": "千位是 3，百位是 5，十位是 0，个位是 2，写作 3502。"
+      },
+      {
+        "id": "g2s2_ma_09",
+        "node_id": "g2_s2_math_02",
+        "speak_text": "比 999 多 1 的数是",
+        "speak_lang": "zh-CN",
+        "phonetic": "口诀提示：满十进一",
+        "audio_key": "audio/g2s2_ma_09.mp3",
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "比 999 多 1 的数是？",
+          "hint_emoji": "🔟",
+          "options": [
+            "1000",
+            "998",
+            "10000",
+            "990"
+          ],
+          "correct_index": 0
+        },
+        "explanation": "999 再添 1，个位、十位、百位都满十进一，得到 1000。"
+      },
+      {
+        "id": "g2s2_ma_10",
+        "node_id": "g2_s2_math_02",
+        "speak_text": "比较 586 和 685",
+        "speak_lang": "zh-CN",
+        "phonetic": "口诀提示：先比百位，5 小于 6",
+        "audio_key": "audio/g2s2_ma_10.mp3",
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "比较大小：586 （  ） 685",
+          "hint_emoji": "⚖️",
+          "options": [
+            ">",
+            "<",
+            "="
+          ],
+          "correct_index": 1
+        },
+        "explanation": "586 的百位是 5，685 的百位是 6，5 < 6，所以 586 < 685。"
+      },
+      {
+        "id": "g2s2_ma_11",
+        "node_id": "g2_s2_math_02",
+        "speak_text": "最高位是千位的数",
+        "speak_lang": "zh-CN",
+        "phonetic": "口诀提示：个、十、百、千",
+        "audio_key": "audio/g2s2_ma_11.mp3",
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "一个数的最高位是千位，它是几位数？",
+          "hint_emoji": "🔢",
+          "options": [
+            "三位数",
+            "四位数",
+            "五位数",
+            "两位数"
+          ],
+          "correct_index": 1
+        },
+        "explanation": "个位、十位、百位、千位，最高位是千位的数是四位数。"
+      },
+      {
+        "id": "g2s2_ma_12",
+        "node_id": "g2_s2_math_02",
+        "speak_text": "二千零八十",
+        "speak_lang": "zh-CN",
+        "phonetic": "口诀提示：千位 2，百位 0，十位 8，个位 0",
+        "audio_key": "audio/g2s2_ma_12.mp3",
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "“二千零八十” 写成数字是？",
+          "hint_emoji": "✍️",
+          "options": [
+            "2080",
+            "2800",
+            "2008",
+            "20800"
+          ],
+          "correct_index": 0
+        },
+        "explanation": "二千是 2000，八十是 80，合起来是 2080。"
+      }
+    ]
+  }
+]
