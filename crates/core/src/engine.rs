@@ -113,6 +113,11 @@ impl LessonSession {
         self.queue.front()
     }
 
+    /// The question that will be shown after the current one, if any.
+    pub fn upcoming(&self) -> Option<&QueuedQuestion> {
+        self.queue.get(1)
+    }
+
     pub fn remaining(&self) -> usize {
         self.queue.len()
     }

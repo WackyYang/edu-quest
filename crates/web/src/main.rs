@@ -72,6 +72,14 @@ fn play_question_audio(q: &Question) {
     }
 }
 
+/// 后台预取一道题会用到的音频（本题音频 + 题干音频），只提前一道题。
+fn prefetch_question_audio(q: &Question) {
+    audio::prefetch(q.audio_key.as_deref());
+    if !q.audio_only {
+        audio::prefetch(q.prompt_audio_key.as_deref());
+    }
+}
+
 const CUSTOM_CSS: &str = r#"
 @keyframes eq-pop {
   0% { transform: scale(.55); opacity: 0; }
@@ -276,6 +284,9 @@ fn App() -> Element {
         let next_session = LessonSession::new(lesson);
         if let Some(cur) = next_session.current() {
             play_question_audio(&cur.question);
+        }
+        if let Some(next) = next_session.upcoming() {
+            prefetch_question_audio(&next.question);
         }
         session.set(Some(next_session));
         reset_inputs();
@@ -982,6 +993,11 @@ fn App() -> Element {
                                                     view.set(View::Summary);
                                                 } else if let Some(nq) = next_question {
                                                     play_question_audio(&nq);
+                                                    if let Some(s) = session.read().as_ref() {
+                                                        if let Some(up) = s.upcoming() {
+                                                            prefetch_question_audio(&up.question);
+                                                        }
+                                                    }
                                                 }
                                             },
                                             if f.is_correct { "下一题" } else { "继续" }
