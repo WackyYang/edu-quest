@@ -92,14 +92,6 @@ impl MistakeBook {
     pub fn clear(&mut self) {
         self.entries.clear();
     }
-
-    pub fn due_ids(&self, today: &str) -> Vec<String> {
-        self.entries
-            .iter()
-            .filter(|e| e.is_due(today))
-            .map(|e| e.question_id.clone())
-            .collect()
-    }
 }
 
 /// 错题本界面展示用的行（题目文案从当前题库里回查）
@@ -449,5 +441,85 @@ pub fn MistakeBookView(
                 }
             }
         }
+    }
+}
+
+#[cfg(test)]
+mod tests {
+    use super::*;
+    use edu_quest_core::load_lessons_from_json;
+
+    const RAW: &str = include_str!("../../../assets/curriculum/g1_s1.json");
+
+    #[test]
+    fn wrong_answer_is_saved_and_due_only_next_day() {
+        let mut book = MistakeBook::default();
+        book.record_wrong("zh_01", Subject::Chinese, "2026-12-29");
+        assert_eq!(book.entries.len(), 1);
+        assert!(!book.entries[0].is_due("2026-12-29"));
+        assert!(book.entries[0].is_due("2026-12-30"));
+
+        book.record_wrong("zh_01", Subject::Chinese, "2026-12-29");
+        assert_eq!(book.entries[0].wrong_count, 2);
+        assert_eq!(book.entries[0].consecutive_correct, 0);
+    }
+
+    #[test]
+    fn two_consecutive_correct_answers_master_the_mistake() {
+        let mut book = MistakeBook::default();
+        book.record_wrong("zh_01", Subject::Chinese, "2026-12-28");
+        assert!(!book.record_correct("zh_01", "2026-12-29"));
+        assert_eq!(book.entries.len(), 1);
+        assert_eq!(book.entries[0].consecutive_correct, 1);
+        // 今天已经复习过一次，今天不再到期，明天继续
+        assert!(!book.entries[0].is_due("2026-12-29"));
+        assert!(book.entries[0].is_due("2026-12-30"));
+
+        assert!(book.record_correct("zh_01", "2026-12-30"));
+        assert!(book.entries.is_empty());
+    }
+
+    #[test]
+    fn wrong_answer_resets_the_correct_streak() {
+        let mut book = MistakeBook::default();
+        book.record_wrong("zh_01", Subject::Chinese, "2026-12-28");
+        book.record_correct("zh_01", "2026-12-29");
+        book.record_wrong("zh_01", Subject::Chinese, "2026-12-29");
+        assert_eq!(book.entries[0].consecutive_correct, 0);
+        assert_eq!(book.entries[0].wrong_count, 2);
+        assert_eq!(book.entries[0].first_wrong_date, "2026-12-28");
+    }
+
+    #[test]
+    fn review_lesson_reuses_core_questions_in_order() {
+        let lessons = load_lessons_from_json(RAW).unwrap();
+        let mut book = MistakeBook::default();
+        book.record_wrong("zh_01", Subject::Chinese, "2026-12-28");
+        book.record_wrong("ma_03", Subject::Math, "2026-12-28");
+        book.record_wrong("missing_id", Subject::Math, "2026-12-28");
+
+        let lesson = build_review_lesson(
+            &lessons,
+            &book.entries,
+            "daily_2026-12-29",
+            "每日复习关",
+            "复习",
+            10,
+        )
+        .unwrap();
+        assert!(is_review_lesson(&lesson));
+        let ids: Vec<&str> = lesson.questions.iter().map(|q| q.id.as_str()).collect();
+        assert_eq!(ids, vec!["zh_01", "ma_03"]);
+        assert_eq!(lesson.subject, Subject::Chinese);
+
+        let rows = book_rows(&lessons, &book.entries, "2026-12-29");
+        assert_eq!(rows.len(), 2);
+        assert!(rows.iter().all(|r| r.due));
+    }
+
+    #[test]
+    fn empty_review_lesson_is_not_created() {
+        let lessons = load_lessons_from_json(RAW).unwrap();
+        assert!(build_review_lesson(&lessons, &[], "daily", "每日复习关", "", 10).is_none());
     }
 }

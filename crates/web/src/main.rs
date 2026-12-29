@@ -85,7 +85,7 @@ fn App() -> Element {
     };
 
     // 用错题拼一条复习关，复用 LessonSession 的答题流程
-    let mut start_review_lesson = move |ids: Vec<String>, tag: String, title: String, subtitle: String| {
+    let start_review_lesson = move |ids: Vec<String>, tag: String, title: String, subtitle: String| {
         let entries: Vec<mistakes::MistakeEntry> = {
             let book = mistake_book.read();
             ids.iter()
@@ -100,7 +100,7 @@ fn App() -> Element {
             start(lesson);
         }
     };
-    let mut start_due_review = move |ids: Vec<String>| {
+    let start_due_review = move |ids: Vec<String>| {
         let day = today.read().clone();
         start_review_lesson(
             ids,
@@ -449,7 +449,7 @@ fn App() -> Element {
 
                                 // 语文/拼音题目：汉字描红与笔顺练习
                                 if let Some(ch) = tracing::target_char(q_subject, &q) {
-                                    tracing::TracingPanel { character: ch, dom_key: format!("q_{}", q.id) }
+                                    tracing::TracingPanel { key: "{q.id}", character: ch, dom_key: format!("q_{}", q.id) }
                                 }
 
                                 // 反馈与主按钮
@@ -508,11 +508,15 @@ fn App() -> Element {
                                                         Answer::Math(math_choice.read().unwrap_or(0))
                                                     }
                                                 };
-                                                if let Some(ok) = session.write().as_mut().and_then(|s| s.check_answer(&answer)) {
+                                                let checked = session
+                                                    .write()
+                                                    .as_mut()
+                                                    .and_then(|s| s.check_answer(&answer));
+                                                if let Some(ok) = checked {
                                                     let reviewing = session
                                                         .read()
                                                         .as_ref()
-                                                        .is_some_and(mistakes::is_review_lesson);
+                                                        .is_some_and(|s| mistakes::is_review_lesson(&s.lesson));
                                                     let day = today.read().clone();
                                                     let mut mastered = false;
                                                     {

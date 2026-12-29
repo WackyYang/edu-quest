@@ -1,4 +1,3 @@
-use dioxus::document::Eval;
 use dioxus::prelude::*;
 use edu_quest_core::{Question, Subject};
 
@@ -56,7 +55,7 @@ struct TracingFeedback {
 }
 
 fn build_script(key: &str, character: &str) -> String {
-    let template = r#"
+    let template = r##"
 (function () {
   const KEY = "__KEY__";
   const CHAR = "__CHAR__";
@@ -70,7 +69,7 @@ fn build_script(key: &str, character: &str) -> String {
     try { registry[KEY].abort.abort(); } catch (_) {}
   }
   const abort = new AbortController();
-  registry[KEY] = { abort: abort, writer: null };
+  registry[KEY] = { abort: abort, writer: null, clear: null, finish: null };
   stage.innerHTML = "";
 
   const dpr = window.devicePixelRatio || 1;
@@ -251,32 +250,23 @@ fn build_script(key: &str, character: &str) -> String {
       }
     }
   };
-  tryHanziWriter();
-
-  (async () => {
-    while (true) {
-      let msg;
-      try { msg = await dioxus.recv(); } catch (_) { break; }
-      const cmd = typeof msg === "string" ? msg : (msg && msg.cmd);
-      if (cmd === "clear") {
-        clearCanvas();
-        if (st.writer) {
-          try { st.writer.cancelQuiz(); startQuiz(st.writer); } catch (_) {}
-        }
-      } else if (cmd === "finish") {
-        if (st.mode === "hw") {
-          try { dioxus.send({ type: "hint" }); } catch (_) {}
-        } else {
-          const res = scoreCanvas();
-          try {
-            dioxus.send({ type: "finished", mode: "canvas", score: res.score, empty: res.empty });
-          } catch (_) {}
-        }
-      }
+  const clearAll = () => {
+    clearCanvas();
+    if (st.writer) {
+      try { st.writer.cancelQuiz(); startQuiz(st.writer); } catch (_) {}
     }
-  })();
+  };
+  const finishTrace = () => {
+    if (st.mode === "hw") return { type: "hint" };
+    const res = scoreCanvas();
+    return { type: "finished", mode: "canvas", score: res.score, empty: res.empty };
+  };
+  registry[KEY].clear = clearAll;
+  registry[KEY].finish = finishTrace;
+
+  tryHanziWriter();
 })();
-"#;
+"##;
     template
         .replace("__KEY__", key)
         .replace("__CHAR__", character)
@@ -287,75 +277,80 @@ fn build_script(key: &str, character: &str) -> String {
 pub fn TracingPanel(character: String, dom_key: String) -> Element {
     let mut mode = use_signal(|| "canvas".to_string());
     let mut feedback = use_signal(|| Option::<TracingFeedback>::None);
-    let mut setup_eval = use_signal(|| Option::<Eval>::None);
 
     let key = sanitize_key(&dom_key);
     let canvas_id = format!("hz-canvas-{key}");
     let stage_id = format!("hz-stage-{key}");
 
+    let handle_msg = move |msg: serde_json::Value| {
+        let kind = msg.get("type").and_then(|v| v.as_str()).unwrap_or("");
+        match kind {
+            "mode" => {
+                if let Some(m) = msg.get("mode").and_then(|v| v.as_str()) {
+                    mode.set(m.to_string());
+                }
+            }
+            "draw" => {
+                if feedback.read().is_some() {
+                    feedback.set(None);
+                }
+            }
+            "hint" => {
+                feedback.set(Some(TracingFeedback {
+                    title: "按笔顺把字写完吧".to_string(),
+                    detail: "跟着描红格里的笔顺提示，一笔一笔写，写完会自动评分～".to_string(),
+                    good: true,
+                }));
+            }
+            "finished" => {
+                let score = msg.get("score").and_then(|v| v.as_u64()).unwrap_or(0) as u32;
+                let empty = msg
+                    .get("empty")
+                    .and_then(|v| v.as_bool())
+                    .unwrap_or(false);
+                let is_hw = msg.get("mode").and_then(|v| v.as_str()) == Some("hw");
+                let mistakes = msg.get("mistakes").and_then(|v| v.as_u64()).unwrap_or(0);
+                feedback.set(Some(if empty {
+                    TracingFeedback {
+                        title: "先在米字格里写一写吧".to_string(),
+                        detail: "按住鼠标或手指，照着底字描一遍。".to_string(),
+                        good: false,
+                    }
+                } else if is_hw {
+                    TracingFeedback {
+                        title: "写好了！笔顺全部正确 🎉".to_string(),
+                        detail: if mistakes == 0 {
+                            format!("得分 {score} 分，一笔都没写错，太厉害了！")
+                        } else {
+                            format!("得分 {score} 分，中间写错了 {mistakes} 笔，再描一遍会更熟练哦～")
+                        },
+                        good: true,
+                    }
+                } else {
+                    TracingFeedback {
+                        title: "写好了！".to_string(),
+                        detail: format!("描红得分 {score} 分，可以点“重写”再描一遍。"),
+                        good: score >= 60,
+                    }
+                }));
+            }
+            _ => {}
+        }
+    };
+
+    let effect_char = character.clone();
+    let effect_key = key.clone();
     use_effect(move || {
-        let ch = character.read().clone();
-        let k = sanitize_key(&dom_key.read());
+        let ch = effect_char.clone();
+        let k = effect_key.clone();
         mode.set("canvas".to_string());
         feedback.set(None);
         let script = build_script(&k, &ch);
         let mut ev = dioxus::document::eval(&script);
-        setup_eval.set(Some(ev));
         spawn(async move {
+            let mut hm = handle_msg;
             while let Ok(msg) = ev.recv::<serde_json::Value>().await {
-                let kind = msg.get("type").and_then(|v| v.as_str()).unwrap_or("");
-                match kind {
-                    "mode" => {
-                        if let Some(m) = msg.get("mode").and_then(|v| v.as_str()) {
-                            mode.set(m.to_string());
-                        }
-                    }
-                    "draw" => {
-                        if feedback.read().is_some() {
-                            feedback.set(None);
-                        }
-                    }
-                    "hint" => {
-                        feedback.set(Some(TracingFeedback {
-                            title: "按笔顺把字写完吧".to_string(),
-                            detail: "跟着描红格里的笔顺提示，一笔一笔写，写完会自动评分～".to_string(),
-                            good: true,
-                        }));
-                    }
-                    "finished" => {
-                        let score = msg.get("score").and_then(|v| v.as_u64()).unwrap_or(0) as u32;
-                        let empty = msg
-                            .get("empty")
-                            .and_then(|v| v.as_bool())
-                            .unwrap_or(false);
-                        let is_hw = msg.get("mode").and_then(|v| v.as_str()) == Some("hw");
-                        let mistakes = msg.get("mistakes").and_then(|v| v.as_u64()).unwrap_or(0);
-                        feedback.set(Some(if empty {
-                            TracingFeedback {
-                                title: "先在米字格里写一写吧".to_string(),
-                                detail: "按住鼠标或手指，照着底字描一遍。".to_string(),
-                                good: false,
-                            }
-                        } else if is_hw {
-                            TracingFeedback {
-                                title: "写好了！笔顺全部正确 🎉".to_string(),
-                                detail: if mistakes == 0 {
-                                    format!("得分 {score} 分，一笔都没写错，太厉害了！")
-                                } else {
-                                    format!("得分 {score} 分，中间写错了 {mistakes} 笔，再描一遍会更熟练哦～")
-                                },
-                                good: true,
-                            }
-                        } else {
-                            TracingFeedback {
-                                title: "写好了！".to_string(),
-                                detail: format!("描红得分 {score} 分，可以点“重写”再描一遍。"),
-                                good: score >= 60,
-                            }
-                        }));
-                    }
-                    _ => {}
-                }
+                hm(msg);
             }
         });
     });
@@ -363,16 +358,25 @@ pub fn TracingPanel(character: String, dom_key: String) -> Element {
     let is_hw = mode.read().as_str() == "hw";
     let fb = feedback.read().clone();
 
+    let clear_key = key.clone();
     let mut clear = move |_| {
-        if let Some(ev) = setup_eval.read().as_ref() {
-            let _ = ev.send("clear");
-        }
+        let script = format!(
+            "return (window.__eduqTracing && window.__eduqTracing['{clear_key}'] && window.__eduqTracing['{clear_key}'].clear()) || true;"
+        );
+        let _ = dioxus::document::eval(&script);
         feedback.set(None);
     };
-    let mut finish = move |_| {
-        if let Some(ev) = setup_eval.read().as_ref() {
-            let _ = ev.send("finish");
-        }
+    let finish_key = key.clone();
+    let finish = move |_| {
+        let script = format!(
+            "return (window.__eduqTracing && window.__eduqTracing['{finish_key}'] && window.__eduqTracing['{finish_key}'].finish()) || null;"
+        );
+        let mut hm = handle_msg;
+        spawn(async move {
+            if let Ok(msg) = dioxus::document::eval(&script).join::<serde_json::Value>().await {
+                hm(msg);
+            }
+        });
     };
 
     rsx! {
@@ -444,5 +448,56 @@ pub fn TracingPanel(character: String, dom_key: String) -> Element {
                 }
             }
         }
+    }
+}
+
+#[cfg(test)]
+mod tests {
+    use super::*;
+    use edu_quest_core::load_lessons_from_json;
+
+    const RAW: &str = include_str!("../../../assets/curriculum/g1_s1.json");
+
+    #[test]
+    fn picks_a_character_for_chinese_and_pinyin_questions() {
+        let lessons = load_lessons_from_json(RAW).unwrap();
+        let find = |id: &str| {
+            lessons
+                .iter()
+                .find_map(|l| l.questions.iter().find(|q| q.id == id).map(|q| (l.subject, q)))
+                .unwrap()
+        };
+
+        let (subj, q) = find("zh_01");
+        assert_eq!(target_char(subj, q).as_deref(), Some("太"));
+        let (subj, q) = find("zh_02");
+        assert_eq!(target_char(subj, q).as_deref(), Some("白"));
+        let (subj, q) = find("py_01");
+        assert_eq!(target_char(subj, q).as_deref(), Some("八"));
+    }
+
+    #[test]
+    fn skips_non_chinese_subjects() {
+        let lessons = load_lessons_from_json(RAW).unwrap();
+        let (subj, q) = lessons
+            .iter()
+            .flat_map(|l| l.questions.iter().map(move |q| (l.subject, q)))
+            .find(|(_, q)| q.id == "en_01")
+            .unwrap();
+        assert!(target_char(subj, q).is_none());
+        let (subj, q) = lessons
+            .iter()
+            .flat_map(|l| l.questions.iter().map(move |q| (l.subject, q)))
+            .find(|(_, q)| q.id == "ma_01")
+            .unwrap();
+        assert!(target_char(subj, q).is_none());
+    }
+
+    #[test]
+    fn script_embeds_key_and_character() {
+        let script = build_script("q_zh_01", "日");
+        assert!(script.contains("const KEY = \"q_zh_01\";"));
+        assert!(script.contains("const CHAR = \"日\";"));
+        assert!(!script.contains("__KEY__"));
     }
 }
