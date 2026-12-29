@@ -353,8 +353,8 @@ fn App() -> Element {
                         audio::stop();
                         view.set(View::Map)
                     },
-                    span { class: "w-9 h-9 rounded-xl bg-[#58cc02] text-white flex items-center justify-center border-b-4 border-[#46a302]", "芽" }
-                    span { "蓁宝学堂 · Rust/Wasm" }
+                    span { class: "w-9 h-9 rounded-xl bg-[#58cc02] text-white flex items-center justify-center border-b-4 border-[#46a302]", "蓁" }
+                    span { "蓁宝学堂" }
                 }
                 div { class: "flex items-center gap-3 text-sm font-extrabold",
                     button {
@@ -375,7 +375,7 @@ fn App() -> Element {
                 }
             }
 
-            main { class: "flex-1 w-full max-w-3xl mx-auto px-4 py-6",
+            main { class: "flex-1 w-full max-w-3xl lg:max-w-6xl mx-auto px-4 py-6",
                 match *view.read() {
                     View::Map => {
                         let visible: Vec<Lesson> = all_lessons
@@ -386,7 +386,9 @@ fn App() -> Element {
                         let done_count = cur_progress.completed_ids.len();
 
                         rsx! {
-                            div { class: "space-y-5",
+                            div { class: "grid grid-cols-1 lg:grid-cols-2 gap-5 items-start",
+                                // 左栏：选择课本 / 每日复习 / 学科筛选 / 闯关路线与关卡卡
+                                div { class: "space-y-5",
                                 // 年级 / 学期选择
                                 div { class: "bg-white rounded-3xl border-2 border-slate-200 p-4 space-y-3",
                                     div { class: "flex items-center justify-between gap-2",
@@ -414,19 +416,6 @@ fn App() -> Element {
                                             }
                                         }
                                     }
-                                }
-
-                                // 学习激励：每日目标 / 连续打卡 / 近 7 天 / 成就徽章
-                                motivation::MotivationPanel {
-                                    stats: stats_snapshot.clone(),
-                                    today: day_key.clone(),
-                                    on_set_goal: move |goal: u32| {
-                                        let day = current_day(&today);
-                                        let newly = stats.write().set_goal(goal, &day);
-                                        if let Some(a) = newly.last() {
-                                            new_badge.set(Some(a.title().to_string()));
-                                        }
-                                    },
                                 }
 
                                 // 每日复习关入口（有待复习错题时优先展示）
@@ -506,6 +495,22 @@ fn App() -> Element {
                                                 }
                                             }
                                         }
+                                    }
+                                }
+                                }
+
+                                // 右栏：学习激励——今日目标 / 连续打卡 / 近 7 天 / 成就徽章
+                                div { class: "space-y-5",
+                                    motivation::MotivationPanel {
+                                        stats: stats_snapshot.clone(),
+                                        today: day_key.clone(),
+                                        on_set_goal: move |goal: u32| {
+                                            let day = current_day(&today);
+                                            let newly = stats.write().set_goal(goal, &day);
+                                            if let Some(a) = newly.last() {
+                                                new_badge.set(Some(a.title().to_string()));
+                                            }
+                                        },
                                     }
                                 }
                             }
