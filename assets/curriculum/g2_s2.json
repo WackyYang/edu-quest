@@ -30,6 +30,7 @@
         "explanation": "“美丽”读 měi lì，“丽”是第四声。",
         "audio_only": false,
         "hint_after_answer": true,
+        "play_after_answer": true,
         "prompt_audio_key": "audio/prompt/g2s2_py_01.mp3"
       },
       {
@@ -54,6 +55,7 @@
         "explanation": "“应该”读 yīng gāi，“应”是后鼻音第一声。",
         "audio_only": false,
         "hint_after_answer": true,
+        "play_after_answer": true,
         "prompt_audio_key": "audio/prompt/g2s2_py_02.mp3"
       },
       {
@@ -78,6 +80,7 @@
         "explanation": "“干净”读 gān jìng，“干”是第一声。",
         "audio_only": false,
         "hint_after_answer": true,
+        "play_after_answer": true,
         "prompt_audio_key": "audio/prompt/g2s2_py_03.mp3"
       },
       {
@@ -102,6 +105,7 @@
         "explanation": "银行读 yín háng，行走读 xíng zǒu。",
         "audio_only": false,
         "hint_after_answer": true,
+        "play_after_answer": true,
         "prompt_audio_key": "audio/prompt/g2s2_py_04.mp3"
       },
       {
@@ -126,6 +130,7 @@
         "explanation": "“露珠”读 lù zhū；口语“露脸”读 lòu。",
         "audio_only": false,
         "hint_after_answer": true,
+        "play_after_answer": true,
         "prompt_audio_key": "audio/prompt/g2s2_py_05.mp3"
       },
       {
@@ -150,6 +155,7 @@
         "explanation": "“跑得快”的“得”读轻声 de，表示程度；其余读 dé。",
         "audio_only": false,
         "hint_after_answer": true,
+        "play_after_answer": true,
         "prompt_audio_key": "audio/prompt/g2s2_py_06.mp3"
       },
       {
@@ -161,6 +167,7 @@
         "audio_key": "audio/g2s2_py_13.mp3",
         "audio_only": true,
         "hint_after_answer": true,
+        "play_after_answer": true,
         "payload": {
           "kind": "listening_choice",
           "prompt": "听一听，选出你听到的拼音。",
@@ -184,6 +191,7 @@
         "audio_key": "audio/g2s2_py_14.mp3",
         "audio_only": false,
         "hint_after_answer": true,
+        "play_after_answer": true,
         "payload": {
           "kind": "read_aloud",
           "prompt": "跟读这个词语：美丽（měi lì），注意“丽”读 lì。",
@@ -202,6 +210,7 @@
         "audio_key": "audio/g2s2_py_17.mp3",
         "audio_only": false,
         "hint_after_answer": true,
+        "play_after_answer": true,
         "payload": {
           "kind": "multiple_choice",
           "prompt": "“钻石”的 “钻” 读什么？",
@@ -225,6 +234,7 @@
         "audio_key": "audio/g2s2_py_18.mp3",
         "audio_only": false,
         "hint_after_answer": true,
+        "play_after_answer": true,
         "payload": {
           "kind": "multiple_choice",
           "prompt": "“扇子”的 “扇” 读什么？",
@@ -272,6 +282,7 @@
         "explanation": "“柳”的拼音是 liǔ，第一个字母 l 的大写是 L。",
         "audio_only": false,
         "hint_after_answer": true,
+        "play_after_answer": true,
         "prompt_audio_key": "audio/prompt/g2s2_py_07.mp3"
       },
       {
@@ -296,6 +307,7 @@
         "explanation": "“村”的拼音是 cūn，声母是 c，韵母是 un。",
         "audio_only": false,
         "hint_after_answer": true,
+        "play_after_answer": true,
         "prompt_audio_key": "audio/prompt/g2s2_py_08.mp3"
       },
       {
@@ -320,6 +332,7 @@
         "explanation": "“醉”读 zuì，声调往下降，是第四声。",
         "audio_only": false,
         "hint_after_answer": true,
+        "play_after_answer": true,
         "prompt_audio_key": "audio/prompt/g2s2_py_09.mp3"
       },
       {
@@ -344,6 +357,7 @@
         "explanation": "圆读 yuán，与“原”同音；远读 yuǎn，愿和院读 yuàn。",
         "audio_only": false,
         "hint_after_answer": true,
+        "play_after_answer": true,
         "prompt_audio_key": "audio/prompt/g2s2_py_10.mp3"
       },
       {
@@ -368,6 +382,7 @@
         "explanation": "“暖和”读 nuǎn huo，“和”在这里读轻声 huo。",
         "audio_only": false,
         "hint_after_answer": true,
+        "play_after_answer": true,
         "prompt_audio_key": "audio/prompt/g2s2_py_11.mp3"
       },
       {
@@ -392,6 +407,7 @@
         "explanation": "“了不起”读 liǎo bu qǐ，“了”在这里读第三声 liǎo。",
         "audio_only": false,
         "hint_after_answer": true,
+        "play_after_answer": true,
         "prompt_audio_key": "audio/prompt/g2s2_py_12.mp3"
       },
       {
@@ -403,6 +419,7 @@
         "audio_key": "audio/g2s2_py_15.mp3",
         "audio_only": true,
         "hint_after_answer": true,
+        "play_after_answer": true,
         "payload": {
           "kind": "listening_choice",
           "prompt": "听一听，选出你听到的音节。",
@@ -426,6 +443,7 @@
         "audio_key": "audio/g2s2_py_16.mp3",
         "audio_only": false,
         "hint_after_answer": true,
+        "play_after_answer": true,
         "payload": {
           "kind": "read_aloud",
           "prompt": "跟读这个词语：暖和（nuǎn huo），注意“和”读轻声。",
@@ -444,6 +462,7 @@
         "audio_key": "audio/g2s2_py_19.mp3",
         "audio_only": false,
         "hint_after_answer": true,
+        "play_after_answer": true,
         "payload": {
           "kind": "multiple_choice",
           "prompt": "“星 (xīng)” 的韵母是？",
@@ -467,6 +486,7 @@
         "audio_key": "audio/g2s2_py_20.mp3",
         "audio_only": false,
         "hint_after_answer": true,
+        "play_after_answer": true,
         "payload": {
           "kind": "multiple_choice",
           "prompt": "“广 (guǎng)” 的声母是？",
@@ -516,6 +536,7 @@
         "explanation": "《村居》诗句：草长莺飞二月天。",
         "audio_only": false,
         "hint_after_answer": true,
+        "play_after_answer": true,
         "prompt_audio_key": "audio/prompt/g2s2_zh_01.mp3"
       },
       {
@@ -540,6 +561,7 @@
         "explanation": "“不知细叶谁裁出，二月春风似剪刀。”",
         "audio_only": false,
         "hint_after_answer": true,
+        "play_after_answer": true,
         "prompt_audio_key": "audio/prompt/g2s2_zh_02.mp3"
       },
       {
@@ -564,6 +586,7 @@
         "explanation": "《咏柳》把春天的柳树比作用碧玉打扮成的高高的一棵树。",
         "audio_only": false,
         "hint_after_answer": true,
+        "play_after_answer": true,
         "prompt_audio_key": "audio/prompt/g2s2_zh_03.mp3"
       },
       {
@@ -588,6 +611,7 @@
         "explanation": "这两句诗出自《赋得古原草送别》，赞美小草的生命力顽强。",
         "audio_only": false,
         "hint_after_answer": true,
+        "play_after_answer": true,
         "prompt_audio_key": "audio/prompt/g2s2_zh_04.mp3"
       },
       {
@@ -614,6 +638,7 @@
         "explanation": "按“谁 + 在哪里 + 做什么”的顺序：小朋友在公园里放风筝。",
         "audio_only": false,
         "hint_after_answer": true,
+        "play_after_answer": true,
         "prompt_audio_key": "audio/prompt/g2s2_zh_05.mp3"
       },
       {
@@ -638,6 +663,7 @@
         "explanation": "“寻找”和“寻觅”都表示找，意思相近。",
         "audio_only": false,
         "hint_after_answer": true,
+        "play_after_answer": true,
         "prompt_audio_key": "audio/prompt/g2s2_zh_06.mp3"
       },
       {
@@ -649,6 +675,7 @@
         "audio_key": "audio/g2s2_zh_13.mp3",
         "audio_only": true,
         "hint_after_answer": true,
+        "play_after_answer": true,
         "payload": {
           "kind": "listening_choice",
           "prompt": "听一听，选出你听到的诗句。",
@@ -672,6 +699,7 @@
         "audio_key": "audio/g2s2_zh_15.mp3",
         "audio_only": false,
         "hint_after_answer": true,
+        "play_after_answer": true,
         "payload": {
           "kind": "word_order",
           "prompt": "把《村居》的这一句按顺序排好",
@@ -698,6 +726,7 @@
         "audio_key": "audio/g2s2_zh_16.mp3",
         "audio_only": false,
         "hint_after_answer": true,
+        "play_after_answer": true,
         "payload": {
           "kind": "multiple_choice",
           "prompt": "《咏柳》中，诗人把柳树的枝条比作什么？",
@@ -721,6 +750,7 @@
         "audio_key": "audio/g2s2_zh_17.mp3",
         "audio_only": false,
         "hint_after_answer": true,
+        "play_after_answer": true,
         "payload": {
           "kind": "multiple_choice",
           "prompt": "“碧玉妆成一树高”的下一句是？",
@@ -768,6 +798,7 @@
         "explanation": "大象明白了：人家是人家，我是我，适合自己的才是最好的。",
         "audio_only": false,
         "hint_after_answer": true,
+        "play_after_answer": true,
         "prompt_audio_key": "audio/prompt/g2s2_zh_07.mp3"
       },
       {
@@ -792,6 +823,7 @@
         "explanation": "蜈蚣有四十二只脚，蜘蛛要织四十二只袜子，太难了，所以跑回网上。",
         "audio_only": false,
         "hint_after_answer": true,
+        "play_after_answer": true,
         "prompt_audio_key": "audio/prompt/g2s2_zh_08.mp3"
       },
       {
@@ -816,6 +848,7 @@
         "explanation": "小毛虫努力成长，最后变成了美丽的蝴蝶。",
         "audio_only": false,
         "hint_after_answer": true,
+        "play_after_answer": true,
         "prompt_audio_key": "audio/prompt/g2s2_zh_09.mp3"
       },
       {
@@ -842,6 +875,7 @@
         "explanation": "按“谁 + 怎么样 + 做什么”的顺序：小毛虫笨拙地爬着。",
         "audio_only": false,
         "hint_after_answer": true,
+        "play_after_answer": true,
         "prompt_audio_key": "audio/prompt/g2s2_zh_10.mp3"
       },
       {
@@ -866,6 +900,7 @@
         "explanation": "每个人都有自己的特点，不要盲目模仿别人，要做最好的自己。",
         "audio_only": false,
         "hint_after_answer": true,
+        "play_after_answer": true,
         "prompt_audio_key": "audio/prompt/g2s2_zh_11.mp3"
       },
       {
@@ -890,6 +925,7 @@
         "explanation": "表示赞美、感叹的句子，句末用感叹号。",
         "audio_only": false,
         "hint_after_answer": true,
+        "play_after_answer": true,
         "prompt_audio_key": "audio/prompt/g2s2_zh_12.mp3"
       },
       {
@@ -901,6 +937,7 @@
         "audio_key": "audio/g2s2_zh_14.mp3",
         "audio_only": true,
         "hint_after_answer": true,
+        "play_after_answer": true,
         "payload": {
           "kind": "listening_choice",
           "prompt": "听一听，选出你听到的课文题目。",
@@ -924,6 +961,7 @@
         "audio_key": "audio/g2s2_zh_18.mp3",
         "audio_only": false,
         "hint_after_answer": true,
+        "play_after_answer": true,
         "payload": {
           "kind": "multiple_choice",
           "prompt": "《小马过河》中，小马最后明白了什么道理？",
@@ -947,6 +985,7 @@
         "audio_key": "audio/g2s2_zh_19.mp3",
         "audio_only": false,
         "hint_after_answer": true,
+        "play_after_answer": true,
         "payload": {
           "kind": "multiple_choice",
           "prompt": "《小马过河》中，是谁让小马自己去试一试的？",
@@ -970,6 +1009,7 @@
         "audio_key": "audio/g2s2_zh_20.mp3",
         "audio_only": false,
         "hint_after_answer": true,
+        "play_after_answer": true,
         "payload": {
           "kind": "multiple_choice",
           "prompt": "给句子加上合适的标点：“你今天怎么没来（  ）”",
@@ -1017,6 +1057,7 @@
         "explanation": "sunny 是“晴朗的”，来自 sun（太阳）。",
         "audio_only": false,
         "hint_after_answer": true,
+        "play_after_answer": true,
         "prompt_audio_key": "audio/prompt/g2s2_en_01.mp3"
       },
       {
@@ -1041,6 +1082,7 @@
         "explanation": "rainy 是“下雨的”，today 是“今天”。",
         "audio_only": false,
         "hint_after_answer": true,
+        "play_after_answer": true,
         "prompt_audio_key": "audio/prompt/g2s2_en_02.mp3"
       },
       {
@@ -1065,6 +1107,7 @@
         "explanation": "coat 是“外套”，hat 是“帽子”，shoes 是“鞋子”。",
         "audio_only": false,
         "hint_after_answer": true,
+        "play_after_answer": true,
         "prompt_audio_key": "audio/prompt/g2s2_en_03.mp3"
       },
       {
@@ -1093,6 +1136,7 @@
         "explanation": "英语句子顺序：It is cold today.",
         "audio_only": false,
         "hint_after_answer": true,
+        "play_after_answer": true,
         "prompt_audio_key": "audio/prompt/g2s2_en_04.mp3"
       },
       {
@@ -1117,6 +1161,7 @@
         "explanation": "weather 是“天气”，这句话用来询问天气情况。",
         "audio_only": false,
         "hint_after_answer": true,
+        "play_after_answer": true,
         "prompt_audio_key": "audio/prompt/g2s2_en_05.mp3"
       },
       {
@@ -1145,6 +1190,7 @@
         "explanation": "祈使句以动词开头：Put on your coat.",
         "audio_only": false,
         "hint_after_answer": true,
+        "play_after_answer": true,
         "prompt_audio_key": "audio/prompt/g2s2_en_06.mp3"
       },
       {
@@ -1156,6 +1202,7 @@
         "audio_key": "audio/g2s2_en_13.mp3",
         "audio_only": true,
         "hint_after_answer": true,
+        "play_after_answer": true,
         "payload": {
           "kind": "listening_choice",
           "prompt": "听一听，选出你听到的单词。",
@@ -1179,6 +1226,7 @@
         "audio_key": "audio/g2s2_en_14.mp3",
         "audio_only": false,
         "hint_after_answer": true,
+        "play_after_answer": true,
         "payload": {
           "kind": "read_aloud",
           "prompt": "大声跟读下面的句子，读清楚每个单词。",
@@ -1197,6 +1245,7 @@
         "audio_key": "audio/g2s2_en_17.mp3",
         "audio_only": false,
         "hint_after_answer": true,
+        "play_after_answer": true,
         "payload": {
           "kind": "multiple_choice",
           "prompt": "“scarf” 的意思是？",
@@ -1220,6 +1269,7 @@
         "audio_key": "audio/g2s2_en_18.mp3",
         "audio_only": false,
         "hint_after_answer": true,
+        "play_after_answer": true,
         "payload": {
           "kind": "multiple_choice",
           "prompt": "“It's snowy today.” 是什么意思？",
@@ -1267,6 +1317,7 @@
         "explanation": "breakfast 是“早餐”，lunch 是“午餐”，dinner 是“晚餐”。",
         "audio_only": false,
         "hint_after_answer": true,
+        "play_after_answer": true,
         "prompt_audio_key": "audio/prompt/g2s2_en_07.mp3"
       },
       {
@@ -1291,6 +1342,7 @@
         "explanation": "like 是“喜欢”，noodles 是“面条”。",
         "audio_only": false,
         "hint_after_answer": true,
+        "play_after_answer": true,
         "prompt_audio_key": "audio/prompt/g2s2_en_08.mp3"
       },
       {
@@ -1315,6 +1367,7 @@
         "explanation": "go 是“去”，school 是“学校”，go to school 是“去上学”。",
         "audio_only": false,
         "hint_after_answer": true,
+        "play_after_answer": true,
         "prompt_audio_key": "audio/prompt/g2s2_en_09.mp3"
       },
       {
@@ -1341,6 +1394,7 @@
         "explanation": "英语句子顺序：I get up at seven.",
         "audio_only": false,
         "hint_after_answer": true,
+        "play_after_answer": true,
         "prompt_audio_key": "audio/prompt/g2s2_en_10.mp3"
       },
       {
@@ -1365,6 +1419,7 @@
         "explanation": "dinner 是“晚餐”，breakfast 是“早餐”，lunch 是“午餐”。",
         "audio_only": false,
         "hint_after_answer": true,
+        "play_after_answer": true,
         "prompt_audio_key": "audio/prompt/g2s2_en_11.mp3"
       },
       {
@@ -1389,6 +1444,7 @@
         "explanation": "time 是“时间”，这句话用来询问时间。",
         "audio_only": false,
         "hint_after_answer": true,
+        "play_after_answer": true,
         "prompt_audio_key": "audio/prompt/g2s2_en_12.mp3"
       },
       {
@@ -1400,6 +1456,7 @@
         "audio_key": "audio/g2s2_en_15.mp3",
         "audio_only": true,
         "hint_after_answer": true,
+        "play_after_answer": true,
         "payload": {
           "kind": "listening_choice",
           "prompt": "听一听，选出你听到的单词。",
@@ -1423,6 +1480,7 @@
         "audio_key": "audio/g2s2_en_16.mp3",
         "audio_only": false,
         "hint_after_answer": true,
+        "play_after_answer": true,
         "payload": {
           "kind": "read_aloud",
           "prompt": "大声跟读下面的句子，读清楚每个单词。",
@@ -1441,6 +1499,7 @@
         "audio_key": "audio/g2s2_en_19.mp3",
         "audio_only": false,
         "hint_after_answer": true,
+        "play_after_answer": true,
         "payload": {
           "kind": "multiple_choice",
           "prompt": "“lunch” 通常指哪一餐？",
@@ -1464,6 +1523,7 @@
         "audio_key": "audio/g2s2_en_20.mp3",
         "audio_only": false,
         "hint_after_answer": true,
+        "play_after_answer": true,
         "payload": {
           "kind": "multiple_choice",
           "prompt": "“go to bed” 的意思是？",
@@ -1511,6 +1571,7 @@
         "explanation": "四六二十四，所以 24 ÷ 6 = 4。",
         "audio_only": false,
         "hint_after_answer": true,
+        "play_after_answer": false,
         "prompt_audio_key": "audio/prompt/g2s2_ma_01.mp3"
       },
       {
@@ -1535,6 +1596,7 @@
         "explanation": "3 × 6 = 18，所以 18 ÷ 3 = 6。",
         "audio_only": false,
         "hint_after_answer": true,
+        "play_after_answer": false,
         "prompt_audio_key": "audio/prompt/g2s2_ma_02.mp3"
       },
       {
@@ -1559,6 +1621,7 @@
         "explanation": "20 ÷ 4 = 5，因为 4 × 5 = 20。",
         "audio_only": false,
         "hint_after_answer": true,
+        "play_after_answer": false,
         "prompt_audio_key": "audio/prompt/g2s2_ma_03.mp3"
       },
       {
@@ -1583,6 +1646,7 @@
         "explanation": "17 里面最多有 3 个 5，5 × 3 = 15，余下 17 - 15 = 2。",
         "audio_only": false,
         "hint_after_answer": true,
+        "play_after_answer": false,
         "prompt_audio_key": "audio/prompt/g2s2_ma_04.mp3"
       },
       {
@@ -1607,6 +1671,7 @@
         "explanation": "4 × 4 = 16，19 - 16 = 3，所以能扎 4 束，还剩 3 朵。",
         "audio_only": false,
         "hint_after_answer": true,
+        "play_after_answer": false,
         "prompt_audio_key": "audio/prompt/g2s2_ma_05.mp3"
       },
       {
@@ -1631,6 +1696,7 @@
         "explanation": "除号 ÷ 后面的数是除数，所以除数是 6。",
         "audio_only": false,
         "hint_after_answer": true,
+        "play_after_answer": false,
         "prompt_audio_key": "audio/prompt/g2s2_ma_06.mp3"
       },
       {
@@ -1642,6 +1708,7 @@
         "audio_key": "audio/g2s2_ma_13.mp3",
         "audio_only": true,
         "hint_after_answer": true,
+        "play_after_answer": true,
         "payload": {
           "kind": "listening_choice",
           "prompt": "听一听，选出正确的答案。",
@@ -1665,6 +1732,7 @@
         "audio_key": "audio/g2s2_ma_15.mp3",
         "audio_only": false,
         "hint_after_answer": true,
+        "play_after_answer": false,
         "payload": {
           "kind": "multiple_choice",
           "prompt": "计算：30 ÷ 5 = ?",
@@ -1688,6 +1756,7 @@
         "audio_key": "audio/g2s2_ma_16.mp3",
         "audio_only": false,
         "hint_after_answer": true,
+        "play_after_answer": false,
         "payload": {
           "kind": "multiple_choice",
           "prompt": "计算：28 ÷ 4 = ?",
@@ -1711,6 +1780,7 @@
         "audio_key": "audio/g2s2_ma_17.mp3",
         "audio_only": false,
         "hint_after_answer": true,
+        "play_after_answer": false,
         "payload": {
           "kind": "multiple_choice",
           "prompt": "用口诀 “二六十二” 计算：12 ÷ 2 = ?",
@@ -1758,6 +1828,7 @@
         "explanation": "345 的百位是 3，十位是 4，个位是 5，读作三百四十五。",
         "audio_only": false,
         "hint_after_answer": true,
+        "play_after_answer": false,
         "prompt_audio_key": "audio/prompt/g2s2_ma_07.mp3"
       },
       {
@@ -1782,6 +1853,7 @@
         "explanation": "千位是 3，百位是 5，十位是 0，个位是 2，写作 3502。",
         "audio_only": false,
         "hint_after_answer": true,
+        "play_after_answer": false,
         "prompt_audio_key": "audio/prompt/g2s2_ma_08.mp3"
       },
       {
@@ -1806,6 +1878,7 @@
         "explanation": "999 再添 1，个位、十位、百位都满十进一，得到 1000。",
         "audio_only": false,
         "hint_after_answer": true,
+        "play_after_answer": false,
         "prompt_audio_key": "audio/prompt/g2s2_ma_09.mp3"
       },
       {
@@ -1829,6 +1902,7 @@
         "explanation": "586 的百位是 5，685 的百位是 6，5 < 6，所以 586 < 685。",
         "audio_only": false,
         "hint_after_answer": true,
+        "play_after_answer": false,
         "prompt_audio_key": "audio/prompt/g2s2_ma_10.mp3"
       },
       {
@@ -1853,6 +1927,7 @@
         "explanation": "个位、十位、百位、千位，最高位是千位的数是四位数。",
         "audio_only": false,
         "hint_after_answer": true,
+        "play_after_answer": false,
         "prompt_audio_key": "audio/prompt/g2s2_ma_11.mp3"
       },
       {
@@ -1877,6 +1952,7 @@
         "explanation": "二千是 2000，八十是 80，合起来是 2080。",
         "audio_only": false,
         "hint_after_answer": true,
+        "play_after_answer": false,
         "prompt_audio_key": "audio/prompt/g2s2_ma_12.mp3"
       },
       {
@@ -1888,6 +1964,7 @@
         "audio_key": "audio/g2s2_ma_14.mp3",
         "audio_only": true,
         "hint_after_answer": true,
+        "play_after_answer": true,
         "payload": {
           "kind": "listening_choice",
           "prompt": "听一听，选出正确的答案。",
@@ -1911,6 +1988,7 @@
         "audio_key": "audio/g2s2_ma_18.mp3",
         "audio_only": false,
         "hint_after_answer": true,
+        "play_after_answer": false,
         "payload": {
           "kind": "multiple_choice",
           "prompt": "506 读作？",
@@ -1934,6 +2012,7 @@
         "audio_key": "audio/g2s2_ma_19.mp3",
         "audio_only": false,
         "hint_after_answer": true,
+        "play_after_answer": false,
         "payload": {
           "kind": "multiple_choice",
           "prompt": "8 个百、4 个十和 6 个一组成的数是？",
@@ -1957,6 +2036,7 @@
         "audio_key": "audio/g2s2_ma_20.mp3",
         "audio_only": false,
         "hint_after_answer": true,
+        "play_after_answer": false,
         "payload": {
           "kind": "multiple_choice",
           "prompt": "比较大小：702 （  ） 720",

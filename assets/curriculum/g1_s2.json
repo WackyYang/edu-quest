@@ -45,6 +45,7 @@
         "explanation": "“门”读二声（阳平），声母 m，韵母 en，合起来是 mén。",
         "audio_only": false,
         "hint_after_answer": true,
+        "play_after_answer": true,
         "prompt_audio_key": "audio/prompt/g1s2_py_01.mp3"
       },
       {
@@ -69,6 +70,7 @@
         "explanation": "“风”是后鼻音，读 fēng，韵母是 eng。",
         "audio_only": false,
         "hint_after_answer": true,
+        "play_after_answer": true,
         "prompt_audio_key": "audio/prompt/g1s2_py_02.mp3"
       },
       {
@@ -108,6 +110,7 @@
         "explanation": "“林”读 lín，声母 l，前鼻韵母 in，读二声。",
         "audio_only": false,
         "hint_after_answer": true,
+        "play_after_answer": true,
         "prompt_audio_key": "audio/prompt/g1s2_py_03.mp3"
       },
       {
@@ -132,6 +135,7 @@
         "explanation": "“星”读 xīng，韵母是后鼻音 ing。",
         "audio_only": false,
         "hint_after_answer": true,
+        "play_after_answer": true,
         "prompt_audio_key": "audio/prompt/g1s2_py_04.mp3"
       },
       {
@@ -156,6 +160,7 @@
         "explanation": "si 是整体认读音节，不用拼读，直接读出来。",
         "audio_only": false,
         "hint_after_answer": true,
+        "play_after_answer": true,
         "prompt_audio_key": "audio/prompt/g1s2_py_05.mp3"
       },
       {
@@ -195,6 +200,7 @@
         "explanation": "“春”读一声，声母 ch，韵母 un，合起来是 chūn。",
         "audio_only": false,
         "hint_after_answer": true,
+        "play_after_answer": true,
         "prompt_audio_key": "audio/prompt/g1s2_py_06.mp3"
       },
       {
@@ -206,6 +212,7 @@
         "audio_key": "audio/g1s2_py_13.mp3",
         "audio_only": true,
         "hint_after_answer": true,
+        "play_after_answer": true,
         "payload": {
           "kind": "listening_choice",
           "prompt": "听一听，选出你听到的音节。",
@@ -229,6 +236,7 @@
         "audio_key": "audio/g1s2_py_14.mp3",
         "audio_only": false,
         "hint_after_answer": true,
+        "play_after_answer": true,
         "payload": {
           "kind": "read_aloud",
           "prompt": "跟读这个词语：春天（chūn tiān）。",
@@ -247,6 +255,7 @@
         "audio_key": "audio/g1s2_py_17.mp3",
         "audio_only": false,
         "hint_after_answer": true,
+        "play_after_answer": true,
         "payload": {
           "kind": "pinyin_build",
           "prompt": "拼一拼 “心” 的拼音",
@@ -285,6 +294,7 @@
         "audio_key": "audio/g1s2_py_18.mp3",
         "audio_only": false,
         "hint_after_answer": true,
+        "play_after_answer": true,
         "payload": {
           "kind": "pinyin_build",
           "prompt": "拼一拼 “帮” 的拼音",
@@ -347,6 +357,7 @@
         "explanation": "花 huā 由声母 h、介母 u 和韵母 a 组成，声母是 h。",
         "audio_only": false,
         "hint_after_answer": true,
+        "play_after_answer": true,
         "prompt_audio_key": "audio/prompt/g1s2_py_07.mp3"
       },
       {
@@ -371,6 +382,7 @@
         "explanation": "“家”读 jiā，声母 j，介母 i，韵母 a。",
         "audio_only": false,
         "hint_after_answer": true,
+        "play_after_answer": true,
         "prompt_audio_key": "audio/prompt/g1s2_py_08.mp3"
       },
       {
@@ -395,6 +407,7 @@
         "explanation": "“水”读 shuǐ。i、u 并列时，声调标在后面的字母上，所以标在 i 上。",
         "audio_only": false,
         "hint_after_answer": true,
+        "play_after_answer": true,
         "prompt_audio_key": "audio/prompt/g1s2_py_09.mp3"
       },
       {
@@ -419,6 +432,7 @@
         "explanation": "音序查字法看拼音的第一个字母，chūn 的第一个字母是 c，大写为 C。",
         "audio_only": false,
         "hint_after_answer": true,
+        "play_after_answer": true,
         "prompt_audio_key": "audio/prompt/g1s2_py_10.mp3"
       },
       {
@@ -443,6 +457,7 @@
         "explanation": "j、q、x、y 和 ü 相拼时，ü 上的两点要省略，写成 yue。",
         "audio_only": false,
         "hint_after_answer": true,
+        "play_after_answer": true,
         "prompt_audio_key": "audio/prompt/g1s2_py_11.mp3"
       },
       {
@@ -467,6 +482,7 @@
         "explanation": "“云”读 yún，声调符号向上扬，是第二声。",
         "audio_only": false,
         "hint_after_answer": true,
+        "play_after_answer": true,
         "prompt_audio_key": "audio/prompt/g1s2_py_12.mp3"
       },
       {
@@ -478,6 +494,7 @@
         "audio_key": "audio/g1s2_py_15.mp3",
         "audio_only": true,
         "hint_after_answer": true,
+        "play_after_answer": true,
         "payload": {
           "kind": "listening_choice",
           "prompt": "听一听，选出你听到的音节。",
@@ -501,6 +518,7 @@
         "audio_key": "audio/g1s2_py_16.mp3",
         "audio_only": false,
         "hint_after_answer": true,
+        "play_after_answer": true,
         "payload": {
           "kind": "read_aloud",
           "prompt": "跟读这个词语：月亮（yuè liang）。",
@@ -519,6 +537,7 @@
         "audio_key": "audio/g1s2_py_19.mp3",
         "audio_only": false,
         "hint_after_answer": true,
+        "play_after_answer": true,
         "payload": {
           "kind": "multiple_choice",
           "prompt": "“桥 (qiáo)” 是三拼音节，它的介母是哪一个？",
@@ -542,6 +561,7 @@
         "audio_key": "audio/g1s2_py_20.mp3",
         "audio_only": false,
         "hint_after_answer": true,
+        "play_after_answer": true,
         "payload": {
           "kind": "multiple_choice",
           "prompt": "“田”的正确拼音是哪一个？",
@@ -589,6 +609,7 @@
         "explanation": "“秋”表示秋天，是收获的季节。",
         "audio_only": false,
         "hint_after_answer": true,
+        "play_after_answer": true,
         "prompt_audio_key": "audio/prompt/g1s2_zh_01.mp3"
       },
       {
@@ -613,6 +634,7 @@
         "explanation": "清、晴、睛都是“青”字家族的字，加上不同偏旁表示不同意思。",
         "audio_only": false,
         "hint_after_answer": true,
+        "play_after_answer": true,
         "prompt_audio_key": "audio/prompt/g1s2_zh_02.mp3"
       },
       {
@@ -637,6 +659,7 @@
         "explanation": "“蜻”是虫字旁，表示它是一种小昆虫。",
         "audio_only": false,
         "hint_after_answer": true,
+        "play_after_answer": true,
         "prompt_audio_key": "audio/prompt/g1s2_zh_03.mp3"
       },
       {
@@ -663,6 +686,7 @@
         "explanation": "按“谁 + 在哪里 + 做什么”的顺序：小鸟在树上唱歌。",
         "audio_only": false,
         "hint_after_answer": true,
+        "play_after_answer": true,
         "prompt_audio_key": "audio/prompt/g1s2_zh_04.mp3"
       },
       {
@@ -687,6 +711,7 @@
         "explanation": "“早”和“晚”是一对反义词，表示时间相反。",
         "audio_only": false,
         "hint_after_answer": true,
+        "play_after_answer": true,
         "prompt_audio_key": "audio/prompt/g1s2_zh_05.mp3"
       },
       {
@@ -711,6 +736,7 @@
         "explanation": "“活泼”和“机灵”都形容有生气、灵活，意思相近。",
         "audio_only": false,
         "hint_after_answer": true,
+        "play_after_answer": true,
         "prompt_audio_key": "audio/prompt/g1s2_zh_06.mp3"
       },
       {
@@ -722,6 +748,7 @@
         "audio_key": "audio/g1s2_zh_13.mp3",
         "audio_only": true,
         "hint_after_answer": true,
+        "play_after_answer": true,
         "payload": {
           "kind": "listening_choice",
           "prompt": "听一听，选出你听到的词语。",
@@ -745,6 +772,7 @@
         "audio_key": "audio/g1s2_zh_15.mp3",
         "audio_only": false,
         "hint_after_answer": true,
+        "play_after_answer": true,
         "payload": {
           "kind": "multiple_choice",
           "prompt": "“雪”字表示哪个季节常见的景象？",
@@ -768,6 +796,7 @@
         "audio_key": "audio/g1s2_zh_16.mp3",
         "audio_only": false,
         "hint_after_answer": true,
+        "play_after_answer": true,
         "payload": {
           "kind": "multiple_choice",
           "prompt": "“妈、奶、姐”这些字都带什么偏旁？",
@@ -791,6 +820,7 @@
         "audio_key": "audio/g1s2_zh_17.mp3",
         "audio_only": false,
         "hint_after_answer": true,
+        "play_after_answer": true,
         "payload": {
           "kind": "word_order",
           "prompt": "把词语排成一句通顺的话",
@@ -845,6 +875,7 @@
         "explanation": "《小池》诗句：泉眼无声惜细流。",
         "audio_only": false,
         "hint_after_answer": true,
+        "play_after_answer": true,
         "prompt_audio_key": "audio/prompt/g1s2_zh_07.mp3"
       },
       {
@@ -869,6 +900,7 @@
         "explanation": "“艇”是小船，“小艇”就是小小的船。",
         "audio_only": false,
         "hint_after_answer": true,
+        "play_after_answer": true,
         "prompt_audio_key": "audio/prompt/g1s2_zh_08.mp3"
       },
       {
@@ -893,6 +925,7 @@
         "explanation": "“圆圆的”写的是荷叶的形状，“绿绿的”写的是颜色。",
         "audio_only": false,
         "hint_after_answer": true,
+        "play_after_answer": true,
         "prompt_audio_key": "audio/prompt/g1s2_zh_09.mp3"
       },
       {
@@ -921,6 +954,7 @@
         "explanation": "按“谁和谁做什么”的顺序：小公鸡和小鸭子一起玩。",
         "audio_only": false,
         "hint_after_answer": true,
+        "play_after_answer": true,
         "prompt_audio_key": "audio/prompt/g1s2_zh_10.mp3"
       },
       {
@@ -945,6 +979,7 @@
         "explanation": "要下雨时空气潮湿，小虫子翅膀沾了水飞不高，燕子为了吃虫子就飞得很低。",
         "audio_only": false,
         "hint_after_answer": true,
+        "play_after_answer": true,
         "prompt_audio_key": "audio/prompt/g1s2_zh_11.mp3"
       },
       {
@@ -969,6 +1004,7 @@
         "explanation": "彩虹是长条形状的，用“一条彩虹”最合适。",
         "audio_only": false,
         "hint_after_answer": true,
+        "play_after_answer": true,
         "prompt_audio_key": "audio/prompt/g1s2_zh_12.mp3"
       },
       {
@@ -980,6 +1016,7 @@
         "audio_key": "audio/g1s2_zh_14.mp3",
         "audio_only": true,
         "hint_after_answer": true,
+        "play_after_answer": true,
         "payload": {
           "kind": "listening_choice",
           "prompt": "听一听，选出你听到的词语。",
@@ -1003,6 +1040,7 @@
         "audio_key": "audio/g1s2_zh_18.mp3",
         "audio_only": false,
         "hint_after_answer": true,
+        "play_after_answer": true,
         "payload": {
           "kind": "word_order",
           "prompt": "把《池上》的这一句按顺序排好",
@@ -1027,6 +1065,7 @@
         "audio_key": "audio/g1s2_zh_19.mp3",
         "audio_only": false,
         "hint_after_answer": true,
+        "play_after_answer": true,
         "payload": {
           "kind": "multiple_choice",
           "prompt": "《小池》中 “小荷才露尖尖角” 写的是哪个季节？",
@@ -1050,6 +1089,7 @@
         "audio_key": "audio/g1s2_zh_20.mp3",
         "audio_only": false,
         "hint_after_answer": true,
+        "play_after_answer": true,
         "payload": {
           "kind": "multiple_choice",
           "prompt": "《荷叶圆圆》中，荷叶是小水珠的什么？",
@@ -1097,6 +1137,7 @@
         "explanation": "mother 是“妈妈”，father 是“爸爸”。",
         "audio_only": false,
         "hint_after_answer": true,
+        "play_after_answer": true,
         "prompt_audio_key": "audio/prompt/g1s2_en_01.mp3"
       },
       {
@@ -1121,6 +1162,7 @@
         "explanation": "father 是“爸爸”，grandma 是“奶奶/外婆”。",
         "audio_only": false,
         "hint_after_answer": true,
+        "play_after_answer": true,
         "prompt_audio_key": "audio/prompt/g1s2_en_02.mp3"
       },
       {
@@ -1149,6 +1191,7 @@
         "explanation": "英语句子顺序：This is my mother.",
         "audio_only": false,
         "hint_after_answer": true,
+        "play_after_answer": true,
         "prompt_audio_key": "audio/prompt/g1s2_en_03.mp3"
       },
       {
@@ -1173,6 +1216,7 @@
         "explanation": "grandpa 是“爷爷/外公”，grandma 是“奶奶/外婆”。",
         "audio_only": false,
         "hint_after_answer": true,
+        "play_after_answer": true,
         "prompt_audio_key": "audio/prompt/g1s2_en_04.mp3"
       },
       {
@@ -1197,6 +1241,7 @@
         "explanation": "eye 是“眼睛”，ear 是“耳朵”。",
         "audio_only": false,
         "hint_after_answer": true,
+        "play_after_answer": true,
         "prompt_audio_key": "audio/prompt/g1s2_en_05.mp3"
       },
       {
@@ -1223,6 +1268,7 @@
         "explanation": "祈使句以动词开头：Touch your nose.",
         "audio_only": false,
         "hint_after_answer": true,
+        "play_after_answer": true,
         "prompt_audio_key": "audio/prompt/g1s2_en_06.mp3"
       },
       {
@@ -1234,6 +1280,7 @@
         "audio_key": "audio/g1s2_en_13.mp3",
         "audio_only": true,
         "hint_after_answer": true,
+        "play_after_answer": true,
         "payload": {
           "kind": "listening_choice",
           "prompt": "听一听，选出你听到的单词。",
@@ -1257,6 +1304,7 @@
         "audio_key": "audio/g1s2_en_14.mp3",
         "audio_only": false,
         "hint_after_answer": true,
+        "play_after_answer": true,
         "payload": {
           "kind": "read_aloud",
           "prompt": "大声跟读下面的句子，读清楚每个单词。",
@@ -1275,6 +1323,7 @@
         "audio_key": "audio/g1s2_en_17.mp3",
         "audio_only": false,
         "hint_after_answer": true,
+        "play_after_answer": true,
         "payload": {
           "kind": "multiple_choice",
           "prompt": "“sister” 的意思是？",
@@ -1298,6 +1347,7 @@
         "audio_key": "audio/g1s2_en_18.mp3",
         "audio_only": false,
         "hint_after_answer": true,
+        "play_after_answer": true,
         "payload": {
           "kind": "multiple_choice",
           "prompt": "哪个单词表示 “耳朵”？",
@@ -1345,6 +1395,7 @@
         "explanation": "milk 是“牛奶”，rice 是“米饭”。",
         "audio_only": false,
         "hint_after_answer": true,
+        "play_after_answer": true,
         "prompt_audio_key": "audio/prompt/g1s2_en_07.mp3"
       },
       {
@@ -1369,6 +1420,7 @@
         "explanation": "egg 是“鸡蛋”。",
         "audio_only": false,
         "hint_after_answer": true,
+        "play_after_answer": true,
         "prompt_audio_key": "audio/prompt/g1s2_en_08.mp3"
       },
       {
@@ -1393,6 +1445,7 @@
         "explanation": "bread 是“面包”，juice 是“果汁”。",
         "audio_only": false,
         "hint_after_answer": true,
+        "play_after_answer": true,
         "prompt_audio_key": "audio/prompt/g1s2_en_09.mp3"
       },
       {
@@ -1419,6 +1472,7 @@
         "explanation": "主语 I 在前，动词 like 在后：I like juice.",
         "audio_only": false,
         "hint_after_answer": true,
+        "play_after_answer": true,
         "prompt_audio_key": "audio/prompt/g1s2_en_10.mp3"
       },
       {
@@ -1443,6 +1497,7 @@
         "explanation": "open 是“打开”，book 是“书”。",
         "audio_only": false,
         "hint_after_answer": true,
+        "play_after_answer": true,
         "prompt_audio_key": "audio/prompt/g1s2_en_11.mp3"
       },
       {
@@ -1467,6 +1522,7 @@
         "explanation": "sit down 是“坐下”，please 表示礼貌的“请”。",
         "audio_only": false,
         "hint_after_answer": true,
+        "play_after_answer": true,
         "prompt_audio_key": "audio/prompt/g1s2_en_12.mp3"
       },
       {
@@ -1478,6 +1534,7 @@
         "audio_key": "audio/g1s2_en_15.mp3",
         "audio_only": true,
         "hint_after_answer": true,
+        "play_after_answer": true,
         "payload": {
           "kind": "listening_choice",
           "prompt": "听一听，选出你听到的单词。",
@@ -1501,6 +1558,7 @@
         "audio_key": "audio/g1s2_en_16.mp3",
         "audio_only": false,
         "hint_after_answer": true,
+        "play_after_answer": true,
         "payload": {
           "kind": "read_aloud",
           "prompt": "大声跟读下面的句子，读清楚每个单词。",
@@ -1519,6 +1577,7 @@
         "audio_key": "audio/g1s2_en_19.mp3",
         "audio_only": false,
         "hint_after_answer": true,
+        "play_after_answer": true,
         "payload": {
           "kind": "multiple_choice",
           "prompt": "“water” 是什么意思？",
@@ -1542,6 +1601,7 @@
         "audio_key": "audio/g1s2_en_20.mp3",
         "audio_only": false,
         "hint_after_answer": true,
+        "play_after_answer": true,
         "payload": {
           "kind": "multiple_choice",
           "prompt": "“rice” 是什么意思？",
@@ -1589,6 +1649,7 @@
         "explanation": "13 - 9 用破十法：10 - 9 = 1，1 + 3 = 4。",
         "audio_only": false,
         "hint_after_answer": true,
+        "play_after_answer": false,
         "prompt_audio_key": "audio/prompt/g1s2_ma_01.mp3"
       },
       {
@@ -1612,6 +1673,7 @@
         "explanation": "12 - 5 用破十法：10 - 5 = 5，5 + 2 = 7，还剩 7 只。",
         "audio_only": false,
         "hint_after_answer": true,
+        "play_after_answer": false,
         "prompt_audio_key": "audio/prompt/g1s2_ma_02.mp3"
       },
       {
@@ -1636,6 +1698,7 @@
         "explanation": "10 - 8 = 2，2 + 6 = 8，所以 16 - 8 = 8。",
         "audio_only": false,
         "hint_after_answer": true,
+        "play_after_answer": false,
         "prompt_audio_key": "audio/prompt/g1s2_ma_03.mp3"
       },
       {
@@ -1660,6 +1723,7 @@
         "explanation": "14 - 6 = 8，可以想 6 + 8 = 14。",
         "audio_only": false,
         "hint_after_answer": true,
+        "play_after_answer": false,
         "prompt_audio_key": "audio/prompt/g1s2_ma_04.mp3"
       },
       {
@@ -1684,6 +1748,7 @@
         "explanation": "11 - 7 = 4，因为 7 + 4 = 11。",
         "audio_only": false,
         "hint_after_answer": true,
+        "play_after_answer": false,
         "prompt_audio_key": "audio/prompt/g1s2_ma_05.mp3"
       },
       {
@@ -1708,6 +1773,7 @@
         "explanation": "17 - 8 = 9；16 - 8 = 8；15 - 7 = 8；14 - 6 = 8。",
         "audio_only": false,
         "hint_after_answer": true,
+        "play_after_answer": false,
         "prompt_audio_key": "audio/prompt/g1s2_ma_06.mp3"
       },
       {
@@ -1719,6 +1785,7 @@
         "audio_key": "audio/g1s2_ma_13.mp3",
         "audio_only": true,
         "hint_after_answer": true,
+        "play_after_answer": true,
         "payload": {
           "kind": "listening_choice",
           "prompt": "听一听，选出正确的答案。",
@@ -1742,6 +1809,7 @@
         "audio_key": "audio/g1s2_ma_15.mp3",
         "audio_only": false,
         "hint_after_answer": true,
+        "play_after_answer": false,
         "payload": {
           "kind": "multiple_choice",
           "prompt": "计算：15 - 9 = ?",
@@ -1765,6 +1833,7 @@
         "audio_key": "audio/g1s2_ma_16.mp3",
         "audio_only": false,
         "hint_after_answer": true,
+        "play_after_answer": false,
         "payload": {
           "kind": "math_input",
           "prompt": "停车场有 13 辆车，开走了 7 辆，还剩几辆？",
@@ -1788,6 +1857,7 @@
         "audio_key": "audio/g1s2_ma_17.mp3",
         "audio_only": false,
         "hint_after_answer": true,
+        "play_after_answer": false,
         "payload": {
           "kind": "multiple_choice",
           "prompt": "计算：12 - 8 = ?",
@@ -1835,6 +1905,7 @@
         "explanation": "56 的十位是 5，表示 5 个十；个位是 6，表示 6 个一。",
         "audio_only": false,
         "hint_after_answer": true,
+        "play_after_answer": false,
         "prompt_audio_key": "audio/prompt/g1s2_ma_07.mp3"
       },
       {
@@ -1859,6 +1930,7 @@
         "explanation": "39 的前面是 38，后面是 40。",
         "audio_only": false,
         "hint_after_answer": true,
+        "play_after_answer": false,
         "prompt_audio_key": "audio/prompt/g1s2_ma_08.mp3"
       },
       {
@@ -1883,6 +1955,7 @@
         "explanation": "49 和 50 都在 48 和 51 之间，选项中只有 49 符合。",
         "audio_only": false,
         "hint_after_answer": true,
+        "play_after_answer": false,
         "prompt_audio_key": "audio/prompt/g1s2_ma_09.mp3"
       },
       {
@@ -1907,6 +1980,7 @@
         "explanation": "数位从右边起：第一位是个位，第二位是十位，第三位是百位。",
         "audio_only": false,
         "hint_after_answer": true,
+        "play_after_answer": false,
         "prompt_audio_key": "audio/prompt/g1s2_ma_10.mp3"
       },
       {
@@ -1931,6 +2005,7 @@
         "explanation": "7 个十是 70，8 个一是 8，合起来是 78。",
         "audio_only": false,
         "hint_after_answer": true,
+        "play_after_answer": false,
         "prompt_audio_key": "audio/prompt/g1s2_ma_11.mp3"
       },
       {
@@ -1955,6 +2030,7 @@
         "explanation": "每次多 5：35 + 5 = 40。",
         "audio_only": false,
         "hint_after_answer": true,
+        "play_after_answer": false,
         "prompt_audio_key": "audio/prompt/g1s2_ma_12.mp3"
       },
       {
@@ -1966,6 +2042,7 @@
         "audio_key": "audio/g1s2_ma_14.mp3",
         "audio_only": true,
         "hint_after_answer": true,
+        "play_after_answer": true,
         "payload": {
           "kind": "listening_choice",
           "prompt": "听一听，选出正确的答案。",
@@ -1989,6 +2066,7 @@
         "audio_key": "audio/g1s2_ma_18.mp3",
         "audio_only": false,
         "hint_after_answer": true,
+        "play_after_answer": false,
         "payload": {
           "kind": "multiple_choice",
           "prompt": "比 89 多 1 的数是？",
@@ -2012,6 +2090,7 @@
         "audio_key": "audio/g1s2_ma_19.mp3",
         "audio_only": false,
         "hint_after_answer": true,
+        "play_after_answer": false,
         "payload": {
           "kind": "multiple_choice",
           "prompt": "比较大小：36 （  ） 63",
@@ -2034,6 +2113,7 @@
         "audio_key": "audio/g1s2_ma_20.mp3",
         "audio_only": false,
         "hint_after_answer": true,
+        "play_after_answer": false,
         "payload": {
           "kind": "multiple_choice",
           "prompt": "一个两位数的十位是 4，个位是 7，这个数是？",
