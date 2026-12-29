@@ -1063,6 +1063,13 @@
         "payload": {
           "kind": "multiple_choice",
           "prompt": "口算：3 + 5 = ?",
+          "hint_visual": {
+            "leftEmoji": "🍬",
+            "leftCount": 3,
+            "op": "+",
+            "rightEmoji": "🍬",
+            "rightCount": 5
+          },
           "options": [
             "7",
             "8",
@@ -2089,6 +2096,13 @@
         "payload": {
           "kind": "multiple_choice",
           "prompt": "凑十法口算：9 + 7 = ?",
+          "hint_visual": {
+            "leftEmoji": "🍊",
+            "leftCount": 9,
+            "op": "+",
+            "rightEmoji": "🍊",
+            "rightCount": 7
+          },
           "options": [
             "15",
             "16",
@@ -2111,6 +2125,19 @@
         "payload": {
           "kind": "multiple_choice",
           "prompt": "找规律：5, 10, 15, 20, （  ）",
+          "hint_visual": {
+            "leftEmoji": "⭐",
+            "leftCount": 0,
+            "op": "pattern",
+            "rightEmoji": "",
+            "rightCount": 0,
+            "pattern": [
+              5,
+              10,
+              15,
+              20
+            ]
+          },
           "options": [
             "23",
             "24",
@@ -2133,6 +2160,13 @@
         "payload": {
           "kind": "multiple_choice",
           "prompt": "口算：8 + 9 = ?",
+          "hint_visual": {
+            "leftEmoji": "🍭",
+            "leftCount": 8,
+            "op": "+",
+            "rightEmoji": "🍭",
+            "rightCount": 9
+          },
           "options": [
             "16",
             "17",
