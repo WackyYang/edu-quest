@@ -238,6 +238,21 @@ impl LearningStats {
         newly
     }
 
+    /// 连击加成 XP：额外计入当天 XP 并检查每日目标与成就。
+    pub fn record_combo_bonus(&mut self, today: &str, bonus_xp: u32) -> Vec<Achievement> {
+        if bonus_xp == 0 {
+            return Vec::new();
+        }
+        let today = ensure_day(today);
+        let entry = self.daily_xp.entry(today.clone()).or_insert(0);
+        *entry = entry.saturating_add(bonus_xp);
+        self.record_goal_day(&today);
+        let mut newly = Vec::new();
+        self.unlock_new(&today, &mut newly);
+        self.save();
+        newly
+    }
+
     pub fn record_lesson_complete(&mut self, today: &str) -> Vec<Achievement> {
         let today = ensure_day(today);
         self.touch_day(&today);
