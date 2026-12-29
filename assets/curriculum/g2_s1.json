@@ -145,6 +145,46 @@
         "explanation": "“还是”读 hái shì；表示归还时读 huán。",
         "audio_only": false,
         "hint_after_answer": true
+      },
+      {
+        "id": "g2s1_py_13",
+        "node_id": "g2_s1_pinyin_01",
+        "speak_text": "长大",
+        "speak_lang": "zh-CN",
+        "phonetic": "听力提示：长大 zhǎng dà（长 = zhǎng）",
+        "audio_key": "audio/g2s1_py_13.mp3",
+        "audio_only": true,
+        "hint_after_answer": true,
+        "payload": {
+          "kind": "listening_choice",
+          "prompt": "听一听，选出你听到的拼音。",
+          "hint_emoji": "🎧",
+          "options": [
+            "zhǎng dà",
+            "cháng dà",
+            "zhàng dà",
+            "cháng dài"
+          ],
+          "correct_index": 0
+        },
+        "explanation": "“长大”的“长”读 zhǎng，长大了。"
+      },
+      {
+        "id": "g2s1_py_14",
+        "node_id": "g2_s1_pinyin_01",
+        "speak_text": "长大",
+        "speak_lang": "zh-CN",
+        "phonetic": "跟读提示：长大 zhǎng dà（长 = zhǎng）",
+        "audio_key": "audio/g2s1_py_14.mp3",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "payload": {
+          "kind": "read_aloud",
+          "prompt": "跟读这个词语：长大（zhǎng dà），注意“长”读 zhǎng。",
+          "target_text": "长大",
+          "min_score": 60
+        },
+        "explanation": "“长大”的“长”读 zhǎng。"
       }
     ]
   },
@@ -294,6 +334,46 @@
         "explanation": "音乐读 yīn yuè，快乐读 kuài lè。",
         "audio_only": false,
         "hint_after_answer": true
+      },
+      {
+        "id": "g2s1_py_15",
+        "node_id": "g2_s1_pinyin_02",
+        "speak_text": "音乐",
+        "speak_lang": "zh-CN",
+        "phonetic": "听力提示：音乐 yīn yuè（乐 = yuè）",
+        "audio_key": "audio/g2s1_py_15.mp3",
+        "audio_only": true,
+        "hint_after_answer": true,
+        "payload": {
+          "kind": "listening_choice",
+          "prompt": "听一听，选出你听到的拼音。",
+          "hint_emoji": "🎧",
+          "options": [
+            "míng yuè",
+            "yīn yuè",
+            "yīn lè",
+            "yǐng yuè"
+          ],
+          "correct_index": 1
+        },
+        "explanation": "“音乐”的“乐”读 yuè。"
+      },
+      {
+        "id": "g2s1_py_16",
+        "node_id": "g2_s1_pinyin_02",
+        "speak_text": "银行",
+        "speak_lang": "zh-CN",
+        "phonetic": "跟读提示：银行 yín háng（行 = háng）",
+        "audio_key": "audio/g2s1_py_16.mp3",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "payload": {
+          "kind": "read_aloud",
+          "prompt": "跟读这个词语：银行（yín háng），注意“行”读 háng。",
+          "target_text": "银行",
+          "min_score": 60
+        },
+        "explanation": "“银行”的“行”读 háng。"
       }
     ]
   },
@@ -445,6 +525,29 @@
         "explanation": "蒲公英的种子像小降落伞，靠风把种子吹到远方。",
         "audio_only": false,
         "hint_after_answer": true
+      },
+      {
+        "id": "g2s1_zh_13",
+        "node_id": "g2_s1_chinese_01",
+        "speak_text": "梧桐树",
+        "speak_lang": "zh-CN",
+        "phonetic": "听力提示：wú tóng shù（梧桐树）",
+        "audio_key": "audio/g2s1_zh_13.mp3",
+        "audio_only": true,
+        "hint_after_answer": true,
+        "payload": {
+          "kind": "listening_choice",
+          "prompt": "听一听，选出你听到的词语。",
+          "hint_emoji": "🎧",
+          "options": [
+            "梧桐树",
+            "蒲公英",
+            "小蝌蚪",
+            "向日葵"
+          ],
+          "correct_index": 0
+        },
+        "explanation": "听到的是“梧桐树”，它是《树之歌》里的树木。"
       }
     ]
   },
@@ -598,6 +701,29 @@
         "explanation": "这是在提问，句末要用问号。",
         "audio_only": false,
         "hint_after_answer": true
+      },
+      {
+        "id": "g2s1_zh_14",
+        "node_id": "g2_s1_chinese_02",
+        "speak_text": "白日依山尽",
+        "speak_lang": "zh-CN",
+        "phonetic": "听力提示：白日依山尽",
+        "audio_key": "audio/g2s1_zh_14.mp3",
+        "audio_only": true,
+        "hint_after_answer": true,
+        "payload": {
+          "kind": "listening_choice",
+          "prompt": "听一听，选出你听到的诗句。",
+          "hint_emoji": "🎧",
+          "options": [
+            "白日依山尽",
+            "黄河入海流",
+            "欲穷千里目",
+            "更上一层楼"
+          ],
+          "correct_index": 0
+        },
+        "explanation": "听到的是“白日依山尽”，出自《登鹳雀楼》。"
       }
     ]
   },
@@ -1136,6 +1262,29 @@
         "explanation": "个位 14 - 6 = 8，十位 4 - 2 = 2，所以是 28。",
         "audio_only": false,
         "hint_after_answer": true
+      },
+      {
+        "id": "g2s1_ma_13",
+        "node_id": "g2_s1_math_01",
+        "speak_text": "36 加 28 等于多少？",
+        "speak_lang": "zh-CN",
+        "phonetic": "听力提示：36 + 28",
+        "audio_key": "audio/g2s1_ma_13.mp3",
+        "audio_only": true,
+        "hint_after_answer": true,
+        "payload": {
+          "kind": "listening_choice",
+          "prompt": "听一听，选出正确的答案。",
+          "hint_emoji": "🎧",
+          "options": [
+            "54",
+            "62",
+            "64",
+            "74"
+          ],
+          "correct_index": 2
+        },
+        "explanation": "36 + 28 = 64，个位 6 + 8 = 14，向十位进 1。"
       }
     ]
   },
@@ -1284,6 +1433,29 @@
         "explanation": "求 4 个 5 是多少，用乘法：5 × 4 = 20。",
         "audio_only": false,
         "hint_after_answer": true
+      },
+      {
+        "id": "g2s1_ma_14",
+        "node_id": "g2_s1_math_02",
+        "speak_text": "3 乘 4 等于多少？",
+        "speak_lang": "zh-CN",
+        "phonetic": "听力提示：3 × 4",
+        "audio_key": "audio/g2s1_ma_14.mp3",
+        "audio_only": true,
+        "hint_after_answer": true,
+        "payload": {
+          "kind": "listening_choice",
+          "prompt": "听一听，选出正确的答案。",
+          "hint_emoji": "🎧",
+          "options": [
+            "7",
+            "10",
+            "12",
+            "14"
+          ],
+          "correct_index": 2
+        },
+        "explanation": "3 × 4 = 12，口诀“三四十二”。"
       }
     ]
   }

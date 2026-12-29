@@ -190,6 +190,46 @@
         "explanation": "“春”读一声，声母 ch，韵母 un，合起来是 chūn。",
         "audio_only": false,
         "hint_after_answer": true
+      },
+      {
+        "id": "g1s2_py_13",
+        "node_id": "g1_s2_pinyin_01",
+        "speak_text": "门，大门的门",
+        "speak_lang": "zh-CN",
+        "phonetic": "听力提示：mén（门，前鼻韵母 en）",
+        "audio_key": "audio/g1s2_py_13.mp3",
+        "audio_only": true,
+        "hint_after_answer": true,
+        "payload": {
+          "kind": "listening_choice",
+          "prompt": "听一听，选出你听到的音节。",
+          "hint_emoji": "🎧",
+          "options": [
+            "mén",
+            "mēn",
+            "mín",
+            "máng"
+          ],
+          "correct_index": 0
+        },
+        "explanation": "听到的是 mén（门），前鼻韵母 en。"
+      },
+      {
+        "id": "g1s2_py_14",
+        "node_id": "g1_s2_pinyin_01",
+        "speak_text": "春天",
+        "speak_lang": "zh-CN",
+        "phonetic": "跟读提示：春天 chūn tiān（前鼻韵母 en）",
+        "audio_key": "audio/g1s2_py_14.mp3",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "payload": {
+          "kind": "read_aloud",
+          "prompt": "跟读这个词语：春天（chūn tiān）。",
+          "target_text": "春天",
+          "min_score": 60
+        },
+        "explanation": "春天读 chūn tiān，注意 chūn 是翘舌音。"
       }
     ]
   },
@@ -339,6 +379,46 @@
         "explanation": "“云”读 yún，声调符号向上扬，是第二声。",
         "audio_only": false,
         "hint_after_answer": true
+      },
+      {
+        "id": "g1s2_py_15",
+        "node_id": "g1_s2_pinyin_02",
+        "speak_text": "花，花朵的花",
+        "speak_lang": "zh-CN",
+        "phonetic": "听力提示：huā（花，三拼音节）",
+        "audio_key": "audio/g1s2_py_15.mp3",
+        "audio_only": true,
+        "hint_after_answer": true,
+        "payload": {
+          "kind": "listening_choice",
+          "prompt": "听一听，选出你听到的音节。",
+          "hint_emoji": "🎧",
+          "options": [
+            "huā",
+            "hā",
+            "huá",
+            "fā"
+          ],
+          "correct_index": 0
+        },
+        "explanation": "听到的是 huā（花），声母 h、介母 u、韵母 a。"
+      },
+      {
+        "id": "g1s2_py_16",
+        "node_id": "g1_s2_pinyin_02",
+        "speak_text": "月亮",
+        "speak_lang": "zh-CN",
+        "phonetic": "跟读提示：月亮 yuè liang（ü 上两点省写）",
+        "audio_key": "audio/g1s2_py_16.mp3",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "payload": {
+          "kind": "read_aloud",
+          "prompt": "跟读这个词语：月亮（yuè liang）。",
+          "target_text": "月亮",
+          "min_score": 60
+        },
+        "explanation": "月亮读 yuè liang，yuè 中 ü 的两点省略。"
       }
     ]
   },
@@ -490,6 +570,29 @@
         "explanation": "“活泼”和“机灵”都形容有生气、灵活，意思相近。",
         "audio_only": false,
         "hint_after_answer": true
+      },
+      {
+        "id": "g1s2_zh_13",
+        "node_id": "g1_s2_chinese_01",
+        "speak_text": "秋天，秋天的秋",
+        "speak_lang": "zh-CN",
+        "phonetic": "听力提示：qiū（秋）",
+        "audio_key": "audio/g1s2_zh_13.mp3",
+        "audio_only": true,
+        "hint_after_answer": true,
+        "payload": {
+          "kind": "listening_choice",
+          "prompt": "听一听，选出你听到的词语。",
+          "hint_emoji": "🎧",
+          "options": [
+            "秋",
+            "春",
+            "夏",
+            "冬"
+          ],
+          "correct_index": 0
+        },
+        "explanation": "听到的是“秋”，秋天的秋。"
       }
     ]
   },
@@ -647,6 +750,29 @@
         "explanation": "彩虹是长条形状的，用“一条彩虹”最合适。",
         "audio_only": false,
         "hint_after_answer": true
+      },
+      {
+        "id": "g1s2_zh_14",
+        "node_id": "g1_s2_chinese_02",
+        "speak_text": "彩虹，一道彩虹",
+        "speak_lang": "zh-CN",
+        "phonetic": "听力提示：cǎi hóng（彩虹）",
+        "audio_key": "audio/g1s2_zh_14.mp3",
+        "audio_only": true,
+        "hint_after_answer": true,
+        "payload": {
+          "kind": "listening_choice",
+          "prompt": "听一听，选出你听到的词语。",
+          "hint_emoji": "🎧",
+          "options": [
+            "彩虹",
+            "荷叶",
+            "池塘",
+            "小溪"
+          ],
+          "correct_index": 0
+        },
+        "explanation": "听到的是“彩虹”，一道彩虹。"
       }
     ]
   },
@@ -1181,6 +1307,29 @@
         "explanation": "17 - 8 = 9；16 - 8 = 8；15 - 7 = 8；14 - 6 = 8。",
         "audio_only": false,
         "hint_after_answer": true
+      },
+      {
+        "id": "g1s2_ma_13",
+        "node_id": "g1_s2_math_01",
+        "speak_text": "13 减 9 等于几？",
+        "speak_lang": "zh-CN",
+        "phonetic": "听力提示：13 - 9",
+        "audio_key": "audio/g1s2_ma_13.mp3",
+        "audio_only": true,
+        "hint_after_answer": true,
+        "payload": {
+          "kind": "listening_choice",
+          "prompt": "听一听，选出正确的答案。",
+          "hint_emoji": "🎧",
+          "options": [
+            "2",
+            "3",
+            "4",
+            "5"
+          ],
+          "correct_index": 2
+        },
+        "explanation": "13 - 9 = 4，把 13 分成 10 和 3，10 - 9 = 1，1 + 3 = 4。"
       }
     ]
   },
@@ -1330,6 +1479,29 @@
         "explanation": "每次多 5：35 + 5 = 40。",
         "audio_only": false,
         "hint_after_answer": true
+      },
+      {
+        "id": "g1s2_ma_14",
+        "node_id": "g1_s2_math_02",
+        "speak_text": "7 个十和 8 个一合起来是多少？",
+        "speak_lang": "zh-CN",
+        "phonetic": "听力提示：7 个十 8 个一",
+        "audio_key": "audio/g1s2_ma_14.mp3",
+        "audio_only": true,
+        "hint_after_answer": true,
+        "payload": {
+          "kind": "listening_choice",
+          "prompt": "听一听，选出正确的答案。",
+          "hint_emoji": "🎧",
+          "options": [
+            "70",
+            "78",
+            "87",
+            "15"
+          ],
+          "correct_index": 1
+        },
+        "explanation": "7 个十和 8 个一合起来是 78。"
       }
     ]
   }

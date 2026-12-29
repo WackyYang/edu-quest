@@ -205,6 +205,46 @@
         "audio_key": "audio/py_06.mp3",
         "audio_only": false,
         "hint_after_answer": true
+      },
+      {
+        "id": "py_13",
+        "node_id": "g1_s1_pinyin_01",
+        "speak_text": "八，数字的八",
+        "speak_lang": "zh-CN",
+        "phonetic": "听力提示：bā（八，一声）",
+        "audio_key": "audio/py_13.mp3",
+        "audio_only": true,
+        "hint_after_answer": true,
+        "payload": {
+          "kind": "listening_choice",
+          "prompt": "听一听，选出你听到的音节。",
+          "hint_emoji": "🎧",
+          "options": [
+            "bā",
+            "pā",
+            "mǎ",
+            "dā"
+          ],
+          "correct_index": 0
+        },
+        "explanation": "听到的是 bā（八），声母 b，韵母 a，一声。"
+      },
+      {
+        "id": "py_14",
+        "node_id": "g1_s1_pinyin_01",
+        "speak_text": "爸爸",
+        "speak_lang": "zh-CN",
+        "phonetic": "跟读提示：爸爸 bà ba（第二个字读轻声）",
+        "audio_key": "audio/py_14.mp3",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "payload": {
+          "kind": "read_aloud",
+          "prompt": "跟读这个词语：爸爸（bà ba），第二个字读轻声。",
+          "target_text": "爸爸",
+          "min_score": 60
+        },
+        "explanation": "爸爸读 bà ba，第二个“爸”读轻声。"
       }
     ]
   },
@@ -354,6 +394,29 @@
         "audio_key": "audio/zh_06.mp3",
         "audio_only": false,
         "hint_after_answer": true
+      },
+      {
+        "id": "zh_13",
+        "node_id": "g1_s1_chinese_01",
+        "speak_text": "太阳，日出的日",
+        "speak_lang": "zh-CN",
+        "phonetic": "听力提示：rì（日）",
+        "audio_key": "audio/zh_13.mp3",
+        "audio_only": true,
+        "hint_after_answer": true,
+        "payload": {
+          "kind": "listening_choice",
+          "prompt": "听一听，选出你听到的字。",
+          "hint_emoji": "🎧",
+          "options": [
+            "日",
+            "目",
+            "白",
+            "田"
+          ],
+          "correct_index": 0
+        },
+        "explanation": "听到的是“日”，太阳的“日”。"
       }
     ]
   },
@@ -735,6 +798,29 @@
         "audio_key": "audio/ma_06.mp3",
         "audio_only": false,
         "hint_after_answer": true
+      },
+      {
+        "id": "ma_13",
+        "node_id": "g1_s1_math_01",
+        "speak_text": "3 加 2 等于几？",
+        "speak_lang": "zh-CN",
+        "phonetic": "听力提示：3 + 2",
+        "audio_key": "audio/ma_13.mp3",
+        "audio_only": true,
+        "hint_after_answer": true,
+        "payload": {
+          "kind": "listening_choice",
+          "prompt": "听一听，选出正确的答案。",
+          "hint_emoji": "🎧",
+          "options": [
+            "4",
+            "5",
+            "6",
+            "7"
+          ],
+          "correct_index": 1
+        },
+        "explanation": "3 加 2 等于 5。"
       }
     ]
   },
@@ -929,6 +1015,46 @@
         "audio_key": "audio/py_12.mp3",
         "audio_only": false,
         "hint_after_answer": true
+      },
+      {
+        "id": "py_15",
+        "node_id": "g1_s1_pinyin_02",
+        "speak_text": "山，大山",
+        "speak_lang": "zh-CN",
+        "phonetic": "听力提示：shān（山，翘舌音）",
+        "audio_key": "audio/py_15.mp3",
+        "audio_only": true,
+        "hint_after_answer": true,
+        "payload": {
+          "kind": "listening_choice",
+          "prompt": "听一听，选出你听到的音节。",
+          "hint_emoji": "🎧",
+          "options": [
+            "shān",
+            "sān",
+            "shāng",
+            "sāng"
+          ],
+          "correct_index": 0
+        },
+        "explanation": "听到的是 shān（山），声母 sh 是翘舌音。"
+      },
+      {
+        "id": "py_16",
+        "node_id": "g1_s1_pinyin_02",
+        "speak_text": "花朵",
+        "speak_lang": "zh-CN",
+        "phonetic": "跟读提示：花朵 huā duǒ（三拼音节）",
+        "audio_key": "audio/py_16.mp3",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "payload": {
+          "kind": "read_aloud",
+          "prompt": "跟读这个词语：花朵（huā duǒ），注意 huā 是三拼音节。",
+          "target_text": "花朵",
+          "min_score": 60
+        },
+        "explanation": "花朵读 huā duǒ，huā 是三拼音节。"
       }
     ]
   },
@@ -1081,6 +1207,29 @@
         "audio_key": "audio/zh_12.mp3",
         "audio_only": false,
         "hint_after_answer": true
+      },
+      {
+        "id": "zh_14",
+        "node_id": "g1_s1_chinese_02",
+        "speak_text": "明，光明的明",
+        "speak_lang": "zh-CN",
+        "phonetic": "听力提示：míng（明）",
+        "audio_key": "audio/zh_14.mp3",
+        "audio_only": true,
+        "hint_after_answer": true,
+        "payload": {
+          "kind": "listening_choice",
+          "prompt": "听一听，选出你听到的字。",
+          "hint_emoji": "🎧",
+          "options": [
+            "明",
+            "朋",
+            "晴",
+            "睛"
+          ],
+          "correct_index": 0
+        },
+        "explanation": "听到的是“明”，日字旁加月。"
       }
     ]
   },
@@ -1464,6 +1613,29 @@
         "audio_key": "audio/ma_12.mp3",
         "audio_only": false,
         "hint_after_answer": true
+      },
+      {
+        "id": "ma_14",
+        "node_id": "g1_s1_math_02",
+        "speak_text": "9 加 4 等于几？",
+        "speak_lang": "zh-CN",
+        "phonetic": "听力提示：9 加 4",
+        "audio_key": "audio/ma_14.mp3",
+        "audio_only": true,
+        "hint_after_answer": true,
+        "payload": {
+          "kind": "listening_choice",
+          "prompt": "听一听，选出正确的答案。",
+          "hint_emoji": "🎧",
+          "options": [
+            "12",
+            "13",
+            "14",
+            "15"
+          ],
+          "correct_index": 1
+        },
+        "explanation": "9 + 4 = 13，用凑十法：9 + 1 = 10，10 + 3 = 13。"
       }
     ]
   }

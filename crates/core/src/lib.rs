@@ -18,7 +18,7 @@ mod tests {
         let raw = include_str!("../../../assets/curriculum/g1_s1.json");
         let lessons = load_lessons_from_json(raw).expect("g1_s1.json should parse cleanly");
         assert_eq!(lessons.len(), 8);
-        assert_eq!(lessons.iter().map(|l| l.questions.len()).sum::<usize>(), 52);
+        assert_eq!(lessons.iter().map(|l| l.questions.len()).sum::<usize>(), 60);
 
         let mut session = LessonSession::new(lessons[0].clone());
         let first_id = session.current().unwrap().question.id.clone();

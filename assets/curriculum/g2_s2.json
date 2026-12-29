@@ -145,6 +145,46 @@
         "explanation": "“跑得快”的“得”读轻声 de，表示程度；其余读 dé。",
         "audio_only": false,
         "hint_after_answer": true
+      },
+      {
+        "id": "g2s2_py_13",
+        "node_id": "g2_s2_pinyin_01",
+        "speak_text": "美丽",
+        "speak_lang": "zh-CN",
+        "phonetic": "听力提示：美丽 měi lì（丽 = lì）",
+        "audio_key": "audio/g2s2_py_13.mp3",
+        "audio_only": true,
+        "hint_after_answer": true,
+        "payload": {
+          "kind": "listening_choice",
+          "prompt": "听一听，选出你听到的拼音。",
+          "hint_emoji": "🎧",
+          "options": [
+            "měi lì",
+            "měi lí",
+            "mèi lì",
+            "měi nì"
+          ],
+          "correct_index": 0
+        },
+        "explanation": "“美丽”的“丽”读 lì。"
+      },
+      {
+        "id": "g2s2_py_14",
+        "node_id": "g2_s2_pinyin_01",
+        "speak_text": "美丽",
+        "speak_lang": "zh-CN",
+        "phonetic": "跟读提示：美丽 měi lì（丽 = lì）",
+        "audio_key": "audio/g2s2_py_14.mp3",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "payload": {
+          "kind": "read_aloud",
+          "prompt": "跟读这个词语：美丽（měi lì），注意“丽”读 lì。",
+          "target_text": "美丽",
+          "min_score": 60
+        },
+        "explanation": "“美丽”的“丽”读 lì。"
       }
     ]
   },
@@ -294,6 +334,46 @@
         "explanation": "“了不起”读 liǎo bu qǐ，“了”在这里读第三声 liǎo。",
         "audio_only": false,
         "hint_after_answer": true
+      },
+      {
+        "id": "g2s2_py_15",
+        "node_id": "g2_s2_pinyin_02",
+        "speak_text": "柳，柳树的柳",
+        "speak_lang": "zh-CN",
+        "phonetic": "听力提示：liǔ（柳）",
+        "audio_key": "audio/g2s2_py_15.mp3",
+        "audio_only": true,
+        "hint_after_answer": true,
+        "payload": {
+          "kind": "listening_choice",
+          "prompt": "听一听，选出你听到的音节。",
+          "hint_emoji": "🎧",
+          "options": [
+            "liǔ",
+            "liú",
+            "liù",
+            "lǚ"
+          ],
+          "correct_index": 0
+        },
+        "explanation": "听到的是 liǔ（柳），柳树的柳。"
+      },
+      {
+        "id": "g2s2_py_16",
+        "node_id": "g2_s2_pinyin_02",
+        "speak_text": "暖和",
+        "speak_lang": "zh-CN",
+        "phonetic": "跟读提示：暖和 nuǎn huo（和读轻声）",
+        "audio_key": "audio/g2s2_py_16.mp3",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "payload": {
+          "kind": "read_aloud",
+          "prompt": "跟读这个词语：暖和（nuǎn huo），注意“和”读轻声。",
+          "target_text": "暖和",
+          "min_score": 60
+        },
+        "explanation": "暖和读 nuǎn huo，“和”读轻声。"
       }
     ]
   },
@@ -447,6 +527,29 @@
         "explanation": "“寻找”和“寻觅”都表示找，意思相近。",
         "audio_only": false,
         "hint_after_answer": true
+      },
+      {
+        "id": "g2s2_zh_13",
+        "node_id": "g2_s2_chinese_01",
+        "speak_text": "草长莺飞二月天",
+        "speak_lang": "zh-CN",
+        "phonetic": "听力提示：草长莺飞二月天",
+        "audio_key": "audio/g2s2_zh_13.mp3",
+        "audio_only": true,
+        "hint_after_answer": true,
+        "payload": {
+          "kind": "listening_choice",
+          "prompt": "听一听，选出你听到的诗句。",
+          "hint_emoji": "🎧",
+          "options": [
+            "草长莺飞二月天",
+            "拂堤杨柳醉春烟",
+            "碧玉妆成一树高",
+            "万条垂下绿丝绦"
+          ],
+          "correct_index": 0
+        },
+        "explanation": "听到的是“草长莺飞二月天”，出自《村居》。"
       }
     ]
   },
@@ -598,6 +701,29 @@
         "explanation": "表示赞美、感叹的句子，句末用感叹号。",
         "audio_only": false,
         "hint_after_answer": true
+      },
+      {
+        "id": "g2s2_zh_14",
+        "node_id": "g2_s2_chinese_02",
+        "speak_text": "蜘蛛开店",
+        "speak_lang": "zh-CN",
+        "phonetic": "听力提示：蜘蛛开店",
+        "audio_key": "audio/g2s2_zh_14.mp3",
+        "audio_only": true,
+        "hint_after_answer": true,
+        "payload": {
+          "kind": "listening_choice",
+          "prompt": "听一听，选出你听到的课文题目。",
+          "hint_emoji": "🎧",
+          "options": [
+            "蜘蛛开店",
+            "大象的耳朵",
+            "小毛虫",
+            "小马过河"
+          ],
+          "correct_index": 0
+        },
+        "explanation": "听到的是课文《蜘蛛开店》。"
       }
     ]
   },
@@ -1135,6 +1261,29 @@
         "explanation": "除号 ÷ 后面的数是除数，所以除数是 6。",
         "audio_only": false,
         "hint_after_answer": true
+      },
+      {
+        "id": "g2s2_ma_13",
+        "node_id": "g2_s2_math_01",
+        "speak_text": "24 除以 6 等于多少？",
+        "speak_lang": "zh-CN",
+        "phonetic": "听力提示：24 ÷ 6",
+        "audio_key": "audio/g2s2_ma_13.mp3",
+        "audio_only": true,
+        "hint_after_answer": true,
+        "payload": {
+          "kind": "listening_choice",
+          "prompt": "听一听，选出正确的答案。",
+          "hint_emoji": "🎧",
+          "options": [
+            "3",
+            "4",
+            "5",
+            "6"
+          ],
+          "correct_index": 1
+        },
+        "explanation": "24 ÷ 6 = 4，口诀“四六二十四”。"
       }
     ]
   },
@@ -1283,6 +1432,29 @@
         "explanation": "二千是 2000，八十是 80，合起来是 2080。",
         "audio_only": false,
         "hint_after_answer": true
+      },
+      {
+        "id": "g2s2_ma_14",
+        "node_id": "g2_s2_math_02",
+        "speak_text": "3 个千、5 个百和 2 个一组成的数是多少？",
+        "speak_lang": "zh-CN",
+        "phonetic": "听力提示：3 个千 5 个百 2 个一",
+        "audio_key": "audio/g2s2_ma_14.mp3",
+        "audio_only": true,
+        "hint_after_answer": true,
+        "payload": {
+          "kind": "listening_choice",
+          "prompt": "听一听，选出正确的答案。",
+          "hint_emoji": "🎧",
+          "options": [
+            "352",
+            "3502",
+            "3520",
+            "3052"
+          ],
+          "correct_index": 1
+        },
+        "explanation": "3 个千、5 个百和 2 个一组成的数是 3502。"
       }
     ]
   }
