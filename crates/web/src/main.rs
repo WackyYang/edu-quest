@@ -11,7 +11,55 @@ mod mistakes;
 mod tracing;
 
 const PROGRESS_KEY: &str = "starsprout_rust_progress_v1";
-const CURRICULUM_JSON: &str = include_str!("../../../assets/curriculum/g1_s1.json");
+const BANK_KEY: &str = "starsprout_bank_v1";
+
+struct Bank {
+    id: &'static str,
+    label: &'static str,
+    emoji: &'static str,
+    json: &'static str,
+}
+
+const BANKS: &[Bank] = &[
+    Bank {
+        id: "g1_s1",
+        label: "一年级上册",
+        emoji: "🌱",
+        json: include_str!("../../../assets/curriculum/g1_s1.json"),
+    },
+    Bank {
+        id: "g1_s2",
+        label: "一年级下册",
+        emoji: "🌿",
+        json: include_str!("../../../assets/curriculum/g1_s2.json"),
+    },
+    Bank {
+        id: "g2_s1",
+        label: "二年级上册",
+        emoji: "🌻",
+        json: include_str!("../../../assets/curriculum/g2_s1.json"),
+    },
+    Bank {
+        id: "g2_s2",
+        label: "二年级下册",
+        emoji: "🌳",
+        json: include_str!("../../../assets/curriculum/g2_s2.json"),
+    },
+];
+
+fn load_bank_index() -> usize {
+    LocalStorage::get::<String>(BANK_KEY)
+        .ok()
+        .and_then(|id| BANKS.iter().position(|b| b.id == id))
+        .unwrap_or(0)
+}
+
+fn load_all_lessons() -> Vec<Lesson> {
+    BANKS
+        .iter()
+        .flat_map(|b| load_lessons_from_json(b.json).expect("内置题库 JSON 必须合法"))
+        .collect()
+}
 
 const CUSTOM_CSS: &str = r#"
 @keyframes eq-pop {
@@ -138,12 +186,20 @@ struct FeedbackState {
     is_retry: bool,
 }
 
-fn load_progress() -> UserProgress {
-    LocalStorage::get(PROGRESS_KEY).unwrap_or_default()
+fn progress_key(bank_id: &str) -> String {
+    if bank_id == BANKS[0].id {
+        PROGRESS_KEY.to_string()
+    } else {
+        format!("{PROGRESS_KEY}_{bank_id}")
+    }
 }
 
-fn save_progress(progress: &UserProgress) {
-    let _ = LocalStorage::set(PROGRESS_KEY, progress);
+fn load_progress(bank_id: &str) -> UserProgress {
+    LocalStorage::get(progress_key(bank_id)).unwrap_or_default()
+}
+
+fn save_progress(bank_id: &str, progress: &UserProgress) {
+    let _ = LocalStorage::set(progress_key(bank_id), progress);
 }
 
 fn main() {
@@ -152,10 +208,10 @@ fn main() {
 
 #[component]
 fn App() -> Element {
-    let lessons = use_signal(|| {
-        load_lessons_from_json(CURRICULUM_JSON).expect("内置 g1_s1.json 必须合法")
-    });
-    let mut progress = use_signal(load_progress);
+    let initial_bank = load_bank_index();
+    let mut bank_index = use_signal(move || initial_bank);
+    let all_courses_signal = use_signal(load_all_lessons);
+    let mut progress = use_signal(|| load_progress(BANKS[initial_bank].id));
     let mut filter = use_signal(|| Option::<Subject>::None);
     let mut view = use_signal(|| View::Map);
     let mut session = use_signal(|| Option::<LessonSession>::None);
@@ -201,6 +257,29 @@ fn App() -> Element {
         view.set(View::Lesson);
     };
 
+    let bank_idx = *bank_index.read();
+    let current_bank = &BANKS[bank_idx];
+    let all_courses = all_courses_signal.read().clone();
+    let lesson_prefix = format!("{}_", current_bank.id);
+    let all_lessons: Vec<Lesson> = all_courses
+        .iter()
+        .filter(|l| l.id.starts_with(&lesson_prefix))
+        .cloned()
+        .collect();
+
+    let mut switch_bank = move |idx: usize| {
+        if *bank_index.peek() == idx {
+            return;
+        }
+        audio::stop();
+        bank_index.set(idx);
+        let _ = LocalStorage::set(BANK_KEY, BANKS[idx].id);
+        progress.set(load_progress(BANKS[idx].id));
+        session.set(None);
+        reset_inputs();
+        view.set(View::Map);
+    };
+
     // 用错题拼一条复习关，复用 LessonSession 的答题流程
     let start_review_lesson = move |ids: Vec<String>, tag: String, title: String, subtitle: String| {
         let entries: Vec<mistakes::MistakeEntry> = {
@@ -209,10 +288,10 @@ fn App() -> Element {
                 .filter_map(|id| book.entries.iter().find(|e| &e.question_id == id).cloned())
                 .collect()
         };
-        let current_lessons = lessons.read().clone();
+        let review_courses = all_courses_signal.read().clone();
         let mut start = start_lesson;
         if let Some(lesson) =
-            mistakes::build_review_lesson(&current_lessons, &entries, &tag, &title, &subtitle, 10)
+            mistakes::build_review_lesson(&review_courses, &entries, &tag, &title, &subtitle, 10)
         {
             start(lesson);
         }
@@ -228,10 +307,9 @@ fn App() -> Element {
     };
 
     let cur_progress = progress.read().clone();
-    let all_lessons = lessons.read().clone();
     let all_done = cur_progress.all_completed(&all_lessons);
     let book_rows = mistakes::book_rows(
-        &all_lessons,
+        &all_courses,
         &mistake_book.read().entries,
         today.read().as_str(),
     );
@@ -277,6 +355,35 @@ fn App() -> Element {
 
                         rsx! {
                             div { class: "space-y-5",
+                                // 年级 / 学期选择
+                                div { class: "bg-white rounded-3xl border-2 border-slate-200 p-4 space-y-3",
+                                    div { class: "flex items-center justify-between gap-2",
+                                        div { class: "text-sm font-extrabold text-slate-700", "🎒 选择课本" }
+                                        span { class: "text-xs font-bold text-slate-400", "每册进度分别保存" }
+                                    }
+                                    div { class: "grid grid-cols-2 sm:grid-cols-4 gap-2.5",
+                                        for (idx, b) in BANKS.iter().enumerate() {
+                                            {
+                                                let selected = *bank_index.read() == idx;
+                                                let cls = if selected {
+                                                    "py-3.5 px-3 rounded-2xl border-2 border-[#1cb0f6] bg-sky-50 text-[#0284c7] font-extrabold flex flex-col items-center gap-1 shadow-sm cursor-pointer"
+                                                } else {
+                                                    "py-3.5 px-3 rounded-2xl border-2 border-slate-200 bg-white hover:bg-slate-50 text-slate-600 font-extrabold flex flex-col items-center gap-1 cursor-pointer"
+                                                };
+                                                rsx! {
+                                                    button {
+                                                        key: "{b.id}",
+                                                        class: "{cls}",
+                                                        onclick: move |_| switch_bank(idx),
+                                                        span { class: "text-2xl", "{b.emoji}" }
+                                                        span { class: "text-sm", "{b.label}" }
+                                                    }
+                                                }
+                                            }
+                                        }
+                                    }
+                                }
+
                                 // 每日复习关入口（有待复习错题时优先展示）
                                 mistakes::ReviewHomeCard {
                                     rows: book_rows.clone(),
@@ -304,7 +411,7 @@ fn App() -> Element {
                                 // 进度卡片
                                 div { class: "bg-white rounded-3xl border-2 border-slate-200 p-5 flex flex-wrap items-center justify-between gap-4",
                                     div {
-                                        div { class: "text-xs font-bold text-slate-400", "一年级上册 · 闯关路线" }
+                                        div { class: "text-xs font-bold text-slate-400", "{current_bank.label} · 闯关路线" }
                                         div { class: "text-xl font-extrabold text-slate-800 mt-1", "已完成 {done_count} / {all_lessons.len()} 个微关卡" }
                                     }
                                     div { class: "flex items-center gap-2",
@@ -314,7 +421,7 @@ fn App() -> Element {
                                                 onclick: move |_| {
                                                     let mut p = progress.write();
                                                     p.reset();
-                                                    save_progress(&p);
+                                                    save_progress(current_bank.id, &p);
                                                 },
                                                 "重置进度"
                                             }
@@ -368,7 +475,7 @@ fn App() -> Element {
                             return rsx! { div { "正在结算..." } };
                         };
                         let q = queued.question.clone();
-                        let q_subject = all_lessons
+                        let q_subject = all_courses
                             .iter()
                             .find_map(|l| {
                                 l.questions
@@ -667,7 +774,7 @@ fn App() -> Element {
                                                         if !mistakes::is_review_lesson(&s.lesson) {
                                                             let mut p = progress.write();
                                                             p.record_lesson_complete(&s.lesson);
-                                                            save_progress(&p);
+                                                            save_progress(current_bank.id, &p);
                                                         }
                                                     }
                                                     view.set(View::Summary);
@@ -801,7 +908,7 @@ fn App() -> Element {
                                             onclick: move |_| {
                                                 let mut p = progress.write();
                                                 p.reset();
-                                                save_progress(&p);
+                                                save_progress(current_bank.id, &p);
                                                 view.set(View::Map);
                                             },
                                             "重置进度，从头再挑战"
