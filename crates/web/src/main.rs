@@ -7,6 +7,7 @@ use edu_quest_core::{
 };
 use gloo_storage::{LocalStorage, Storage};
 
+mod game;
 mod mistakes;
 mod motivation;
 mod speech;
@@ -251,6 +252,13 @@ fn App() -> Element {
     let mut stats = use_signal(motivation::LearningStats::load);
     let mut new_badge = use_signal(|| Option::<String>::None);
     let mut today = use_signal(String::new);
+    let mut combo = use_signal(game::ComboState::default);
+    let mut star_store = use_signal(|| game::StarStore::load(BANKS[initial_bank].id));
+    let mut run_xp = use_signal(|| 0u32);
+    let mut run_wrong_ids = use_signal(Vec::<String>::new);
+    let mut run_started_at = use_signal(|| 0.0f64);
+    let mut run_finished_at = use_signal(|| 0.0f64);
+    let mut last_stars = use_signal(|| Option::<u8>::None);
 
     use_future(move || async move {
         let mut ev = dioxus::document::eval("dioxus.send(new Date().toLocaleDateString('en-CA'))");
@@ -281,6 +289,11 @@ fn App() -> Element {
     };
 
     let mut start_lesson = move |lesson: Lesson| {
+        let lesson = if mistakes::is_review_lesson(&lesson) {
+            lesson
+        } else {
+            game::shuffle_lesson(&lesson)
+        };
         let next_session = LessonSession::new(lesson);
         if let Some(cur) = next_session.current() {
             play_question_audio(&cur.question);
@@ -290,6 +303,12 @@ fn App() -> Element {
         }
         session.set(Some(next_session));
         reset_inputs();
+        combo.set(game::ComboState::default());
+        run_xp.set(0);
+        run_wrong_ids.set(Vec::new());
+        run_started_at.set(game::now_ms());
+        run_finished_at.set(0.0);
+        last_stars.set(None);
         view.set(View::Lesson);
     };
 
@@ -311,8 +330,10 @@ fn App() -> Element {
         bank_index.set(idx);
         let _ = LocalStorage::set(BANK_KEY, BANKS[idx].id);
         progress.set(load_progress(BANKS[idx].id));
+        star_store.set(game::StarStore::load(BANKS[idx].id));
         session.set(None);
         reset_inputs();
+        combo.set(game::ComboState::default());
         view.set(View::Map);
     };
 
@@ -492,6 +513,7 @@ fn App() -> Element {
                                     for lesson in visible {
                                         {
                                             let is_done = cur_progress.is_completed(&lesson.id);
+                                            let best_stars = star_store.read().best(&lesson.id);
                                             let l_clone = lesson.clone();
                                             rsx! {
                                                 button {
@@ -502,6 +524,14 @@ fn App() -> Element {
                                                         div { class: "text-xs font-extrabold text-slate-400", "{lesson.subject.display_name()} · {lesson.questions.len()} 题 · +{lesson.xp} XP" }
                                                         div { class: "text-base font-extrabold text-slate-800 mt-1", "{lesson.title}" }
                                                         div { class: "text-xs text-slate-500 mt-0.5", "{lesson.subtitle}" }
+                                                        if let Some(stars) = best_stars {
+                                                            div { class: "flex items-center gap-0.5 mt-1.5 text-base leading-none",
+                                                                for i in 1..=3u8 {
+                                                                    span { key: "star-{i}", class: if i <= stars { "text-amber-400" } else { "text-slate-300" }, if i <= stars { "★" } else { "☆" } }
+                                                                }
+                                                                span { class: "ml-1 text-[11px] font-extrabold text-amber-500", "{stars}/3 星" }
+                                                            }
+                                                        }
                                                     }
                                                     span {
                                                         class: if is_done { "w-12 h-12 rounded-2xl bg-[#ffc800] text-white flex items-center justify-center text-xl font-extrabold shrink-0" } else { "w-12 h-12 rounded-2xl bg-[#58cc02] text-white flex items-center justify-center text-xl font-extrabold shrink-0" },
@@ -567,6 +597,7 @@ fn App() -> Element {
                         let mic_lang = q_speak_lang.clone();
                         let pct = sess.progress_percent().max(8);
                         let fb = feedback.read().clone();
+                        let combo_now = *combo.read();
 
                         // 判断是否可以提交
                         let can_check = match &q.payload {
@@ -603,6 +634,9 @@ fn App() -> Element {
                                             class: "h-full bg-[#58cc02] transition-all",
                                             style: "width: {pct}%",
                                         }
+                                    }
+                                    if combo_now.is_hot() {
+                                        span { class: "eq-pop px-2.5 py-1 rounded-xl bg-orange-100 text-orange-600 text-xs font-extrabold shrink-0", "🔥 连击 ×{combo_now.current}" }
                                     }
                                     span { class: "text-xs font-extrabold text-slate-500", "剩 {sess.remaining()}/{sess.initial_total()}" }
                                 }
@@ -957,7 +991,10 @@ fn App() -> Element {
                                             div { class: "font-extrabold flex items-center gap-2 flex-wrap",
                                                 if f.is_correct { "答对啦！真聪明！" } else { "差一点点，已加入本关末尾再练一次！" }
                                                 if f.is_correct {
-                                                    span { class: "eq-float px-2 py-0.5 rounded-lg bg-white/70 text-[#46a302] text-xs font-extrabold", "+{motivation::XP_PER_CORRECT} XP" }
+                                                    span { class: "eq-float px-2 py-0.5 rounded-lg bg-white/70 text-[#46a302] text-xs font-extrabold", "+{motivation::XP_PER_CORRECT + combo_now.bonus_xp()} XP" }
+                                                }
+                                                if f.is_correct && combo_now.is_hot() {
+                                                    span { class: "eq-pop px-2 py-0.5 rounded-lg bg-orange-500/90 text-white text-xs font-extrabold", "🔥 连击 ×{combo_now.current} · 加成 +{combo_now.bonus_xp()} XP" }
                                                 }
                                             }
                                             div { class: "text-xs mt-1", "{f.explanation}" }
@@ -978,11 +1015,26 @@ fn App() -> Element {
                                                 reset_inputs();
                                                 if finished {
                                                     audio::stop();
-                                                    if let Some(s) = session.read().as_ref() {
-                                                        if !mistakes::is_review_lesson(&s.lesson) {
-                                                            let mut p = progress.write();
-                                                            p.record_lesson_complete(&s.lesson);
-                                                            save_progress(current_bank.id, &p);
+                                                    let summary_opt = session.read().as_ref().map(|s| s.summary());
+                                                    let review_lesson = session
+                                                        .read()
+                                                        .as_ref()
+                                                        .is_some_and(|s| mistakes::is_review_lesson(&s.lesson));
+                                                    let mut stars_now = None;
+                                                    if let Some(sum) = summary_opt {
+                                                        let st = game::stars_for_accuracy(sum.first_try_accuracy);
+                                                        stars_now = Some(st);
+                                                        if !review_lesson {
+                                                            if let Some(s) = session.read().as_ref() {
+                                                                let mut store = star_store.write();
+                                                                store.record(&s.lesson.id, st);
+                                                                store.save(current_bank.id);
+                                                            }
+                                                            if let Some(s) = session.read().as_ref() {
+                                                                let mut p = progress.write();
+                                                                p.record_lesson_complete(&s.lesson);
+                                                                save_progress(current_bank.id, &p);
+                                                            }
                                                             let day = current_day(&today);
                                                             let newly = stats.write().record_lesson_complete(&day);
                                                             if let Some(a) = newly.last() {
@@ -990,6 +1042,8 @@ fn App() -> Element {
                                                             }
                                                         }
                                                     }
+                                                    last_stars.set(stars_now);
+                                                    run_finished_at.set(game::now_ms());
                                                     view.set(View::Summary);
                                                 } else if let Some(nq) = next_question {
                                                     play_question_audio(&nq);
@@ -1039,8 +1093,20 @@ fn App() -> Element {
                                                         .read()
                                                         .as_ref()
                                                         .is_some_and(|s| mistakes::is_review_lesson(&s.lesson));
+                                                    let combo_bonus = combo.write().on_answer(ok);
+                                                    if ok {
+                                                        *run_xp.write() += motivation::XP_PER_CORRECT + combo_bonus;
+                                                    } else {
+                                                        let mut wrong = run_wrong_ids.write();
+                                                        if !wrong.iter().any(|id| id == &q.id) {
+                                                            wrong.push(q.id.clone());
+                                                        }
+                                                    }
                                                     let day = current_day(&today);
-                                                    let newly = stats.write().record_answer(&day, ok);
+                                                    let mut newly = stats.write().record_answer(&day, ok);
+                                                    if combo_bonus > 0 {
+                                                        newly.extend(stats.write().record_combo_bonus(&day, combo_bonus));
+                                                    }
                                                     if let Some(a) = newly.last() {
                                                         new_badge.set(Some(a.title().to_string()));
                                                     }
@@ -1144,28 +1210,103 @@ fn App() -> Element {
                     View::Summary => {
                         let summary = session.read().as_ref().map(|s| s.summary());
                         let next_lesson = cur_progress.next_incomplete(&all_lessons).cloned();
+                        let earned_xp = *run_xp.read();
+                        let accuracy = summary.as_ref().map(|s| s.first_try_accuracy).unwrap_or(0);
+                        let stars_now = (*last_stars.read())
+                            .unwrap_or_else(|| game::stars_for_accuracy(accuracy));
+                        let wrong_ids = run_wrong_ids.read().clone();
+                        let wrong_count = wrong_ids.len();
+                        let elapsed = game::format_duration(*run_finished_at.read() - *run_started_at.read());
+                        let is_review = session
+                            .read()
+                            .as_ref()
+                            .is_some_and(|s| mistakes::is_review_lesson(&s.lesson));
+                        let finished_lesson_id = session
+                            .read()
+                            .as_ref()
+                            .map(|s| s.lesson.id.clone())
+                            .unwrap_or_default();
+                        let heading = if is_review {
+                            "复习完成！"
+                        } else if next_lesson.is_none() {
+                            "大满贯！全部关卡已通关！"
+                        } else {
+                            "太棒啦！闯关成功"
+                        };
+                        let hero = if is_review {
+                            "💪"
+                        } else if next_lesson.is_none() {
+                            "👑"
+                        } else {
+                            "🏆"
+                        };
 
                         rsx! {
                             div { class: "max-w-md mx-auto text-center bg-white rounded-3xl border-2 border-slate-200 p-7 space-y-5",
-                                div { class: "text-5xl", if next_lesson.is_none() { "👑" } else { "🏆" } }
-                                h2 { class: "text-2xl font-extrabold text-slate-800",
-                                    if next_lesson.is_none() { "大满贯！全部关卡已通关！" } else { "太棒啦！闯关成功" }
+                                div { class: "text-5xl", "{hero}" }
+                                h2 { class: "text-2xl font-extrabold text-slate-800", "{heading}" }
+                                div { class: "flex items-center justify-center gap-2 text-5xl leading-none",
+                                    for i in 1..=3u8 {
+                                        span {
+                                            key: "result-star-{i}",
+                                            class: if i <= stars_now { "eq-pop text-amber-400" } else { "text-slate-200" },
+                                            style: "animation-delay: {(i - 1) * 120}ms",
+                                            if i <= stars_now { "★" } else { "☆" }
+                                        }
+                                    }
                                 }
-                                if let Some(sum) = summary {
-                                    div { class: "grid grid-cols-3 gap-2",
-                                        div { class: "p-3 rounded-2xl bg-amber-50 font-extrabold text-amber-600", "+{sum.xp_earned} XP" }
-                                        div { class: "p-3 rounded-2xl bg-emerald-50 font-extrabold text-[#58cc02]", "{sum.first_try_accuracy}%" }
-                                        div { class: "p-3 rounded-2xl bg-orange-50 font-extrabold text-[#ff9600]", "攻克 {sum.mistakes_conquered}" }
+                                div { class: "text-sm font-extrabold text-amber-500", "{stars_now} 星评价 · 正确率 {accuracy}%" }
+                                div { class: "grid grid-cols-2 gap-2.5",
+                                    div {
+                                        class: "p-3 rounded-2xl bg-amber-50 flex flex-col items-center gap-0.5",
+                                        span { class: "text-[11px] font-bold text-amber-500", "本关获得" }
+                                        span { class: "text-lg font-extrabold text-amber-600", "+{earned_xp} XP" }
+                                    }
+                                    div {
+                                        class: "p-3 rounded-2xl bg-emerald-50 flex flex-col items-center gap-0.5",
+                                        span { class: "text-[11px] font-bold text-[#58cc02]", "正确率" }
+                                        span { class: "text-lg font-extrabold text-[#46a302]", "{accuracy}%" }
+                                    }
+                                    div {
+                                        class: "p-3 rounded-2xl bg-sky-50 flex flex-col items-center gap-0.5",
+                                        span { class: "text-[11px] font-bold text-[#1cb0f6]", "用时" }
+                                        span { class: "text-lg font-extrabold text-[#0284c7]", "{elapsed}" }
+                                    }
+                                    div {
+                                        class: "p-3 rounded-2xl bg-rose-50 flex flex-col items-center gap-0.5",
+                                        span { class: "text-[11px] font-bold text-rose-400", "错题数" }
+                                        span { class: "text-lg font-extrabold text-rose-500", "{wrong_count}" }
                                     }
                                 }
                                 div { class: "flex flex-col gap-3",
+                                    if !wrong_ids.is_empty() {
+                                        {
+                                            let ids = wrong_ids.clone();
+                                            let tag = format!("fix_{finished_lesson_id}");
+                                            rsx! {
+                                                button {
+                                                    class: "w-full py-3.5 rounded-2xl bg-[#1cb0f6] text-white font-extrabold border-b-4 border-sky-600",
+                                                    onclick: move |_| {
+                                                        let day = today.read().clone();
+                                                        start_review_lesson(
+                                                            ids.clone(),
+                                                            format!("{tag}_{day}"),
+                                                            "错题再练".to_string(),
+                                                            "把刚才答错的题再练一遍，连续答对 2 次就掌握啦".to_string(),
+                                                        );
+                                                    },
+                                                    "复习错题（{wrong_count}）"
+                                                }
+                                            }
+                                        }
+                                    }
                                     if let Some(next) = next_lesson {
                                         button {
                                             class: "w-full py-3.5 rounded-2xl bg-[#58cc02] text-white font-extrabold border-b-4 border-[#46a302]",
                                             onclick: move |_| start_lesson(next.clone()),
-                                            "继续下一关：{next.subject.display_name()} · {next.title}"
+                                            "下一关：{next.subject.display_name()} · {next.title}"
                                         }
-                                    } else {
+                                    } else if !is_review {
                                         button {
                                             class: "w-full py-3.5 rounded-2xl bg-[#ff9600] text-white font-extrabold border-b-4 border-[#d67c00]",
                                             onclick: move |_| {
@@ -1183,7 +1324,7 @@ fn App() -> Element {
                                             audio::stop();
                                             view.set(View::Map);
                                         },
-                                        "返回学习地图"
+                                        "返回地图"
                                     }
                                 }
                             }
