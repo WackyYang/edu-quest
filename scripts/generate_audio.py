@@ -33,12 +33,25 @@ async def generate_all():
             lang = q.get("speak_lang", "zh-CN")
             voice = VOICE_MAP.get(lang, "zh-CN-XiaoxiaoNeural")
             out_path = os.path.join(OUT_DIR, f"{q['id']}.mp3")
-            if os.path.exists(out_path):
-                continue
-            print(f"Generating {out_path} ({voice}): {text}")
-            communicate = edge_tts.Communicate(text, voice, rate="-8%")
-            await communicate.save(out_path)
             q["audio_key"] = f"audio/{q['id']}.mp3"
+            if os.path.exists(out_path) and os.path.getsize(out_path) > 0:
+                continue
+
+            print(f"Generating {out_path} ({voice}): {text}")
+            success = False
+            for attempt in range(5):
+                try:
+                    communicate = edge_tts.Communicate(text, voice, rate="-8%")
+                    await communicate.save(out_path)
+                    success = True
+                    break
+                except Exception as e:
+                    print(f"  Attempt {attempt+1} failed: {e}. Retrying in {attempt+1}s...")
+                    await asyncio.sleep(attempt + 1)
+
+            if not success:
+                print(f"  Warning: failed to generate {out_path}")
+            await asyncio.sleep(0.3)
 
     with open(CURRICULUM, "w", encoding="utf-8") as f:
         json.dump(lessons, f, ensure_ascii=False, indent=2)

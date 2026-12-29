@@ -527,7 +527,7 @@
             "leftEmoji": "⭐",
             "leftCount": 7,
             "op": "-",
-            "rightEmoji": "✨",
+            "rightEmoji": "⭐",
             "rightCount": 3
           },
           "choices": [
@@ -556,7 +556,14 @@
             "9 - 2",
             "5 + 4"
           ],
-          "correct_index": 1
+          "correct_index": 1,
+          "hint_visual": {
+            "leftEmoji": "🍎",
+            "leftCount": 4,
+            "op": "+",
+            "rightEmoji": "🍏",
+            "rightCount": 4
+          }
         },
         "explanation": "4 + 4 = 8，2 + 6 也等于 8！其他分别是 7、7、9。",
         "audio_key": "audio/ma_03.mp3"
@@ -602,7 +609,14 @@
             "<",
             "="
           ],
-          "correct_index": 0
+          "correct_index": 0,
+          "hint_visual": {
+            "leftEmoji": "⭐",
+            "leftCount": 8,
+            "op": "?",
+            "rightEmoji": "⭐",
+            "rightCount": 5
+          }
         },
         "explanation": "记住口诀“大口朝大数，尖尖朝小数”，8 比 5 大，填 > 。",
         "audio_key": "audio/ma_05.mp3"
@@ -620,7 +634,7 @@
             "leftEmoji": "🍓",
             "leftCount": 10,
             "op": "-",
-            "rightEmoji": "😋",
+            "rightEmoji": "🍓",
             "rightCount": 6
           },
           "choices": [
@@ -1122,7 +1136,14 @@
             "14",
             "15"
           ],
-          "correct_index": 1
+          "correct_index": 1,
+          "hint_visual": {
+            "leftEmoji": "🍊",
+            "leftCount": 9,
+            "op": "+",
+            "rightEmoji": "🍊",
+            "rightCount": 4
+          }
         },
         "explanation": "把 4 拆成 1 和 3：先算 9 + 1 = 10，再算 10 + 3 = 13！",
         "audio_key": "audio/ma_07.mp3"
@@ -1142,7 +1163,20 @@
             "11",
             "12"
           ],
-          "correct_index": 1
+          "correct_index": 1,
+          "hint_visual": {
+            "leftEmoji": "⭐",
+            "leftCount": 0,
+            "op": "pattern",
+            "rightEmoji": "",
+            "rightCount": 0,
+            "pattern": [
+              2,
+              4,
+              6,
+              8
+            ]
+          }
         },
         "explanation": "这是双数规律，每个数比前一个多 2：8 + 2 = 10！",
         "audio_key": "audio/ma_08.mp3"
@@ -1162,7 +1196,14 @@
             "13",
             "14"
           ],
-          "correct_index": 2
+          "correct_index": 2,
+          "hint_visual": {
+            "leftEmoji": "🔵",
+            "leftCount": 8,
+            "op": "+",
+            "rightEmoji": "🔵",
+            "rightCount": 5
+          }
         },
         "explanation": "8 + 2 = 10，10 + 3 = 13。",
         "audio_key": "audio/ma_09.mp3"
@@ -1209,7 +1250,14 @@
             "1 个十和 1 个一",
             "15 个十"
           ],
-          "correct_index": 1
+          "correct_index": 1,
+          "hint_visual": {
+            "leftEmoji": "🍬",
+            "leftCount": 10,
+            "op": "+",
+            "rightEmoji": "🍬",
+            "rightCount": 5
+          }
         },
         "explanation": "十位上的 1 代表 1 个十，个位上的 5 代表 5 个一。",
         "audio_key": "audio/ma_11.mp3"
@@ -1229,7 +1277,14 @@
             "10",
             "11"
           ],
-          "correct_index": 2
+          "correct_index": 2,
+          "hint_visual": {
+            "leftEmoji": "⭐",
+            "leftCount": 17,
+            "op": "-",
+            "rightEmoji": "⭐",
+            "rightCount": 7
+          }
         },
         "explanation": "17 去掉个位上的 7，就只剩下 1 个十，等于 10！",
         "audio_key": "audio/ma_12.mp3"
