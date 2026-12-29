@@ -141,6 +141,8 @@ pub struct Question {
     pub audio_only: bool,
     /// phonetic 提示是否只在作答后展示，避免作答前剧透答案。
     pub hint_after_answer: bool,
+    /// 作答后是否自动播放答案音频/speak_text；数学题设为 false，避免把题干再念一遍。
+    pub play_after_answer: bool,
     pub payload: QuestionPayload,
     pub explanation: String,
 }

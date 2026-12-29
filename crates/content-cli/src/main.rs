@@ -217,6 +217,19 @@ impl Validator {
                 }
                 None => {}
             }
+            let is_math = lesson.subject == edu_quest_core::Subject::Math;
+            if is_math && !q.audio_only && q.play_after_answer {
+                self.errors.push(format!(
+                    "数学题 `{}` 的 play_after_answer 应为 false（作答后不再自动重念题干）",
+                    q.id
+                ));
+            }
+            if !is_math && !q.play_after_answer {
+                self.errors.push(format!(
+                    "非数学题 `{}` 的 play_after_answer 应为 true（保留作答后的标准发音）",
+                    q.id
+                ));
+            }
             self.validate_payload(q);
         }
     }
@@ -633,6 +646,7 @@ mod tests {
             prompt_audio_key: None,
             audio_only: false,
             hint_after_answer: true,
+            play_after_answer: true,
             payload,
             explanation: "解析".to_string(),
         }

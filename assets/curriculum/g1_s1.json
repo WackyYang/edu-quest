@@ -44,7 +44,8 @@
         "explanation": "“八”读一声（阴平），声母是 b，韵母是 a，合起来是 bā。",
         "audio_key": "audio/py_01.mp3",
         "audio_only": true,
-        "hint_after_answer": true
+        "hint_after_answer": true,
+        "play_after_answer": true
       },
       {
         "id": "py_02",
@@ -68,6 +69,7 @@
         "audio_key": "audio/py_02.mp3",
         "audio_only": false,
         "hint_after_answer": true,
+        "play_after_answer": true,
         "prompt_audio_key": "audio/prompt/py_02.mp3"
       },
       {
@@ -107,6 +109,7 @@
         "audio_key": "audio/py_03.mp3",
         "audio_only": false,
         "hint_after_answer": true,
+        "play_after_answer": true,
         "prompt_audio_key": "audio/prompt/py_03.mp3"
       },
       {
@@ -146,6 +149,7 @@
         "audio_key": "audio/py_04.mp3",
         "audio_only": false,
         "hint_after_answer": true,
+        "play_after_answer": true,
         "prompt_audio_key": "audio/prompt/py_04.mp3"
       },
       {
@@ -170,6 +174,7 @@
         "audio_key": "audio/py_05.mp3",
         "audio_only": false,
         "hint_after_answer": true,
+        "play_after_answer": true,
         "prompt_audio_key": "audio/prompt/py_05.mp3"
       },
       {
@@ -209,6 +214,7 @@
         "audio_key": "audio/py_06.mp3",
         "audio_only": false,
         "hint_after_answer": true,
+        "play_after_answer": true,
         "prompt_audio_key": "audio/prompt/py_06.mp3"
       },
       {
@@ -220,6 +226,7 @@
         "audio_key": "audio/py_13.mp3",
         "audio_only": true,
         "hint_after_answer": true,
+        "play_after_answer": true,
         "payload": {
           "kind": "listening_choice",
           "prompt": "听一听，选出你听到的音节。",
@@ -243,6 +250,7 @@
         "audio_key": "audio/py_14.mp3",
         "audio_only": false,
         "hint_after_answer": true,
+        "play_after_answer": true,
         "payload": {
           "kind": "read_aloud",
           "prompt": "跟读这个词语：爸爸（bà ba），第二个字读轻声。",
@@ -261,6 +269,7 @@
         "audio_key": "audio/py_17.mp3",
         "audio_only": false,
         "hint_after_answer": true,
+        "play_after_answer": true,
         "payload": {
           "kind": "pinyin_build",
           "prompt": "听一听，拼出 “七 (7)” 的正确拼音",
@@ -300,6 +309,7 @@
         "audio_key": "audio/py_18.mp3",
         "audio_only": false,
         "hint_after_answer": true,
+        "play_after_answer": true,
         "payload": {
           "kind": "multiple_choice",
           "prompt": "下面哪个拼音是 “五”？",
@@ -347,6 +357,7 @@
         "audio_key": "audio/zh_01.mp3",
         "audio_only": false,
         "hint_after_answer": true,
+        "play_after_answer": true,
         "prompt_audio_key": "audio/prompt/zh_01.mp3"
       },
       {
@@ -373,6 +384,7 @@
         "audio_key": "audio/zh_02.mp3",
         "audio_only": false,
         "hint_after_answer": true,
+        "play_after_answer": true,
         "prompt_audio_key": "audio/prompt/zh_02.mp3"
       },
       {
@@ -396,6 +408,7 @@
         "audio_key": "audio/zh_03.mp3",
         "audio_only": false,
         "hint_after_answer": true,
+        "play_after_answer": true,
         "prompt_audio_key": "audio/prompt/zh_03.mp3"
       },
       {
@@ -419,6 +432,7 @@
         "audio_key": "audio/zh_04.mp3",
         "audio_only": false,
         "hint_after_answer": true,
+        "play_after_answer": true,
         "prompt_audio_key": "audio/prompt/zh_04.mp3"
       },
       {
@@ -443,6 +457,7 @@
         "audio_key": "audio/zh_05.mp3",
         "audio_only": false,
         "hint_after_answer": true,
+        "play_after_answer": true,
         "prompt_audio_key": "audio/prompt/zh_05.mp3"
       },
       {
@@ -467,6 +482,7 @@
         "audio_key": "audio/zh_06.mp3",
         "audio_only": false,
         "hint_after_answer": true,
+        "play_after_answer": true,
         "prompt_audio_key": "audio/prompt/zh_06.mp3"
       },
       {
@@ -478,6 +494,7 @@
         "audio_key": "audio/zh_13.mp3",
         "audio_only": true,
         "hint_after_answer": true,
+        "play_after_answer": true,
         "payload": {
           "kind": "listening_choice",
           "prompt": "听一听，选出你听到的字。",
@@ -501,6 +518,7 @@
         "audio_key": "audio/zh_15.mp3",
         "audio_only": false,
         "hint_after_answer": true,
+        "play_after_answer": true,
         "payload": {
           "kind": "multiple_choice",
           "prompt": "表示“月亮”的汉字是哪一个？",
@@ -524,6 +542,7 @@
         "audio_key": "audio/zh_16.mp3",
         "audio_only": false,
         "hint_after_answer": true,
+        "play_after_answer": true,
         "payload": {
           "kind": "multiple_choice",
           "prompt": "“人、口、手”这些字大多和什么有关？",
@@ -547,6 +566,7 @@
         "audio_key": "audio/zh_17.mp3",
         "audio_only": false,
         "hint_after_answer": true,
+        "play_after_answer": true,
         "payload": {
           "kind": "word_order",
           "prompt": "把古诗《咏鹅》的这一句按顺序排好",
@@ -595,6 +615,7 @@
         "audio_key": "audio/en_01.mp3",
         "audio_only": false,
         "hint_after_answer": true,
+        "play_after_answer": true,
         "prompt_audio_key": "audio/prompt/en_01.mp3"
       },
       {
@@ -623,6 +644,7 @@
         "audio_key": "audio/en_02.mp3",
         "audio_only": false,
         "hint_after_answer": true,
+        "play_after_answer": true,
         "prompt_audio_key": "audio/prompt/en_02.mp3"
       },
       {
@@ -647,6 +669,7 @@
         "audio_key": "audio/en_03.mp3",
         "audio_only": false,
         "hint_after_answer": true,
+        "play_after_answer": true,
         "prompt_audio_key": "audio/prompt/en_03.mp3"
       },
       {
@@ -671,6 +694,7 @@
         "audio_key": "audio/en_04.mp3",
         "audio_only": false,
         "hint_after_answer": true,
+        "play_after_answer": true,
         "prompt_audio_key": "audio/prompt/en_04.mp3"
       },
       {
@@ -695,6 +719,7 @@
         "audio_key": "audio/en_05.mp3",
         "audio_only": false,
         "hint_after_answer": true,
+        "play_after_answer": true,
         "prompt_audio_key": "audio/prompt/en_05.mp3"
       },
       {
@@ -723,6 +748,7 @@
         "audio_key": "audio/en_06.mp3",
         "audio_only": false,
         "hint_after_answer": true,
+        "play_after_answer": true,
         "prompt_audio_key": "audio/prompt/en_06.mp3"
       },
       {
@@ -734,6 +760,7 @@
         "audio_key": "audio/en_13.mp3",
         "audio_only": true,
         "hint_after_answer": true,
+        "play_after_answer": true,
         "payload": {
           "kind": "listening_choice",
           "prompt": "听一听，选出你听到的单词。",
@@ -757,6 +784,7 @@
         "audio_key": "audio/en_14.mp3",
         "audio_only": false,
         "hint_after_answer": true,
+        "play_after_answer": true,
         "payload": {
           "kind": "read_aloud",
           "prompt": "大声跟读下面的句子，读清楚每个单词。",
@@ -775,6 +803,7 @@
         "audio_key": "audio/en_17.mp3",
         "audio_only": false,
         "hint_after_answer": true,
+        "play_after_answer": true,
         "payload": {
           "kind": "multiple_choice",
           "prompt": "听一听，选出表示 “红色” 的单词。",
@@ -798,6 +827,7 @@
         "audio_key": "audio/en_18.mp3",
         "audio_only": false,
         "hint_after_answer": true,
+        "play_after_answer": true,
         "payload": {
           "kind": "multiple_choice",
           "prompt": "别人对你说 “Thank you!”，你可以回答什么？",
@@ -851,6 +881,7 @@
         "audio_key": "audio/ma_01.mp3",
         "audio_only": false,
         "hint_after_answer": true,
+        "play_after_answer": false,
         "prompt_audio_key": "audio/prompt/ma_01.mp3"
       },
       {
@@ -881,6 +912,7 @@
         "audio_key": "audio/ma_02.mp3",
         "audio_only": false,
         "hint_after_answer": true,
+        "play_after_answer": false,
         "prompt_audio_key": "audio/prompt/ma_02.mp3"
       },
       {
@@ -911,6 +943,7 @@
         "audio_key": "audio/ma_03.mp3",
         "audio_only": false,
         "hint_after_answer": true,
+        "play_after_answer": false,
         "prompt_audio_key": "audio/prompt/ma_03.mp3"
       },
       {
@@ -941,6 +974,7 @@
         "audio_key": "audio/ma_04.mp3",
         "audio_only": false,
         "hint_after_answer": true,
+        "play_after_answer": false,
         "prompt_audio_key": "audio/prompt/ma_04.mp3"
       },
       {
@@ -970,6 +1004,7 @@
         "audio_key": "audio/ma_05.mp3",
         "audio_only": false,
         "hint_after_answer": true,
+        "play_after_answer": false,
         "prompt_audio_key": "audio/prompt/ma_05.mp3"
       },
       {
@@ -1000,6 +1035,7 @@
         "audio_key": "audio/ma_06.mp3",
         "audio_only": false,
         "hint_after_answer": true,
+        "play_after_answer": false,
         "prompt_audio_key": "audio/prompt/ma_06.mp3"
       },
       {
@@ -1011,6 +1047,7 @@
         "audio_key": "audio/ma_13.mp3",
         "audio_only": true,
         "hint_after_answer": true,
+        "play_after_answer": true,
         "payload": {
           "kind": "listening_choice",
           "prompt": "听一听，选出正确的答案。",
@@ -1034,6 +1071,7 @@
         "audio_key": "audio/ma_15.mp3",
         "audio_only": false,
         "hint_after_answer": true,
+        "play_after_answer": false,
         "payload": {
           "kind": "math_input",
           "prompt": "盘子里有 4 根香蕉，又放进 3 根，一共有几根？",
@@ -1064,6 +1102,7 @@
         "audio_key": "audio/ma_16.mp3",
         "audio_only": false,
         "hint_after_answer": true,
+        "play_after_answer": false,
         "payload": {
           "kind": "math_input",
           "prompt": "有 8 个气球，飞走了 3 个，还剩几个？",
@@ -1094,6 +1133,7 @@
         "audio_key": "audio/ma_17.mp3",
         "audio_only": false,
         "hint_after_answer": true,
+        "play_after_answer": false,
         "payload": {
           "kind": "multiple_choice",
           "prompt": "口算：3 + 5 = ?",
@@ -1163,6 +1203,7 @@
         "audio_key": "audio/py_07.mp3",
         "audio_only": false,
         "hint_after_answer": true,
+        "play_after_answer": true,
         "prompt_audio_key": "audio/prompt/py_07.mp3"
       },
       {
@@ -1202,6 +1243,7 @@
         "audio_key": "audio/py_08.mp3",
         "audio_only": false,
         "hint_after_answer": true,
+        "play_after_answer": true,
         "prompt_audio_key": "audio/prompt/py_08.mp3"
       },
       {
@@ -1241,6 +1283,7 @@
         "audio_key": "audio/py_09.mp3",
         "audio_only": false,
         "hint_after_answer": true,
+        "play_after_answer": true,
         "prompt_audio_key": "audio/prompt/py_09.mp3"
       },
       {
@@ -1265,6 +1308,7 @@
         "audio_key": "audio/py_10.mp3",
         "audio_only": false,
         "hint_after_answer": true,
+        "play_after_answer": true,
         "prompt_audio_key": "audio/prompt/py_10.mp3"
       },
       {
@@ -1289,6 +1333,7 @@
         "audio_key": "audio/py_11.mp3",
         "audio_only": false,
         "hint_after_answer": true,
+        "play_after_answer": true,
         "prompt_audio_key": "audio/prompt/py_11.mp3"
       },
       {
@@ -1313,6 +1358,7 @@
         "audio_key": "audio/py_12.mp3",
         "audio_only": false,
         "hint_after_answer": true,
+        "play_after_answer": true,
         "prompt_audio_key": "audio/prompt/py_12.mp3"
       },
       {
@@ -1324,6 +1370,7 @@
         "audio_key": "audio/py_15.mp3",
         "audio_only": true,
         "hint_after_answer": true,
+        "play_after_answer": true,
         "payload": {
           "kind": "listening_choice",
           "prompt": "听一听，选出你听到的音节。",
@@ -1347,6 +1394,7 @@
         "audio_key": "audio/py_16.mp3",
         "audio_only": false,
         "hint_after_answer": true,
+        "play_after_answer": true,
         "payload": {
           "kind": "read_aloud",
           "prompt": "跟读这个词语：花朵（huā duǒ），注意 huā 是三拼音节。",
@@ -1365,6 +1413,7 @@
         "audio_key": "audio/py_19.mp3",
         "audio_only": false,
         "hint_after_answer": true,
+        "play_after_answer": true,
         "payload": {
           "kind": "pinyin_build",
           "prompt": "拼一拼 “虎” 的拼音",
@@ -1403,6 +1452,7 @@
         "audio_key": "audio/py_20.mp3",
         "audio_only": false,
         "hint_after_answer": true,
+        "play_after_answer": true,
         "payload": {
           "kind": "pinyin_build",
           "prompt": "拼一拼 “哭” 的拼音",
@@ -1465,6 +1515,7 @@
         "audio_key": "audio/zh_07.mp3",
         "audio_only": false,
         "hint_after_answer": true,
+        "play_after_answer": true,
         "prompt_audio_key": "audio/prompt/zh_07.mp3"
       },
       {
@@ -1491,6 +1542,7 @@
         "audio_key": "audio/zh_08.mp3",
         "audio_only": false,
         "hint_after_answer": true,
+        "play_after_answer": true,
         "prompt_audio_key": "audio/prompt/zh_08.mp3"
       },
       {
@@ -1514,6 +1566,7 @@
         "audio_key": "audio/zh_09.mp3",
         "audio_only": false,
         "hint_after_answer": true,
+        "play_after_answer": true,
         "prompt_audio_key": "audio/prompt/zh_09.mp3"
       },
       {
@@ -1538,6 +1591,7 @@
         "audio_key": "audio/zh_10.mp3",
         "audio_only": false,
         "hint_after_answer": true,
+        "play_after_answer": true,
         "prompt_audio_key": "audio/prompt/zh_10.mp3"
       },
       {
@@ -1564,6 +1618,7 @@
         "audio_key": "audio/zh_11.mp3",
         "audio_only": false,
         "hint_after_answer": true,
+        "play_after_answer": true,
         "prompt_audio_key": "audio/prompt/zh_11.mp3"
       },
       {
@@ -1588,6 +1643,7 @@
         "audio_key": "audio/zh_12.mp3",
         "audio_only": false,
         "hint_after_answer": true,
+        "play_after_answer": true,
         "prompt_audio_key": "audio/prompt/zh_12.mp3"
       },
       {
@@ -1599,6 +1655,7 @@
         "audio_key": "audio/zh_14.mp3",
         "audio_only": true,
         "hint_after_answer": true,
+        "play_after_answer": true,
         "payload": {
           "kind": "listening_choice",
           "prompt": "听一听，选出你听到的字。",
@@ -1622,6 +1679,7 @@
         "audio_key": "audio/zh_18.mp3",
         "audio_only": false,
         "hint_after_answer": true,
+        "play_after_answer": true,
         "payload": {
           "kind": "multiple_choice",
           "prompt": "“春、夏、秋、冬” 中，天气最热的是哪个季节？",
@@ -1645,6 +1703,7 @@
         "audio_key": "audio/zh_19.mp3",
         "audio_only": false,
         "hint_after_answer": true,
+        "play_after_answer": true,
         "payload": {
           "kind": "multiple_choice",
           "prompt": "“上”的反义词是哪一个？",
@@ -1668,6 +1727,7 @@
         "audio_key": "audio/zh_20.mp3",
         "audio_only": false,
         "hint_after_answer": true,
+        "play_after_answer": true,
         "payload": {
           "kind": "word_order",
           "prompt": "把词块连成一句通顺的话",
@@ -1720,6 +1780,7 @@
         "audio_key": "audio/en_07.mp3",
         "audio_only": false,
         "hint_after_answer": true,
+        "play_after_answer": true,
         "prompt_audio_key": "audio/prompt/en_07.mp3"
       },
       {
@@ -1744,6 +1805,7 @@
         "audio_key": "audio/en_08.mp3",
         "audio_only": false,
         "hint_after_answer": true,
+        "play_after_answer": true,
         "prompt_audio_key": "audio/prompt/en_08.mp3"
       },
       {
@@ -1772,6 +1834,7 @@
         "audio_key": "audio/en_09.mp3",
         "audio_only": false,
         "hint_after_answer": true,
+        "play_after_answer": true,
         "prompt_audio_key": "audio/prompt/en_09.mp3"
       },
       {
@@ -1796,6 +1859,7 @@
         "audio_key": "audio/en_10.mp3",
         "audio_only": false,
         "hint_after_answer": true,
+        "play_after_answer": true,
         "prompt_audio_key": "audio/prompt/en_10.mp3"
       },
       {
@@ -1819,6 +1883,7 @@
         "audio_key": "audio/en_11.mp3",
         "audio_only": false,
         "hint_after_answer": true,
+        "play_after_answer": true,
         "prompt_audio_key": "audio/prompt/en_11.mp3"
       },
       {
@@ -1843,6 +1908,7 @@
         "audio_key": "audio/en_12.mp3",
         "audio_only": false,
         "hint_after_answer": true,
+        "play_after_answer": true,
         "prompt_audio_key": "audio/prompt/en_12.mp3"
       },
       {
@@ -1854,6 +1920,7 @@
         "audio_key": "audio/en_15.mp3",
         "audio_only": true,
         "hint_after_answer": true,
+        "play_after_answer": true,
         "payload": {
           "kind": "listening_choice",
           "prompt": "听一听，选出你听到的单词。",
@@ -1877,6 +1944,7 @@
         "audio_key": "audio/en_16.mp3",
         "audio_only": false,
         "hint_after_answer": true,
+        "play_after_answer": true,
         "payload": {
           "kind": "read_aloud",
           "prompt": "大声跟读下面的句子，读清楚每个单词。",
@@ -1895,6 +1963,7 @@
         "audio_key": "audio/en_19.mp3",
         "audio_only": false,
         "hint_after_answer": true,
+        "play_after_answer": true,
         "payload": {
           "kind": "multiple_choice",
           "prompt": "听一听，选出表示 “小狗” 的单词。",
@@ -1918,6 +1987,7 @@
         "audio_key": "audio/en_20.mp3",
         "audio_only": false,
         "hint_after_answer": true,
+        "play_after_answer": true,
         "payload": {
           "kind": "multiple_choice",
           "prompt": "英语数字 “eight” 是几？",
@@ -1971,6 +2041,7 @@
         "audio_key": "audio/ma_07.mp3",
         "audio_only": false,
         "hint_after_answer": true,
+        "play_after_answer": false,
         "prompt_audio_key": "audio/prompt/ma_07.mp3"
       },
       {
@@ -2007,6 +2078,7 @@
         "audio_key": "audio/ma_08.mp3",
         "audio_only": false,
         "hint_after_answer": true,
+        "play_after_answer": false,
         "prompt_audio_key": "audio/prompt/ma_08.mp3"
       },
       {
@@ -2037,6 +2109,7 @@
         "audio_key": "audio/ma_09.mp3",
         "audio_only": false,
         "hint_after_answer": true,
+        "play_after_answer": false,
         "prompt_audio_key": "audio/prompt/ma_09.mp3"
       },
       {
@@ -2067,6 +2140,7 @@
         "audio_key": "audio/ma_10.mp3",
         "audio_only": false,
         "hint_after_answer": true,
+        "play_after_answer": false,
         "prompt_audio_key": "audio/prompt/ma_10.mp3"
       },
       {
@@ -2097,6 +2171,7 @@
         "audio_key": "audio/ma_11.mp3",
         "audio_only": false,
         "hint_after_answer": true,
+        "play_after_answer": false,
         "prompt_audio_key": "audio/prompt/ma_11.mp3"
       },
       {
@@ -2127,6 +2202,7 @@
         "audio_key": "audio/ma_12.mp3",
         "audio_only": false,
         "hint_after_answer": true,
+        "play_after_answer": false,
         "prompt_audio_key": "audio/prompt/ma_12.mp3"
       },
       {
@@ -2138,6 +2214,7 @@
         "audio_key": "audio/ma_14.mp3",
         "audio_only": true,
         "hint_after_answer": true,
+        "play_after_answer": true,
         "payload": {
           "kind": "listening_choice",
           "prompt": "听一听，选出正确的答案。",
@@ -2161,6 +2238,7 @@
         "audio_key": "audio/ma_18.mp3",
         "audio_only": false,
         "hint_after_answer": true,
+        "play_after_answer": false,
         "payload": {
           "kind": "multiple_choice",
           "prompt": "凑十法口算：9 + 7 = ?",
@@ -2191,6 +2269,7 @@
         "audio_key": "audio/ma_19.mp3",
         "audio_only": false,
         "hint_after_answer": true,
+        "play_after_answer": false,
         "payload": {
           "kind": "multiple_choice",
           "prompt": "找规律：5, 10, 15, 20, （  ）",
@@ -2227,6 +2306,7 @@
         "audio_key": "audio/ma_20.mp3",
         "audio_only": false,
         "hint_after_answer": true,
+        "play_after_answer": false,
         "payload": {
           "kind": "multiple_choice",
           "prompt": "口算：8 + 9 = ?",

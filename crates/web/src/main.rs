@@ -552,6 +552,7 @@ fn App() -> Element {
                         let check_key = q_audio_key.clone();
                         let check_text = q_speak_text.clone();
                         let check_lang = q_speak_lang.clone();
+                        let check_play_after = q.play_after_answer;
                         let mic_lang = q_speak_lang.clone();
                         let pct = sess.progress_percent().max(8);
                         let fb = feedback.read().clone();
@@ -1064,11 +1065,13 @@ fn App() -> Element {
                                                         explanation,
                                                         is_retry: queued.is_retry,
                                                     }));
-                                                    audio::play(
-                                                        check_key.as_deref(),
-                                                        check_text.as_deref(),
-                                                        &check_lang,
-                                                    );
+                                                    if check_play_after {
+                                                        audio::play(
+                                                            check_key.as_deref(),
+                                                            check_text.as_deref(),
+                                                            &check_lang,
+                                                        );
+                                                    }
                                                 }
                                             },
                                             "检查答案"
