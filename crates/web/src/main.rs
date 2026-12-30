@@ -437,7 +437,7 @@ fn App() -> Element {
     };
 
     // 世界地图闯关：普通关直接用对应课本关卡，Boss 关现抽 10 题混合考。
-    let start_quest_node = move |subject: Subject, node_index: usize| {
+    let mut start_quest_node = move |subject: Subject, node_index: usize| {
         let courses = all_courses_signal.read().clone();
         let is_boss = quest::is_boss(node_index);
         let lesson = if is_boss {
