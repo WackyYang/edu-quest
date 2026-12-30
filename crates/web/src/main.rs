@@ -11,6 +11,7 @@ mod game;
 mod mastery;
 mod mistakes;
 mod motivation;
+mod quest;
 mod speech;
 mod srs;
 mod tracing;
@@ -247,6 +248,15 @@ enum View {
     Lesson,
     Summary,
     Book,
+    Quest,
+}
+
+/// 当前正在进行的「世界地图闯关」上下文：结算时据此判定是否通关并解锁下一关。
+#[derive(Clone, Copy, PartialEq, Eq)]
+struct QuestRun {
+    subject: Subject,
+    node_index: usize,
+    is_boss: bool,
 }
 
 #[derive(Clone)]
@@ -313,6 +323,9 @@ fn App() -> Element {
     let mut run_started_at = use_signal(|| 0.0f64);
     let mut run_finished_at = use_signal(|| 0.0f64);
     let mut last_stars = use_signal(|| Option::<u8>::None);
+    let mut quest_store = use_signal(quest::QuestStore::load);
+    let mut quest_run = use_signal(|| Option::<QuestRun>::None);
+    let mut quest_world = use_signal(|| Option::<Subject>::None);
 
     use_future(move || async move {
         let mut ev = dioxus::document::eval("dioxus.send(new Date().toLocaleDateString('en-CA'))");
@@ -343,6 +356,7 @@ fn App() -> Element {
     };
 
     let mut start_lesson = move |lesson: Lesson| {
+        quest_run.set(None);
         let lesson = if mistakes::is_review_lesson(&lesson) {
             lesson
         } else {
@@ -422,6 +436,35 @@ fn App() -> Element {
         );
     };
 
+    // 世界地图闯关：普通关直接用对应课本关卡，Boss 关现抽 10 题混合考。
+    let start_quest_node = move |subject: Subject, node_index: usize| {
+        let courses = all_courses_signal.read().clone();
+        let is_boss = quest::is_boss(node_index);
+        let lesson = if is_boss {
+            let segment = quest::segment_of(node_index);
+            match quest::build_boss_lesson(subject, segment, &courses, quest::rand_below) {
+                Some(lesson) => lesson,
+                None => return,
+            }
+        } else {
+            match quest::world_lessons(&courses, subject)
+                .get(node_index)
+                .cloned()
+            {
+                Some(lesson) => lesson,
+                None => return,
+            }
+        };
+        let mut start = start_lesson;
+        start(lesson);
+        quest_run.set(Some(QuestRun {
+            subject,
+            node_index,
+            is_boss,
+        }));
+        view.set(View::Lesson);
+    };
+
     let cur_progress = progress.read().clone();
     let all_done = cur_progress.all_completed(&all_lessons);
     let mastery_snapshot = mastery_store.read().clone();
@@ -487,6 +530,36 @@ fn App() -> Element {
                             div { class: "grid grid-cols-1 lg:grid-cols-2 gap-5 items-start",
                                 // 左栏：选择课本 / 学科筛选 / 闯关路线与关卡卡
                                 div { class: "space-y-5",
+                                // 闯关游戏独立入口：4 张学科世界地图
+                                button {
+                                    class: "w-full text-left rounded-3xl border-2 border-amber-300 bg-gradient-to-r from-amber-50 via-white to-sky-50 hover:border-amber-400 p-5 flex items-center justify-between gap-4 shadow-sm cursor-pointer",
+                                    onclick: move |_| {
+                                        quest_world.set(None);
+                                        view.set(View::Quest);
+                                    },
+                                    div { class: "min-w-0 space-y-1.5",
+                                        div { class: "flex items-center gap-2 flex-wrap",
+                                            span { class: "text-base font-extrabold text-slate-800", "🗺️ 闯关游戏" }
+                                            span { class: "px-2 py-0.5 rounded-lg bg-amber-100 text-amber-700 text-[11px] font-extrabold", "4 张世界地图" }
+                                        }
+                                        div { class: "text-xs font-bold text-slate-500", "拼音岛 · 汉字森林 · 英语城堡 · 数学王国：正确率 ≥80% 通关解锁，每 8 关挑战一位 👑 Boss" }
+                                        div { class: "flex flex-wrap gap-1.5 pt-0.5",
+                                            for world in quest::WORLDS.iter() {
+                                                {
+                                                    let prog = quest_store.read().world(world.subject);
+                                                    rsx! {
+                                                        span {
+                                                            key: "{world.name}",
+                                                            class: "px-2 py-0.5 rounded-lg bg-white border border-slate-200 text-[11px] font-extrabold text-slate-600",
+                                                            "{world.emoji} {world.name} {prog.passed_count()}/24"
+                                                        }
+                                                    }
+                                                }
+                                            }
+                                        }
+                                    }
+                                    span { class: "w-12 h-12 rounded-2xl bg-amber-400 text-white flex items-center justify-center text-2xl shrink-0 border-b-4 border-amber-500", "👑" }
+                                }
                                 // 年级 / 学期选择
                                 div { class: "bg-white rounded-3xl border-2 border-slate-200 p-4 space-y-3",
                                     div { class: "flex items-center justify-between gap-2",
@@ -662,6 +735,239 @@ fn App() -> Element {
                         }
                     }
 
+                    View::Quest => {
+                        if let Some(subject) = *quest_world.read() {
+                            let meta = quest::world_meta(subject);
+                            let prog = quest_store.read().world(subject);
+                            let lessons = quest::world_lessons(&all_courses, subject);
+                            let passed_count = prog.passed_count();
+                            let bosses = prog.defeated_bosses();
+                            let all_clear = passed_count >= quest::TOTAL_NODES;
+                            let header_class = format!(
+                                "rounded-3xl bg-gradient-to-r {} p-6 text-white shadow-sm",
+                                meta.card_class
+                            );
+                            rsx! {
+                                div { class: "space-y-5",
+                                    div { class: "flex items-center justify-between gap-2 flex-wrap",
+                                        button {
+                                            class: "px-4 py-2 rounded-2xl bg-white border-2 border-slate-200 text-slate-600 font-extrabold text-sm",
+                                            onclick: move |_| quest_world.set(None),
+                                            "← 选择世界"
+                                        }
+                                        button {
+                                            class: "px-4 py-2 rounded-2xl bg-slate-100 text-slate-600 font-extrabold text-sm",
+                                            onclick: move |_| {
+                                                audio::stop();
+                                                view.set(View::Map);
+                                            },
+                                            "🏠 返回首页"
+                                        }
+                                    }
+                                    div { class: "{header_class}",
+                                        div { class: "flex items-center justify-between gap-3 flex-wrap",
+                                            div {
+                                                div { class: "text-xs font-extrabold text-white/85", "🗺️ 世界地图 · {meta.subject.display_name()}" }
+                                                div { class: "text-3xl font-extrabold", "{meta.emoji} {meta.name}" }
+                                                div { class: "text-sm font-bold text-white/90 mt-1", "{meta.tagline}" }
+                                            }
+                                            div { class: "text-right text-xs font-extrabold text-white/95 space-y-1",
+                                                div { "⭐ 已通过 {passed_count}/24 关" }
+                                                div { "👑 击败 Boss {bosses}/3" }
+                                            }
+                                        }
+                                    }
+                                    if all_clear {
+                                        div { class: "eq-pop rounded-2xl bg-amber-100 border-2 border-amber-300 text-amber-800 text-sm font-extrabold px-4 py-3 text-center", "🎉 这张世界地图已全部通关，所有 Boss 都被你击败啦！" }
+                                    }
+                                    for segment in 0..quest::SEGMENTS {
+                                        {
+                                            let (start, end) = quest::segment_range(segment);
+                                            let defeated = prog.boss_defeated(segment);
+                                            let seg_cls = if defeated {
+                                                "rounded-3xl border-2 border-amber-300 bg-gradient-to-br from-amber-50/70 via-white to-yellow-50/70 p-4 space-y-3"
+                                            } else {
+                                                "rounded-3xl border-2 border-slate-200 bg-white p-4 space-y-3"
+                                            };
+                                            rsx! {
+                                                div { key: "seg-{segment}", class: "{seg_cls}",
+                                                    div { class: "flex items-center justify-between gap-2 flex-wrap",
+                                                        div { class: "text-sm font-extrabold text-slate-700", "第 {segment + 1} 段 · 第 {start + 1}–{end} 关" }
+                                                        span {
+                                                            class: if defeated { "px-2.5 py-1 rounded-xl bg-amber-100 text-amber-700 text-xs font-extrabold" } else { "px-2.5 py-1 rounded-xl bg-slate-100 text-slate-500 text-xs font-extrabold" },
+                                                            if defeated { "👑 已击败 Boss" } else { "👑 Boss 守护中" }
+                                                        }
+                                                    }
+                                                    div { class: "grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3",
+                                                        for node_index in start..end {
+                                                            {
+                                                                let boss = quest::is_boss(node_index);
+                                                                let passed = prog.is_passed(node_index);
+                                                                let unlocked = prog.is_unlocked(node_index);
+                                                                let best = prog.best_accuracy(node_index);
+                                                                let lesson = lessons.get(node_index).cloned();
+                                                                let title = if boss {
+                                                                    "Boss 综合挑战".to_string()
+                                                                } else {
+                                                                    lesson
+                                                                        .as_ref()
+                                                                        .map(|l| l.title.clone())
+                                                                        .unwrap_or_else(|| format!("第 {} 关", node_index + 1))
+                                                                };
+                                                                let subtitle = if boss {
+                                                                    "本段 8 关混合 · 10 题".to_string()
+                                                                } else {
+                                                                    lesson
+                                                                        .as_ref()
+                                                                        .map(|l| format!("{} · 10 题", l.subtitle))
+                                                                        .unwrap_or_default()
+                                                                };
+                                                                let card_cls = if boss {
+                                                                    if passed {
+                                                                        "text-left rounded-2xl border-2 border-amber-400 bg-gradient-to-br from-amber-50 via-yellow-50 to-orange-100 p-4 shadow-[0_4px_0_0_#f59e0b] cursor-pointer"
+                                                                    } else if unlocked {
+                                                                        "text-left rounded-2xl border-2 border-amber-400 bg-gradient-to-br from-amber-50 via-yellow-50 to-orange-100 p-4 shadow-[0_4px_0_0_#fbbf24] hover:from-amber-100 cursor-pointer"
+                                                                    } else {
+                                                                        "text-left rounded-2xl border-2 border-amber-200 bg-amber-50/50 p-4 opacity-60"
+                                                                    }
+                                                                } else if passed {
+                                                                    "text-left rounded-2xl border-2 border-emerald-300 bg-emerald-50 p-4 cursor-pointer"
+                                                                } else if unlocked {
+                                                                    "text-left rounded-2xl border-2 border-slate-200 bg-white hover:border-[#1cb0f6] hover:bg-sky-50 p-4 cursor-pointer"
+                                                                } else {
+                                                                    "text-left rounded-2xl border-2 border-slate-200 bg-slate-50 p-4 opacity-60"
+                                                                };
+                                                                let badge_cls = if boss {
+                                                                    "w-9 h-9 rounded-xl bg-amber-400 text-white flex items-center justify-center text-base font-extrabold shrink-0"
+                                                                } else if passed {
+                                                                    "w-9 h-9 rounded-xl bg-[#58cc02] text-white flex items-center justify-center text-sm font-extrabold shrink-0"
+                                                                } else if unlocked {
+                                                                    "w-9 h-9 rounded-xl bg-sky-100 text-[#0284c7] flex items-center justify-center text-sm font-extrabold shrink-0"
+                                                                } else {
+                                                                    "w-9 h-9 rounded-xl bg-slate-200 text-slate-500 flex items-center justify-center text-sm font-extrabold shrink-0"
+                                                                };
+                                                                rsx! {
+                                                                    button {
+                                                                        key: "node-{node_index}",
+                                                                        class: "{card_cls}",
+                                                                        disabled: !unlocked,
+                                                                        onclick: move |_| {
+                                                                            if unlocked {
+                                                                                start_quest_node(subject, node_index);
+                                                                            }
+                                                                        },
+                                                                        div { class: "flex items-start justify-between gap-2",
+                                                                            span { class: "{badge_cls}", if boss { "👑" } else { "{node_index + 1}" } }
+                                                                            span {
+                                                                                class: if passed { "text-[11px] font-extrabold text-emerald-600" } else if unlocked { "text-[11px] font-extrabold text-[#0284c7]" } else { "text-[11px] font-extrabold text-slate-400" },
+                                                                                if passed { "⭐ 已通过" } else if unlocked { "▶ 可挑战" } else { "🔒 未解锁" }
+                                                                            }
+                                                                        }
+                                                                        div { class: if boss { "text-base font-extrabold text-amber-800 mt-2" } else { "text-base font-extrabold text-slate-800 mt-2" }, "{title}" }
+                                                                        div { class: "text-[11px] font-semibold text-slate-500 mt-0.5 line-clamp-2", "{subtitle}" }
+                                                                        div { class: "mt-2 flex items-center justify-between gap-2 text-[11px] font-extrabold",
+                                                                            if let Some(acc) = best {
+                                                                                span { class: "text-amber-600", "最佳 {acc}%" }
+                                                                            } else {
+                                                                                span { class: "text-slate-400", "通关线 80%" }
+                                                                            }
+                                                                            if !unlocked {
+                                                                                span { class: "text-slate-400", if boss { "完成前 7 关解锁" } else { "完成上一关解锁" } }
+                                                                            } else if !passed {
+                                                                                span { class: "text-[#58cc02]", "开始 →" }
+                                                                            }
+                                                                        }
+                                                                    }
+                                                                }
+                                                            }
+                                                        }
+                                                    }
+                                                }
+                                            }
+                                        }
+                                    }
+                                }
+                            }
+                        } else {
+                            rsx! {
+                                div { class: "space-y-5",
+                                    div { class: "flex items-center justify-between gap-2",
+                                        button {
+                                            class: "px-4 py-2 rounded-2xl bg-white border-2 border-slate-200 text-slate-600 font-extrabold text-sm",
+                                            onclick: move |_| {
+                                                audio::stop();
+                                                view.set(View::Map);
+                                            },
+                                            "← 返回首页"
+                                        }
+                                        span { class: "text-xs font-bold text-slate-400", "闯关进度与课本模式分开保存" }
+                                    }
+                                    div { class: "rounded-3xl border-2 border-amber-200 bg-gradient-to-r from-amber-50 via-white to-sky-50 p-6 space-y-2",
+                                        h1 { class: "text-2xl font-extrabold text-slate-800", "🗺️ 闯关游戏 · 世界地图" }
+                                        p { class: "text-sm font-bold text-slate-500 leading-relaxed", "4 张地图各 24 关：正确率 ≥80% 才能通关并解锁下一关；每 8 关的最后一位是 👑 Boss 综合挑战（从本段 8 关各抽 1–2 题共 10 题），正确率 ≥80% 击败 Boss 才能进入下一段。" }
+                                    }
+                                    div { class: "grid grid-cols-1 sm:grid-cols-2 gap-4",
+                                        for world in quest::WORLDS.iter() {
+                                            {
+                                                let world_subject = world.subject;
+                                                let prog = quest_store.read().world(world_subject);
+                                                let passed = prog.passed_count();
+                                                let bosses = prog.defeated_bosses();
+                                                let next = prog.next_node();
+                                                let complete = passed >= quest::TOTAL_NODES;
+                                                let header_cls = format!(
+                                                    "bg-gradient-to-r {} p-5 text-white relative overflow-hidden",
+                                                    world.card_class
+                                                );
+                                                let pct = passed * 100 / quest::TOTAL_NODES;
+                                                let next_label = match next {
+                                                    Some(n) if quest::is_boss(n) => format!("下一关：第 {} 关 · 👑 Boss 综合挑战", n + 1),
+                                                    Some(n) => format!("下一关：第 {} 关", n + 1),
+                                                    None => String::new(),
+                                                };
+                                                let next_hint = match next {
+                                                    Some(n) if quest::is_boss(n) => format!("挑战第 {} 关 · 👑 Boss →", n + 1),
+                                                    Some(n) => format!("挑战第 {} 关 →", n + 1),
+                                                    None => "重新挑战 →".to_string(),
+                                                };
+                                                rsx! {
+                                                    div { key: "{world.name}", class: "rounded-3xl border-2 border-slate-200 bg-white overflow-hidden shadow-sm flex flex-col",
+                                                        div { class: "{header_cls}",
+                                                            div { class: "flex items-center justify-between gap-3",
+                                                                div {
+                                                                    div { class: "text-2xl font-extrabold drop-shadow-sm", "{world.name}" }
+                                                                    div { class: "text-xs font-bold text-white/90 mt-0.5", "{world.subject.display_name()} · {world.tagline}" }
+                                                                }
+                                                                div { class: "text-4xl", "{world.emoji}" }
+                                                            }
+                                                        }
+                                                        div { class: "p-5 space-y-3 flex-1 flex flex-col",
+                                                            div { class: "flex items-center justify-between text-xs font-extrabold",
+                                                                span { class: "text-slate-500", "⭐ 已通过 {passed}/24 关" }
+                                                                span { class: "text-amber-500", "👑 击败 Boss {bosses}/3" }
+                                                            }
+                                                            div { class: "h-2.5 rounded-full bg-slate-100 overflow-hidden",
+                                                                div { class: "h-full rounded-full bg-gradient-to-r from-amber-400 to-[#58cc02]", style: "width: {pct}%" }
+                                                            }
+                                                            div { class: "text-xs font-bold text-slate-500 min-h-[1rem]",
+                                                                if complete { "🎉 这张地图已全部通关！" } else { "{next_label}" }
+                                                            }
+                                                            button {
+                                                                class: "mt-auto w-full py-3 rounded-2xl bg-[#58cc02] text-white font-extrabold border-b-4 border-[#46a302]",
+                                                                onclick: move |_| quest_world.set(Some(world_subject)),
+                                                                "{next_hint}"
+                                                            }
+                                                        }
+                                                    }
+                                                }
+                                            }
+                                        }
+                                    }
+                                }
+                            }
+                        }
+                    }
+
                     View::Lesson => {
                         let Some(sess) = session.read().clone() else {
                             return rsx! { div { "未找到关卡" } };
@@ -725,7 +1031,12 @@ fn App() -> Element {
                                         class: "w-10 h-10 rounded-full hover:bg-slate-200 font-bold text-slate-500",
                                         onclick: move |_| {
                                             audio::stop();
-                                            view.set(View::Map);
+                                            if let Some(qr) = *quest_run.read() {
+                                                quest_world.set(Some(qr.subject));
+                                                view.set(View::Quest);
+                                            } else {
+                                                view.set(View::Map);
+                                            }
                                         },
                                         "✕"
                                     }
@@ -1164,10 +1475,23 @@ fn App() -> Element {
                                                         .as_ref()
                                                         .is_some_and(|s| mistakes::is_review_lesson(&s.lesson));
                                                     let mut stars_now = None;
+                                                    let quest_now = *quest_run.read();
                                                     if let Some(sum) = summary_opt {
                                                         let st = game::stars_for_accuracy(sum.first_try_accuracy);
                                                         stars_now = Some(st);
-                                                        if !review_lesson {
+                                                        if let Some(qr) = quest_now {
+                                                            quest_store.write().record_result(
+                                                                qr.subject,
+                                                                qr.node_index,
+                                                                sum.first_try_accuracy,
+                                                            );
+                                                            quest_store.read().save();
+                                                            let day = current_day(&today);
+                                                            let newly = stats.write().record_lesson_complete(&day);
+                                                            if let Some(a) = newly.last() {
+                                                                new_badge.set(Some(a.title().to_string()));
+                                                            }
+                                                        } else if !review_lesson {
                                                             if let Some(s) = session.read().as_ref() {
                                                                 let mut store = star_store.write();
                                                                 store.record(&s.lesson.id, st);
@@ -1404,36 +1728,104 @@ fn App() -> Element {
                             .as_ref()
                             .map(|s| s.lesson.id.clone())
                             .unwrap_or_default();
-                        let heading = if is_review {
+                        let quest_now = *quest_run.read();
+                        let quest_passed = accuracy >= quest::PASS_ACCURACY;
+                        let next_quest_node = quest_now.and_then(|qr| {
+                            let next = qr.node_index + 1;
+                            (next < quest::TOTAL_NODES).then_some(next)
+                        });
+                        let heading: &str = if let Some(qr) = quest_now {
+                            if qr.is_boss {
+                                if quest_passed {
+                                    if qr.node_index + 1 >= quest::TOTAL_NODES {
+                                        "全地图通关！所有 Boss 都被你击败啦！"
+                                    } else {
+                                        "👑 击败 Boss！"
+                                    }
+                                } else {
+                                    "Boss 有点强，再来一次！"
+                                }
+                            } else if quest_passed {
+                                "闯关成功！"
+                            } else {
+                                "差一点点，再来一次！"
+                            }
+                        } else if is_review {
                             "复习完成！"
                         } else if next_lesson.is_none() {
                             "大满贯！全部关卡已通关！"
                         } else {
                             "太棒啦！闯关成功"
                         };
-                        let hero = if is_review {
+                        let hero: &str = if let Some(qr) = quest_now {
+                            if qr.is_boss && quest_passed {
+                                "👑"
+                            } else if quest_passed {
+                                "🏆"
+                            } else {
+                                "💪"
+                            }
+                        } else if is_review {
                             "💪"
                         } else if next_lesson.is_none() {
                             "👑"
                         } else {
                             "🏆"
                         };
+                        let quest_note = quest_now.map(|qr| {
+                            if qr.is_boss {
+                                if quest_passed {
+                                    if qr.node_index + 1 >= quest::TOTAL_NODES {
+                                        "太厉害了！最后的 Boss 也被你击败，这张世界地图全部通关！".to_string()
+                                    } else {
+                                        format!(
+                                            "Boss 综合挑战正确率 {accuracy}% ≥{}%，第 {} 段通关，下一段已解锁！",
+                                            quest::PASS_ACCURACY,
+                                            quest::segment_of(qr.node_index) + 1
+                                        )
+                                    }
+                                } else {
+                                    format!(
+                                        "Boss 挑战需要正确率 ≥{}% 才算击败，本次 {accuracy}%。调整状态再挑战一次吧！",
+                                        quest::PASS_ACCURACY
+                                    )
+                                }
+                            } else if quest_passed {
+                                format!(
+                                    "正确率 {accuracy}% ≥{}%，闯关成功，下一关已解锁！",
+                                    quest::PASS_ACCURACY
+                                )
+                            } else {
+                                format!(
+                                    "正确率 {accuracy}% 未达 {}%，差一点点，再挑战一次就能过关！",
+                                    quest::PASS_ACCURACY
+                                )
+                            }
+                        });
 
                         rsx! {
                             div { class: "max-w-md mx-auto text-center bg-white rounded-3xl border-2 border-slate-200 p-7 space-y-5",
                                 div { class: "text-5xl", "{hero}" }
                                 h2 { class: "text-2xl font-extrabold text-slate-800", "{heading}" }
-                                div { class: "flex items-center justify-center gap-2 text-5xl leading-none",
-                                    for i in 1..=3u8 {
-                                        span {
-                                            key: "result-star-{i}",
-                                            class: if i <= stars_now { "eq-pop text-amber-400" } else { "text-slate-200" },
-                                            style: "animation-delay: {(i - 1) * 120}ms",
-                                            if i <= stars_now { "★" } else { "☆" }
-                                        }
+                                if let Some(note) = quest_note {
+                                    div {
+                                        class: if quest_passed { "eq-pop rounded-2xl bg-amber-50 border-2 border-amber-300 px-4 py-3 text-xs font-extrabold text-amber-800" } else { "rounded-2xl bg-rose-50 border-2 border-rose-200 px-4 py-3 text-xs font-extrabold text-rose-600" },
+                                        "{note}"
                                     }
                                 }
-                                div { class: "text-sm font-extrabold text-amber-500", "{stars_now} 星评价 · 正确率 {accuracy}%" }
+                                if quest_now.is_none() || quest_passed {
+                                    div { class: "flex items-center justify-center gap-2 text-5xl leading-none",
+                                        for i in 1..=3u8 {
+                                            span {
+                                                key: "result-star-{i}",
+                                                class: if i <= stars_now { "eq-pop text-amber-400" } else { "text-slate-200" },
+                                                style: "animation-delay: {(i - 1) * 120}ms",
+                                                if i <= stars_now { "★" } else { "☆" }
+                                            }
+                                        }
+                                    }
+                                    div { class: "text-sm font-extrabold text-amber-500", "{stars_now} 星评价 · 正确率 {accuracy}%" }
+                                }
                                 div { class: "grid grid-cols-2 gap-2.5",
                                     div {
                                         class: "p-3 rounded-2xl bg-amber-50 flex flex-col items-center gap-0.5",
@@ -1478,31 +1870,62 @@ fn App() -> Element {
                                             }
                                         }
                                     }
-                                    if let Some(next) = next_lesson {
-                                        button {
-                                            class: "w-full py-3.5 rounded-2xl bg-[#58cc02] text-white font-extrabold border-b-4 border-[#46a302]",
-                                            onclick: move |_| start_lesson(next.clone()),
-                                            "下一关：{next.subject.display_name()} · {next.title}"
+                                    if let Some(qr) = quest_now {
+                                        if quest_passed {
+                                            if let Some(next_index) = next_quest_node {
+                                                button {
+                                                    class: "w-full py-3.5 rounded-2xl bg-[#58cc02] text-white font-extrabold border-b-4 border-[#46a302]",
+                                                    onclick: move |_| start_quest_node(qr.subject, next_index),
+                                                    if quest::is_boss(next_index) {
+                                                        "下一关：👑 Boss 综合挑战 →"
+                                                    } else {
+                                                        "下一关 →"
+                                                    }
+                                                }
+                                            }
+                                        } else {
+                                            button {
+                                                class: "w-full py-3.5 rounded-2xl bg-[#ff9600] text-white font-extrabold border-b-4 border-[#d67c00]",
+                                                onclick: move |_| start_quest_node(qr.subject, qr.node_index),
+                                                if qr.is_boss { "再挑战一次 Boss" } else { "再挑战一次" }
+                                            }
                                         }
-                                    } else if !is_review {
                                         button {
-                                            class: "w-full py-3.5 rounded-2xl bg-[#ff9600] text-white font-extrabold border-b-4 border-[#d67c00]",
+                                            class: "w-full py-3 rounded-2xl bg-slate-100 text-slate-700 font-extrabold",
                                             onclick: move |_| {
-                                                let mut p = progress.write();
-                                                p.reset();
-                                                save_progress(current_bank.id, &p);
+                                                audio::stop();
+                                                quest_world.set(Some(qr.subject));
+                                                view.set(View::Quest);
+                                            },
+                                            "返回世界地图"
+                                        }
+                                    } else {
+                                        if let Some(next) = next_lesson {
+                                            button {
+                                                class: "w-full py-3.5 rounded-2xl bg-[#58cc02] text-white font-extrabold border-b-4 border-[#46a302]",
+                                                onclick: move |_| start_lesson(next.clone()),
+                                                "下一关：{next.subject.display_name()} · {next.title}"
+                                            }
+                                        } else if !is_review {
+                                            button {
+                                                class: "w-full py-3.5 rounded-2xl bg-[#ff9600] text-white font-extrabold border-b-4 border-[#d67c00]",
+                                                onclick: move |_| {
+                                                    let mut p = progress.write();
+                                                    p.reset();
+                                                    save_progress(current_bank.id, &p);
+                                                    view.set(View::Map);
+                                                },
+                                                "重置进度，从头再挑战"
+                                            }
+                                        }
+                                        button {
+                                            class: "w-full py-3 rounded-2xl bg-slate-100 text-slate-700 font-extrabold",
+                                            onclick: move |_| {
+                                                audio::stop();
                                                 view.set(View::Map);
                                             },
-                                            "重置进度，从头再挑战"
+                                            "返回地图"
                                         }
-                                    }
-                                    button {
-                                        class: "w-full py-3 rounded-2xl bg-slate-100 text-slate-700 font-extrabold",
-                                        onclick: move |_| {
-                                            audio::stop();
-                                            view.set(View::Map);
-                                        },
-                                        "返回地图"
                                     }
                                 }
                             }
