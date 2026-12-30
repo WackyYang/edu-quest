@@ -846,6 +846,21 @@ fn App() -> Element {
                                                                 } else {
                                                                     "w-9 h-9 rounded-xl bg-slate-200 text-slate-500 flex items-center justify-center text-sm font-extrabold shrink-0"
                                                                 };
+                                                                let status_cls = if passed {
+                                                                    "text-[11px] font-extrabold text-emerald-600"
+                                                                } else if unlocked {
+                                                                    "text-[11px] font-extrabold text-[#0284c7]"
+                                                                } else {
+                                                                    "text-[11px] font-extrabold text-slate-400"
+                                                                };
+                                                                let mastery_text = if boss {
+                                                                    None
+                                                                } else {
+                                                                    lesson.as_ref().map(|l| {
+                                                                        let (m, t) = mastery::lesson_progress(&mastery_snapshot, l);
+                                                                        format!("已掌握 {m}/{t}")
+                                                                    })
+                                                                };
                                                                 rsx! {
                                                                     button {
                                                                         key: "node-{node_index}",
@@ -859,12 +874,15 @@ fn App() -> Element {
                                                                         div { class: "flex items-start justify-between gap-2",
                                                                             span { class: "{badge_cls}", if boss { "👑" } else { "{node_index + 1}" } }
                                                                             span {
-                                                                                class: if passed { "text-[11px] font-extrabold text-emerald-600" } else if unlocked { "text-[11px] font-extrabold text-[#0284c7]" } else { "text-[11px] font-extrabold text-slate-400" },
+                                                                                class: "{status_cls}",
                                                                                 if passed { "⭐ 已通过" } else if unlocked { "▶ 可挑战" } else { "🔒 未解锁" }
                                                                             }
                                                                         }
                                                                         div { class: if boss { "text-base font-extrabold text-amber-800 mt-2" } else { "text-base font-extrabold text-slate-800 mt-2" }, "{title}" }
                                                                         div { class: "text-[11px] font-semibold text-slate-500 mt-0.5 line-clamp-2", "{subtitle}" }
+                                                                        if let Some(mt) = mastery_text {
+                                                                            div { class: "mt-1 text-[11px] font-extrabold text-emerald-600", "{mt}" }
+                                                                        }
                                                                         div { class: "mt-2 flex items-center justify-between gap-2 text-[11px] font-extrabold",
                                                                             if let Some(acc) = best {
                                                                                 span { class: "text-amber-600", "最佳 {acc}%" }
