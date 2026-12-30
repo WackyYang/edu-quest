@@ -145,6 +145,9 @@ pub struct Question {
     pub play_after_answer: bool,
     pub payload: QuestionPayload,
     pub explanation: String,
+    /// 可选的错题小提示：答错后与 explanation 一起显示。
+    #[serde(default)]
+    pub mistake_hint: Option<String>,
 }
 
 fn default_lang() -> String {

@@ -202,6 +202,15 @@ impl LessonSession {
         self.advance(false);
     }
 
+    /// 在下一题位置插入一道“再练一道”的同类题，并把它计入本关总题数。
+    pub fn inject_practice(&mut self, question: Question) {
+        self.initial_total += 1;
+        self.queue.push_front(QueuedQuestion {
+            question,
+            is_retry: false,
+        });
+    }
+
     pub fn summary(&self) -> LessonSummary {
         let acc = if self.initial_total == 0 {
             100

@@ -658,6 +658,7 @@ mod tests {
             play_after_answer: true,
             payload,
             explanation: "解析".to_string(),
+            mistake_hint: None,
         }
     }
 
