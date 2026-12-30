@@ -27,7 +27,8 @@
           ],
           "correct_index": 1
         },
-        "explanation": "表示生长、长大时读 zhǎng；表示长短时读 cháng。",
+        "explanation": "“长大”的“长”表示生长、越来越长，读 zhǎng；表示长短时才读 cháng。记窍门：长大用 zhǎng，长短用 cháng。",
+        "mistake_hint": "容易把“长大”读成 cháng dà，记得“长高长大”读 zhǎng。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": true,
@@ -52,7 +53,8 @@
           ],
           "correct_index": 1
         },
-        "explanation": "“音乐”读 yīn yuè；“快乐”读 kuài lè。",
+        "explanation": "“音乐”的“乐”读 yuè；“快乐”的“乐”读 lè。同一个字不同词语读音不同，这叫多音字。记窍门：音乐听 yuè，快乐笑得 lè。",
+        "mistake_hint": "容易把“音乐”读成 yīn lè，记住“乐”在音乐里读 yuè。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": true,
@@ -77,7 +79,8 @@
           ],
           "correct_index": 0
         },
-        "explanation": "“觉得”读 jué de；“睡觉”读 shuì jiào。",
+        "explanation": "“觉得”的“觉”读 jué，表示感觉；“睡觉”的“觉”读 jiào，表示睡眠。记窍门：觉得用 jué，睡觉用 jiào。",
+        "mistake_hint": "常见错误是把“觉得”读成 jué de 之外还混成 jiào，记住睡觉才读 jiào。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": true,
@@ -102,7 +105,8 @@
           ],
           "correct_index": 1
         },
-        "explanation": "“孩子”的“子”读轻声 zi，其他几个词中的“子”读 zǐ。",
+        "explanation": "“孩子”的“子”读轻声 zi，又轻又短。子女、子孙、子夜里的“子”都读原来的 zǐ。记窍门：词尾表人的“子”常读轻声。",
+        "mistake_hint": "别把“孩子”的“子”读成 zǐ，听起来会生硬不自然。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": true,
@@ -127,7 +131,8 @@
           ],
           "correct_index": 2
         },
-        "explanation": "“种子”读 zhǒng zi；表示种植时读 zhòng。",
+        "explanation": "“种子”的“种”是名词，读 zhǒng；表示种植、种树时读 zhòng。记窍门：种子是 zhǒng，种树是 zhòng。",
+        "mistake_hint": "容易把“种子”读成 zhòng zi，名词“种子”读三声 zhǒng。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": true,
@@ -152,7 +157,8 @@
           ],
           "correct_index": 1
         },
-        "explanation": "“还是”读 hái shì；表示归还时读 huán。",
+        "explanation": "“还是”的“还”读 hái，表示仍然；“归还”的“还”读 huán，表示还给别人。记窍门：还有、还是读 hái，还东西读 huán。",
+        "mistake_hint": "容易把“还是”读成 huán shì，记住“仍然”的意思读 hái。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": true,
@@ -180,7 +186,8 @@
           ],
           "correct_index": 0
         },
-        "explanation": "“长大”的“长”读 zhǎng，长大了。"
+        "explanation": "听到的是 zhǎng dà（长大），“长”表示生长，读 zhǎng，不是 cháng。记窍门：长大就是个子往上长，读 zhǎng。",
+        "mistake_hint": "cháng dà 读成了“长度大”，长大应该读 zhǎng dà。"
       },
       {
         "id": "g2s1_py_14",
@@ -198,7 +205,8 @@
           "target_text": "长大",
           "min_score": 60
         },
-        "explanation": "“长大”的“长”读 zhǎng。",
+        "explanation": "跟读“长大”读 zhǎng dà：“长”表示生长，读三声 zhǎng；“大”读四声 dà。记窍门：读一读“我长大了”，感受 zhǎng 的读法。",
+        "mistake_hint": "别读成 cháng dà，长大是生长，读 zhǎng。",
         "prompt_audio_key": "audio/prompt/g2s1_py_14.mp3"
       },
       {
@@ -222,7 +230,8 @@
           ],
           "correct_index": 1
         },
-        "explanation": "“好客”的“好”表示喜欢，读 hào。",
+        "explanation": "“好客”的“好”表示喜欢、爱好，读四声 hào；“好坏”的“好”读三声 hǎo。记窍门：表示喜欢时读 hào，比如爱好、好奇。",
+        "mistake_hint": "容易把“好客”读成 hǎo kè，表示喜欢时读四声 hào。",
         "prompt_audio_key": "audio/prompt/g2s1_py_17.mp3"
       },
       {
@@ -246,7 +255,8 @@
           ],
           "correct_index": 3
         },
-        "explanation": "“漂亮”的“漂”读 piào。",
+        "explanation": "“漂亮”的“漂”读 piào，表示好看；漂流读 piāo，漂白读 piǎo。记窍门：漂亮是好看，所以读四声 piào。",
+        "mistake_hint": "常见错误是把“漂亮”读成 piāo liang，记住漂亮读 piào。",
         "prompt_audio_key": "audio/prompt/g2s1_py_18.mp3"
       }
     ]
@@ -279,7 +289,8 @@
           ],
           "correct_index": 0
         },
-        "explanation": "情读 qíng，与“晴”同音；清读 qīng，请读 qǐng，睛读 jīng。",
+        "explanation": "“晴”读 qíng（二声），和“情”同音。清是 qīng（一声），请是 qǐng（三声），睛是 jīng。记窍门：晴和情都读 qíng，只是偏旁不同。",
+        "mistake_hint": "读音相近但声调不同，清是一声、请是三声，别弄混。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": true,
@@ -304,7 +315,8 @@
           ],
           "correct_index": 1
         },
-        "explanation": "“一”在第四声前变读第二声：一会儿读 yí huìr。",
+        "explanation": "“一”在第四声前面要变读第二声，“会儿”读 huìr 是第四声，所以“一会儿”读 yí huìr。记窍门：一在四声前变二声。",
+        "mistake_hint": "容易读成 yī huìr，单念才读 yī，这里要变调。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": true,
@@ -329,7 +341,8 @@
           ],
           "correct_index": 1
         },
-        "explanation": "“不”在第四声前变读第二声：不对读 bú duì。",
+        "explanation": "“不”在第四声前面变读第二声，“对”读 duì 是第四声，所以“不对”读 bú duì。记窍门：不碰四声就变二声。",
+        "mistake_hint": "很多同学还读 bù duì，记住“不”在四声前要变成二声。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": true,
@@ -354,7 +367,8 @@
           ],
           "correct_index": 0
         },
-        "explanation": "“鹅”的拼音是 é，第一个字母 e 的大写是 E。",
+        "explanation": "音序查字法看拼音 é 的第一个字母 e，大写就是 E。记窍门：音序查字法只取第一个字母，并且写成大写。",
+        "mistake_hint": "别选 O 或 A，音序只看开头字母 e。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": true,
@@ -379,7 +393,8 @@
           ],
           "correct_index": 1
         },
-        "explanation": "“银行”读 yín háng；“行走”读 xíng zǒu。",
+        "explanation": "“银行”的“行”读 háng，和行业有关；“行走”的“行”读 xíng，表示走路。记窍门：银行、一行用 háng，行走用 xíng。",
+        "mistake_hint": "容易把“银行”读成 yín xíng，记住银行读 háng。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": true,
@@ -404,7 +419,8 @@
           ],
           "correct_index": 1
         },
-        "explanation": "音乐读 yīn yuè，快乐读 kuài lè。",
+        "explanation": "音乐读 yīn yuè，“乐”读 yuè；快乐读 kuài lè，“乐”读 lè。记窍门：音乐听 yuè，快乐笑得 lè。",
+        "mistake_hint": "常见混淆是两个“乐”都照一个音读，要按词语意思选。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": true,
@@ -432,7 +448,8 @@
           ],
           "correct_index": 1
         },
-        "explanation": "“音乐”的“乐”读 yuè。"
+        "explanation": "听到的是 yīn yuè（音乐），“乐”读 yuè。míng yuè 是明月，yīn lè 是错误读音。记窍门：音乐里的乐读 yuè。",
+        "mistake_hint": "yīn yuè 和 yīn lè 容易听混，音乐一定读 yuè。"
       },
       {
         "id": "g2s1_py_16",
@@ -450,7 +467,8 @@
           "target_text": "银行",
           "min_score": 60
         },
-        "explanation": "“银行”的“行”读 háng。",
+        "explanation": "跟读“银行”读 yín háng：“行”在这里表示行业，读 háng，不读 xíng。记窍门：存钱取钱的地方叫银行 yín háng。",
+        "mistake_hint": "别把“银行”读成 yín xíng，记住银行读 háng。",
         "prompt_audio_key": "audio/prompt/g2s1_py_16.mp3"
       },
       {
@@ -474,7 +492,8 @@
           ],
           "correct_index": 0
         },
-        "explanation": "“园”和“圆”都读 yuán。",
+        "explanation": "“圆”和“园”都读二声 yuán，读音相同；远读 yuǎn（三声），愿读 yuàn（四声），院读 yuàn。记窍门：圆和园同音，都是 yuán。",
+        "mistake_hint": "远、愿、院声调不同，只有“圆”和“园”完全同音。",
         "prompt_audio_key": "audio/prompt/g2s1_py_19.mp3"
       },
       {
@@ -498,7 +517,8 @@
           ],
           "correct_index": 3
         },
-        "explanation": "“一天”的“一”变读四声，读作 yì tiān。",
+        "explanation": "“一”在一声、二声、三声前变读第四声，“天”是一声，所以“一天”读 yì tiān。记窍门：一不是四声前，变读四声。",
+        "mistake_hint": "容易读成 yī tiān，多读“一天、一年、一起”感受变调。",
         "prompt_audio_key": "audio/prompt/g2s1_py_20.mp3"
       }
     ]
@@ -531,7 +551,8 @@
           ],
           "correct_index": 1
         },
-        "explanation": "杨树、榕树、梧桐树都是树木的名称。",
+        "explanation": "《树之歌》里讲到杨树、榕树、梧桐树，它们都是树木的名称。记窍门：名字里带“树”字，自然就是树木。",
+        "mistake_hint": "别选成花草，杨树、榕树、梧桐树都是高大的树木。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": true,
@@ -556,7 +577,8 @@
           ],
           "correct_index": 0
         },
-        "explanation": "蜻蜓、蝴蝶、孔雀都是动物的名称。",
+        "explanation": "蜻蜓、蝴蝶、孔雀都是动物的名字，一个会飞，一个会舞，一个会开屏。记窍门：会动的生物多半是动物。",
+        "mistake_hint": "孔雀是动物不是植物，别因为它羽毛漂亮就当花草。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": true,
@@ -581,7 +603,8 @@
           ],
           "correct_index": 0
         },
-        "explanation": "“四季”就是春、夏、秋、冬四个季节。",
+        "explanation": "“四季”就是春、夏、秋、冬四个季节：春天花开，夏天炎热，秋天丰收，冬天飘雪。记窍门：春夏秋冬，一年转一圈。",
+        "mistake_hint": "“东西南北”是方向，“早中晚”是一天，别选错。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": true,
@@ -606,7 +629,8 @@
           ],
           "correct_index": 0
         },
-        "explanation": "鱼是长条形的，用“一条鱼”。",
+        "explanation": "鱼是长长的、一条一条的，所以用“一条鱼”。朵数花，本数书，座数房子。记窍门：细长的鱼用“条”。",
+        "mistake_hint": "别用“只”或“朵”来数鱼，鱼常说一条鱼。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": true,
@@ -633,7 +657,8 @@
             0
           ]
         },
-        "explanation": "按“谁 + 在哪里 + 做什么”的顺序：小蝌蚪在池塘里游来游去。",
+        "explanation": "先说“谁”——小蝌蚪，再说“在哪里”——在池塘里，最后说“做什么”——游来游去。记窍门：谁 + 在哪里 + 做什么。",
+        "mistake_hint": "别把“游来游去”放前面，动作要放在地点后。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": true,
@@ -658,7 +683,8 @@
           ],
           "correct_index": 0
         },
-        "explanation": "蒲公英的种子像小降落伞，靠风把种子吹到远方。",
+        "explanation": "蒲公英的种子像一把把小降落伞，风一吹就飘到远方，所以靠风传播种子。记窍门：风一吹，蒲公英的小伞就飞起来。",
+        "mistake_hint": "蒲公英不是靠动物皮毛或水，它靠风把小伞吹走。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": true,
@@ -686,7 +712,8 @@
           ],
           "correct_index": 0
         },
-        "explanation": "听到的是“梧桐树”，它是《树之歌》里的树木。"
+        "explanation": "听到的是“梧桐树”，它是《树之歌》里介绍的一种高大树木。记窍门：梧桐叶子大，秋天变黄。",
+        "mistake_hint": "“蒲公英、小蝌蚪、向日葵”读音差别大，听清“梧桐”两个字。"
       },
       {
         "id": "g2s1_zh_15",
@@ -709,7 +736,8 @@
           ],
           "correct_index": 0
         },
-        "explanation": "一棵大树，树常用量词“棵”。",
+        "explanation": "树要一棵一棵数，所以用“一棵大树”。只数小动物，条数长的东西，本数书。记窍门：树木用“棵”，小草也用“棵”。",
+        "mistake_hint": "别用“只”或“条”来数树，树用“棵”。",
         "prompt_audio_key": "audio/prompt/g2s1_zh_15.mp3"
       },
       {
@@ -736,7 +764,8 @@
             0
           ]
         },
-        "explanation": "连起来是“蜜蜂在花丛中采蜜”。",
+        "explanation": "先说“谁”——蜜蜂，再说“在哪里”——在花丛中，最后说“做什么”——采蜜。连起来是“蜜蜂在花丛中采蜜”。记窍门：谁、在哪里、做什么。",
+        "mistake_hint": "别把“采蜜”排在最前，动作要放在地点后面。",
         "prompt_audio_key": "audio/prompt/g2s1_zh_16.mp3"
       },
       {
@@ -760,7 +789,8 @@
           ],
           "correct_index": 0
         },
-        "explanation": "“一边……一边……”表示两个动作同时进行。",
+        "explanation": "“一边……一边……”表示两个动作同时做，比如一边唱歌一边跳舞。记窍门：一边加一边，两件事一起干。",
+        "mistake_hint": "它不表示先后，是同时进行，别选“先后发生”。",
         "prompt_audio_key": "audio/prompt/g2s1_zh_17.mp3"
       }
     ]
@@ -795,7 +825,8 @@
             0
           ]
         },
-        "explanation": "《登鹳雀楼》诗句：白日依山尽。",
+        "explanation": "《登鹳雀楼》第一句是“白日依山尽”：太阳靠着山慢慢落下去了。记窍门：先写白日，再写依山，最后写山尽。",
+        "mistake_hint": "别把“山尽”排前面，诗句顺序是白日、依、山尽。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": true,
@@ -820,7 +851,8 @@
           ],
           "correct_index": 0
         },
-        "explanation": "“飞流直下三千尺，疑是银河落九天。”",
+        "explanation": "《望庐山瀑布》名句“飞流直下三千尺，疑是银河落九天”，把瀑布比作银河。记窍门：瀑布像天上的银河流下来。",
+        "mistake_hint": "“低头思故乡”来自《静夜思》，“处处闻啼鸟”来自《春晓》，别搞混。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": true,
@@ -845,7 +877,8 @@
           ],
           "correct_index": 0
         },
-        "explanation": "句子把稻谷比作黄金，是比喻。",
+        "explanation": "“谷像黄金粒粒香”把成熟的稻谷比作金黄的黄金，是比喻的修辞手法。记窍门：看到“像”字，往往就是比喻。",
+        "mistake_hint": "这是把谷子比作黄金，不是拟人或夸张。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": true,
@@ -872,7 +905,8 @@
             0
           ]
         },
-        "explanation": "按“什么样的 + 什么 + 像什么”的顺序：弯弯的月亮像小船。",
+        "explanation": "先说“什么样的”——弯弯的，再说“什么”——月亮，最后说“像什么”——像小船。记窍门：形容词放前，比喻放在最后。",
+        "mistake_hint": "别把“像小船”排前面，要先说月亮再打比方。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": true,
@@ -897,7 +931,8 @@
           ],
           "correct_index": 1
         },
-        "explanation": "《敕勒歌》描写的是辽阔的草原风光。",
+        "explanation": "《敕勒歌》写“天苍苍，野茫茫，风吹草低见牛羊”，描绘的是辽阔的草原风光。记窍门：天高野阔见牛羊，就是草原。",
+        "mistake_hint": "江南水乡写小桥流水，海边有海浪，别和草原弄混。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": true,
@@ -922,7 +957,8 @@
           ],
           "correct_index": 1
         },
-        "explanation": "这是在提问，句末要用问号。",
+        "explanation": "“你今年几岁了”是在提出问题，句末要用问号“？”。记窍门：问句句末用问号，感叹句才用感叹号。",
+        "mistake_hint": "容易随手写句号，问问题一定要用问号。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": true,
@@ -950,7 +986,8 @@
           ],
           "correct_index": 0
         },
-        "explanation": "听到的是“白日依山尽”，出自《登鹳雀楼》。"
+        "explanation": "听到的是“白日依山尽”，出自王之涣的《登鹳雀楼》，写太阳落山。记窍门：白日依山尽，黄河入海流，两句连着记。",
+        "mistake_hint": "“黄河入海流、欲穷千里目、更上一层楼”是后三句，听清第一句。"
       },
       {
         "id": "g2s1_zh_18",
@@ -974,7 +1011,8 @@
             0
           ]
         },
-        "explanation": "《登鹳雀楼》中这一句是“黄河入海流”。",
+        "explanation": "《登鹳雀楼》第二句是“黄河入海流”，写滔滔黄河奔向大海。记窍门：上一句白日依山尽，下一句黄河入海流。",
+        "mistake_hint": "别把“入海流”放前面，诗句顺序是黄河、入海流。",
         "prompt_audio_key": "audio/prompt/g2s1_zh_18.mp3"
       },
       {
@@ -998,7 +1036,8 @@
           ],
           "correct_index": 0
         },
-        "explanation": "“日照香炉生紫烟”的下一句是“遥看瀑布挂前川”。",
+        "explanation": "《望庐山瀑布》第一句“日照香炉生紫烟”，下一句是“遥看瀑布挂前川”，写远远看瀑布像挂在山前。记窍门：日照香炉生紫烟，遥看瀑布挂前川。",
+        "mistake_hint": "“飞流直下三千尺”是第三句，“疑是银河落九天”是最后一句。",
         "prompt_audio_key": "audio/prompt/g2s1_zh_19.mp3"
       },
       {
@@ -1025,7 +1064,8 @@
             0
           ]
         },
-        "explanation": "连起来是“天上的星星一闪一闪”。",
+        "explanation": "先说“哪里的什么”——天上的星星，再说“它怎么样”——一闪一闪。连起来是“天上的星星一闪一闪”。记窍门：先说事物，再说样子。",
+        "mistake_hint": "别把“一闪一闪”放前面，描述要跟在星星后面。",
         "prompt_audio_key": "audio/prompt/g2s1_zh_20.mp3"
       }
     ]
@@ -1058,7 +1098,8 @@
           ],
           "correct_index": 1
         },
-        "explanation": "grandma 是“奶奶/外婆”，grandpa 是“爷爷/外公”。",
+        "explanation": "grandma 是“奶奶或外婆”，grandpa 是“爷爷或外公”，aunt 是阿姨或姑姑。记窍门：ma 像妈妈，grandma 是妈妈的妈妈那一辈。",
+        "mistake_hint": "grandma 和 grandpa 只差最后一个字母，ma 是奶奶，pa 是爷爷。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": true,
@@ -1083,7 +1124,8 @@
           ],
           "correct_index": 0
         },
-        "explanation": "brother 指哥哥或弟弟，sister 指姐姐或妹妹。",
+        "explanation": "brother 指哥哥或弟弟，sister 指姐姐或妹妹。He 是“他”，所以指男性。记窍门：brother 里有 bro，像兄弟。",
+        "mistake_hint": "别选成姐姐妹妹，brother 是男孩，sister 才是女孩。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": true,
@@ -1114,7 +1156,8 @@
             4
           ]
         },
-        "explanation": "英语句子顺序：She is my good friend.",
+        "explanation": "英语句子顺序：She（她）+ is（是）+ my（我的）+ good（好的）+ friend（朋友）。记窍门：She is 开头，形容词 good 放在名词 friend 前。",
+        "mistake_hint": "别把 good 放到 friend 后面，形容词要放在名词前面。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": true,
@@ -1139,7 +1182,8 @@
           ],
           "correct_index": 1
         },
-        "explanation": "teacher 是“老师”，student 是“学生”。",
+        "explanation": "teacher 是“老师”，student 是“学生”，doctor 是“医生”，driver 是“司机”。记窍门：teach 是教，加 -er 就是教书的人。",
+        "mistake_hint": "teacher 是老师，student 是学生，别把两者弄反。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": true,
@@ -1164,7 +1208,8 @@
           ],
           "correct_index": 0
         },
-        "explanation": "This is ... 用来介绍身边的人，friend 是“朋友”。",
+        "explanation": "This is my friend. 意思是“这是我的朋友。”：This 这，is 是，my 我的，friend 朋友。记窍门：介绍别人就用 This is my...",
+        "mistake_hint": "别选“这是我的妈妈”，friend 是朋友，不是妈妈。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": true,
@@ -1193,7 +1238,8 @@
             2
           ]
         },
-        "explanation": "英语句子顺序：I love my family.",
+        "explanation": "英语句子顺序：I（我）+ love（爱）+ my（我的）+ family（家人）。记窍门：I love 开头，my 放在 family 前面。",
+        "mistake_hint": "别把 love 放最后，英语是“我爱我的家人”，动词在家人前。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": true,
@@ -1221,7 +1267,8 @@
           ],
           "correct_index": 2
         },
-        "explanation": "听到的是 grandma（奶奶），grandpa 是爷爷，aunt 是阿姨/姑姑。"
+        "explanation": "听到的是 grandma（奶奶）。grandpa 是爷爷，mother 是妈妈，aunt 是阿姨。记窍门：grandma 结尾是 /mɑː/，像喊“妈”。",
+        "mistake_hint": "grandma 和 grandpa 只差结尾，听清 ma 和 pa。"
       },
       {
         "id": "g2s1_en_14",
@@ -1239,7 +1286,8 @@
           "target_text": "She is my good friend.",
           "min_score": 60
         },
-        "explanation": "She is my good friend. 意思是“她是我的好朋友”，friend 读 /frend/。",
+        "explanation": "跟读 She is my good friend. 意思是“她是我的好朋友”。She 读 /ʃiː/，friend 读 /frend/。记窍门：friend 的 ie 发 /e/，末尾是 /nd/。",
+        "mistake_hint": "friend 的 ie 发 /e/，不是 /iː/，读成“弗兰德”。",
         "prompt_audio_key": "audio/prompt/g2s1_en_14.mp3"
       },
       {
@@ -1263,7 +1311,8 @@
           ],
           "correct_index": 0
         },
-        "explanation": "aunt 的意思是“阿姨/姑姑”。",
+        "explanation": "aunt 是“阿姨或姑姑”，是爸爸妈妈的姐妹；uncle 是叔叔或舅舅。记窍门：aunt 开头 au，像中文“阿姨”的“阿”。",
+        "mistake_hint": "aunt 和 uncle 都是亲戚，aunt 是女性，uncle 是男性。",
         "prompt_audio_key": "audio/prompt/g2s1_en_17.mp3"
       },
       {
@@ -1287,7 +1336,8 @@
           ],
           "correct_index": 0
         },
-        "explanation": "This is my sister. 的意思是“这是我的姐姐/妹妹。”。",
+        "explanation": "This is my sister. 意思是“这是我的姐姐/妹妹。”：sister 指家里的女孩。记窍门：sister 和 brother 相对，一个是姐妹，一个是兄弟。",
+        "mistake_hint": "别选“哥哥/弟弟”，那是 brother。",
         "prompt_audio_key": "audio/prompt/g2s1_en_18.mp3"
       }
     ]
@@ -1320,7 +1370,8 @@
           ],
           "correct_index": 0
         },
-        "explanation": "hand 是“手”，foot 是“脚”。",
+        "explanation": "hand 是“手”，foot 是“脚”，head 是“头”，ear 是“耳朵”。记窍门：hand 里的 a 像张开的五指。",
+        "mistake_hint": "hand 和 head 拼写、读音都像，hand 是手，head 是头。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": true,
@@ -1345,7 +1396,8 @@
           ],
           "correct_index": 1
         },
-        "explanation": "mouth 是“嘴巴”，nose 是“鼻子”，eye 是“眼睛”。",
+        "explanation": "mouth 是“嘴巴”，nose 是“鼻子”，eye 是“眼睛”，hair 是“头发”。记窍门：mouth 是吃东西、说话的地方。",
+        "mistake_hint": "mouth 的 ou 读 /aʊ/，th 要咬舌，别和 nose 记混。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": true,
@@ -1370,7 +1422,8 @@
           ],
           "correct_index": 0
         },
-        "explanation": "clap 是“拍”，hands 是“手”，所以是“拍拍手”。",
+        "explanation": "Clap 是“拍”，hands 是“手”，Clap your hands. 就是“拍拍手”。记窍门：clap 的 cl 像拍手“啪啪”的声音。",
+        "mistake_hint": "“跺跺脚”是 Stamp your feet.，别把拍手和跺脚弄混。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": true,
@@ -1397,7 +1450,8 @@
             2
           ]
         },
-        "explanation": "祈使句以动词开头：Wash your hands.",
+        "explanation": "祈使句用动词开头：Wash（洗）+ your（你的）+ hands（手）。记窍门：叫别人做动作，动词放最前面，句末用句号。",
+        "mistake_hint": "别把 your 放前面，祈使句先说动词 Wash。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": true,
@@ -1422,7 +1476,8 @@
           ],
           "correct_index": 1
         },
-        "explanation": "foot 的复数是不规则变化：feet。",
+        "explanation": "foot 的复数是不规则变化，变成 feet：一只脚 foot，两只脚 feet。记窍门：oo 变 ee，foot → feet。",
+        "mistake_hint": "别按规则加 s 写成 foots，foot 的复数是 feet。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": true,
@@ -1447,7 +1502,8 @@
           ],
           "correct_index": 1
         },
-        "explanation": "see 是“看”，用眼睛看，所以填 eyes。",
+        "explanation": "see 是“看”，看东西要用眼睛 eyes，所以填 eyes。ears 用来听，hands 用来拿，feet 用来走。记窍门：看东西用 eyes。",
+        "mistake_hint": "ears 是耳朵，别填成 ears，看东西要用眼睛。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": true,
@@ -1475,7 +1531,8 @@
           ],
           "correct_index": 0
         },
-        "explanation": "听到的是 hand（手），foot 是脚，head 是头，ear 是耳朵。"
+        "explanation": "听到的是 hand（手）。foot 是脚，head 是头，ear 是耳朵。记窍门：hand 读 /hænd/，结尾的 /d/ 轻轻带出。",
+        "mistake_hint": "hand 和 head 读音很像，听清元音 /æ/ 和 /e/。"
       },
       {
         "id": "g2s1_en_16",
@@ -1493,7 +1550,8 @@
           "target_text": "Clap your hands.",
           "min_score": 60
         },
-        "explanation": "Clap your hands. 意思是“拍拍手”，hands 是 hand 的复数。",
+        "explanation": "跟读 Clap your hands. 意思是“拍拍手”。hands 是 hand 的复数，末尾读 /dz/，句末用降调。记窍门：拍手时 hands 要带复数 s。",
+        "mistake_hint": "hands 的 s 要读出 /z/，别只说 hand。",
         "prompt_audio_key": "audio/prompt/g2s1_en_16.mp3"
       },
       {
@@ -1517,7 +1575,8 @@
           ],
           "correct_index": 0
         },
-        "explanation": "ear 的意思是“耳朵”。",
+        "explanation": "ear 是“耳朵”，我们用它听声音；eye 是眼睛，nose 是鼻子，hand 是手。记窍门：ear 加 h 就是 hear（听）。",
+        "mistake_hint": "ear 和 eye 都是身体部位，听声音的是耳朵 ear。",
         "prompt_audio_key": "audio/prompt/g2s1_en_19.mp3"
       },
       {
@@ -1541,7 +1600,8 @@
           ],
           "correct_index": 0
         },
-        "explanation": "Stamp your feet. 的意思是“跺跺脚”。",
+        "explanation": "Stamp 是“跺”，feet 是“脚”的复数，Stamp your feet. 就是“跺跺脚”。记窍门：跺脚用脚，feet 是脚。",
+        "mistake_hint": "“拍拍手”是 Clap your hands.，别和跺脚弄混。",
         "prompt_audio_key": "audio/prompt/g2s1_en_20.mp3"
       }
     ]
@@ -1574,7 +1634,8 @@
           ],
           "correct_index": 2
         },
-        "explanation": "个位 6 + 8 = 14，写 4 进 1；十位 3 + 2 + 1 = 6，所以是 64。",
+        "explanation": "个位 6 + 8 = 14，写 4 向十位进 1；十位 3 + 2 + 1 = 6，所以 36 + 28 = 64。记窍门：个位满十就向十位进一。",
+        "mistake_hint": "别忘把进位的 1 加到十位，否则会算成 54 或 62。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": false,
@@ -1599,7 +1660,8 @@
           ],
           "correct_index": 0
         },
-        "explanation": "个位 12 - 8 = 4，十位 6 - 3 = 3，所以是 34。",
+        "explanation": "个位 2 不够减 8，向十位借 1，12 - 8 = 4；十位借走 1 后剩 6，6 - 3 = 3，所以是 34。记窍门：个位不够减，先借一当十。",
+        "mistake_hint": "借位后十位要少 1，别用 7 - 3 算出 44。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": false,
@@ -1623,7 +1685,8 @@
           ],
           "answer": 27
         },
-        "explanation": "45 - 18：个位 15 - 8 = 7，十位 3 - 1 = 2，所以是 27。",
+        "explanation": "个位 5 不够减 8，向十位借 1 变成 15，15 - 8 = 7；十位 4 借走 1 剩 3，3 - 1 = 2，所以是 27。记窍门：退位减法，个位借十来减。",
+        "mistake_hint": "十位借走 1 后要用 3 减 1，别忘退位而算出 37。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": false,
@@ -1648,7 +1711,8 @@
           ],
           "correct_index": 0
         },
-        "explanation": "个位满十，写 3 向十位进 1；十位 4 + 2 + 1 = 7，结果是 73。",
+        "explanation": "个位 6 + 7 = 13，满十要向十位进 1，个位写 3；十位 4 + 2 + 1 = 7，结果是 73。记窍门：满十进一，写个位进十位。",
+        "mistake_hint": "别写成“个位写 1，进 3”，满十是进 1，个位写 3。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": false,
@@ -1673,7 +1737,8 @@
           ],
           "correct_index": 1
         },
-        "explanation": "26 + 24 = 50，其他算式的结果分别是 51、45、49。",
+        "explanation": "逐题算：25 + 26 = 51，26 + 24 = 50，30 + 15 = 45，24 + 25 = 49。只有 26 + 24 等于 50。记窍门：个位凑十，2 + 8 之类的要看清楚。",
+        "mistake_hint": "26 + 24 个位 6 + 4 = 10，满十进一，别漏掉进位。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": false,
@@ -1698,7 +1763,8 @@
           ],
           "correct_index": 0
         },
-        "explanation": "个位 14 - 6 = 8，十位 4 - 2 = 2，所以是 28。",
+        "explanation": "个位 4 不够减 6，向十位借 1 变成 14，14 - 6 = 8；十位 5 借走 1 剩 4，4 - 2 = 2，所以是 28。记窍门：个位不够减，借十再减。",
+        "mistake_hint": "十位借走 1 要减掉，别算出 38。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": false,
@@ -1726,7 +1792,8 @@
           ],
           "correct_index": 2
         },
-        "explanation": "36 + 28 = 64，个位 6 + 8 = 14，向十位进 1。"
+        "explanation": "听到的是 36 + 28：个位 6 + 8 = 14，写 4 进 1；十位 3 + 2 + 1 = 6，所以答案是 64。记窍门：满十进一，别忘加进位。",
+        "mistake_hint": "别把进位的 1 漏掉，漏掉会得到 54。"
       },
       {
         "id": "g2s1_ma_15",
@@ -1749,7 +1816,8 @@
           ],
           "correct_index": 2
         },
-        "explanation": "个位 7 + 5 = 12，写 2 进 1；十位 4 + 3 + 1 = 8，结果是 82。",
+        "explanation": "个位 7 + 5 = 12，写 2 进 1；十位 4 + 3 + 1 = 8，所以 47 + 35 = 82。记窍门：个位满十进一，十位加上进位。",
+        "mistake_hint": "进位的 1 要加到十位，否则会算成 72。",
         "prompt_audio_key": "audio/prompt/g2s1_ma_15.mp3"
       },
       {
@@ -1773,7 +1841,8 @@
           ],
           "answer": 82
         },
-        "explanation": "63 + 19 = 82，一共有 82 棵苹果树。",
+        "explanation": "个位 3 + 9 = 12，写 2 进 1；十位 6 + 1 + 1 = 8，所以 63 + 19 = 82。记窍门：个位满十，向十位进一。",
+        "mistake_hint": "十位是 6 + 1 + 1，别只算 6 + 1 得到 72。",
         "prompt_audio_key": "audio/prompt/g2s1_ma_16.mp3"
       },
       {
@@ -1797,7 +1866,8 @@
           ],
           "correct_index": 0
         },
-        "explanation": "个位 11 - 6 = 5，十位 7 - 4 = 3，结果是 35。",
+        "explanation": "个位 1 不够减 6，向十位借 1 变成 11，11 - 6 = 5；十位 8 借走 1 剩 7，7 - 4 = 3，所以 81 - 46 = 35。记窍门：退位减法先借十。",
+        "mistake_hint": "借位后十位剩 7，别用 8 - 4 算成 45。",
         "prompt_audio_key": "audio/prompt/g2s1_ma_17.mp3"
       }
     ]
@@ -1830,7 +1900,8 @@
           ],
           "correct_index": 2
         },
-        "explanation": "乘法口诀“三四十二”，所以 3 × 4 = 12。",
+        "explanation": "乘法口诀“三四十二”，意思是 3 个 4 相加：4 + 4 + 4 = 12，所以 3 × 4 = 12。记窍门：三四十二，乘法口诀要背熟。",
+        "mistake_hint": "别把 3 × 4 当成 3 + 4 = 7，乘法是几个数相加。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": false,
@@ -1855,7 +1926,8 @@
           ],
           "correct_index": 1
         },
-        "explanation": "“二五一十”就是 2 个 5 相加，写成 2 × 5 = 10。",
+        "explanation": "口诀“二五一十”表示 2 个 5 相加等于 10，写成乘法算式就是 2 × 5 = 10。记窍门：口诀里两个数相乘，结果是后面的数。",
+        "mistake_hint": "别选加法 2 + 5 = 7，口诀“二五一十”说的是乘法。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": false,
@@ -1879,7 +1951,8 @@
           ],
           "answer": 12
         },
-        "explanation": "求 3 个 4 是多少，用乘法：4 × 3 = 12。",
+        "explanation": "每个篮子 4 个苹果，3 个篮子就是 3 个 4，用乘法 4 × 3 = 12，口诀“三四十二”。记窍门：求几个相同加数的和用乘法。",
+        "mistake_hint": "别用 4 + 3 = 7，3 个篮子要算 3 个 4。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": false,
@@ -1904,7 +1977,8 @@
           ],
           "correct_index": 2
         },
-        "explanation": "乘法口诀“四四十六”，所以 4 × 4 = 16。",
+        "explanation": "口诀“四四十六”，4 × 4 表示 4 个 4 相加：4 + 4 + 4 + 4 = 16。记窍门：四四十六要背牢。",
+        "mistake_hint": "别把 4 × 4 算成 4 + 4 = 8，乘法是 4 个 4 相加。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": false,
@@ -1929,7 +2003,8 @@
           ],
           "correct_index": 1
         },
-        "explanation": "3 × 5 = 15，所以 15 ÷ 3 = 5。",
+        "explanation": "口诀“三五十五”告诉我们 3 × 5 = 15，反过来 15 ÷ 3 = 5。记窍门：除法是乘法的逆运算，想口诀求商。",
+        "mistake_hint": "别选 3，用“三五十五”想 3 乘几得 15，答案是 5。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": false,
@@ -1954,7 +2029,8 @@
           ],
           "correct_index": 2
         },
-        "explanation": "求 4 个 5 是多少，用乘法：5 × 4 = 20。",
+        "explanation": "每天读 5 页，4 天就是 4 个 5，用乘法 5 × 4 = 20，口诀“四五二十”。记窍门：每天一样多，求总数用乘法。",
+        "mistake_hint": "别用 5 + 4 = 9，4 天要算 4 个 5。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": false,
@@ -1982,7 +2058,8 @@
           ],
           "correct_index": 2
         },
-        "explanation": "3 × 4 = 12，口诀“三四十二”。"
+        "explanation": "听到的是 3 × 4，口诀“三四十二”，所以等于 12。记窍门：3 个 4 相加就是 12。",
+        "mistake_hint": "别听成 3 + 4 算成 7，乘法口诀要听清。"
       },
       {
         "id": "g2s1_ma_18",
@@ -2005,7 +2082,8 @@
           ],
           "correct_index": 2
         },
-        "explanation": "4 个 5 相加是 20，4 × 5 = 20。",
+        "explanation": "4 × 5 表示 4 个 5 相加：5 + 5 + 5 + 5 = 20。记窍门：四五二十，口诀要记熟。",
+        "mistake_hint": "别算成 4 + 5 = 9 或 15，四五二十。",
         "prompt_audio_key": "audio/prompt/g2s1_ma_18.mp3"
       },
       {
@@ -2029,7 +2107,8 @@
           ],
           "answer": 10
         },
-        "explanation": "5 × 2 = 10，一共有 10 个桃子。",
+        "explanation": "每盘 5 个桃子，2 盘就是 2 个 5，5 × 2 = 10，口诀“二五一十”。记窍门：两盘一样多，用乘法。",
+        "mistake_hint": "别用 5 + 2 = 7，2 盘是 2 个 5。",
         "prompt_audio_key": "audio/prompt/g2s1_ma_19.mp3"
       },
       {
@@ -2053,7 +2132,8 @@
           ],
           "correct_index": 1
         },
-        "explanation": "口诀“四五二十”表示 4 × 5 = 20。",
+        "explanation": "口诀“四五二十”表示 4 和 5 相乘得 20，乘法算式是 4 × 5 = 20。记窍门：口诀前两字是乘数，后是积。",
+        "mistake_hint": "别选 5 × 5 = 25，那是“五五二十五”。",
         "prompt_audio_key": "audio/prompt/g2s1_ma_20.mp3"
       }
     ]

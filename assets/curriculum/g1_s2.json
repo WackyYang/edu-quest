@@ -42,7 +42,8 @@
           "answer_final": "en",
           "answer_tone": 2
         },
-        "explanation": "“门”读二声（阳平），声母 m，韵母 en，合起来是 mén。",
+        "explanation": "“门”读二声 mén，声音往上扬。声母是 m，韵母是前鼻音 en，声调标在 e 上。记口诀：二声上扬像爬坡。",
+        "mistake_hint": "前鼻音 en 舌尖要顶住上牙龈，别读成后鼻音 eng。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": true,
@@ -67,7 +68,8 @@
           ],
           "correct_index": 1
         },
-        "explanation": "“风”是后鼻音，读 fēng，韵母是 eng。",
+        "explanation": "“风”读后鼻音 fēng，韵母是 eng，要经过鼻子发音。fēn 是“分”，韵母是前鼻音 en。记窍门：风从鼻子出，后鼻音 eng。",
+        "mistake_hint": "常见错误是读成 fēn，把“风”和“分”混在一起。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": true,
@@ -107,7 +109,8 @@
           "answer_final": "in",
           "answer_tone": 2
         },
-        "explanation": "“林”读 lín，声母 l，前鼻韵母 in，读二声。",
+        "explanation": "“林”读二声 lín：声母是 l，韵母是前鼻音 in，声音往上扬。两棵树并排就是“林”。记口诀：前鼻音 in 舌尖抵住上牙龈。",
+        "mistake_hint": "别把 lín 读成后鼻音 líng，那是“铃”的音。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": true,
@@ -132,7 +135,8 @@
           ],
           "correct_index": 1
         },
-        "explanation": "“星”读 xīng，韵母是后鼻音 ing。",
+        "explanation": "“星”读后鼻音 xīng，韵母是 ing。xīn 是“新”，韵母是前鼻音 in；xīg 少了 n，不是正确的拼音。记窍门：星星在天上亮晶晶，后鼻音 ing。",
+        "mistake_hint": "xīn 和 xīng 极易混，“星”要带上后鼻音 g。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": true,
@@ -157,7 +161,8 @@
           ],
           "correct_index": 1
         },
-        "explanation": "si 是整体认读音节，不用拼读，直接读出来。",
+        "explanation": "si 是整体认读音节，要一口读出来，不能拆开拼。ba、ma、ge 都是要拼的两拼音节。记窍门：zi、ci、si 这一组都是整体认读。",
+        "mistake_hint": "很多同学看到 si 会去拼 s-i，整体认读音节直接读。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": true,
@@ -197,7 +202,8 @@
           "answer_final": "un",
           "answer_tone": 1
         },
-        "explanation": "“春”读一声，声母 ch，韵母 un，合起来是 chūn。",
+        "explanation": "“春”读一声 chūn：声母是翘舌音 ch，韵母是 un，声调平平地标在 u 上。记窍门：春天到来，chūn 的一声要读平。",
+        "mistake_hint": "ch 是翘舌音，别读成平舌的 cūn；也别把声调标到别处。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": true,
@@ -225,7 +231,8 @@
           ],
           "correct_index": 0
         },
-        "explanation": "听到的是 mén（门），前鼻韵母 en。"
+        "explanation": "听到的是 mén（门），声母 m，韵母是前鼻音 en，二声往上扬。mēn 是一声，mín 韵母不同。记窍门：门字读二声，尾音在鼻尖。",
+        "mistake_hint": "前鼻音 en 要收住舌尖，别听成后鼻音 méng。"
       },
       {
         "id": "g1s2_py_14",
@@ -243,7 +250,8 @@
           "target_text": "春天",
           "min_score": 60
         },
-        "explanation": "春天读 chūn tiān，注意 chūn 是翘舌音。",
+        "explanation": "跟读“春天”读 chūn tiān：chūn 是翘舌音 ch 加 un，一声平平；tiān 是三拼音节 t-i-ān，一声。记窍门：春天来了，chūn 要读得又平又清楚。",
+        "mistake_hint": "chūn 易读成平舌的 cūn，翘舌要记得舌尖上卷。",
         "prompt_audio_key": "audio/prompt/g1s2_py_14.mp3"
       },
       {
@@ -282,7 +290,8 @@
           "answer_final": "in",
           "answer_tone": 1
         },
-        "explanation": "“心”读一声，声母 x，前鼻韵母 in，合起来是 xīn。",
+        "explanation": "“心”读一声 xīn：声母是 x，韵母是前鼻音 in，声调横线标在 i 上。记窍门：心在胸口，读音短促，前鼻音收在舌尖。",
+        "mistake_hint": "xīn 不要读成 xīng，“心”是前鼻音，没有后鼻音 g。",
         "prompt_audio_key": "audio/prompt/g1s2_py_17.mp3"
       },
       {
@@ -321,7 +330,8 @@
           "answer_final": "ang",
           "answer_tone": 1
         },
-        "explanation": "“帮”读一声，声母 b，后鼻韵母 ang，合起来是 bāng。",
+        "explanation": "“帮”读一声 bāng：声母是 b，韵母是后鼻音 ang，声调标在 a 上。记窍门：后鼻音 ang 嘴巴张大，声音从鼻子出来。",
+        "mistake_hint": "别把 bāng 读成前鼻音 bān，后鼻音要带 ang。",
         "prompt_audio_key": "audio/prompt/g1s2_py_18.mp3"
       }
     ]
@@ -354,7 +364,8 @@
           ],
           "correct_index": 1
         },
-        "explanation": "花 huā 由声母 h、介母 u 和韵母 a 组成，声母是 h。",
+        "explanation": "“花”读 huā，是三拼音节，由声母 h、介母 u、韵母 a 组成。声母在最前面，所以是 h。记窍门：三拼音节声母、介母、韵母排队站。",
+        "mistake_hint": "容易把介母 u 当声母，声母是开头的 h。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": true,
@@ -379,7 +390,8 @@
           ],
           "correct_index": 1
         },
-        "explanation": "“家”读 jiā，声母 j，介母 i，韵母 a。",
+        "explanation": "“家”读 jiā，是 j-i-ā 组成的三拼音节，声调标在 a 上。jā 少了介母 i，jīa 位置写错了。记窍门：介母 i 站在声母和韵母中间。",
+        "mistake_hint": "别漏掉中间的 i，写成 jā 就不对了。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": true,
@@ -404,7 +416,8 @@
           ],
           "correct_index": 0
         },
-        "explanation": "“水”读 shuǐ。i、u 并列时，声调标在后面的字母上，所以标在 i 上。",
+        "explanation": "“水”读 shuǐ，声母是翘舌音 sh。i 和 u 并列时，声调标在后面的字母 i 上，所以写作 shuǐ。记口诀：i、u 并列标在后。",
+        "mistake_hint": "常见错误是写成 shǔi，把声调标到了 u 上。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": true,
@@ -429,7 +442,8 @@
           ],
           "correct_index": 0
         },
-        "explanation": "音序查字法看拼音的第一个字母，chūn 的第一个字母是 c，大写为 C。",
+        "explanation": "音序查字法先看音节 chūn 的第一个字母 c，再写成大写 C。记窍门：音序查字法只取拼音的第一个字母，并且要大写。",
+        "mistake_hint": "别取第二个字母 h 或韵母，音序只看第一个字母。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": true,
@@ -454,7 +468,8 @@
           ],
           "correct_index": 0
         },
-        "explanation": "j、q、x、y 和 ü 相拼时，ü 上的两点要省略，写成 yue。",
+        "explanation": "j、q、x、y 和 ü 相拼时，ü 上的两点要省略不写，所以“月”写作 yuè。记口诀：小 ü 见到 j、q、x、y，擦掉眼泪笑嘻嘻。",
+        "mistake_hint": "不少同学会把 yuè 写成 yüè，记住见了 y 要去掉两点。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": true,
@@ -479,7 +494,8 @@
           ],
           "correct_index": 1
         },
-        "explanation": "“云”读 yún，声调符号向上扬，是第二声。",
+        "explanation": "“云”读 yún，声调符号往上扬，是第二声。记窍门：二声像爬上云朵的小山坡，声音往上走。",
+        "mistake_hint": "容易把 yún 当成三声，记住“云”读起来是往上升的。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": true,
@@ -507,7 +523,8 @@
           ],
           "correct_index": 0
         },
-        "explanation": "听到的是 huā（花），声母 h、介母 u、韵母 a。"
+        "explanation": "听到的是 huā（花），声母 h、介母 u、韵母 a，是一声。hā 少了介母 u，huá 是二声。记窍门：三拼音节中间的 u 要滑出来。",
+        "mistake_hint": "容易听成两拼音节 hā，中间有个轻轻的 u。"
       },
       {
         "id": "g1s2_py_16",
@@ -525,7 +542,8 @@
           "target_text": "月亮",
           "min_score": 60
         },
-        "explanation": "月亮读 yuè liang，yuè 中 ü 的两点省略。",
+        "explanation": "跟读“月亮”读 yuè liang：yuè 里 ü 上的两点省略了，读第四声；liang 的第二个字读轻声。记窍门：小 ü 见 y 去两点，后字轻轻带过。",
+        "mistake_hint": "别把 yuè 读成两段，也别把“亮”读得太重。",
         "prompt_audio_key": "audio/prompt/g1s2_py_16.mp3"
       },
       {
@@ -549,7 +567,8 @@
           ],
           "correct_index": 0
         },
-        "explanation": "qiáo 由 q、i、áo 组成，中间的 i 是介母。",
+        "explanation": "“桥”读 qiáo，是三拼音节，由声母 q、介母 i、韵母 ao 组成。中间的 i 就是介母。记窍门：声母和韵母中间那个字母就是介母。",
+        "mistake_hint": "别把 q 或 a 当介母，介母夹在声母和韵母中间。",
         "prompt_audio_key": "audio/prompt/g1s2_py_19.mp3"
       },
       {
@@ -573,7 +592,8 @@
           ],
           "correct_index": 0
         },
-        "explanation": "“田”读 tián，是由 t、i、án 组成的三拼音节。",
+        "explanation": "“田”读 tián，是 t-i-án 三拼音节，二声上扬，声调标在 a 上。tán 少了介母 i。记窍门：田字四四方方，中间的 i 别漏掉。",
+        "mistake_hint": "容易漏掉介母 i 写成 tán，那就变成“谈”的音了。",
         "prompt_audio_key": "audio/prompt/g1s2_py_20.mp3"
       }
     ]
@@ -606,7 +626,8 @@
           ],
           "correct_index": 2
         },
-        "explanation": "“秋”表示秋天，是收获的季节。",
+        "explanation": "“秋”表示秋天。秋天稻谷熟了、树叶黄了，是收获的季节。记窍门：左边禾木旁、右边火，秋收时节金灿灿。",
+        "mistake_hint": "别把“秋”和“春、夏、冬”弄混，秋天在夏天之后、冬天之前。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": true,
@@ -631,7 +652,8 @@
           ],
           "correct_index": 0
         },
-        "explanation": "清、晴、睛都是“青”字家族的字，加上不同偏旁表示不同意思。",
+        "explanation": "“清、晴、睛”都含有“青”字：加水旁是清，加日旁是晴，加目旁是睛。记窍门：青字加偏旁，读音相近意思变。",
+        "mistake_hint": "形声字要看清偏旁：有日照着是晴，有眼睛是睛。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": true,
@@ -656,7 +678,8 @@
           ],
           "correct_index": 1
         },
-        "explanation": "“蜻”是虫字旁，表示它是一种小昆虫。",
+        "explanation": "“蜻”是虫字旁，因为蜻蜓是一种小昆虫。带虫字旁的字大多和昆虫小动物有关。记窍门：小虫子的名字常带虫字旁。",
+        "mistake_hint": "别看成青字旁，“蜻”的虫字旁在左边，青在右边。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": true,
@@ -683,7 +706,8 @@
             0
           ]
         },
-        "explanation": "按“谁 + 在哪里 + 做什么”的顺序：小鸟在树上唱歌。",
+        "explanation": "先说“谁”——小鸟，再说“在哪里”——在树上，最后说“做什么”——唱歌。连起来就是“小鸟在树上唱歌”。记窍门：句子顺序是谁、在哪里、做什么。",
+        "mistake_hint": "别排成“唱歌小鸟在树上”，“唱歌”是动作，要放后面。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": true,
@@ -708,7 +732,8 @@
           ],
           "correct_index": 0
         },
-        "explanation": "“早”和“晚”是一对反义词，表示时间相反。",
+        "explanation": "“早”和“晚”是一对反义词，一个说时间早，一个说时间晚。记窍门：早上太阳升起，晚上星星出来，早晚相反。",
+        "mistake_hint": "“明”是明亮的明，不是早晚的反义词。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": true,
@@ -733,7 +758,8 @@
           ],
           "correct_index": 1
         },
-        "explanation": "“活泼”和“机灵”都形容有生气、灵活，意思相近。",
+        "explanation": "“活泼”和“机灵”都形容人有生气、动作灵活，意思相近。安静、害怕、缓慢都和活泼意思不一样。记窍门：近义词要找意思差不多的词。",
+        "mistake_hint": "“安静”和“活泼”刚好相反，别选成反义词。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": true,
@@ -761,7 +787,8 @@
           ],
           "correct_index": 0
         },
-        "explanation": "听到的是“秋”，秋天的秋。"
+        "explanation": "听到的是“秋”，秋天的秋。左边禾木旁，右边火，秋收时节树叶变黄。记窍门：禾加火就是秋，秋天收庄稼。",
+        "mistake_hint": "“春、夏、冬”读音和“秋”差得远，主要听清韵母 qiu。"
       },
       {
         "id": "g1s2_zh_15",
@@ -784,7 +811,8 @@
           ],
           "correct_index": 3
         },
-        "explanation": "冬天天冷，常常会下雪。",
+        "explanation": "冬天天冷，常常会下雪，雪是冬天常见的景象。春天花开，夏天知了叫，秋天落叶。记窍门：下雪天冷，就是冬天到了。",
+        "mistake_hint": "别把雪记成春天或秋天，下雪是冬天的标志。",
         "prompt_audio_key": "audio/prompt/g1s2_zh_15.mp3"
       },
       {
@@ -808,7 +836,8 @@
           ],
           "correct_index": 0
         },
-        "explanation": "“妈、奶、姐”都有女字旁。",
+        "explanation": "“妈、奶、姐”都带女字旁，带女字旁的字大多和女性有关。记窍门：女字旁像一个侧身站着的女性。",
+        "mistake_hint": "别选成单人旁，三者都和女性有关，是女字旁。",
         "prompt_audio_key": "audio/prompt/g1s2_zh_16.mp3"
       },
       {
@@ -835,7 +864,8 @@
             0
           ]
         },
-        "explanation": "连起来是“小朋友在草地上做游戏”。",
+        "explanation": "先说“谁”——小朋友，再说“在哪里”——在草地上，最后说“做什么”——做游戏。连起来是“小朋友在草地上做游戏”。记窍门：谁、在哪里、做什么依次排。",
+        "mistake_hint": "别把“做游戏”排在最前面，动作要放在地点后面。",
         "prompt_audio_key": "audio/prompt/g1s2_zh_17.mp3"
       }
     ]
@@ -872,7 +902,8 @@
             0
           ]
         },
-        "explanation": "《小池》诗句：泉眼无声惜细流。",
+        "explanation": "《小池》第一句是“泉眼无声惜细流”：泉眼悄悄流着水，好像珍惜那细细的水流。记窍门：先写“泉眼”，再写它无声地惜着细流。",
+        "mistake_hint": "别把“细流”排到前面，诗句顺序是泉眼、无声、惜、细流。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": true,
@@ -897,7 +928,8 @@
           ],
           "correct_index": 0
         },
-        "explanation": "“艇”是小船，“小艇”就是小小的船。",
+        "explanation": "“艇”是小船的意思，“小艇”就是小小的船。小娃撑着它去采白莲，摇摇晃晃真有趣。记窍门：小艇的艇是舟字旁，和船有关。",
+        "mistake_hint": "别把小艇想成小桥或小鱼，舟字旁的字大多和船有关。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": true,
@@ -922,7 +954,8 @@
           ],
           "correct_index": 0
         },
-        "explanation": "“圆圆的”写的是荷叶的形状，“绿绿的”写的是颜色。",
+        "explanation": "“圆圆的”写的是荷叶的形状，像圆圆的小伞；“绿绿的”写的是颜色。记窍门：问形状找“圆、方、尖”，问颜色找“红、绿、白”。",
+        "mistake_hint": "“绿绿的”是颜色不是形状，题目问的是形状。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": true,
@@ -951,7 +984,8 @@
             0
           ]
         },
-        "explanation": "按“谁和谁做什么”的顺序：小公鸡和小鸭子一起玩。",
+        "explanation": "按“谁和谁一起做什么”的顺序排：小公鸡 + 和 + 小鸭子 + 一起玩。连起来就是“小公鸡和小鸭子一起玩”。记窍门：先写两个小伙伴，再用“一起”收尾。",
+        "mistake_hint": "“一起玩”要放在最后，先说要一起玩的人是谁。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": true,
@@ -976,7 +1010,8 @@
           ],
           "correct_index": 1
         },
-        "explanation": "要下雨时空气潮湿，小虫子翅膀沾了水飞不高，燕子为了吃虫子就飞得很低。",
+        "explanation": "要下雨时空气潮湿，小虫子的翅膀沾了水飞不高，燕子为了吃虫子就飞得很低。记窍门：燕子低飞是下雨的信号，它在追小虫子。",
+        "mistake_hint": "燕子低飞不是为了玩，也不是怕太阳，是在捕食小虫子。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": true,
@@ -1001,7 +1036,8 @@
           ],
           "correct_index": 0
         },
-        "explanation": "彩虹是长条形状的，用“一条彩虹”最合适。",
+        "explanation": "彩虹是长条形的，所以用“一条彩虹”来数。朵数花和云，只数小动物，本数书。记窍门：长长弯弯的东西常用“条”。",
+        "mistake_hint": "别用“朵”来数彩虹，“朵”一般用来数花和云。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": true,
@@ -1029,7 +1065,8 @@
           ],
           "correct_index": 0
         },
-        "explanation": "听到的是“彩虹”，一道彩虹。"
+        "explanation": "听到的是“彩虹”，雨后天上出现的一道七色彩虹，常配量词“条”。记窍门：雨过天晴挂彩虹，红橙黄绿青蓝紫。",
+        "mistake_hint": "“荷叶、池塘、小溪”都和池塘有关，听清“彩虹”两个字。"
       },
       {
         "id": "g1s2_zh_18",
@@ -1053,7 +1090,8 @@
             0
           ]
         },
-        "explanation": "《池上》中这一句是“偷采白莲回”。",
+        "explanation": "《池上》里小娃撑着小船，“偷采白莲回”，采了白白的莲花悄悄回来。记窍门：上一句“小娃撑小艇”，下一句自然是“偷采白莲回”。",
+        "mistake_hint": "别把词块顺序排反，要先“偷采”，再“白莲回”。",
         "prompt_audio_key": "audio/prompt/g1s2_zh_18.mp3"
       },
       {
@@ -1077,7 +1115,8 @@
           ],
           "correct_index": 0
         },
-        "explanation": "小荷刚露出尖尖角，蜻蜓就立在上头，写的是初夏。",
+        "explanation": "“小荷才露尖尖角”写小荷叶刚露出尖尖角，蜻蜓就立上头，这是初夏景象。记窍门：小荷初露、蜻蜓点水，正是初夏风光。",
+        "mistake_hint": "别选“盛夏”，诗里荷才刚露尖角，还没到最热的时候。",
         "prompt_audio_key": "audio/prompt/g1s2_zh_19.mp3"
       },
       {
@@ -1101,7 +1140,8 @@
           ],
           "correct_index": 0
         },
-        "explanation": "课文中说荷叶是小水珠的摇篮。",
+        "explanation": "《荷叶圆圆》里，小水珠躺在荷叶上，把荷叶当作摇篮，摇啊摇就睡着了。记窍门：小水珠躺着的地方像摇篮，轻轻摇。",
+        "mistake_hint": "小船、凉伞、歌台分别是小青蛙等小伙伴眼中的荷叶，别弄混。",
         "prompt_audio_key": "audio/prompt/g1s2_zh_20.mp3"
       }
     ]
@@ -1134,7 +1174,8 @@
           ],
           "correct_index": 1
         },
-        "explanation": "mother 是“妈妈”，father 是“爸爸”。",
+        "explanation": "mother 是“妈妈”，father 是“爸爸”，brother 是“兄弟”，sister 是“姐妹”。记窍门：mother 开头是 m，像妈妈。",
+        "mistake_hint": "father 和 mother 首字母不同，别把 f 和 m 看成一样。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": true,
@@ -1159,7 +1200,8 @@
           ],
           "correct_index": 1
         },
-        "explanation": "father 是“爸爸”，grandma 是“奶奶/外婆”。",
+        "explanation": "father 是“爸爸”，mother 是“妈妈”，grandma 是“奶奶或外婆”。记窍门：father 里有 fa，像“发”，想到爸爸。",
+        "mistake_hint": "grandma 和 grandpa 容易混，ma 是奶奶，pa 是爷爷。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": true,
@@ -1188,7 +1230,8 @@
             3
           ]
         },
-        "explanation": "英语句子顺序：This is my mother.",
+        "explanation": "英语表达“这是……”用 This is...：This（这）+ is（是）+ my（我的）+ mother（妈妈）。记窍门：This is 是固定开头，后面接是谁。",
+        "mistake_hint": "别把 This 放到后面，英语句子先说主语 This。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": true,
@@ -1213,7 +1256,8 @@
           ],
           "correct_index": 0
         },
-        "explanation": "grandpa 是“爷爷/外公”，grandma 是“奶奶/外婆”。",
+        "explanation": "grandpa 是“爷爷或外公”，grandma 是“奶奶或外婆”。记窍门：pa 像爸爸，grandpa 就是爸爸的爸爸。",
+        "mistake_hint": "别把 grandpa 和 grandma 混了，pa 是爷爷，ma 是奶奶。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": true,
@@ -1238,7 +1282,8 @@
           ],
           "correct_index": 1
         },
-        "explanation": "eye 是“眼睛”，ear 是“耳朵”。",
+        "explanation": "eye 是“眼睛”，ear 是“耳朵”，hand 是“手”，nose 是“鼻子”。记窍门：eye 两个 e 像两只眼睛，中间夹着鼻子。",
+        "mistake_hint": "ear 是耳朵，eye 是眼睛，e 开头但结尾不同，别选混。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": true,
@@ -1265,7 +1310,8 @@
             2
           ]
         },
-        "explanation": "祈使句以动词开头：Touch your nose.",
+        "explanation": "这是祈使句，用动词开头：Touch（摸）+ your（你的）+ nose（鼻子）。记窍门：命令别人做动作时，动词放在最前面。",
+        "mistake_hint": "别把 your 放前面，祈使句要先说动词 Touch。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": true,
@@ -1293,7 +1339,8 @@
           ],
           "correct_index": 2
         },
-        "explanation": "听到的是 mother（妈妈），father 是爸爸，brother 是哥哥/弟弟，sister 是姐姐/妹妹。"
+        "explanation": "听到的是 mother（妈妈）。father 是爸爸，brother 是兄弟，sister 是姐妹。记窍门：mother 开头 /m/，嘴轻轻闭一下。",
+        "mistake_hint": "mother 和 brother 都以 -ther 结尾，听清开头 /m/ 和 /br/。"
       },
       {
         "id": "g1s2_en_14",
@@ -1311,7 +1358,8 @@
           "target_text": "This is my mother.",
           "min_score": 60
         },
-        "explanation": "This is my mother. 意思是“这是我的妈妈”，注意 this 的发音。",
+        "explanation": "跟读 This is my mother. 意思是“这是我的妈妈”。this 读 /ðɪs/，末尾的 s 要轻，is 读 /ɪz/。记窍门：指着妈妈说：This is my mother。",
+        "mistake_hint": "注意 this 的 th 音不是 s，舌头要轻轻夹在牙齿间。",
         "prompt_audio_key": "audio/prompt/g1s2_en_14.mp3"
       },
       {
@@ -1335,7 +1383,8 @@
           ],
           "correct_index": 0
         },
-        "explanation": "sister 的意思是“姐姐/妹妹”。",
+        "explanation": "sister 指家里的姐妹，意思是“姐姐或妹妹”；brother 是哥哥或弟弟。记窍门：sis 开头像“细细”，想到姐姐妹妹。",
+        "mistake_hint": "sister 和 brother 都是家人，但一个是女，一个是男。",
         "prompt_audio_key": "audio/prompt/g1s2_en_17.mp3"
       },
       {
@@ -1359,7 +1408,8 @@
           ],
           "correct_index": 1
         },
-        "explanation": "ear 的意思是“耳朵”。",
+        "explanation": "ear 是“耳朵”，我们用耳朵听声音；eye 是眼睛，nose 是鼻子，mouth 是嘴巴。记窍门：ear 加一个 h 就是 hear（听见）。",
+        "mistake_hint": "ear 和 eye 都是身体部位，eye 是看东西的眼睛，ear 是听声音的耳朵。",
         "prompt_audio_key": "audio/prompt/g1s2_en_18.mp3"
       }
     ]
@@ -1392,7 +1442,8 @@
           ],
           "correct_index": 1
         },
-        "explanation": "milk 是“牛奶”，rice 是“米饭”。",
+        "explanation": "milk 是“牛奶”，rice 是“米饭”，bread 是“面包”，egg 是“鸡蛋”。记窍门：milk 开头 m，像妈妈每天早上给的牛奶。",
+        "mistake_hint": "rice 是米饭不是牛奶，别和 milk 记混。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": true,
@@ -1417,7 +1468,8 @@
           ],
           "correct_index": 0
         },
-        "explanation": "egg 是“鸡蛋”。",
+        "explanation": "egg 是“鸡蛋”，bread 是“面包”，rice 是“米饭”，juice 是“果汁”。记窍门：egg 两个 g 像两个圆圆的鸡蛋。",
+        "mistake_hint": "egg 只有三个字母，别和 bread 或 juice 记反。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": true,
@@ -1442,7 +1494,8 @@
           ],
           "correct_index": 0
         },
-        "explanation": "bread 是“面包”，juice 是“果汁”。",
+        "explanation": "bread 是“面包”，water 是“水”，juice 是“果汁”，cake 是“蛋糕”。记窍门：面包长长的、软软的，就是 bread。",
+        "mistake_hint": "bread 和 cake 都是吃的，cake 是蛋糕，bread 是面包。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": true,
@@ -1469,7 +1522,8 @@
             0
           ]
         },
-        "explanation": "主语 I 在前，动词 like 在后：I like juice.",
+        "explanation": "英语先说“谁”，再说“喜欢什么”：I（我）+ like（喜欢）+ juice（果汁）。记窍门：I + like + 东西，是最常用的表达喜欢的句式。",
+        "mistake_hint": "别把 juice 放前面，主语 I 一定要在最前面。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": true,
@@ -1494,7 +1548,8 @@
           ],
           "correct_index": 1
         },
-        "explanation": "open 是“打开”，book 是“书”。",
+        "explanation": "Open your book. 意思是“请打开书”：open 是打开，your 是你的，book 是书。记窍门：open 像张开嘴巴，打开书就是 open your book。",
+        "mistake_hint": "别选“请合上书”，合上是 close your book。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": true,
@@ -1519,7 +1574,8 @@
           ],
           "correct_index": 1
         },
-        "explanation": "sit down 是“坐下”，please 表示礼貌的“请”。",
+        "explanation": "Sit down, please. 意思是“请坐下”：sit down 是坐下，please 表示请。记窍门：sit down 坐下，stand up 起立。",
+        "mistake_hint": "别把 sit down 和 stand up 弄反，sit 是坐，stand 是站。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": true,
@@ -1547,7 +1603,8 @@
           ],
           "correct_index": 1
         },
-        "explanation": "听到的是 milk（牛奶），bread 是面包，rice 是米饭，juice 是果汁。"
+        "explanation": "听到的是 milk（牛奶）。bread 是面包，rice 是米饭，juice 是果汁。记窍门：milk 结尾的 /lk/ 要轻轻带过，别吞掉 l。",
+        "mistake_hint": "milk 和 bread 都有辅音连读，听清开头 /m/ 和 /br/。"
       },
       {
         "id": "g1s2_en_16",
@@ -1565,7 +1622,8 @@
           "target_text": "I like juice.",
           "min_score": 60
         },
-        "explanation": "I like juice. 意思是“我喜欢果汁”，juice 读 /dʒuːs/。",
+        "explanation": "跟读 I like juice. 意思是“我喜欢果汁”。I 读 /aɪ/，like 的 k 要轻轻带出来，juice 读 /dʒuːs/。记窍门：喜欢果汁，就说 I like juice。",
+        "mistake_hint": "juice 的 j 发 /dʒ/，别读成“朱”的中文音。",
         "prompt_audio_key": "audio/prompt/g1s2_en_16.mp3"
       },
       {
@@ -1589,7 +1647,8 @@
           ],
           "correct_index": 0
         },
-        "explanation": "water 的意思是“水”。",
+        "explanation": "water 的意思是“水”，它每天都要喝；juice 是果汁，milk 是牛奶，tea 是茶。记窍门：water 开头 w，想到渴了要喝水。",
+        "mistake_hint": "water 和 juice 都是喝的，water 没有味道，juice 有果汁味。",
         "prompt_audio_key": "audio/prompt/g1s2_en_19.mp3"
       },
       {
@@ -1613,7 +1672,8 @@
           ],
           "correct_index": 1
         },
-        "explanation": "rice 的意思是“米饭”。",
+        "explanation": "rice 的意思是“米饭”，面条是 noodles，面包是 bread，鸡蛋是 egg。记窍门：rice 白白的、一粒一粒的，就是碗里的米饭。",
+        "mistake_hint": "rice 是米饭，别和 bread（面包）混，南方人常吃米饭。",
         "prompt_audio_key": "audio/prompt/g1s2_en_20.mp3"
       }
     ]
@@ -1646,7 +1706,8 @@
           ],
           "correct_index": 1
         },
-        "explanation": "13 - 9 用破十法：10 - 9 = 1，1 + 3 = 4。",
+        "explanation": "把 13 分成 10 和 3，先算 10 - 9 = 1，再算 1 + 3 = 4，所以答案是 4。记窍门：破十法先拆出 10，用它去减更简单。",
+        "mistake_hint": "别直接算成 13 - 10，拆出 10 后剩下的 3 还要加上。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": false,
@@ -1670,7 +1731,8 @@
           ],
           "answer": 7
         },
-        "explanation": "12 - 5 用破十法：10 - 5 = 5，5 + 2 = 7，还剩 7 只。",
+        "explanation": "把 12 分成 10 和 2，先算 10 - 5 = 5，再算 5 + 2 = 7，还剩 7 只。记窍门：个位不够减，就借十位上的 10 来减。",
+        "mistake_hint": "算完 10 - 5 = 5 后，别忘了把个位的 2 加回来。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": false,
@@ -1695,7 +1757,8 @@
           ],
           "correct_index": 1
         },
-        "explanation": "10 - 8 = 2，2 + 6 = 8，所以 16 - 8 = 8。",
+        "explanation": "破十法把 16 分成 10 和 6：10 - 8 = 2，再把剩下的 6 加上，2 + 6 = 8，所以 16 - 8 = 8。记窍门：先减 10，再加个位。",
+        "mistake_hint": "别把 2 和 6 相减，破十法的第二步是相加。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": false,
@@ -1720,7 +1783,8 @@
           ],
           "correct_index": 1
         },
-        "explanation": "14 - 6 = 8，可以想 6 + 8 = 14。",
+        "explanation": "把 14 分成 10 和 4：10 - 6 = 4，4 + 4 = 8，所以 14 - 6 = 8。也可以想 6 + 8 = 14。记窍门：减法可以倒过来用加法检查。",
+        "mistake_hint": "别把两个 4 算成 8 后忘了，10 - 6 = 4，再加 4 得 8。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": false,
@@ -1745,7 +1809,8 @@
           ],
           "correct_index": 1
         },
-        "explanation": "11 - 7 = 4，因为 7 + 4 = 11。",
+        "explanation": "把 11 分成 10 和 1：10 - 7 = 3，3 + 1 = 4，所以还剩 4 个气球。记窍门：11 减 7，破十得 3 再添 1。",
+        "mistake_hint": "算完 10 - 7 = 3 别漏加个位的 1。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": false,
@@ -1770,7 +1835,8 @@
           ],
           "correct_index": 0
         },
-        "explanation": "17 - 8 = 9；16 - 8 = 8；15 - 7 = 8；14 - 6 = 8。",
+        "explanation": "逐题计算：17 - 8 = 9，16 - 8 = 8，15 - 7 = 8，14 - 6 = 8。只有 17 - 8 的结果是 9。记窍门：逐个算清楚再比较，别凭感觉选。",
+        "mistake_hint": "16 - 8 和 15 - 7 都得 8，别看成 9。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": false,
@@ -1798,7 +1864,8 @@
           ],
           "correct_index": 2
         },
-        "explanation": "13 - 9 = 4，把 13 分成 10 和 3，10 - 9 = 1，1 + 3 = 4。"
+        "explanation": "听到的是 13 - 9。把 13 分成 10 和 3，10 - 9 = 1，1 + 3 = 4，所以答案是 4。记窍门：破十法，先拆出 10。",
+        "mistake_hint": "听清是 13 减 9，别听成 13 减 8 算成 5。"
       },
       {
         "id": "g1s2_ma_15",
@@ -1821,7 +1888,8 @@
           ],
           "correct_index": 1
         },
-        "explanation": "10 - 9 = 1，1 + 5 = 6。",
+        "explanation": "把 15 分成 10 和 5：10 - 9 = 1，1 + 5 = 6，所以 15 - 9 = 6。记窍门：15 减 9，破十得 1 再添 5。",
+        "mistake_hint": "算完 10 - 9 = 1 后，别忘了加上个位的 5。",
         "prompt_audio_key": "audio/prompt/g1s2_ma_15.mp3"
       },
       {
@@ -1845,7 +1913,8 @@
           ],
           "answer": 6
         },
-        "explanation": "10 - 7 = 3，3 + 3 = 6，还剩 6 辆车。",
+        "explanation": "把 13 分成 10 和 3：10 - 7 = 3，3 + 3 = 6，所以还剩 6 辆车。记窍门：13 减 7，先减十位再添个位。",
+        "mistake_hint": "算完 10 - 7 = 3 别漏加个位的 3。",
         "prompt_audio_key": "audio/prompt/g1s2_ma_16.mp3"
       },
       {
@@ -1869,7 +1938,8 @@
           ],
           "correct_index": 1
         },
-        "explanation": "10 - 8 = 2，2 + 2 = 4。",
+        "explanation": "把 12 分成 10 和 2：10 - 8 = 2，2 + 2 = 4，所以 12 - 8 = 4。记窍门：12 减 8，破十得 2 再添 2。",
+        "mistake_hint": "别忘了第二步是 2 + 2，不是 2 - 2。",
         "prompt_audio_key": "audio/prompt/g1s2_ma_17.mp3"
       }
     ]
@@ -1902,7 +1972,8 @@
           ],
           "correct_index": 0
         },
-        "explanation": "56 的十位是 5，表示 5 个十；个位是 6，表示 6 个一。",
+        "explanation": "56 的十位是 5，表示 5 个十；个位是 6，表示 6 个一，合起来是 5 个十和 6 个一。记窍门：十位看十，个位看一。",
+        "mistake_hint": "别把 5 和 6 说反，十位在左、个位在右。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": false,
@@ -1927,7 +1998,8 @@
           ],
           "correct_index": 1
         },
-        "explanation": "39 的前面是 38，后面是 40。",
+        "explanation": "相邻就是前面一个数和后面一个数：39 前面是 38，后面是 40，所以是 38 和 40。记窍门：相邻两数相差 1。",
+        "mistake_hint": "别把 39 自己算进去，相邻不包括它本身。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": false,
@@ -1952,7 +2024,8 @@
           ],
           "correct_index": 1
         },
-        "explanation": "49 和 50 都在 48 和 51 之间，选项中只有 49 符合。",
+        "explanation": "比 48 大又比 51 小的数有 49 和 50，选项里只有 49。记窍门：在 48 和 51 之间数一数：49、50。",
+        "mistake_hint": "47 比 48 小，52 比 51 大，都不在中间。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": false,
@@ -1977,7 +2050,8 @@
           ],
           "correct_index": 1
         },
-        "explanation": "数位从右边起：第一位是个位，第二位是十位，第三位是百位。",
+        "explanation": "数位从右边起：第一位是个位，第二位是十位，第三位是百位。记窍门：从右往左数，个、十、百。",
+        "mistake_hint": "别把十位当成第一位，最右边才是个位。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": false,
@@ -2002,7 +2076,8 @@
           ],
           "correct_index": 0
         },
-        "explanation": "7 个十是 70，8 个一是 8，合起来是 78。",
+        "explanation": "7 个十是 70，8 个一是 8，合起来 70 + 8 = 78。记窍门：几个十就写几十，几个一写在个位。",
+        "mistake_hint": "别写成 87，那是 8 个十和 7 个一。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": false,
@@ -2027,7 +2102,8 @@
           ],
           "correct_index": 1
         },
-        "explanation": "每次多 5：35 + 5 = 40。",
+        "explanation": "25、30、35 每次多 5，所以 35 后面是 35 + 5 = 40。记窍门：五个五个数：25、30、35、40。",
+        "mistake_hint": "别只加 1，这个规律是每次加 5。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": false,
@@ -2055,7 +2131,8 @@
           ],
           "correct_index": 1
         },
-        "explanation": "7 个十和 8 个一合起来是 78。"
+        "explanation": "7 个十是 70，8 个一是 8，合起来就是 78。记窍门：听见“几个十”先写十位，再写个位。",
+        "mistake_hint": "别把 7 和 8 写反成 87，十位在左、个位在右。"
       },
       {
         "id": "g1s2_ma_18",
@@ -2078,7 +2155,8 @@
           ],
           "correct_index": 1
         },
-        "explanation": "89 再加 1 是 90。",
+        "explanation": "89 再加 1，个位 9 + 1 满十，向十位进一，变成 90。记窍门：个位满十就进位，8 变 9，9 变 0。",
+        "mistake_hint": "别写成 810，满十要进位，十位加 1、个位写 0。",
         "prompt_audio_key": "audio/prompt/g1s2_ma_18.mp3"
       },
       {
@@ -2101,7 +2179,8 @@
           ],
           "correct_index": 0
         },
-        "explanation": "36 的十位是 3，63 的十位是 6，所以 36 < 63。",
+        "explanation": "比较两位数先看十位：36 的十位是 3，63 的十位是 6，3 比 6 小，所以 36 < 63。记窍门：先比十位，十位相同再比个位。",
+        "mistake_hint": "别被个位的 6 骗了，先比十位，3 比 6 小。",
         "prompt_audio_key": "audio/prompt/g1s2_ma_19.mp3"
       },
       {
@@ -2125,7 +2204,8 @@
           ],
           "correct_index": 0
         },
-        "explanation": "4 个十和 7 个一合起来是 47。",
+        "explanation": "十位是 4，表示 4 个十是 40；个位是 7，表示 7 个一；合起来 40 + 7 = 47。记窍门：十位写左边，个位写右边。",
+        "mistake_hint": "别写成 74，那是十位是 7、个位是 4。",
         "prompt_audio_key": "audio/prompt/g1s2_ma_20.mp3"
       }
     ]

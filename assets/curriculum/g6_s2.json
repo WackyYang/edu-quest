@@ -26,7 +26,8 @@
           ],
           "correct_index": 3
         },
-        "explanation": "“单薄”读 dān bó；“薄纸”读 báo zhǐ。",
+        "explanation": "“单薄”的“薄”读 bó，表示瘦弱、不雄厚；“薄纸”的“薄”读 báo，表示厚度小。记窍门：单薄读 bó，薄纸读 báo。",
+        "mistake_hint": "容易把“单薄”读成 dān báo，单薄的薄读 bó。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": true,
@@ -50,7 +51,8 @@
           ],
           "correct_index": 1
         },
-        "explanation": "“着火”读 zháo huǒ；“穿着”读 chuān zhuó。",
+        "explanation": "“着火”的“着”读 zháo，表示燃烧起来；“穿着”的“着”读 zhuó。记窍门：着火读 zháo，穿着读 zhuó。",
+        "mistake_hint": "容易把“着火”读成 zhuó huǒ，着火的着读 zháo。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": true,
@@ -74,7 +76,8 @@
           ],
           "correct_index": 1
         },
-        "explanation": "“折本”读 shé běn；“折断”读 zhé duàn。",
+        "explanation": "“折本”的“折”读 shé，表示亏本、赔钱；“折断”的“折”读 zhé。记窍门：折本读 shé běn，折断读 zhé duàn。",
+        "mistake_hint": "容易把“折本”读成 zhé běn，亏本读 shé běn。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": true,
@@ -98,7 +101,8 @@
           ],
           "correct_index": 2
         },
-        "explanation": "“散步”读 sàn bù；“松散”读 sōng sǎn。",
+        "explanation": "“散步”的“散”读 sàn，表示分开、分散；“松散”的“散”读 sǎn。记窍门：散步读 sàn，松散读 sǎn。",
+        "mistake_hint": "容易把“散步”读成 sǎn bù，散步读 sàn。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": true,
@@ -122,7 +126,8 @@
           ],
           "correct_index": 3
         },
-        "explanation": "“缝补”读 féng bǔ；“门缝”读 mén fèng。",
+        "explanation": "“缝补”的“缝”读 féng，表示用针线连接；“门缝”的“缝”读 fèng。记窍门：缝补读 féng，缝隙读 fèng。",
+        "mistake_hint": "容易把“缝补”读成 fèng bǔ，缝补的缝读 féng。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": true,
@@ -146,7 +151,8 @@
           ],
           "correct_index": 0
         },
-        "explanation": "“划船”读 huá chuán；“计划”读 jì huà。",
+        "explanation": "“划船”的“划”读 huá，表示用桨拨水前进；“计划”的“划”读 huà。记窍门：划船读 huá，计划读 huà。",
+        "mistake_hint": "容易把“划船”读成 huà chuán，划船读 huá。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": true,
@@ -170,7 +176,8 @@
           ],
           "correct_index": 3
         },
-        "explanation": "“更新”读 gēng xīn；“更好”读 gèng hǎo。",
+        "explanation": "“更新”的“更”读 gēng，表示改变、更换；“更好”的“更”读 gèng，表示更加。记窍门：更新读 gēng，更好读 gèng。",
+        "mistake_hint": "容易把“更新”读成 gèng xīn，更新的更读 gēng。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": true,
@@ -194,7 +201,8 @@
           ],
           "correct_index": 2
         },
-        "explanation": "“咽喉”读 yān hóu；“吞咽”读 tūn yàn。",
+        "explanation": "“咽喉”的“咽”读 yān，指口腔和食道之间的部位；“吞咽”的“咽”读 yàn；“呜咽”读 yè。记窍门：咽喉读 yān。",
+        "mistake_hint": "容易把“咽喉”读成 yàn hóu，咽喉的咽读一声 yān。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": true,
@@ -219,7 +227,8 @@
           ],
           "correct_index": 3
         },
-        "explanation": "听到的是 zháo huǒ（着火）。",
+        "explanation": "听到的是 zháo huǒ（着火）：“着”读 zháo，二声，表示燃烧起来。记窍门：着火读 zháo，穿着读 zhuó。",
+        "mistake_hint": "容易听成 zhuó huǒ 或 zhāo huǒ，着火的着读 zháo。",
         "audio_only": true,
         "hint_after_answer": true,
         "play_after_answer": true
@@ -237,7 +246,8 @@
           "target_text": "单薄",
           "min_score": 60
         },
-        "explanation": "“单薄”读 dān bó。",
+        "explanation": "跟读“单薄”读 dān bó：“单”读一声 dān，“薄”读二声 bó。记窍门：单薄的薄读 bó，不读 báo。",
+        "mistake_hint": "别把“单薄”读成 dān báo，单薄读 dān bó。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": true,
@@ -272,7 +282,8 @@
           ],
           "correct_index": 1
         },
-        "explanation": "“锲而不舍”读 qiè ér bù shě。",
+        "explanation": "“锲”读 qiè，第四声，“锲而不舍”比喻坚持不懈、不断雕刻。记窍门：锲而不舍的锲和“怯”同音。",
+        "mistake_hint": "容易读成 qì 或 xiè，锲读四声 qiè。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": true,
@@ -296,7 +307,8 @@
           ],
           "correct_index": 1
         },
-        "explanation": "“见微知著”读 jiàn wēi zhī zhù。",
+        "explanation": "“著”读 zhù，第四声，“见微知著”指看到微小苗头就知道明显的发展趋势。记窍门：著和“住”同音。",
+        "mistake_hint": "容易读成 zhuó 或 zháo，著读四声 zhù。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": true,
@@ -320,7 +332,8 @@
           ],
           "correct_index": 2
         },
-        "explanation": "“司空见惯”读 sī kōng jiàn guàn。",
+        "explanation": "“惯”读 guàn，第四声，“司空见惯”指看惯了就不觉得奇怪。记窍门：惯和“罐”同音。",
+        "mistake_hint": "容易读成 guǎn 或 guān，惯读四声 guàn。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": true,
@@ -344,7 +357,8 @@
           ],
           "correct_index": 1
         },
-        "explanation": "“旖旎”读 yǐ nǐ。",
+        "explanation": "“旎”读 nǐ，第三声，“旖旎”形容风景柔美。记窍门：旖旎读 yǐ nǐ，两个都是三声。",
+        "mistake_hint": "容易读成 ní 或 nì，旎读三声 nǐ。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": true,
@@ -368,7 +382,8 @@
           ],
           "correct_index": 3
         },
-        "explanation": "“婆娑”读 pó suō。",
+        "explanation": "“娑”读 suō，第一声，“婆娑”形容枝叶或舞姿盘旋的样子。记窍门：婆娑的娑和“梭”同音。",
+        "mistake_hint": "容易读成 shā 或 sā，娑读一声 suō。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": true,
@@ -392,7 +407,8 @@
           ],
           "correct_index": 1
         },
-        "explanation": "“追根求源”读 zhuī gēn qiú yuán。",
+        "explanation": "“源”读 yuán，第二声，“追根求源”指追问事情的根源。记窍门：源和“原”同音，都是 yuán。",
+        "mistake_hint": "容易读成 yuǎn 或 yán，源读二声 yuán。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": true,
@@ -416,7 +432,8 @@
           ],
           "correct_index": 2
         },
-        "explanation": "“专心致志”读 zhuān xīn zhì zhì。",
+        "explanation": "“致”读 zhì，第四声，翘舌音，“专心致志”指一心一意。记窍门：致和“至”同音。",
+        "mistake_hint": "容易读成 zì 或 zhǐ，致读四声 zhì。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": true,
@@ -440,7 +457,8 @@
           ],
           "correct_index": 1
         },
-        "explanation": "“清澈”读 qīng chè。",
+        "explanation": "“澈”读 chè，第四声，翘舌音，“清澈”形容水清而透明。记窍门：澈和“撤”同音。",
+        "mistake_hint": "容易读成 zhé 或 cè，澈读 chè。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": true,
@@ -465,7 +483,8 @@
           ],
           "correct_index": 0
         },
-        "explanation": "听到的是 qiè ér bù shě（锲而不舍）。",
+        "explanation": "听到的是 qiè ér bù shě（锲而不舍）：“锲”读 qiè，“舍”读三声 shě。记窍门：锲而不舍形容坚持不懈。",
+        "mistake_hint": "容易把“锲”听成 xiè 或 qì，锲读 qiè。",
         "audio_only": true,
         "hint_after_answer": true,
         "play_after_answer": true
@@ -483,7 +502,8 @@
           "target_text": "见微知著",
           "min_score": 60
         },
-        "explanation": "“见微知著”读 jiàn wēi zhī zhù。",
+        "explanation": "跟读“见微知著”读 jiàn wēi zhī zhù：“著”读四声 zhù，表示明显、显著。记窍门：见微知著读 zhù，不读 zhuó。",
+        "mistake_hint": "别把“著”读成 zhuó 或 zháo，见微知著的著读 zhù。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": true,
@@ -518,7 +538,8 @@
           ],
           "correct_index": 1
         },
-        "explanation": "《寒食》是唐代韩翃的作品。",
+        "explanation": "《寒食》是唐代诗人韩翃的作品，名句“春城无处不飞花”写暮春长安的景色。记窍门：韩翃写春城无处不飞花。",
+        "mistake_hint": "韩愈是唐宋八大家之一，韩翃才是《寒食》的作者，别混。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": true,
@@ -542,7 +563,8 @@
           ],
           "correct_index": 2
         },
-        "explanation": "“春城”指春天的京城（长安）。",
+        "explanation": "“春城无处不飞花”中“春城”指春天的京城，也就是唐朝的都城长安。记窍门：春城 = 春天的京城。",
+        "mistake_hint": "“春城”不是地名或边塞小城，它特指春天的京城长安。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": true,
@@ -566,7 +588,8 @@
           ],
           "correct_index": 0
         },
-        "explanation": "《迢迢牵牛星》选自《古诗十九首》。",
+        "explanation": "《迢迢牵牛星》选自《古诗十九首》，这是汉代的一组五言诗。记窍门：迢迢牵牛星出自古诗十九首。",
+        "mistake_hint": "《诗经》是先秦诗歌，《乐府诗集》是乐府诗，别选错。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": true,
@@ -590,7 +613,8 @@
           ],
           "correct_index": 1
         },
-        "explanation": "这两句写的是隔着银河相望的牛郎和织女。",
+        "explanation": "“盈盈一水间，脉脉不得语”写的是被银河隔开的牛郎和织女，只能含情相望却不能说上话。记窍门：牵牛星指向织女星，写的是牛郎织女。",
+        "mistake_hint": "诗题里有“牵牛星”，写的是牛郎织女，不是梁山伯和祝英台。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": true,
@@ -614,7 +638,8 @@
           ],
           "correct_index": 1
         },
-        "explanation": "《十五夜望月》是唐代王建的作品。",
+        "explanation": "《十五夜望月》是唐代诗人王建的作品，写中秋月夜的景色，名句“今夜月明人尽望”。记窍门：王建写十五夜望月，中秋思乡。",
+        "mistake_hint": "韩翃写《寒食》，杜甫写《春望》，王建才是《十五夜望月》的作者。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": true,
@@ -638,7 +663,8 @@
           ],
           "correct_index": 3
         },
-        "explanation": "《北京的春节》是老舍的散文。",
+        "explanation": "《北京的春节》是老舍的散文，按时间顺序介绍了北京过春节的风俗。记窍门：老舍写北京，还写《草原》《猫》。",
+        "mistake_hint": "老舍才是《北京的春节》的作者，别和冰心、沈从文弄混。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": true,
@@ -662,7 +688,8 @@
           ],
           "correct_index": 1
         },
-        "explanation": "《腊八粥》是沈从文的作品。",
+        "explanation": "《腊八粥》是沈从文的作品，他创作了著名小说《边城》，这篇课文写八儿等粥的趣事。记窍门：沈从文写边城，也写腊八粥。",
+        "mistake_hint": "汪曾祺、萧红、老舍都是作家，沈从文才是《腊八粥》的作者。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": true,
@@ -689,7 +716,8 @@
             1
           ]
         },
-        "explanation": "这是《寒食》的第一句。",
+        "explanation": "《寒食》第一句是“春城无处不飞花”，按顺序：春城 + 无处 + 不飞花。记窍门：春城无处不飞花，寒食东风御柳斜。",
+        "mistake_hint": "别把“不飞花”放前面，诗句顺序是春城、无处、不飞花。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": true,
@@ -714,7 +742,8 @@
           ],
           "correct_index": 0
         },
-        "explanation": "听到的是《迢迢牵牛星》的开头一句。",
+        "explanation": "听到的是“迢迢牵牛星”，这是《迢迢牵牛星》的开头一句，写遥远的牵牛星。记窍门：迢迢牵牛星，皎皎河汉女。",
+        "mistake_hint": "“皎皎河汉女”“纤纤擢素手”“札札弄机杼”是后面的诗句。",
         "audio_only": true,
         "hint_after_answer": true,
         "play_after_answer": true
@@ -740,7 +769,8 @@
             0
           ]
         },
-        "explanation": "这是《十五夜望月》中的名句。",
+        "explanation": "《十五夜望月》名句“今夜月明人尽望”按顺序：今夜 + 月明 + 人尽望。记窍门：先写今夜月明，再写人人都在望月。",
+        "mistake_hint": "别把“人尽望”放前面，先有月明，才有人望。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": true,
@@ -775,7 +805,8 @@
           ],
           "correct_index": 2
         },
-        "explanation": "“诲”是教导的意思。",
+        "explanation": "《学弈》中“使弈秋诲二人弈”的“诲”是教导的意思：让擅长下棋的弈秋教两个人下棋。记窍门：诲就是教导、教诲。",
+        "mistake_hint": "“诲”不是后悔或悔恨，它和“教”意思相近。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": true,
@@ -799,7 +830,8 @@
           ],
           "correct_index": 2
         },
-        "explanation": "《学弈》告诉我们学习要专心致志，不能三心二意。",
+        "explanation": "《学弈》中两个人跟同一位老师学下棋，一个专心致志，一个三心二意，结果差很多，告诉我们学习要专心致志。记窍门：学要专心，不能三心二意。",
+        "mistake_hint": "《学弈》不是讲天赋或人多更好，而是强调专心。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": true,
@@ -823,7 +855,8 @@
           ],
           "correct_index": 0
         },
-        "explanation": "《两小儿辩日》选自《列子·汤问》。",
+        "explanation": "《两小儿辩日》选自《列子·汤问》，讲两个小孩争论太阳远近，连孔子也不能判断。记窍门：两小儿辩日出自《列子》。",
+        "mistake_hint": "《庄子》《孟子》《论语》是别的经典，《两小儿辩日》出自《列子》。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": true,
@@ -847,7 +880,8 @@
           ],
           "correct_index": 3
         },
-        "explanation": "“决”在这里是判断、决定的意思。",
+        "explanation": "“孔子不能决也”中“决”是判断、决定的意思：两个小孩各有道理，孔子也无法判断谁对。记窍门：决在这里表示判断。",
+        "mistake_hint": "“决”不是决定离开或决心，这里是“判断”。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": true,
@@ -871,7 +905,8 @@
           ],
           "correct_index": 1
         },
-        "explanation": "《匆匆》是朱自清的散文。",
+        "explanation": "《匆匆》是朱自清的散文，写时光流逝之快，提醒人们珍惜时间；他还写过《背影》。记窍门：朱自清写匆匆和背影。",
+        "mistake_hint": "老舍写《北京的春节》，朱自清才是《匆匆》的作者。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": true,
@@ -895,7 +930,8 @@
           ],
           "correct_index": 2
         },
-        "explanation": "《那个星期天》的作者是史铁生。",
+        "explanation": "《那个星期天》的作者是史铁生，他是一位当代作家，代表作有《我与地坛》。记窍门：史铁生写那个星期天和地坛。",
+        "mistake_hint": "朱自清写《匆匆》，史铁生才是《那个星期天》的作者。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": true,
@@ -919,7 +955,8 @@
           ],
           "correct_index": 2
         },
-        "explanation": "《为人民服务》是毛泽东的演讲。",
+        "explanation": "《为人民服务》是毛泽东在纪念张思德同志大会上的演讲，阐明了为人民服务的宗旨。记窍门：毛泽东写为人民服务。",
+        "mistake_hint": "周恩来、刘少奇、朱德不是这篇演讲的作者，是毛泽东。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": true,
@@ -943,7 +980,8 @@
           ],
           "correct_index": 0
         },
-        "explanation": "“或”在这里是“有的”的意思。",
+        "explanation": "“人固有一死，或重于泰山，或轻于鸿毛”中“或”是有的人有的意思：有的人死得重于泰山，有的人死得轻于鸿毛。记窍门：或在这里表示“有的”。",
+        "mistake_hint": "“或”不是“或者”或“或许”，这里指有的人。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": true,
@@ -968,7 +1006,8 @@
           ],
           "correct_index": 2
         },
-        "explanation": "听到的是《学弈》中的“弈秋，通国之善弈者也”。",
+        "explanation": "听到的是“弈秋，通国之善弈者也”，出自《学弈》，意思是弈秋是全国最擅长下棋的人。记窍门：弈秋是通国最会下棋的人。",
+        "mistake_hint": "“使弈秋诲二人弈”“其一人专心致志”是后文，听清第一句。",
         "audio_only": true,
         "hint_after_answer": true,
         "play_after_answer": true
@@ -998,7 +1037,8 @@
             2
           ]
         },
-        "explanation": "这是《学弈》中描写三心二意那个人的句子。",
+        "explanation": "《学弈》中写三心二意者的句子是“一心以为有鸿鹄将至”：心里总想着天鹅要飞来了。记窍门：一心 + 以为 + 有 + 鸿鹄 + 将至。",
+        "mistake_hint": "别把“有”放后面，原文顺序是一心以为有鸿鹄将至。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": true,
@@ -1033,7 +1073,8 @@
           ],
           "correct_index": 3
         },
-        "explanation": "How tall are you? 用身高回答：I'm 1.65 metres tall.",
+        "explanation": "How tall are you? 问“你有多高？”，用身高回答：I'm 1.65 metres tall. 记窍门：tall 问身高，回答带 metres。",
+        "mistake_hint": "I'm 45 kilograms. 回答的是体重，不是身高。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": true,
@@ -1057,7 +1098,8 @@
           ],
           "correct_index": 1
         },
-        "explanation": "问尺码用 Size + 数字 回答。",
+        "explanation": "What size are your shoes? 问“你的鞋多大尺码？”，用 Size 37. 回答。记窍门：问尺码用 What size，答 Size + 数字。",
+        "mistake_hint": "“They're 37 yuan.”回答的是价格，问尺码要答 Size 37.。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": true,
@@ -1081,7 +1123,8 @@
           ],
           "correct_index": 0
         },
-        "explanation": "heavier 是 heavy 的比较级。",
+        "explanation": "heavier 是形容词 heavy（重的）的比较级，“更重的”意思。记窍门：heavy 变比较级，y 变 i 加 er。",
+        "mistake_hint": "heaviest 是最高级，heavily 是副词，原形是 heavy。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": true,
@@ -1105,7 +1148,8 @@
           ],
           "correct_index": 0
         },
-        "explanation": "stronger 意为“更强壮的”。",
+        "explanation": "stronger 是 strong 的比较级，意思是“更强壮的”；taller 是更高的，older 是更年长的。记窍门：strong + er = 更强壮的。",
+        "mistake_hint": "taller 是更高，older 是更年长，stronger 才是更强壮。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": true,
@@ -1129,7 +1173,8 @@
           ],
           "correct_index": 3
         },
-        "explanation": "I'm taller than my cousin. 意为“我比表弟高”。",
+        "explanation": "I'm taller than my cousin. 意思是“我比我的表弟高。”：taller than 表示“比……高”。记窍门：比较级 + than 表示“比……更”。",
+        "mistake_hint": "别理解成“表弟比我高”，taller 的主语是 I，是我更高。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": true,
@@ -1153,7 +1198,8 @@
           ],
           "correct_index": 3
         },
-        "explanation": "older 意为“年龄更大的”。",
+        "explanation": "older 是 old 的比较级，意思是“年龄更大的”；old 既有“年老的”也有“旧的”意思。记窍门：older 用于年龄比较。",
+        "mistake_hint": "taller 是更高，heavier 是更重，older 才是年龄更大。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": true,
@@ -1177,7 +1223,8 @@
           ],
           "correct_index": 3
         },
-        "explanation": "How heavy are you? 用体重回答：I'm 40 kilograms.",
+        "explanation": "How heavy are you? 问“你有多重？”，用体重回答：I'm 40 kilograms. 记窍门：heavy 问体重，回答带 kilograms。",
+        "mistake_hint": "“I'm 1.5 metres.”回答的是身高，How heavy 要答体重。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": true,
@@ -1206,7 +1253,8 @@
             2
           ]
         },
-        "explanation": "“我比你高。”的英文是 I'm taller than you.",
+        "explanation": "英语比较句用“比较级 + than”：I'm（我是）+ taller（更高的）+ than（比）+ you（你）。记窍门：比较级后面跟 than。",
+        "mistake_hint": "than 不能放最前面，要放在比较级 taller 后面。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": true,
@@ -1231,7 +1279,8 @@
           ],
           "correct_index": 1
         },
-        "explanation": "younger 意为“更年轻的”。",
+        "explanation": "听到的是 younger（更年轻的），来自 young 加 -er；更瘦的是 thinner，更年长的是 older，更高的是 taller。记窍门：young + er = younger。",
+        "mistake_hint": "younger 和 thinner 都表示比较，听清开头 /jʌŋ/ 和 /θɪn/。",
         "audio_only": true,
         "hint_after_answer": true,
         "play_after_answer": true
@@ -1249,7 +1298,8 @@
           "target_text": "How tall are you?",
           "min_score": 60
         },
-        "explanation": "How tall are you? 意为“你有多高？”。",
+        "explanation": "跟读 How tall are you?（你有多高？）tall 读得清楚，are you 连读，句末上扬。记窍门：How tall 问身高。",
+        "mistake_hint": "How tall 的 tall 要读成长音 /tɔːl/，别读得太短。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": true,
@@ -1284,7 +1334,8 @@
           ],
           "correct_index": 1
         },
-        "explanation": "Before, I was quiet. Now, I'm very active. 意为“以前我很安静，现在我很活跃”。",
+        "explanation": "Before, I was quiet. Now, I'm very active. 意思是“以前安静，现在活跃”。before 以前，now 现在。记窍门：前后对比用 Before 和 Now。",
+        "mistake_hint": "别把 before 和 now 的意思弄反，quiet 是安静，active 是活跃。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": true,
@@ -1308,7 +1359,8 @@
           ],
           "correct_index": 1
         },
-        "explanation": "There was no library in my school before. 意为“以前我们学校没有图书馆”。",
+        "explanation": "There was no library in my school before. 意思是“以前我们学校没有图书馆”。记窍门：was 表示过去，before 表示以前。",
+        "mistake_hint": "句子有 no 和 before，表示“以前没有”，不是“现在有”。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": true,
@@ -1332,7 +1384,8 @@
           ],
           "correct_index": 0
         },
-        "explanation": "could not 的肯定形式是 could。",
+        "explanation": "could not 是“不能、不会”的过去式否定形式，肯定形式是 could；缩写是 couldn't。记窍门：could not 去掉 not 就是 could。",
+        "mistake_hint": "can 是现在时，could 才是过去式；could not 的肯定形式是 could。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": true,
@@ -1356,7 +1409,8 @@
           ],
           "correct_index": 0
         },
-        "explanation": "go cycling 意为“骑自行车”。",
+        "explanation": "go cycling 是“骑自行车”，cycling 和 bicycle（自行车）有关；go camping 去露营，go shopping 去购物。记窍门：cycle 是骑车。",
+        "mistake_hint": "go swimming 是去游泳，go cycling 才是骑自行车。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": true,
@@ -1380,7 +1434,8 @@
           ],
           "correct_index": 0
         },
-        "explanation": "Before, he couldn't swim. 意为“以前他不会游泳”。",
+        "explanation": "Before, he couldn't swim. 意思是“以前他不会游泳。”couldn't 是 can't 的过去式，表示过去不会。记窍门：Before + couldn't 表示以前不会。",
+        "mistake_hint": "Before 表示以前，couldn't 表示不会，别理解成现在。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": true,
@@ -1404,7 +1459,8 @@
           ],
           "correct_index": 1
         },
-        "explanation": "问过去的样子，用 It was... 回答。",
+        "explanation": "What was your school like before? 问“你的学校以前是什么样的？”，问过去样子，用 It was small. 回答。记窍门：问过去用 was 回答。",
+        "mistake_hint": "问的是 before（以前），要用 It was... 而不是 It is...。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": true,
@@ -1428,7 +1484,8 @@
           ],
           "correct_index": 3
         },
-        "explanation": "There are 的过去式是 There were。",
+        "explanation": "There are 的过去式是 There were，因为 two books 是复数，所以用 were 不用 was。记窍门：复数用 were，单数用 was。",
+        "mistake_hint": "two books 是复数，be 动词要用 were，不能用 was。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": true,
@@ -1457,7 +1514,8 @@
             3
           ]
         },
-        "explanation": "“我以前很安静。”的英文是 I was quiet before.",
+        "explanation": "英语句子顺序：I（我）+ was（曾是）+ quiet（安静的）+ before（以前）。记窍门：was 是 is 的过去式，before 放句末。",
+        "mistake_hint": "before 要放在句末，表示“以前”。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": true,
@@ -1482,7 +1540,8 @@
           ],
           "correct_index": 3
         },
-        "explanation": "cycling 意为“骑行”。",
+        "explanation": "听到的是 cycling（骑行），来自 cycle 骑自行车。swimming 是游泳，climbing 是爬山，running 是跑步。记窍门：cycle 就是骑自行车。",
+        "mistake_hint": "cycling 和 climbing 开头相近，听清 cycling 的开头 /ˈsaɪ/。",
         "audio_only": true,
         "hint_after_answer": true,
         "play_after_answer": true
@@ -1500,7 +1559,8 @@
           "target_text": "Before, I was quiet.",
           "min_score": 60
         },
-        "explanation": "Before, I was quiet. 意为“以前我很安静”。",
+        "explanation": "跟读 Before, I was quiet.（以前我很安静。）Before 读得稍重，was 轻轻带过，quiet 的 qu 读 /kw/，句末降调。记窍门：Before 放句首。",
+        "mistake_hint": "quiet 读 /ˈkwaɪət/，别读成 quite /kwaɪt/。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": true,
@@ -1535,7 +1595,8 @@
           ],
           "correct_index": 3
         },
-        "explanation": "-5 是负数。",
+        "explanation": "负数是小于 0 的数，前面写着负号“-”。-5 是负数；+2 和 3 是正数，0 既不是正数也不是负数。记窍门：带负号、小于 0 的是负数。",
+        "mistake_hint": "0 不是负数，+2 是正数，只有 -5 是负数。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": false,
@@ -1559,7 +1620,8 @@
           ],
           "correct_index": 1
         },
-        "explanation": "数轴上负数都在 0 的左边。",
+        "explanation": "数轴上负数都在 0 的左边，而且越往左数越小，所以 -2 在 0 的左边。记窍门：负数在 0 的左边，正数在右边。",
+        "mistake_hint": "别选右边，右边的数比 0 大，是正数。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": false,
@@ -1583,7 +1645,8 @@
           ],
           "correct_index": 1
         },
-        "explanation": "-3 在 -5 的右边，所以 -3 > -5。",
+        "explanation": "在数轴上 -3 在 -5 的右边，越靠右的数越大，所以 -3 > -5。记窍门：负数比大小，绝对值小的反而大。",
+        "mistake_hint": "别以为 5 比 3 大就认为 -5 大，负号后面数越大反而越小。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": false,
@@ -1607,7 +1670,8 @@
           ],
           "correct_index": 1
         },
-        "explanation": "圆柱侧面积 = 底面周长 × 高。",
+        "explanation": "把圆柱的侧面展开，得到一个长方形，长方形的长等于底面周长，宽等于高，所以侧面积 = 底面周长 × 高。记窍门：侧面展开是长方形。",
+        "mistake_hint": "别选底面积 × 高，那是圆柱的体积，不是侧面积。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": false,
@@ -1631,7 +1695,8 @@
           ],
           "correct_index": 0
         },
-        "explanation": "10 × 6 = 60（立方厘米）。",
+        "explanation": "圆柱体积 = 底面积 × 高 = 10 × 6 = 60 立方厘米。记窍门：底面积乘高就是体积。",
+        "mistake_hint": "别选 16，体积要用乘法，不是相加。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": false,
@@ -1655,7 +1720,8 @@
           ],
           "correct_index": 3
         },
-        "explanation": "圆锥体积 = 1/3 × 底面积 × 高。",
+        "explanation": "等底等高的圆锥体积是圆柱体积的 1/3，所以圆锥体积 = 1/3 × 底面积 × 高。记窍门：圆锥是圆柱的 1/3。",
+        "mistake_hint": "别选底面积 × 高，那是圆柱体积，圆锥要乘 1/3。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": false,
@@ -1679,7 +1745,8 @@
           ],
           "correct_index": 3
         },
-        "explanation": "12 × 5 ÷ 3 = 20（立方厘米）。",
+        "explanation": "圆锥体积 = 1/3 × 底面积 × 高 = 12 × 5 ÷ 3 = 60 ÷ 3 = 20 立方厘米。记窍门：先底面积乘高，再除以 3。",
+        "mistake_hint": "别选 60，那是和它等底等高的圆柱体积，圆锥要除以 3。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": false,
@@ -1703,7 +1770,8 @@
           ],
           "correct_index": 3
         },
-        "explanation": "比例的基本性质：两个内项之积等于两个外项之积（5 × 4 = 2 × 10）。",
+        "explanation": "比例的基本性质是：两个内项之积等于两个外项之积。2:5 = 4:10 中 5 × 4 = 2 × 10 = 20。记窍门：内项积 = 外项积。",
+        "mistake_hint": "是乘积相等不是和相等，5 × 4 和 2 × 10 都是 20。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": false,
@@ -1728,7 +1796,8 @@
           ],
           "correct_index": 2
         },
-        "explanation": "3.14 × 2² × 5 = 3.14 × 4 × 5 = 62.8（立方厘米）。",
+        "explanation": "听到的是半径 2 厘米、高 5 厘米求圆柱体积：3.14 × 2² × 5 = 3.14 × 4 × 5 = 62.8 立方厘米。记窍门：先算底面积 πr²，再乘高。",
+        "mistake_hint": "别选 31.4，那是底面积，体积还要乘高 5。",
         "audio_only": true,
         "hint_after_answer": true,
         "play_after_answer": true
@@ -1751,7 +1820,8 @@
           ],
           "correct_index": 3
         },
-        "explanation": "4x = 24，解得 x = 6。",
+        "explanation": "根据比例的基本性质，内项积等于外项积：3 × 8 = 4 × x，24 = 4x，解得 x = 6。记窍门：内项积 = 外项积，再解方程。",
+        "mistake_hint": "别用 3 × 8 = 8 当答案，要除以 4 得到 x = 6。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": false,
@@ -1786,7 +1856,8 @@
           ],
           "correct_index": 1
         },
-        "explanation": "七五折就是原价的 75%。",
+        "explanation": "几折就是原价的十分之几，七五折就是 75%，也就是现价是原价的 75%。记窍门：七五折 = 75%。",
+        "mistake_hint": "别写成 7.5%，七五折是 75%，不是 7.5%。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": false,
@@ -1810,7 +1881,8 @@
           ],
           "correct_index": 3
         },
-        "explanation": "200 × (1 + 10%) = 220（元）。",
+        "explanation": "先涨价 10%，现价是原价的 1 + 10% = 110%：200 × 110% = 220 元。记窍门：涨价后的价格 = 原价 ×（1 + 涨幅）。",
+        "mistake_hint": "别算成 200 × 10% = 20 元，那是涨的钱，现价要加到原价上。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": false,
@@ -1834,7 +1906,8 @@
           ],
           "correct_index": 2
         },
-        "explanation": "1000 × 2% × 1 = 20（元）。",
+        "explanation": "利息 = 本金 × 利率 × 时间 = 1000 × 2% × 1 = 20 元。记窍门：本金乘利率就是一年的利息。",
+        "mistake_hint": "别选 1020 元，那是本金加利息，题目只问利息。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": false,
@@ -1858,7 +1931,8 @@
           ],
           "correct_index": 3
         },
-        "explanation": "360 ÷ 3 = 120（千米/时）。",
+        "explanation": "速度 = 路程 ÷ 时间 = 360 ÷ 3 = 120 千米/时。记窍门：速度等于路程除以时间。",
+        "mistake_hint": "别选 120 千米/分，单位是小时，答案应是千米/时。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": false,
@@ -1882,7 +1956,8 @@
           ],
           "correct_index": 2
         },
-        "explanation": "1000 厘米 = 10 米。",
+        "explanation": "比例尺 1:1000 表示图上 1 厘米对应实际 1000 厘米，1000 厘米 = 10 米。记窍门：把厘米换算成米要除以 100。",
+        "mistake_hint": "别选 1000 米，1000 厘米只有 10 米。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": false,
@@ -1906,7 +1981,8 @@
           ],
           "correct_index": 0
         },
-        "explanation": "2 × 5000000 = 10000000 厘米 = 100 千米。",
+        "explanation": "实际距离 = 图上距离 × 比例尺的分母 = 2 × 5000000 = 10000000 厘米 = 100 千米。记窍门：厘米换算成千米除以 100000。",
+        "mistake_hint": "别选 10 千米，10000000 厘米是 100 千米。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": false,
@@ -1930,7 +2006,8 @@
           ],
           "correct_index": 0
         },
-        "explanation": "圆锥体积占 1/3，削去部分占 1 - 1/3 = 2/3。",
+        "explanation": "把圆柱削成最大的圆锥，圆锥与圆柱等底等高，圆锥体积占圆柱的 1/3，削去部分占 1 - 1/3 = 2/3。记窍门：圆柱是 3 份，圆锥 1 份，削去 2 份。",
+        "mistake_hint": "别选 1/3，那是圆锥占的份数，削去的是 2/3。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": false,
@@ -1954,7 +2031,8 @@
           ],
           "correct_index": 3
         },
-        "explanation": "甲占两数之和的 3/(3+5) = 3/8。",
+        "explanation": "甲:乙 = 3:5，把甲看作 3 份、乙看作 5 份，一共 3 + 5 = 8 份，甲占两数之和的 3/8。记窍门：占和的几分之几，分母是份数之和。",
+        "mistake_hint": "别选 3/5，那是甲占乙的几分之几，题目问甲占两数之和。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": false,
@@ -1979,7 +2057,8 @@
           ],
           "correct_index": 2
         },
-        "explanation": "20 × 25% = 5（米）。",
+        "explanation": "听到的是求 20 米的 25%：20 × 25% = 20 × 0.25 = 5 米。记窍门：求一个数的百分之几用乘法。",
+        "mistake_hint": "别选 25 或 4，20 的 25% 是把 20 平均分成 4 份取 1 份，是 5。",
         "audio_only": true,
         "hint_after_answer": true,
         "play_after_answer": true
@@ -2002,7 +2081,8 @@
           ],
           "correct_index": 1
         },
-        "explanation": "成反比例的两个量，乘积一定。",
+        "explanation": "两种相关联的量，如果它们的乘积一定，就成反比例；比值一定则成正比例。记窍门：正比例比值一定，反比例乘积一定。",
+        "mistake_hint": "别选比值一定，那是正比例，反比例是乘积一定。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": false,

@@ -144,7 +144,11 @@ pub struct Question {
     /// 作答后是否自动播放答案音频/speak_text；数学题设为 false，避免把题干再念一遍。
     pub play_after_answer: bool,
     pub payload: QuestionPayload,
+    /// 作答后展示的讲解：为什么是这个答案、怎么一步步得出，并带一句记忆小窍门。
     pub explanation: String,
+    /// 常见错因提示（可选），例如「很多同学分不清 b 和 d」。
+    #[serde(default)]
+    pub mistake_hint: Option<String>,
 }
 
 fn default_lang() -> String {

@@ -27,7 +27,8 @@
           ],
           "correct_index": 0
         },
-        "explanation": "“美丽”读 měi lì，“丽”是第四声。",
+        "explanation": "“美丽”读 měi lì，“丽”读第四声，声音从高往下降。记窍门：美丽、秀丽都读 lì，第四声干脆利落。",
+        "mistake_hint": "容易读成二声 lí，如“lí míng”，美丽是四声 lì。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": true,
@@ -52,7 +53,8 @@
           ],
           "correct_index": 1
         },
-        "explanation": "“应该”读 yīng gāi，“应”是后鼻音第一声。",
+        "explanation": "“应该”读 yīng gāi，“应”读第一声，而且是后鼻音。表示回答时才读 yìng，比如“回应”。记窍门：应该读 yīng，回应读 yìng。",
+        "mistake_hint": "容易把“应该”读成 yìng gāi，记得应该用一声 yīng。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": true,
@@ -77,7 +79,8 @@
           ],
           "correct_index": 0
         },
-        "explanation": "“干净”读 gān jìng，“干”是第一声。",
+        "explanation": "“干净”读 gān jìng，“干”读第一声。干活、能干时“干”读第四声 gàn。记窍门：干净是一声，干活是四声。",
+        "mistake_hint": "容易把“干净”读成 gàn jìng，记住干净读 gān。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": true,
@@ -102,7 +105,8 @@
           ],
           "correct_index": 1
         },
-        "explanation": "银行读 yín háng，行走读 xíng zǒu。",
+        "explanation": "“银行”的“行”读 háng，和行业有关；“行走”的“行”读 xíng，表示走路。记窍门：银行读 háng，行走读 xíng。",
+        "mistake_hint": "常见错误是把两个“行”都读成 xíng，银行要读 háng。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": true,
@@ -127,7 +131,8 @@
           ],
           "correct_index": 1
         },
-        "explanation": "“露珠”读 lù zhū；口语“露脸”读 lòu。",
+        "explanation": "“露珠”的“露”读 lù，表示露水；口语里“露脸”读 lòu。记窍门：露珠是露水，读 lù zhū。",
+        "mistake_hint": "容易把“露珠”读成 lòu zhū，书面词语露珠读 lù。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": true,
@@ -152,7 +157,8 @@
           ],
           "correct_index": 1
         },
-        "explanation": "“跑得快”的“得”读轻声 de，表示程度；其余读 dé。",
+        "explanation": "“跑得快”的“得”用在动词后面表示程度，读轻声 de。得到、得意、取得的“得”都读 dé。记窍门：跑得快的得读轻声 de。",
+        "mistake_hint": "容易把“跑得快”的“得”读成 dé，它在这里要轻声。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": true,
@@ -180,7 +186,8 @@
           ],
           "correct_index": 0
         },
-        "explanation": "“美丽”的“丽”读 lì。"
+        "explanation": "听到的是 měi lì（美丽）。“丽”读第四声 lì，声音往下降；měi lí 的“丽”是二声，不对。记窍门：美丽读 měi lì，第四声。",
+        "mistake_hint": "容易听成 měi lí，注意“丽”是四声 lì。"
       },
       {
         "id": "g2s2_py_14",
@@ -198,7 +205,8 @@
           "target_text": "美丽",
           "min_score": 60
         },
-        "explanation": "“美丽”的“丽”读 lì。",
+        "explanation": "跟读“美丽”读 měi lì：“美”读三声，“丽”读四声，声调先从低到高再到低。记窍门：美丽读 měi lì，不要读成 měi lí。",
+        "mistake_hint": "别把“丽”读成二声 lí，美丽是第四声 lì。",
         "prompt_audio_key": "audio/prompt/g2s2_py_14.mp3"
       },
       {
@@ -222,7 +230,8 @@
           ],
           "correct_index": 1
         },
-        "explanation": "“钻石”的“钻”读 zuàn。",
+        "explanation": "“钻石”的“钻”读 zuàn，表示宝石；“钻研”的“钻”读 zuān。记窍门：钻石是宝石，读 zuàn；钻研用钻头，读 zuān。",
+        "mistake_hint": "容易把“钻石”读成 zuān shí，宝石读 zuàn。",
         "prompt_audio_key": "audio/prompt/g2s2_py_17.mp3"
       },
       {
@@ -246,7 +255,8 @@
           ],
           "correct_index": 1
         },
-        "explanation": "“扇子”的“扇”读 shàn。",
+        "explanation": "“扇子”的“扇”读 shàn，表示扇风的东西；扇动的“扇”读 shān。记窍门：名字读 shàn，动作读 shān。",
+        "mistake_hint": "容易把“扇子”读成 shān zi，名词“扇子”读四声 shàn。",
         "prompt_audio_key": "audio/prompt/g2s2_py_18.mp3"
       }
     ]
@@ -279,7 +289,8 @@
           ],
           "correct_index": 1
         },
-        "explanation": "“柳”的拼音是 liǔ，第一个字母 l 的大写是 L。",
+        "explanation": "音序查字法先看 liǔ 的第一个字母 l，大写就是 L。记窍门：音序查字法取第一个字母，还要大写。",
+        "mistake_hint": "别选 N 或 U，音序只看开头字母 l。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": true,
@@ -304,7 +315,8 @@
           ],
           "correct_index": 0
         },
-        "explanation": "“村”的拼音是 cūn，声母是 c，韵母是 un。",
+        "explanation": "“村”的拼音是 cūn，声母是 c，韵母是 un，合起来是 cūn。记窍门：去掉声母 c，剩下的 un 就是韵母。",
+        "mistake_hint": "别把韵母看成 u 或 en，前鼻韵母是 un。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": true,
@@ -329,7 +341,8 @@
           ],
           "correct_index": 3
         },
-        "explanation": "“醉”读 zuì，声调往下降，是第四声。",
+        "explanation": "“醉”读 zuì：声母 z，韵母 ui，声调符号往下降，是第四声。记窍门：四声下降，像喝醉了身子往下倒。",
+        "mistake_hint": "容易读成一声 zuī，醉要读第四声 zuì。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": true,
@@ -354,7 +367,8 @@
           ],
           "correct_index": 0
         },
-        "explanation": "圆读 yuán，与“原”同音；远读 yuǎn，愿和院读 yuàn。",
+        "explanation": "“圆”读 yuán，和“原”读音完全相同；“远”读 yuǎn（三声），“愿”和“院”读 yuàn（四声）。记窍门：原和圆都读二声 yuán。",
+        "mistake_hint": "远、愿、院声调不同，只有“圆”和“原”完全同音。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": true,
@@ -379,7 +393,8 @@
           ],
           "correct_index": 2
         },
-        "explanation": "“暖和”读 nuǎn huo，“和”在这里读轻声 huo。",
+        "explanation": "“暖和”读 nuǎn huo，“和”在这里读轻声 huo，又轻又短。记窍门：暖和、商量这类词的后字常读轻声。",
+        "mistake_hint": "容易把“暖和”读成 nuǎn hé，记住“和”要读轻声。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": true,
@@ -404,7 +419,8 @@
           ],
           "correct_index": 1
         },
-        "explanation": "“了不起”读 liǎo bu qǐ，“了”在这里读第三声 liǎo。",
+        "explanation": "“了不起”的“了”读第三声 liǎo，意思是“能够、明白”；“好了”的“了”才读轻声 le。记窍门：了不起读 liǎo bu qǐ。",
+        "mistake_hint": "容易把“了不起”的“了”读成轻声 le，要读三声 liǎo。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": true,
@@ -432,7 +448,8 @@
           ],
           "correct_index": 0
         },
-        "explanation": "听到的是 liǔ（柳），柳树的柳。"
+        "explanation": "听到的是 liǔ（柳），柳树的柳，第三声。liú 是二声“流”，liù 是四声“六”。记窍门：柳树读 liǔ，三声拐弯。",
+        "mistake_hint": "柳和流、六声调不同，听清是第三声 liǔ。"
       },
       {
         "id": "g2s2_py_16",
@@ -450,7 +467,8 @@
           "target_text": "暖和",
           "min_score": 60
         },
-        "explanation": "暖和读 nuǎn huo，“和”读轻声。",
+        "explanation": "跟读“暖和”读 nuǎn huo：“暖”读三声，“和”读轻声 huo，又轻又短。记窍门：暖和三声加轻声，后一个字轻轻带过。",
+        "mistake_hint": "别把“和”读成 hé，暖和要读轻声 huo。",
         "prompt_audio_key": "audio/prompt/g2s2_py_16.mp3"
       },
       {
@@ -474,7 +492,8 @@
           ],
           "correct_index": 0
         },
-        "explanation": "“星”的拼音是 xīng，韵母是后鼻韵母 ing。",
+        "explanation": "“星”的拼音是 xīng，声母是 x，韵母是后鼻韵母 ing。记窍门：剩下带鼻音的部分 ing 就是韵母。",
+        "mistake_hint": "别把韵母写成 in，星星的韵母是后鼻音 ing。",
         "prompt_audio_key": "audio/prompt/g2s2_py_19.mp3"
       },
       {
@@ -498,7 +517,8 @@
           ],
           "correct_index": 0
         },
-        "explanation": "“广”的拼音是 guǎng，声母是 g。",
+        "explanation": "“广”的拼音是 guǎng，最前面的 g 是声母，u 和 ang 属于韵母部分。记窍门：声母在最前面，韵母在后面。",
+        "mistake_hint": "别选 gu，声母只是开头的 g。",
         "prompt_audio_key": "audio/prompt/g2s2_py_20.mp3"
       }
     ]
@@ -533,7 +553,8 @@
             2
           ]
         },
-        "explanation": "《村居》诗句：草长莺飞二月天。",
+        "explanation": "《村居》第一句是“草长莺飞二月天”：小草长高、黄莺飞舞，正是早春二月。记窍门：草长、莺飞、二月天，按这个顺序排。",
+        "mistake_hint": "别把“二月天”放最前，诗句是草长莺飞在前，二月天收尾。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": true,
@@ -558,7 +579,8 @@
           ],
           "correct_index": 0
         },
-        "explanation": "“不知细叶谁裁出，二月春风似剪刀。”",
+        "explanation": "《咏柳》后两句是“不知细叶谁裁出，二月春风似剪刀”，把春风比作剪刀。记窍门：细叶像被剪刀裁出来，剪刀就是二月春风。",
+        "mistake_hint": "“万条垂下绿丝绦”是前一句，别和这一句弄混。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": true,
@@ -583,7 +605,8 @@
           ],
           "correct_index": 0
         },
-        "explanation": "《咏柳》把春天的柳树比作用碧玉打扮成的高高的一棵树。",
+        "explanation": "《咏柳》第一句“碧玉妆成一树高”把春天的柳树比作用碧玉打扮成的高树，写的是柳树。记窍门：题目《咏柳》，写的当然是柳树。",
+        "mistake_hint": "别选桃花或竹子，题目已经告诉你是赞美柳树。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": true,
@@ -608,7 +631,8 @@
           ],
           "correct_index": 0
         },
-        "explanation": "这两句诗出自《赋得古原草送别》，赞美小草的生命力顽强。",
+        "explanation": "“野火烧不尽，春风吹又生”出自《赋得古原草送别》，赞美小草被火烧过还能再长，生命力顽强。记窍门：野火春风写小草。",
+        "mistake_hint": "别选大树或花朵，这首诗写的是原野上的小草。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": true,
@@ -635,7 +659,8 @@
             0
           ]
         },
-        "explanation": "按“谁 + 在哪里 + 做什么”的顺序：小朋友在公园里放风筝。",
+        "explanation": "先说“谁”——小朋友，再说“在哪里”——在公园里，最后说“做什么”——放风筝。连起来就是“小朋友在公园里放风筝”。记窍门：谁、在哪里、做什么。",
+        "mistake_hint": "别把“放风筝”放前面，动作要放在地点后面。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": true,
@@ -660,7 +685,8 @@
           ],
           "correct_index": 0
         },
-        "explanation": "“寻找”和“寻觅”都表示找，意思相近。",
+        "explanation": "“寻找”和“寻觅”都表示找，意思相近，是一对近义词。丢失、发现、等待意思不一样。记窍门：近义词就是意思差不多的词。",
+        "mistake_hint": "“发现”是已经找到，“寻找”是还在找，意思不同。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": true,
@@ -688,7 +714,8 @@
           ],
           "correct_index": 0
         },
-        "explanation": "听到的是“草长莺飞二月天”，出自《村居》。"
+        "explanation": "听到的是“草长莺飞二月天”，出自高鼎的《村居》，写早春二月的景色。记窍门：草长莺飞二月天，拂堤杨柳醉春烟。",
+        "mistake_hint": "“拂堤杨柳醉春烟”是下一句，“碧玉妆成”出自《咏柳》，听清第一句。"
       },
       {
         "id": "g2s2_zh_15",
@@ -714,7 +741,8 @@
             1
           ]
         },
-        "explanation": "《村居》中这一句是“拂堤杨柳醉春烟”。",
+        "explanation": "《村居》第二句是“拂堤杨柳醉春烟”：杨柳轻拂着堤岸，像醉在春天的雾气里。记窍门：上一句草长莺飞，下一句拂堤杨柳。",
+        "mistake_hint": "别把“醉春烟”放前面，诗句顺序是拂堤、杨柳、醉春烟。",
         "prompt_audio_key": "audio/prompt/g2s2_zh_15.mp3"
       },
       {
@@ -738,7 +766,8 @@
           ],
           "correct_index": 0
         },
-        "explanation": "“万条垂下绿丝绦”把柳枝比作绿色的丝带。",
+        "explanation": "“万条垂下绿丝绦”把柳树的枝条比作垂下来的绿色丝带，所以是“绿丝绦”。记窍门：柳条细长柔软，像绿色的丝带。",
+        "mistake_hint": "“剪刀”比的是春风，不是柳枝，别选错。",
         "prompt_audio_key": "audio/prompt/g2s2_zh_16.mp3"
       },
       {
@@ -762,7 +791,8 @@
           ],
           "correct_index": 1
         },
-        "explanation": "“碧玉妆成一树高”的下一句是“万条垂下绿丝绦”。",
+        "explanation": "《咏柳》前两句是“碧玉妆成一树高，万条垂下绿丝绦”，下一句写柳枝垂下来。记窍门：碧玉妆成一树高，万条垂下绿丝绦。",
+        "mistake_hint": "“二月春风似剪刀”是最后一句，“不知细叶谁裁出”是第三句。",
         "prompt_audio_key": "audio/prompt/g2s2_zh_17.mp3"
       }
     ]
@@ -795,7 +825,8 @@
           ],
           "correct_index": 1
         },
-        "explanation": "大象明白了：人家是人家，我是我，适合自己的才是最好的。",
+        "explanation": "《大象的耳朵》里，大象明白了“人家是人家，我是我”，适合自己的才是最好的，不用盲目学别人。记窍门：耳朵耷拉着对大象最好，适合自己最重要。",
+        "mistake_hint": "大象不是不听别人意见，而是懂得了适合自己的才是最好的。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": true,
@@ -820,7 +851,8 @@
           ],
           "correct_index": 0
         },
-        "explanation": "蜈蚣有四十二只脚，蜘蛛要织四十二只袜子，太难了，所以跑回网上。",
+        "explanation": "蜘蛛开店卖袜子，结果来了一只四十二只脚的蜈蚣，要织四十二只袜子，太难了，它就跑回网上。记窍门：蜈蚣脚多，袜子织不完。",
+        "mistake_hint": "不是天气冷或没人来，是蜈蚣脚太多把蜘蛛吓跑了。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": true,
@@ -845,7 +877,8 @@
           ],
           "correct_index": 0
         },
-        "explanation": "小毛虫努力成长，最后变成了美丽的蝴蝶。",
+        "explanation": "小毛虫一点也不悲观，努力成长，最后破茧变成了一只美丽的蝴蝶。记窍门：毛虫变蝴蝶，努力就会有变化。",
+        "mistake_hint": "小毛虫最后不是变成蜜蜂或小鸟，它变成了蝴蝶。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": true,
@@ -872,7 +905,8 @@
             0
           ]
         },
-        "explanation": "按“谁 + 怎么样 + 做什么”的顺序：小毛虫笨拙地爬着。",
+        "explanation": "先说“谁”——小毛虫，再说“怎么样”——笨拙地，最后说“做什么”——爬着。连起来就是“小毛虫笨拙地爬着”。记窍门：谁 + 怎么样 + 做什么。",
+        "mistake_hint": "别把“笨拙地”放最后，修饰词要放在动作前面。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": true,
@@ -897,7 +931,8 @@
           ],
           "correct_index": 1
         },
-        "explanation": "每个人都有自己的特点，不要盲目模仿别人，要做最好的自己。",
+        "explanation": "“人家是人家，我是我”告诉我们每个人都有自己的特点，不要盲目模仿别人，要做最好的自己。记窍门：做自己，不盲从。",
+        "mistake_hint": "它的意思不是不理别人，而是不要盲目跟别人一样。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": true,
@@ -922,7 +957,8 @@
           ],
           "correct_index": 2
         },
-        "explanation": "表示赞美、感叹的句子，句末用感叹号。",
+        "explanation": "“多美的春天啊”表达赞美和感叹，句末要用感叹号“！”。记窍门：带有“啊、哇”的赞美句，用感叹号。",
+        "mistake_hint": "容易写成句号，表达强烈感情时要用感叹号。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": true,
@@ -950,7 +986,8 @@
           ],
           "correct_index": 0
         },
-        "explanation": "听到的是课文《蜘蛛开店》。"
+        "explanation": "听到的课文题目是《蜘蛛开店》，讲一只蜘蛛卖口罩、卖围巾、卖袜子，结果碰上蜈蚣。记窍门：蜘蛛织袜子碰到蜈蚣，题目是蜘蛛开店。",
+        "mistake_hint": "《大象的耳朵》《小毛虫》《小马过河》是别的课文，别听混。"
       },
       {
         "id": "g2s2_zh_18",
@@ -973,7 +1010,8 @@
           ],
           "correct_index": 0
         },
-        "explanation": "小马明白了：遇到事情要自己动脑想一想，亲自试一试。",
+        "explanation": "《小马过河》里老牛说水浅、松鼠说水深，小马自己试了才知道：别人的话要动脑想想，亲自试一试。记窍门：亲自试过才知道深浅。",
+        "mistake_hint": "不能只听别人的说法，要自己想一想、试一试。",
         "prompt_audio_key": "audio/prompt/g2s2_zh_18.mp3"
       },
       {
@@ -997,7 +1035,8 @@
           ],
           "correct_index": 0
         },
-        "explanation": "小马的妈妈让它自己到河边去试一试。",
+        "explanation": "《小马过河》中，小马不知道河水深浅，马妈妈让它自己到河边去试一试，最后它顺利过了河。记窍门：妈妈说：自己去试试。",
+        "mistake_hint": "不是老牛或松鼠让它试，是妈妈鼓励它自己尝试。",
         "prompt_audio_key": "audio/prompt/g2s2_zh_19.mp3"
       },
       {
@@ -1021,7 +1060,8 @@
           ],
           "correct_index": 1
         },
-        "explanation": "这是在向别人提问，应该用问号。",
+        "explanation": "“你今天怎么没来”是在向别人提问，句末要用问号“？”。记窍门：向别人发问，句末用问号。",
+        "mistake_hint": "别写句号，这是疑问句，要用问号。",
         "prompt_audio_key": "audio/prompt/g2s2_zh_20.mp3"
       }
     ]
@@ -1054,7 +1094,8 @@
           ],
           "correct_index": 0
         },
-        "explanation": "sunny 是“晴朗的”，来自 sun（太阳）。",
+        "explanation": "sunny 是“晴朗的”，来自 sun（太阳）；rainy 是下雨的，windy 是刮风的，snowy 是下雪的。记窍门：sun 加 -ny 就是晴朗的。",
+        "mistake_hint": "rainy 后面有 rain，看到 rain 就想到雨，别和 sunny 混。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": true,
@@ -1079,7 +1120,8 @@
           ],
           "correct_index": 0
         },
-        "explanation": "rainy 是“下雨的”，today 是“今天”。",
+        "explanation": "It's rainy today. 意思是“今天下雨。”：rainy 是下雨的，today 是今天。记窍门：rain 是雨，rainy 就是下雨的天气。",
+        "mistake_hint": "rainy 和 sunny 相反，看到 rain 就是下雨，不是晴天。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": true,
@@ -1104,7 +1146,8 @@
           ],
           "correct_index": 0
         },
-        "explanation": "coat 是“外套”，hat 是“帽子”，shoes 是“鞋子”。",
+        "explanation": "coat 是“外套”，hat 是“帽子”，shoes 是“鞋子”，trousers 是“裤子”。记窍门：coat 的 c 像披在身上的外套。",
+        "mistake_hint": "shoes 是鞋子，hat 是帽子，coat 是穿在身上的外套。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": true,
@@ -1133,7 +1176,8 @@
             3
           ]
         },
-        "explanation": "英语句子顺序：It is cold today.",
+        "explanation": "英语句子顺序：It（天气）+ is（是）+ cold（冷的）+ today（今天）。记窍门：It is + 天气 + today，先说天气怎么样，再说今天。",
+        "mistake_hint": "别把 today 放最前，英语习惯把时间放最后。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": true,
@@ -1158,7 +1202,8 @@
           ],
           "correct_index": 0
         },
-        "explanation": "weather 是“天气”，这句话用来询问天气情况。",
+        "explanation": "How's the weather? 意思是“天气怎么样？”：weather 是天气，How's 是 How is 的缩写。记窍门：看到 weather 就问天气。",
+        "mistake_hint": "What time is it? 才是问几点，别和 weather 弄混。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": true,
@@ -1187,7 +1232,8 @@
             3
           ]
         },
-        "explanation": "祈使句以动词开头：Put on your coat.",
+        "explanation": "Put on 是“穿上”，your 是“你的”，coat 是“外套”：Put on your coat. 就是“穿上你的外套。”记窍门：祈使句用动词开头，put on 要连在一起。",
+        "mistake_hint": "别把 on 和 Put 分开，put on 是固定短语“穿上”。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": true,
@@ -1215,7 +1261,8 @@
           ],
           "correct_index": 2
         },
-        "explanation": "听到的是 sunny（晴朗的），rainy 是下雨的，windy 是刮风的，snowy 是下雪的。"
+        "explanation": "听到的是 sunny（晴朗的）。rainy 是下雨的，windy 是刮风的，snowy 是下雪的。记窍门：sunny 开头是 sun，想到太阳。",
+        "mistake_hint": "sunny 和 rainy 都带 -ny，听清开头是 /sʌn/ 还是 /reɪn/。"
       },
       {
         "id": "g2s2_en_14",
@@ -1233,7 +1280,8 @@
           "target_text": "It is cold today.",
           "min_score": 60
         },
-        "explanation": "It is cold today. 意思是“今天天气很冷”，cold 读 /koʊld/。",
+        "explanation": "跟读 It is cold today. 意思是“今天天气很冷”。cold 读 /kəʊld/，末尾的 /d/ 轻轻带出。记窍门：It is cold today 就是今天天气冷。",
+        "mistake_hint": "cold 的 o 发 /əʊ/，别读成 /kæld/。",
         "prompt_audio_key": "audio/prompt/g2s2_en_14.mp3"
       },
       {
@@ -1257,7 +1305,8 @@
           ],
           "correct_index": 0
         },
-        "explanation": "scarf 的意思是“围巾”。",
+        "explanation": "scarf 是“围巾”，冬天围在脖子上保暖；gloves 是手套，hat 是帽子，shoes 是鞋子。记窍门：scarf 长长的，围在脖子上。",
+        "mistake_hint": "scarf 和 gloves 都是冬季衣物，围在脖子上的是围巾。",
         "prompt_audio_key": "audio/prompt/g2s2_en_17.mp3"
       },
       {
@@ -1281,7 +1330,8 @@
           ],
           "correct_index": 0
         },
-        "explanation": "It's snowy today. 的意思是“今天下雪。”。",
+        "explanation": "It's snowy today. 意思是“今天下雪。”：snowy 是下雪的，snow 是雪。记窍门：snow 加 -y 就是下雪的。",
+        "mistake_hint": "snowy 里有 snow（雪），别选成下雨或刮风。",
         "prompt_audio_key": "audio/prompt/g2s2_en_18.mp3"
       }
     ]
@@ -1314,7 +1364,8 @@
           ],
           "correct_index": 0
         },
-        "explanation": "breakfast 是“早餐”，lunch 是“午餐”，dinner 是“晚餐”。",
+        "explanation": "breakfast 是“早餐”，lunch 是“午餐”，dinner 是“晚餐”。记窍门：breakfast 里有 break（打破），睡了一夜打破禁食就是吃早餐。",
+        "mistake_hint": "lunch 是午餐，dinner 是晚餐，别把三餐顺序弄混。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": true,
@@ -1339,7 +1390,8 @@
           ],
           "correct_index": 0
         },
-        "explanation": "like 是“喜欢”，noodles 是“面条”。",
+        "explanation": "I like noodles. 意思是“我喜欢面条。”：like 是喜欢，noodles 是面条。记窍门：I like + 食物 = 我喜欢吃……",
+        "mistake_hint": "别选“我不喜欢”，句子开头没有 don't，是肯定句。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": true,
@@ -1364,7 +1416,8 @@
           ],
           "correct_index": 0
         },
-        "explanation": "go 是“去”，school 是“学校”，go to school 是“去上学”。",
+        "explanation": "go to school 意思是“去上学”：go 是去，to 到，school 学校。记窍门：去学校就是 go to school。",
+        "mistake_hint": "go to bed 是去睡觉，go home 是回家，别弄混。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": true,
@@ -1391,7 +1444,8 @@
             0
           ]
         },
-        "explanation": "英语句子顺序：I get up at seven.",
+        "explanation": "英语句子顺序：I（我）+ get up（起床）+ at seven（在七点）。记窍门：先说谁做什么，最后说时间。",
+        "mistake_hint": "时间 at seven 放在最后，别放到 I 前面。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": true,
@@ -1416,7 +1470,8 @@
           ],
           "correct_index": 2
         },
-        "explanation": "dinner 是“晚餐”，breakfast 是“早餐”，lunch 是“午餐”。",
+        "explanation": "dinner 通常指“晚餐”，breakfast 是早餐，lunch 是午餐，supper 是夜宵或晚饭。记窍门：dinner 是一天最后一顿正餐。",
+        "mistake_hint": "dinner 是晚上吃的，breakfast 是早上吃的。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": true,
@@ -1441,7 +1496,8 @@
           ],
           "correct_index": 0
         },
-        "explanation": "time 是“时间”，这句话用来询问时间。",
+        "explanation": "What time is it? 意思是“现在几点？”：time 是时间，What time 问几点。记窍门：看到 time 就问时间。",
+        "mistake_hint": "How's the weather? 是问天气，别和问时间弄混。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": true,
@@ -1469,7 +1525,8 @@
           ],
           "correct_index": 1
         },
-        "explanation": "听到的是 breakfast（早餐），lunch 是午餐，dinner 是晚餐，supper 是晚饭。"
+        "explanation": "听到的是 breakfast（早餐）。lunch 是午餐，dinner 是晚餐，supper 是晚饭。记窍门：breakfast 开头是 /brek/，最长的一个词。",
+        "mistake_hint": "breakfast 和 dinner 都是餐，听清开头 /brek/ 是早晨那顿。"
       },
       {
         "id": "g2s2_en_16",
@@ -1487,7 +1544,8 @@
           "target_text": "I get up at seven.",
           "min_score": 60
         },
-        "explanation": "I get up at seven. 意思是“我七点起床”，get up 是起床。",
+        "explanation": "跟读 I get up at seven. 意思是“我七点起床”。get up 连读，seven 读 /ˈsev.ən/，句末降调。记窍门：get up 是起床，at seven 是七点。",
+        "mistake_hint": "get up 要连读，别读成两个生硬的词。",
         "prompt_audio_key": "audio/prompt/g2s2_en_16.mp3"
       },
       {
@@ -1511,7 +1569,8 @@
           ],
           "correct_index": 1
         },
-        "explanation": "lunch 的意思是“午餐”。",
+        "explanation": "lunch 是“午餐”，中午吃的那一顿；breakfast 是早餐，dinner 是晚餐。记窍门：lunch 在中午，像太阳当空。",
+        "mistake_hint": "lunch 是午餐，breakfast 是早餐，别把顺序记反。",
         "prompt_audio_key": "audio/prompt/g2s2_en_19.mp3"
       },
       {
@@ -1535,7 +1594,8 @@
           ],
           "correct_index": 0
         },
-        "explanation": "go to bed 的意思是“去睡觉”。",
+        "explanation": "go to bed 意思是“去睡觉”：go 去，to 到，bed 床。记窍门：晚上去床上就是 go to bed。",
+        "mistake_hint": "go to school 是去上学，go to bed 才是去睡觉，别选反。",
         "prompt_audio_key": "audio/prompt/g2s2_en_20.mp3"
       }
     ]
@@ -1568,7 +1628,8 @@
           ],
           "correct_index": 1
         },
-        "explanation": "四六二十四，所以 24 ÷ 6 = 4。",
+        "explanation": "想口诀“四六二十四”，4 × 6 = 24，所以 24 ÷ 6 = 4。记窍门：除法想乘法口诀，几乘 6 得 24。",
+        "mistake_hint": "别算成 3，四六是 24，不是三六十八。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": false,
@@ -1593,7 +1654,8 @@
           ],
           "correct_index": 1
         },
-        "explanation": "3 × 6 = 18，所以 18 ÷ 3 = 6。",
+        "explanation": "口诀“三六十八”表示 3 × 6 = 18，反过来 18 ÷ 3 = 6。记窍门：除法找乘法口诀，3 乘几得 18。",
+        "mistake_hint": "别选 3，18 ÷ 3 是 3 乘几得 18，答案是 6。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": false,
@@ -1618,7 +1680,8 @@
           ],
           "correct_index": 1
         },
-        "explanation": "20 ÷ 4 = 5，因为 4 × 5 = 20。",
+        "explanation": "把 20 个苹果平均分给 4 个小朋友，用除法 20 ÷ 4，口诀“四五二十”，每人分 5 个。记窍门：平均分用除法。",
+        "mistake_hint": "别用减法一步步减，除法和乘法口诀更简单。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": false,
@@ -1643,7 +1706,8 @@
           ],
           "correct_index": 0
         },
-        "explanation": "17 里面最多有 3 个 5，5 × 3 = 15，余下 17 - 15 = 2。",
+        "explanation": "17 ÷ 5 = 3 …… 2：17 里面最多有 3 个 5，5 × 3 = 15，还剩 17 - 15 = 2，所以余数是 2。记窍门：余数就是减剩下的。",
+        "mistake_hint": "别把商 3 当余数，余数是减完后剩下的数。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": false,
@@ -1668,7 +1732,8 @@
           ],
           "correct_index": 0
         },
-        "explanation": "4 × 4 = 16，19 - 16 = 3，所以能扎 4 束，还剩 3 朵。",
+        "explanation": "19 ÷ 4：4 × 4 = 16，19 - 16 = 3，所以最多扎 4 束，还剩 3 朵。记窍门：商是束数，余数是剩下的花。",
+        "mistake_hint": "余数不能比除数 4 大，剩 5 朵还能再扎一束。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": false,
@@ -1693,7 +1758,8 @@
           ],
           "correct_index": 1
         },
-        "explanation": "除号 ÷ 后面的数是除数，所以除数是 6。",
+        "explanation": "在除法算式里，÷ 前面的 23 是被除数，÷ 后面的 6 是除数，等号后的 3 是商，5 是余数。记窍门：除号后面的是除数。",
+        "mistake_hint": "别把被除数 23 当除数，除号后面的才是除数。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": false,
@@ -1721,7 +1787,8 @@
           ],
           "correct_index": 1
         },
-        "explanation": "24 ÷ 6 = 4，口诀“四六二十四”。"
+        "explanation": "听到的是 24 ÷ 6，想口诀“四六二十四”，4 × 6 = 24，所以答案是 4。记窍门：24 除以 6，想 6 乘几得 24。",
+        "mistake_hint": "别听成 24 ÷ 4 算成 6，听清除数是 6。"
       },
       {
         "id": "g2s2_ma_15",
@@ -1744,7 +1811,8 @@
           ],
           "correct_index": 1
         },
-        "explanation": "五六三十，30 ÷ 5 = 6。",
+        "explanation": "想口诀“五六三十”，5 × 6 = 30，所以 30 ÷ 5 = 6。记窍门：30 里有几个 5，想几乘 5 得 30。",
+        "mistake_hint": "别选 5，五六三十，6 个 5 相加才是 30。",
         "prompt_audio_key": "audio/prompt/g2s2_ma_15.mp3"
       },
       {
@@ -1768,7 +1836,8 @@
           ],
           "correct_index": 1
         },
-        "explanation": "四七二十八，28 ÷ 4 = 7。",
+        "explanation": "想口诀“四七二十八”，4 × 7 = 28，所以 28 ÷ 4 = 7。记窍门：除法想乘法，4 乘几得 28。",
+        "mistake_hint": "别选 6，四七是 28，不是四六二十四。",
         "prompt_audio_key": "audio/prompt/g2s2_ma_16.mp3"
       },
       {
@@ -1792,7 +1861,8 @@
           ],
           "correct_index": 1
         },
-        "explanation": "二六十二，12 ÷ 2 = 6。",
+        "explanation": "口诀“二六十二”表示 2 × 6 = 12，所以 12 ÷ 2 = 6。记窍门：12 除以 2，想 2 乘几得 12。",
+        "mistake_hint": "别选 2，12 ÷ 2 = 6，二六十二。",
         "prompt_audio_key": "audio/prompt/g2s2_ma_17.mp3"
       }
     ]
@@ -1825,7 +1895,8 @@
           ],
           "correct_index": 0
         },
-        "explanation": "345 的百位是 3，十位是 4，个位是 5，读作三百四十五。",
+        "explanation": "345 的百位是 3，读三百；十位是 4，读四十；个位是 5，读五，合起来读作三百四十五。记窍门：从高位往低位读。",
+        "mistake_hint": "别读成三百五十四，十位是 4、个位是 5，别读反。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": false,
@@ -1850,7 +1921,8 @@
           ],
           "correct_index": 1
         },
-        "explanation": "千位是 3，百位是 5，十位是 0，个位是 2，写作 3502。",
+        "explanation": "千位是 3，百位是 5，十位没有用 0 占位，个位是 2，所以写作 3502。记窍门：哪个数位没有，就用 0 占位。",
+        "mistake_hint": "别写成 352，十位缺的要补 0，不然变成三百五十二。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": false,
@@ -1875,7 +1947,8 @@
           ],
           "correct_index": 0
         },
-        "explanation": "999 再添 1，个位、十位、百位都满十进一，得到 1000。",
+        "explanation": "999 再加 1，个位 9 + 1 = 10 满十进一，十位、百位也都满十，最后得到 1000。记窍门：满十进一，连续进位。",
+        "mistake_hint": "别写成 99 后面加 0 的 990 或 10000，999 + 1 = 1000。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": false,
@@ -1899,7 +1972,8 @@
           ],
           "correct_index": 1
         },
-        "explanation": "586 的百位是 5，685 的百位是 6，5 < 6，所以 586 < 685。",
+        "explanation": "比较三位数先看百位：586 的百位是 5，685 的百位是 6，5 小于 6，所以 586 < 685。记窍门：先比最高位。",
+        "mistake_hint": "别被个位的 6 和 5 骗了，先比百位 5 和 6。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": false,
@@ -1924,7 +1998,8 @@
           ],
           "correct_index": 1
         },
-        "explanation": "个位、十位、百位、千位，最高位是千位的数是四位数。",
+        "explanation": "数位从右往左是个位、十位、百位、千位，最高位是千位的数是四位数。记窍门：最高位是千位，就有四位。",
+        "mistake_hint": "别选三位数，千位是第四位，所以是四位数。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": false,
@@ -1949,7 +2024,8 @@
           ],
           "correct_index": 0
         },
-        "explanation": "二千是 2000，八十是 80，合起来是 2080。",
+        "explanation": "“二千零八十”：千位是 2，百位是 0，十位是 8，个位是 0，写作 2080。记窍门：没提到的数位写 0 占位。",
+        "mistake_hint": "别写成 2800 或 2008，十位是 8 要写在十位上。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": false,
@@ -1977,7 +2053,8 @@
           ],
           "correct_index": 1
         },
-        "explanation": "3 个千、5 个百和 2 个一组成的数是 3502。"
+        "explanation": "3 个千是 3000，5 个百是 500，2 个一是 2，合起来 3000 + 500 + 2 = 3502。记窍门：哪一位没有就写 0 占位。",
+        "mistake_hint": "别漏掉十位的 0，写成 352 就少了一位。"
       },
       {
         "id": "g2s2_ma_18",
@@ -2000,7 +2077,8 @@
           ],
           "correct_index": 0
         },
-        "explanation": "506 读作“五百零六”。",
+        "explanation": "506 的百位是 5，读“五百”；十位是 0，要读“零”；个位是 6，读“六”，合起来是五百零六。记窍门：中间有 0 要读零。",
+        "mistake_hint": "别读成“五百六”，中间的零必须读出来。",
         "prompt_audio_key": "audio/prompt/g2s2_ma_18.mp3"
       },
       {
@@ -2024,7 +2102,8 @@
           ],
           "correct_index": 0
         },
-        "explanation": "8 个百、4 个十和 6 个一组成 846。",
+        "explanation": "8 个百是 800，4 个十是 40，6 个一是 6，合起来 800 + 40 + 6 = 846。记窍门：按百位、十位、个位依次写。",
+        "mistake_hint": "别写成 864 或 486，百位 8、十位 4、个位 6。",
         "prompt_audio_key": "audio/prompt/g2s2_ma_19.mp3"
       },
       {
@@ -2047,7 +2126,8 @@
           ],
           "correct_index": 0
         },
-        "explanation": "百位都是 7，十位 0 小于 2，所以 702 < 720。",
+        "explanation": "百位都是 7，再比十位：702 的十位是 0，720 的十位是 2，0 小于 2，所以 702 < 720。记窍门：最高位相同就比下一位。",
+        "mistake_hint": "别只看个位 2 和 0，百位相同要从十位比起。",
         "prompt_audio_key": "audio/prompt/g2s2_ma_20.mp3"
       }
     ]

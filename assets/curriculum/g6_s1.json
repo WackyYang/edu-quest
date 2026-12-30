@@ -26,7 +26,8 @@
           ],
           "correct_index": 0
         },
-        "explanation": "“宿营地”读 sù yíng dì；“一宿”读 yī xiǔ。",
+        "explanation": "“宿营地”的“宿”读 sù，表示住宿、过夜；“一宿”的“宿”读 xiǔ，表示一夜。记窍门：住宿读 sù，一宿读 xiǔ。",
+        "mistake_hint": "容易把“宿营地”读成 xiǔ，住宿的宿读 sù。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": true,
@@ -50,7 +51,8 @@
           ],
           "correct_index": 2
         },
-        "explanation": "“人参”读 rén shēn；“参加”读 cān jiā。",
+        "explanation": "“人参”的“参”读 shēn，是药材名；“参加”的“参”读 cān，“参差”的“参”读 cēn。记窍门：药材人参读 shēn。",
+        "mistake_hint": "容易把“人参”读成 cān，人参读 rén shēn。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": true,
@@ -74,7 +76,8 @@
           ],
           "correct_index": 2
         },
-        "explanation": "“劲敌”读 jìng dí；“鼓劲”读 gǔ jìn。",
+        "explanation": "“劲敌”的“劲”读 jìng，表示强有力的；“鼓劲”的“劲”读 jìn，表示力气。记窍门：强劲读 jìng，力气读 jìn。",
+        "mistake_hint": "容易把“劲敌”读成 jìn dí，劲敌的劲读 jìng。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": true,
@@ -98,7 +101,8 @@
           ],
           "correct_index": 1
         },
-        "explanation": "“扁舟”读 piān zhōu；“扁平”读 biǎn píng。",
+        "explanation": "“扁舟”的“扁”读 piān，指小船；“扁平”的“扁”读 biǎn。记窍门：扁舟读 piān zhōu，扁平读 biǎn。",
+        "mistake_hint": "容易把“扁舟”读成 biǎn zhōu，扁舟的扁读 piān。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": true,
@@ -122,7 +126,8 @@
           ],
           "correct_index": 3
         },
-        "explanation": "“卷起”读 juǎn qǐ；“试卷”读 shì juàn。",
+        "explanation": "“卷起”的“卷”读 juǎn，表示把东西弯成圆筒形；“试卷”的“卷”读 juàn。记窍门：动作读 juǎn，名词读 juàn。",
+        "mistake_hint": "容易把“卷起”读成 juàn qǐ，动作卷起读 juǎn。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": true,
@@ -146,7 +151,8 @@
           ],
           "correct_index": 2
         },
-        "explanation": "“曲子”读 qǔ zi；“弯曲”读 wān qū。",
+        "explanation": "“曲子”的“曲”读 qǔ，指歌曲、乐曲；“弯曲”的“曲”读 qū。记窍门：歌曲读 qǔ，弯曲读 qū。",
+        "mistake_hint": "容易把“曲子”读成 qū zi，歌曲的曲读 qǔ。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": true,
@@ -170,7 +176,8 @@
           ],
           "correct_index": 2
         },
-        "explanation": "“散漫”读 sǎn màn；“散步”读 sàn bù。",
+        "explanation": "“散漫”的“散”读 sǎn，表示不集中、随意；“散步”的“散”读 sàn。记窍门：散漫读 sǎn，散步读 sàn。",
+        "mistake_hint": "容易把“散漫”读成 sàn màn，散漫读三声 sǎn。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": true,
@@ -194,7 +201,8 @@
           ],
           "correct_index": 1
         },
-        "explanation": "“差事”读 chāi shi；“差别”读 chā bié。",
+        "explanation": "“差事”的“差”读 chāi，表示被派去做的事；“差别”的“差”读 chā，“差劲”的“差”读 chà。记窍门：差事读 chāi。",
+        "mistake_hint": "容易把“差事”读成 chā shì，差事读 chāi shi。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": true,
@@ -219,7 +227,8 @@
           ],
           "correct_index": 0
         },
-        "explanation": "听到的是 jìng dí（劲敌）。",
+        "explanation": "听到的是 jìng dí（劲敌）：“劲”读 jìng，“敌”读 dí，表示强有力的对手。记窍门：劲敌读 jìng，不是 jìn。",
+        "mistake_hint": "容易听成 jìn dí，劲敌的劲读 jìng。",
         "audio_only": true,
         "hint_after_answer": true,
         "play_after_answer": true
@@ -237,7 +246,8 @@
           "target_text": "扁舟",
           "min_score": 60
         },
-        "explanation": "“扁舟”读 piān zhōu。",
+        "explanation": "跟读“扁舟”读 piān zhōu：“扁”读第一声 piān，指小船；“舟”读 zhōu。记窍门：一叶扁舟，读 piān zhōu。",
+        "mistake_hint": "别把“扁舟”读成 biǎn zhōu，扁舟的扁读 piān。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": true,
@@ -272,7 +282,8 @@
           ],
           "correct_index": 1
         },
-        "explanation": "“戛然而止”读 jiá rán ér zhǐ。",
+        "explanation": "“戛”读 jiá，第二声，“戛然而止”表示突然停止。记窍门：戛然而止的戛和“夹”同音。",
+        "mistake_hint": "容易读成 gā 或 jià，戛读二声 jiá。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": true,
@@ -296,7 +307,8 @@
           ],
           "correct_index": 3
         },
-        "explanation": "“惟妙惟肖”读 wéi miào wéi xiào。",
+        "explanation": "“肖”读 xiào，第四声，“惟妙惟肖”表示描写得非常逼真、相似。记窍门：肖像、惟妙惟肖的肖都读 xiào。",
+        "mistake_hint": "容易读成 xiāo 或 xiǎo，惟妙惟肖的肖读四声 xiào。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": true,
@@ -320,7 +332,8 @@
           ],
           "correct_index": 3
         },
-        "explanation": "“栩栩如生”读 xǔ xǔ rú shēng。",
+        "explanation": "“栩”读 xǔ，第三声，“栩栩如生”形容形象逼真，像活的一样。记窍门：栩栩如生的栩和“许”同音。",
+        "mistake_hint": "容易读成 yǔ 或 shǔ，栩读三声 xǔ。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": true,
@@ -344,7 +357,8 @@
           ],
           "correct_index": 1
         },
-        "explanation": "“余音绕梁”读 yú yīn rào liáng。",
+        "explanation": "“绕”读 rào，第四声，“余音绕梁”形容歌声优美，久久不散。记窍门：绕梁的绕读 rào。",
+        "mistake_hint": "容易读成 rǎo 或 ráo，绕读四声 rào。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": true,
@@ -368,7 +382,8 @@
           ],
           "correct_index": 2
         },
-        "explanation": "“字正腔圆”读 zì zhèng qiāng yuán。",
+        "explanation": "“腔”读 qiāng，第一声，后鼻音，表示说话的声音、调子。记窍门：字正腔圆的腔读 qiāng。",
+        "mistake_hint": "容易读成 qiáng 或 jiāng，腔读一声 qiāng。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": true,
@@ -392,7 +407,8 @@
           ],
           "correct_index": 0
         },
-        "explanation": "“别出心裁”读 bié chū xīn cái。",
+        "explanation": "“裁”读 cái，第二声，平舌音，“别出心裁”表示想法独特、与众不同。记窍门：裁和“才”同音。",
+        "mistake_hint": "容易读成 zāi 或 cǎi，裁读 cái。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": true,
@@ -416,7 +432,8 @@
           ],
           "correct_index": 3
         },
-        "explanation": "“津津有味”读 jīn jīn yǒu wèi。",
+        "explanation": "“津”读 jīn，第一声，前鼻音，“津津有味”形容很有兴趣。记窍门：津津有味的津和“金”同音。",
+        "mistake_hint": "容易读成 jīng 或 jìn，津是前鼻音 jīn。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": true,
@@ -440,7 +457,8 @@
           ],
           "correct_index": 0
         },
-        "explanation": "“雅俗共赏”读 yǎ sú gòng shǎng。",
+        "explanation": "“俗”读 sú，第二声，平舌音，表示普通大众。“雅俗共赏”说高雅和通俗都能欣赏。记窍门：俗和“读”的韵母相同。",
+        "mistake_hint": "容易读成 shú 或 sù，俗读二声 sú。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": true,
@@ -465,7 +483,8 @@
           ],
           "correct_index": 0
         },
-        "explanation": "听到的是 wéi miào wéi xiào（惟妙惟肖）。",
+        "explanation": "听到的是 wéi miào wéi xiào（惟妙惟肖）：“肖”读四声 xiào，表示相似、逼真。记窍门：惟妙惟肖读 xiào，不是 xiāo。",
+        "mistake_hint": "容易听成 xiāo 或 xiǎo，肖在这里读四声 xiào。",
         "audio_only": true,
         "hint_after_answer": true,
         "play_after_answer": true
@@ -483,7 +502,8 @@
           "target_text": "栩栩如生",
           "min_score": 60
         },
-        "explanation": "“栩栩如生”读 xǔ xǔ rú shēng。",
+        "explanation": "跟读“栩栩如生”读 xǔ xǔ rú shēng：“栩”读三声 xǔ 两次，“如”读 rú，“生”读一声。记窍门：栩栩如生形容形象逼真。",
+        "mistake_hint": "别把“栩”读成 yǔ 或 shù，栩栩如生读 xǔ xǔ。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": true,
@@ -518,7 +538,8 @@
           ],
           "correct_index": 3
         },
-        "explanation": "《宿建德江》是唐代孟浩然的作品。",
+        "explanation": "《宿建德江》是唐代山水田园诗人孟浩然的诗，写夜泊建德江时的孤寂和思乡。记窍门：孟浩然写《宿建德江》和《春晓》。",
+        "mistake_hint": "王维、苏轼、辛弃疾不是这首诗的作者，别记混。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": true,
@@ -542,7 +563,8 @@
           ],
           "correct_index": 2
         },
-        "explanation": "“旷”在这里是空旷、辽阔的意思。",
+        "explanation": "“野旷天低树，江清月近人”中“旷”是空旷、辽阔的意思：原野非常空旷，天好像比树还低。记窍门：旷课、空旷都有“空”的意思。",
+        "mistake_hint": "“旷”不是明亮或荒废，这里是空旷、辽阔。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": true,
@@ -566,7 +588,8 @@
           ],
           "correct_index": 3
         },
-        "explanation": "这两句出自苏轼的《六月二十七日望湖楼醉书》。",
+        "explanation": "“黑云翻墨未遮山，白雨跳珠乱入船”出自苏轼的《六月二十七日望湖楼醉书》，写夏天西湖上的骤雨。记窍门：苏轼写望湖楼醉书，黑云白雨。",
+        "mistake_hint": "辛弃疾写《西江月》，孟浩然写《宿建德江》，别选错作者。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": true,
@@ -590,7 +613,8 @@
           ],
           "correct_index": 0
         },
-        "explanation": "这两句出自辛弃疾的《西江月·夜行黄沙道中》。",
+        "explanation": "“稻花香里说丰年，听取蛙声一片”出自辛弃疾的《西江月·夜行黄沙道中》，写乡村夏夜的丰收景象。记窍门：稻花、蛙声、西江月。",
+        "mistake_hint": "《宿建德江》写江月，《山行》写枫林，别选错词题。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": true,
@@ -614,7 +638,8 @@
           ],
           "correct_index": 2
         },
-        "explanation": "“西江月”是词牌名，“夜行黄沙道中”是题目。",
+        "explanation": "“西江月”是词牌名，规定词的曲调和字数；“夜行黄沙道中”才是题目。记窍门：词牌在前，题目在后。",
+        "mistake_hint": "“西江月”不是地名也不是作者，它是词牌名。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": true,
@@ -638,7 +663,8 @@
           ],
           "correct_index": 3
         },
-        "explanation": "《草原》是老舍的散文。",
+        "explanation": "《草原》是老舍的散文，写作者初到内蒙古草原时看到的美丽景色和蒙汉人民的深情。记窍门：老舍还写《猫》《北京的春节》。",
+        "mistake_hint": "冰心、巴金、鲁迅不是《草原》的作者，别记混。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": true,
@@ -662,7 +688,8 @@
           ],
           "correct_index": 3
         },
-        "explanation": "《丁香结》是宗璞的散文。",
+        "explanation": "《丁香结》是当代女作家宗璞的散文，由盛开的丁香想到人生的“结”是解不完的。记窍门：宗璞写丁香结，想到人生。",
+        "mistake_hint": "老舍写《草原》，茅盾写《白杨礼赞》，宗璞才是《丁香结》的作者。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": true,
@@ -691,7 +718,8 @@
             0
           ]
         },
-        "explanation": "这是《宿建德江》的后两句。",
+        "explanation": "《宿建德江》后两句是“野旷天低树，江清月近人”：原野空旷，天似低树，江水清清，月影近人。记窍门：野旷对江清，天低树对月近人。",
+        "mistake_hint": "别把“月近人”放前面，诗句先写原野，再写江月。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": true,
@@ -716,7 +744,8 @@
           ],
           "correct_index": 1
         },
-        "explanation": "听到的是《望湖楼醉书》中的“黑云翻墨未遮山”。",
+        "explanation": "听到的是“黑云翻墨未遮山”，出自苏轼的《望湖楼醉书》，把黑云比作翻倒的墨汁。记窍门：黑云翻墨未遮山，白雨跳珠乱入船。",
+        "mistake_hint": "“白雨跳珠乱入船”“卷地风来忽吹散”是后文，听清第一句。",
         "audio_only": true,
         "hint_after_answer": true,
         "play_after_answer": true
@@ -740,7 +769,8 @@
             0
           ]
         },
-        "explanation": "这是《西江月·夜行黄沙道中》中的名句。",
+        "explanation": "《西江月》名句是“稻花香里说丰年”：在稻花香中，人们谈论着丰收的年景。记窍门：先说稻花香里，再说说丰年。",
+        "mistake_hint": "别把“说丰年”放前面，先有场景再有谈论。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": true,
@@ -775,7 +805,8 @@
           ],
           "correct_index": 0
         },
-        "explanation": "《七律·长征》是毛泽东的诗作。",
+        "explanation": "《七律·长征》是毛泽东在红军长征途中写的诗，歌颂红军不怕艰难的英雄气概。记窍门：毛泽东写七律·长征，万水千山只等闲。",
+        "mistake_hint": "周恩来、陈毅、朱德不是《七律·长征》的作者，别选错。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": true,
@@ -799,7 +830,8 @@
           ],
           "correct_index": 3
         },
-        "explanation": "“等闲”是平平常常的意思。",
+        "explanation": "“红军不怕远征难，万水千山只等闲”中“等闲”是平平常常的意思：千山万水在红军眼里都很平常。记窍门：等闲就是平平常常。",
+        "mistake_hint": "“等闲”不是空闲或等待，它表示平平常常、不算什么。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": true,
@@ -823,7 +855,8 @@
           ],
           "correct_index": 3
         },
-        "explanation": "开国大典发生在 1949 年 10 月 1 日。",
+        "explanation": "《开国大典》写的是 1949 年 10 月 1 日中华人民共和国成立时在天安门广场举行的盛大庆典。记窍门：开国大典在 1949 年。",
+        "mistake_hint": "1921 年是中国共产党成立，1949 年才是开国大典。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": true,
@@ -847,7 +880,8 @@
           ],
           "correct_index": 0
         },
-        "explanation": "五壮士把敌人引上了棋盘陀顶峰。",
+        "explanation": "《狼牙山五壮士》中，五壮士为了掩护群众和部队转移，把敌人引上了棋盘陀顶峰。记窍门：五壮士把敌人引上棋盘陀顶峰。",
+        "mistake_hint": "他们引敌人到的是棋盘陀顶峰，不是河边或村庄。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": true,
@@ -871,7 +905,8 @@
           ],
           "correct_index": 3
         },
-        "explanation": "伯牙鼓琴的故事常用来比喻知音难觅。",
+        "explanation": "《伯牙鼓琴》讲伯牙善弹琴、钟子期善听琴的故事，常用来比喻知音难觅。记窍门：高山流水遇知音。",
+        "mistake_hint": "这个故事不是讲久别重逢或勤奋好学，是讲知音难觅。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": true,
@@ -895,7 +930,8 @@
           ],
           "correct_index": 1
         },
-        "explanation": "“足”在这里是“值得”的意思。",
+        "explanation": "“以为世无足复为鼓琴者”中“足”是值得的意思：伯牙认为世上再没有值得为之弹琴的人。记窍门：足在这里表示值得。",
+        "mistake_hint": "“足”不是脚或满足，这里是“值得”。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": true,
@@ -919,7 +955,8 @@
           ],
           "correct_index": 1
         },
-        "explanation": "《书戴嵩画牛》是苏轼的作品。",
+        "explanation": "《书戴嵩画牛》是宋代文学家苏轼的作品，苏轼号东坡居士，文章借牧童指出画中错误来讽刺。记窍门：苏轼题跋画牛，牧童指出错误。",
+        "mistake_hint": "欧阳修、王维、戴嵩都不是这篇文章的作者，苏轼才是。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": true,
@@ -943,7 +980,8 @@
           ],
           "correct_index": 3
         },
-        "explanation": "这句话告诉我们做事要向有经验的人请教。",
+        "explanation": "“耕当问奴，织当问婢”意思是耕田要问农夫、织布要问织女，告诉我们做事要向有经验的人请教。记窍门：耕问奴，织问婢。",
+        "mistake_hint": "这句话不是讲耕田织布苦，而是讲要向有经验的人请教。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": true,
@@ -968,7 +1006,8 @@
           ],
           "correct_index": 0
         },
-        "explanation": "听到的是《七律·长征》中的“金沙水拍云崖暖”。",
+        "explanation": "听到的是“金沙水拍云崖暖”，出自毛泽东的《七律·长征》，写红军巧渡金沙江的喜悦。记窍门：金沙水拍云崖暖，大渡桥横铁索寒。",
+        "mistake_hint": "“五岭逶迤”“更喜岷山”是别的诗句，听清“金沙水拍云崖暖”。",
         "audio_only": true,
         "hint_after_answer": true,
         "play_after_answer": true
@@ -994,7 +1033,8 @@
             0
           ]
         },
-        "explanation": "这是《七律·长征》中的诗句。",
+        "explanation": "《七律·长征》诗句“万水千山只等闲”按顺序：万水千山 + 只 + 等闲。记窍门：先万水千山，再只等闲。",
+        "mistake_hint": "别把“等闲”放前面，先写万水千山再说只等闲。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": true,
@@ -1029,7 +1069,8 @@
           ],
           "correct_index": 0
         },
-        "explanation": "Where is the museum? 用 It's next to... 回答。",
+        "explanation": "Where is the museum? 问“博物馆在哪里？”，用方位回答：It's next to the post office.（它在邮局旁边。）记窍门：Where 问位置。",
+        "mistake_hint": "“Turn left...”是回答怎么走，不是直接回答在哪里。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": true,
@@ -1053,7 +1094,8 @@
           ],
           "correct_index": 2
         },
-        "explanation": "go straight 意为“直走”。",
+        "explanation": "go straight 是“直走”，straight 是直的；turn left 左转，turn right 右转，stop 停下。记窍门：go straight 一直走。",
+        "mistake_hint": "turn left 是左转，go straight 才是直走。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": true,
@@ -1077,7 +1119,8 @@
           ],
           "correct_index": 2
         },
-        "explanation": "post office 意为“邮局”。",
+        "explanation": "post office 是“邮局”，post 是邮件，office 是办事处；bookstore 是书店，library 是图书馆。记窍门：post 邮件 + office 办事处 = 邮局。",
+        "mistake_hint": "post office 是邮局，police station 才是警察局。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": true,
@@ -1101,7 +1144,8 @@
           ],
           "correct_index": 0
         },
-        "explanation": "Turn right at the cinema. 意为“在电影院右转”。",
+        "explanation": "Turn right at the cinema. 意思是“在电影院右转。”：Turn right 右转，at the cinema 在电影院。记窍门：turn right 右转，at 在某处。",
+        "mistake_hint": "turn left 是左转，turn right 才是右转，别弄反。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": true,
@@ -1125,7 +1169,8 @@
           ],
           "correct_index": 3
         },
-        "explanation": "hospital 意为“医院”。",
+        "explanation": "hospital 是“医院”，看病的地方；supermarket 超市，bank 银行，school 学校。记窍门：hospital 开头是 hos，想到生病去医院。",
+        "mistake_hint": "hospital 是医院，school 是学校，别把地点弄混。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": true,
@@ -1149,7 +1194,8 @@
           ],
           "correct_index": 2
         },
-        "explanation": "Where is the library? 用 It's in front of... 回答。",
+        "explanation": "Where is the library? 问“图书馆在哪里？”，用方位回答：It's in front of the school.（它在学校前面。）记窍门：in front of 在……前面。",
+        "mistake_hint": "“Yes, it is.”回答一般疑问句，不能回答 Where 问句。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": true,
@@ -1173,7 +1219,8 @@
           ],
           "correct_index": 1
         },
-        "explanation": "bookstore 意为“书店”。",
+        "explanation": "bookstore 是“书店”，book 书 + store 商店；library 是图书馆，cinema 是电影院。记窍门：卖书的商店就是书店。",
+        "mistake_hint": "library 是图书馆，bookstore 是书店，别弄混。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": true,
@@ -1208,7 +1255,8 @@
             6
           ]
         },
-        "explanation": "“博物馆在书店旁边。”的英文是 The museum is next to the bookstore.",
+        "explanation": "英语句子顺序：The museum（博物馆）+ is（在）+ next to（旁边）+ the bookstore（书店）。记窍门：先说地点，再说它在哪儿。",
+        "mistake_hint": "别把 next to 拆开，它要连在一起放在 the bookstore 前面。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": true,
@@ -1233,7 +1281,8 @@
           ],
           "correct_index": 2
         },
-        "explanation": "听到的是 hospital（医院）。",
+        "explanation": "听到的是 hospital（医院），读 /ˈhɒspɪtl/；cinema 是电影院，bookstore 是书店，post office 是邮局。记窍门：hospital 里的 o 读 /ɒ/。",
+        "mistake_hint": "hospital 和 bookstore 字母串相近，听清 hospital 开头 /hɒs/。",
         "audio_only": true,
         "hint_after_answer": true,
         "play_after_answer": true
@@ -1251,7 +1300,8 @@
           "target_text": "Where is the museum?",
           "min_score": 60
         },
-        "explanation": "Where is the museum? 意为“博物馆在哪里？”。",
+        "explanation": "跟读 Where is the museum?（博物馆在哪里？）museum 读 /mjuˈziːəm/，句末上扬。记窍门：Where is 问地点，museum 重音在中间。",
+        "mistake_hint": "museum 的 u 要读成 /juː/，别读成普通的 /u/。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": true,
@@ -1286,7 +1336,8 @@
           ],
           "correct_index": 2
         },
-        "explanation": "What are your hobbies? 用 I like + 动词-ing 回答。",
+        "explanation": "What are your hobbies? 问“你的爱好是什么？”，用 I like + 动词-ing 回答：I like reading stories. 记窍门：like 后接动词 -ing。",
+        "mistake_hint": "“Yes, I do.”是回答一般疑问句，不是回答 What are your hobbies?。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": true,
@@ -1310,7 +1361,8 @@
           ],
           "correct_index": 3
         },
-        "explanation": "主语 He 是第三人称单数，所以用 likes。",
+        "explanation": "He 是第三人称单数，所以一般现在时里的动词 like 要加 s 变成 likes。记窍门：he/she/it 后面动词加 -s。",
+        "mistake_hint": "主语是 He 时不能写 like，要写 likes。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": true,
@@ -1334,7 +1386,8 @@
           ],
           "correct_index": 2
         },
-        "explanation": "Do you like dancing? 的肯定回答是 Yes, I do.",
+        "explanation": "Do you like dancing? 用 do 提问，肯定回答是 Yes, I do. 记窍门：Do 问就用 do 答。",
+        "mistake_hint": "不能说 Yes, I like. 回答要带助动词 do。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": true,
@@ -1358,7 +1411,8 @@
           ],
           "correct_index": 3
         },
-        "explanation": "studies 的原形是 study。",
+        "explanation": "studies 是 study 的第三人称单数形式：辅音字母加 y 结尾，变 y 为 i 再加 -es。记窍门：study → studies。",
+        "mistake_hint": "不是直接加 s，要变 y 为 i 再加 es。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": true,
@@ -1382,7 +1436,8 @@
           ],
           "correct_index": 1
         },
-        "explanation": "What does he do? 用 He's a + 职业 回答。",
+        "explanation": "What does he do? 问职业，即“他是做什么的？”，用 He's a businessman.（他是商人。）回答。记窍门：问职业，答 He's a + 职业。",
+        "mistake_hint": "“He's fine.”回答的是 How is he?，“He's a businessman.”才回答职业。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": true,
@@ -1406,7 +1461,8 @@
           ],
           "correct_index": 3
         },
-        "explanation": "factory worker 意为“工厂工人”。",
+        "explanation": "factory worker 是“工厂工人”，factory 工厂，worker 工人；farmer 农民，driver 司机。记窍门：factory + worker = 工厂工人。",
+        "mistake_hint": "farmer 是农民，factory worker 才是工厂工人。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": true,
@@ -1430,7 +1486,8 @@
           ],
           "correct_index": 1
         },
-        "explanation": "Where does your mother work? 回答工作地点：She works in a hospital.",
+        "explanation": "Where does your mother work? 问“你妈妈在哪里工作？”，用地点回答：She works in a hospital. 记窍门：Where 问地点，答 in + 地点。",
+        "mistake_hint": "“She's a doctor.”回答的是职业，不是工作地点。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": true,
@@ -1459,7 +1516,8 @@
             3
           ]
         },
-        "explanation": "“你的爱好是什么？”的英文是 What are your hobbies?",
+        "explanation": "英语句子顺序：What（什么）+ are（是）+ your（你的）+ hobbies（爱好，复数）。记窍门：hobbies 用复数，are 配复数。",
+        "mistake_hint": "hobby 要用复数 hobbies，别写成 hobby。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": true,
@@ -1484,7 +1542,8 @@
           ],
           "correct_index": 1
         },
-        "explanation": "hobby 意为“爱好”。",
+        "explanation": "听到的是 hobby（爱好），读 /ˈhɒbi/。happy 是高兴的，habit 是习惯，homework 是作业。记窍门：hobby 结尾是 /bi/。",
+        "mistake_hint": "hobby 和 happy 读音相近，hobby 的 o 读 /ɒ/，happy 的 a 读 /æ/。",
         "audio_only": true,
         "hint_after_answer": true,
         "play_after_answer": true
@@ -1502,7 +1561,8 @@
           "target_text": "What are your hobbies?",
           "min_score": 60
         },
-        "explanation": "What are your hobbies? 意为“你的爱好是什么？”。",
+        "explanation": "跟读 What are your hobbies?（你的爱好是什么？）hobbies 读 /ˈhɒbiz/，结尾 /z/，句末上扬。记窍门：hobby 变复数 hobbies。",
+        "mistake_hint": "hobbies 的 bies 读 /biz/，别读成 hobis。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": true,
@@ -1537,7 +1597,8 @@
           ],
           "correct_index": 3
         },
-        "explanation": "2/3 × 3/4 = 6/12 = 1/2。",
+        "explanation": "分数乘分数，分子乘分子、分母乘分母：2/3 × 3/4 = (2×3)/(3×4) = 6/12，约分得 1/2。记窍门：能约分先约分，再相乘。",
+        "mistake_hint": "别把分母也相加，分数乘法是分母乘分母。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": false,
@@ -1561,7 +1622,8 @@
           ],
           "correct_index": 1
         },
-        "explanation": "3/5 × 10 = 30/5 = 6。",
+        "explanation": "分数乘整数，用分子 3 × 10 = 30 作分子，分母不变：30/5 = 6。记窍门：整数只乘分子，分母不变。",
+        "mistake_hint": "别把整数也乘到分母上，3/5 × 10 = 30/5 = 6。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": false,
@@ -1585,7 +1647,8 @@
           ],
           "correct_index": 2
         },
-        "explanation": "1/2 × 2 = 1，所以 1/2 的倒数是 2。",
+        "explanation": "乘积是 1 的两个数互为倒数。1/2 × 2 = 1，所以 1/2 的倒数是 2。记窍门：分数求倒数，分子分母调换。",
+        "mistake_hint": "别选 1/2 本身，倒数和原数相乘要等于 1。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": false,
@@ -1609,7 +1672,8 @@
           ],
           "correct_index": 0
         },
-        "explanation": "4/5 ÷ 2 = 4/5 × 1/2 = 2/5。",
+        "explanation": "除以一个数等于乘这个数的倒数：4/5 ÷ 2 = 4/5 × 1/2 = 4/10 = 2/5。记窍门：除以整数就乘它的倒数。",
+        "mistake_hint": "别算成 8/5，除以 2 要乘 1/2，结果变小。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": false,
@@ -1633,7 +1697,8 @@
           ],
           "correct_index": 0
         },
-        "explanation": "6 ÷ 3/4 = 6 × 4/3 = 8。",
+        "explanation": "除以 3/4 等于乘 4/3：6 × 4/3 = 24/3 = 8。记窍门：除以分数就是乘它的倒数。",
+        "mistake_hint": "别用 6 × 3/4 算成 9/2，除法要乘倒数。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": false,
@@ -1657,7 +1722,8 @@
           ],
           "correct_index": 0
         },
-        "explanation": "盐和水的比是 10:90 = 1:9。",
+        "explanation": "盐和水的比是盐 10 克 : 水 90 克 = 10:90，化简得 1:9。记窍门：比的前项是盐，后项是水。",
+        "mistake_hint": "别算成 1:10，1:10 是盐和盐水的比，题目问的是盐和水。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": false,
@@ -1681,7 +1747,8 @@
           ],
           "correct_index": 0
         },
-        "explanation": "12:18 = (12÷6):(18÷6) = 2:3。",
+        "explanation": "12 和 18 的最大公因数是 6，前项后项同时除以 6：(12÷6):(18÷6) = 2:3。记窍门：化简比用最大公因数。",
+        "mistake_hint": "别选 6:9，它还不是最简整数比，要化到 2:3。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": false,
@@ -1705,7 +1772,8 @@
           ],
           "correct_index": 1
         },
-        "explanation": "前项乘 2，后项不变，比值扩大到原来的 2 倍。",
+        "explanation": "比值 = 前项 ÷ 后项。前项乘 2，后项不变，比值也乘 2，扩大到原来的 2 倍。记窍门：前项扩大几倍，比值也扩大几倍。",
+        "mistake_hint": "别选不变，前项变了比值一定会变。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": false,
@@ -1730,7 +1798,8 @@
           ],
           "correct_index": 2
         },
-        "explanation": "1/2 × 2/3 = 2/6 = 1/3。",
+        "explanation": "听到的是 1/2 × 2/3：分子乘分子、分母乘分母得 2/6，约分是 1/3。记窍门：分数相乘，分子乘分子。",
+        "mistake_hint": "别选 2/5 或 1/2，1/2 × 2/3 = 2/6 = 1/3。",
         "audio_only": true,
         "hint_after_answer": true,
         "play_after_answer": true
@@ -1753,7 +1822,8 @@
           ],
           "correct_index": 1
         },
-        "explanation": "甲:乙 = 2:5，所以乙是甲的 5/2。",
+        "explanation": "甲数是乙数的 2/5，说明甲:乙 = 2:5，那么乙是甲的 5/2。记窍门：谁是谁的几分之几，倒过来就是它的倒数倍。",
+        "mistake_hint": "别选 2/5，乙比甲多，应该是 5/2 倍。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": false,
@@ -1788,7 +1858,8 @@
           ],
           "correct_index": 3
         },
-        "explanation": "3 × 2 = 6（厘米）。",
+        "explanation": "圆的直径是半径的 2 倍：半径 3 厘米，直径 d = 2r = 2 × 3 = 6 厘米。记窍门：直径是半径的两倍。",
+        "mistake_hint": "别选 3 厘米，那是半径，直径要乘 2。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": false,
@@ -1812,7 +1883,8 @@
           ],
           "correct_index": 2
         },
-        "explanation": "圆的周长 C = πd 或 C = 2πr。",
+        "explanation": "圆的周长 C = πd，也等于 2πr；πr² 是面积，不是周长。记窍门：周长 = π × 直径。",
+        "mistake_hint": "别选 πr²，那是圆的面积公式，不是周长。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": false,
@@ -1836,7 +1908,8 @@
           ],
           "correct_index": 2
         },
-        "explanation": "3.14 × 2² = 3.14 × 4 = 12.56（平方厘米）。",
+        "explanation": "圆的面积 S = πr² = 3.14 × 2² = 3.14 × 4 = 12.56 平方厘米。记窍门：先算半径的平方，再乘 π。",
+        "mistake_hint": "别选 6.28，那是周长 2πr，面积要 πr²。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": false,
@@ -1860,7 +1933,8 @@
           ],
           "correct_index": 2
         },
-        "explanation": "直径扩大到原来的 2 倍，周长也扩大到原来的 2 倍。",
+        "explanation": "圆的周长 C = πd，直径扩大到原来的 2 倍，周长也扩大到原来的 2 倍。记窍门：周长和直径成正比例。",
+        "mistake_hint": "别选 4 倍，4 倍是面积的变化，周长跟着直径变 2 倍。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": false,
@@ -1884,7 +1958,8 @@
           ],
           "correct_index": 0
         },
-        "explanation": "25% = 25 ÷ 100 = 0.25。",
+        "explanation": "25% = 25 ÷ 100 = 0.25，百分数化小数要去掉百分号，小数点向左移两位。记窍门：百分号去掉，小数点左移两位。",
+        "mistake_hint": "别写成 2.5 或 0.025，25 的小数点要左移两位。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": false,
@@ -1908,7 +1983,8 @@
           ],
           "correct_index": 1
         },
-        "explanation": "3/4 = 0.75 = 75%。",
+        "explanation": "3/4 = 3 ÷ 4 = 0.75，0.75 化成百分数是 75%。记窍门：分数化百分数，先化小数再乘 100%。",
+        "mistake_hint": "别把 3/4 写成 34%，3/4 等于 0.75，即 75%。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": false,
@@ -1932,7 +2008,8 @@
           ],
           "correct_index": 1
         },
-        "explanation": "100 × 80% = 80（元）。",
+        "explanation": "打八折就是按原价的 80% 出售：100 × 80% = 100 × 0.8 = 80 元。记窍门：几折就是十分之几，八折是 80%。",
+        "mistake_hint": "别选 88 元，八折是 80%，不是减去 8 元。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": false,
@@ -1956,7 +2033,8 @@
           ],
           "correct_index": 1
         },
-        "explanation": "40 × 25% = 40 × 0.25 = 10。",
+        "explanation": "求 40 的 25% 用乘法：40 × 25% = 40 × 0.25 = 10。记窍门：求一个数的百分之几，用这个数乘百分数。",
+        "mistake_hint": "别选 25 或 16，40 的 25% 是把 40 平均分成 4 份取 1 份。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": false,
@@ -1981,7 +2059,8 @@
           ],
           "correct_index": 2
         },
-        "explanation": "半径是直径的一半：10 ÷ 2 = 5（厘米）。",
+        "explanation": "听到的是直径 10 厘米，求半径：半径是直径的一半，10 ÷ 2 = 5 厘米。记窍门：r = d ÷ 2。",
+        "mistake_hint": "别选 10，那是直径，半径要除以 2。",
         "audio_only": true,
         "hint_after_answer": true,
         "play_after_answer": true
@@ -2004,7 +2083,8 @@
           ],
           "correct_index": 0
         },
-        "explanation": "扇形统计图能表示各部分与总数之间的关系。",
+        "explanation": "扇形统计图能清楚地表示各部分数量与总数之间的百分比关系。记窍门：看部分占总体用扇形。",
+        "mistake_hint": "条形统计图看数量多少，折线统计图看变化趋势，扇形看占比。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": false,

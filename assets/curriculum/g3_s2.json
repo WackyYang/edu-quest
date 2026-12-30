@@ -27,7 +27,8 @@
           "correct_index": 0,
           "hint_emoji": "✅"
         },
-        "explanation": "“方便”读 fāng biàn；“便宜”读 pián yi。",
+        "explanation": "“方便”的“便”读 biàn，表示便利；“便宜”的“便”读 pián，表示价钱低。记窍门：方便读 biàn，便宜读 pián。",
+        "mistake_hint": "容易把“方便”读成 pián，方便是 biàn，便宜才是 pián。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": true,
@@ -52,7 +53,8 @@
           "correct_index": 0,
           "hint_emoji": "🧭"
         },
-        "explanation": "“朝向”读 cháo xiàng；“朝霞”读 zhāo xiá。",
+        "explanation": "“朝向”的“朝”读 cháo，表示向着、面对；“朝霞”的“朝”读 zhāo，表示早晨。记窍门：早晨读 zhāo，朝向读 cháo。",
+        "mistake_hint": "容易把“朝向”读成 zhāo xiàng，朝向读 cháo。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": true,
@@ -77,7 +79,8 @@
           "correct_index": 0,
           "hint_emoji": "☁️"
         },
-        "explanation": "“闲散”读 xián sǎn；“散步”读 sàn bù。",
+        "explanation": "“闲散”的“散”读 sǎn，表示没有约束、零散；“散步”的“散”读 sàn，表示分开。记窍门：闲散读 sǎn，散步读 sàn。",
+        "mistake_hint": "容易把“闲散”读成 xián sàn，闲散读三声 sǎn。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": true,
@@ -102,7 +105,8 @@
           "correct_index": 0,
           "hint_emoji": "😪"
         },
-        "explanation": "“劳累”读 láo lèi；“积累”读 jī lěi。",
+        "explanation": "“劳累”的“累”读 lèi，表示疲乏；“积累”的“累”读 lěi，表示累积；“累赘”读 léi。记窍门：劳累读 lèi，积累读 lěi。",
+        "mistake_hint": "常见错误是把“劳累”读成 lěi，劳累读四声 lèi。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": true,
@@ -127,7 +131,8 @@
           "correct_index": 0,
           "hint_emoji": "⚖️"
         },
-        "explanation": "“匀称”读 yún chèn；“称赞”读 chēng zàn。",
+        "explanation": "“匀称”的“称”读 chèn，表示相称、合适；“称赞”的“称”读 chēng，表示夸奖。记窍门：匀称读 chèn，称赞读 chēng。",
+        "mistake_hint": "容易把“匀称”读成 yún chēng，匀称读 chèn。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": true,
@@ -152,7 +157,8 @@
           "correct_index": 0,
           "hint_emoji": "🐾"
         },
-        "explanation": "“爪子”读 zhuǎ zi；“张牙舞爪”读 zhāng yá wǔ zhǎo。",
+        "explanation": "“爪子”的“爪”读 zhuǎ，口语指动物的脚；成语“张牙舞爪”读 zhǎo。记窍门：爪子在口语里读 zhuǎ，书面成语读 zhǎo。",
+        "mistake_hint": "“爪子”容易读成 zhǎo zi，口语里读 zhuǎ zi。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": true,
@@ -177,7 +183,8 @@
           ],
           "correct_index": 0
         },
-        "explanation": "听到的是 pián yi（便宜）。",
+        "explanation": "听到的是 pián yi（便宜）：“便”读 pián，“宜”读轻声 yi。表示价钱低就说 pián yi。记窍门：便宜读 pián yi，方便读 fāng biàn。",
+        "mistake_hint": "容易听成 biàn yí，便宜读 pián yi，两个字都要听清。",
         "audio_only": true,
         "hint_after_answer": true,
         "play_after_answer": true
@@ -195,7 +202,8 @@
           "target_text": "方便",
           "min_score": 60
         },
-        "explanation": "“方便”读 fāng biàn。",
+        "explanation": "跟读“方便”读 fāng biàn：“方”读一声，“便”读第四声，表示便利。记窍门：方便读 biàn，便宜才读 pián。",
+        "mistake_hint": "别把“方便”的“便”读成 pián，方便读 biàn。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": true,
@@ -220,7 +228,8 @@
           "correct_index": 0,
           "hint_emoji": "🌍"
         },
-        "explanation": "“到处”读 dào chù；“处理”读 chǔ lǐ。",
+        "explanation": "“到处”的“处”读 chù，表示地方；“处理”的“处”读 chǔ，表示办理、对待。记窍门：名词读 chù，动词读 chǔ。",
+        "mistake_hint": "容易把“到处”读成 dào chǔ，到处是地方，读 chù。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": true,
@@ -245,7 +254,8 @@
           "correct_index": 0,
           "hint_emoji": "👩‍🏫"
         },
-        "explanation": "“教师”读 jiào shī；“教书”读 jiāo shū。",
+        "explanation": "“教师”的“教”读 jiào，表示老师这个职业；“教书”的“教”读 jiāo，表示传授知识。记窍门：教师读 jiào，教书读 jiāo。",
+        "mistake_hint": "容易把“教师”读成 jiāo shī，教师读四声 jiào。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": true,
@@ -281,7 +291,8 @@
           "correct_index": 0,
           "hint_emoji": "🦆"
         },
-        "explanation": "“鸳鸯”读 yuān yāng，两个字都是第一声。",
+        "explanation": "“鸳鸯”读 yuān yāng，两个字都是第一声。“鸳”读 yuān，不是 yuán；“鸯”读 yāng，不是 yáng。记窍门：鸳鸯两个都是平声。",
+        "mistake_hint": "容易把“鸳”读成二声 yuán，两个字都是一声。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": true,
@@ -306,7 +317,8 @@
           "correct_index": 0,
           "hint_emoji": "🪷"
         },
-        "explanation": "“莲蓬”读 lián peng，“蓬”读轻声。",
+        "explanation": "“莲蓬”读 lián peng，“蓬”读轻声，又轻又短；单念“蓬松”时才读 péng。记窍门：莲蓬的蓬读轻声。",
+        "mistake_hint": "容易把“莲蓬”读成 lián péng，词语后面要轻声。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": true,
@@ -331,7 +343,8 @@
           "correct_index": 0,
           "hint_emoji": "🌸"
         },
-        "explanation": "“瓣”读 bàn，第四声，注意不要读成 pàn。",
+        "explanation": "“瓣”读 bàn，第四声，声母是 b，不送气。记窍门：花瓣、豆瓣都读 bàn，别读成 pàn。",
+        "mistake_hint": "容易读成 pàn，b 和 p 要分清，花瓣读 bàn。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": true,
@@ -356,7 +369,8 @@
           "correct_index": 0,
           "hint_emoji": "💃"
         },
-        "explanation": "“舞蹈”读 wǔ dǎo，“蹈”是第三声。",
+        "explanation": "“舞蹈”读 wǔ dǎo，“蹈”是第三声，先降后升。记窍门：舞蹈的蹈读 dǎo，不是 dào。",
+        "mistake_hint": "容易把“蹈”读成四声 dào，舞蹈读 dǎo。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": true,
@@ -381,7 +395,8 @@
           "correct_index": 0,
           "hint_emoji": "🙇"
         },
-        "explanation": "“谦虚”读 qiān xū，“谦”是第一声。",
+        "explanation": "“谦”读 qiān，第一声，声母是 q。记窍门：谦虚的谦，一声平平，像说话轻声细语。",
+        "mistake_hint": "容易读成 jiān 或 xián，谦虚的谦读 qiān。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": true,
@@ -406,7 +421,8 @@
           "correct_index": 0,
           "hint_emoji": "🪡"
         },
-        "explanation": "“纤细”读 xiān xì，“纤”是第一声。",
+        "explanation": "“纤细”的“纤”读 xiān，第一声，表示细小；纤维也读 xiān。记窍门：纤细读 xiān，声母是 x。",
+        "mistake_hint": "容易把“纤”读成 qiān，纤细读 xiān。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": true,
@@ -431,7 +447,8 @@
           ],
           "correct_index": 0
         },
-        "explanation": "听到的是 fǎng fú（仿佛）。",
+        "explanation": "听到的是 fǎng fú（仿佛）：“仿”读三声 fǎng，“佛”读二声 fú。记窍门：仿佛意思是好像，读 fǎng fú。",
+        "mistake_hint": "容易把“佛”读成 fó，仿佛的佛读 fú。",
         "audio_only": true,
         "hint_after_answer": true,
         "play_after_answer": true
@@ -449,7 +466,8 @@
           "target_text": "燕子",
           "min_score": 60
         },
-        "explanation": "“燕子”读 yàn zi，“子”读轻声。",
+        "explanation": "跟读“燕子”读 yàn zi：“燕”读第四声，“子”读轻声，又轻又短。记窍门：带“子”的词语很多都读轻声。",
+        "mistake_hint": "别把“子”读成 zǐ，燕子读 yàn zi。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": true,
@@ -474,7 +492,8 @@
           "correct_index": 0,
           "hint_emoji": "👥"
         },
-        "explanation": "“挨挨挤挤”读 āi āi jǐ jǐ，“挨”是第一声。",
+        "explanation": "“挨挨挤挤”读 āi āi jǐ jǐ，“挨”是第一声，表示紧紧地靠着。记窍门：挨挨挤挤的挨读一声 āi。",
+        "mistake_hint": "容易读成二声 ái，挨挨挤挤的挨读 āi。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": true,
@@ -499,7 +518,8 @@
           "correct_index": 0,
           "hint_emoji": "😮"
         },
-        "explanation": "“不禁”读 bù jīn，意思是忍不住；“禁止”的“禁”读 jìn。",
+        "explanation": "“不禁”的“禁”读 jīn，意思是忍不住；“禁止”的“禁”读 jìn，意思是不能做。记窍门：不禁读 jīn，禁止读 jìn。",
+        "mistake_hint": "容易把“不禁”读成 bù jìn，不禁的禁读一声 jīn。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": true,
@@ -535,7 +555,8 @@
           "correct_index": 0,
           "hint_emoji": "🌸"
         },
-        "explanation": "杜甫《绝句》：迟日江山丽，春风花草香。",
+        "explanation": "杜甫《绝句》前两句是“迟日江山丽，春风花草香”：春日里江山明丽，春风吹来花草飘香。记窍门：江山丽后接花草香。",
+        "mistake_hint": "“泥融飞燕子，沙暖睡鸳鸯”是后两句，别和这一句弄混。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": true,
@@ -560,7 +581,8 @@
           "correct_index": 0,
           "hint_emoji": "✍️"
         },
-        "explanation": "《绝句》是唐代诗人杜甫的作品。",
+        "explanation": "《绝句》是唐代诗人杜甫的作品，杜甫被称为“诗圣”，他的诗常写春天的景色。记窍门：诗圣杜甫，字子美。",
+        "mistake_hint": "苏轼是宋代人，曾几和杜甫年代不同，别记错。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": true,
@@ -585,7 +607,8 @@
           "correct_index": 0,
           "hint_emoji": "🦆"
         },
-        "explanation": "苏轼《惠崇春江晚景》：竹外桃花三两枝，春江水暖鸭先知。",
+        "explanation": "苏轼《惠崇春江晚景》前两句是“竹外桃花三两枝，春江水暖鸭先知”，写鸭子在水中最先感到春天来了。记窍门：桃花开、鸭子游，正是早春。",
+        "mistake_hint": "“春江水暖鸭先知”是紧接着的下一句，别选后面的。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": true,
@@ -610,7 +633,8 @@
           "correct_index": 0,
           "hint_emoji": "🐦"
         },
-        "explanation": "《三衢道中》：绿阴不减来时路，添得黄鹂四五声。",
+        "explanation": "曾几《三衢道中》后两句是“绿阴不减来时路，添得黄鹂四五声”，写回程绿荫依旧，还多了黄鹂的叫声。记窍门：绿阴不减，添得黄鹂。",
+        "mistake_hint": "“小溪泛尽却山行”和“梅子黄时日日晴”是前两句，别混。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": true,
@@ -637,7 +661,8 @@
             0
           ]
         },
-        "explanation": "苏轼《惠崇春江晚景》诗句：春江水暖鸭先知。",
+        "explanation": "诗句“春江水暖鸭先知”的顺序是春江、水暖、鸭先知，写春天江水变暖，鸭子最先知道。记窍门：先写江，再写水暖，最后写鸭先知。",
+        "mistake_hint": "别把“鸭先知”放前面，诗句顺序是春江、水暖、鸭先知。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": true,
@@ -662,7 +687,8 @@
           "correct_index": 0,
           "hint_emoji": "✂️"
         },
-        "explanation": "把燕子分叉的尾巴比作剪刀，写出了尾巴的形状。",
+        "explanation": "“剪刀似的尾巴”把燕子分叉的尾巴比作剪刀，写出了尾巴的形状，是比喻句。记窍门：看到“似的”，说明在打比方。",
+        "mistake_hint": "比喻是把尾巴比作剪刀，不是把尾巴说成扇子或小船。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": true,
@@ -687,7 +713,8 @@
           "correct_index": 0,
           "hint_emoji": "✍️"
         },
-        "explanation": "《荷花》是我国作家叶圣陶写的一篇散文。",
+        "explanation": "《荷花》是我国作家叶圣陶写的一篇散文，写作者在公园看荷花的美景。记窍门：叶圣陶还写过《爬山虎的脚》。",
+        "mistake_hint": "老舍、冰心、泰戈尔不是《荷花》的作者，别记混。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": true,
@@ -712,7 +739,8 @@
           ],
           "correct_index": 0
         },
-        "explanation": "听到的是《三衢道中》第一句：梅子黄时日日晴。",
+        "explanation": "听到的是“梅子黄时日日晴”，出自曾几的《三衢道中》，写梅子黄了的时候天天都是晴天。记窍门：梅子黄时日日晴，小溪泛尽却山行。",
+        "mistake_hint": "“小溪泛尽却山行”是下一句，听清是第一句。",
         "audio_only": true,
         "hint_after_answer": true,
         "play_after_answer": true
@@ -740,7 +768,8 @@
             2
           ]
         },
-        "explanation": "句子顺序：荷花已经开了不少了。",
+        "explanation": "句子按“谁 + 已经 + 怎么样”排：荷花 + 已经 + 开了 + 不少了，连起来是“荷花已经开了不少了”。记窍门：先写荷花，再说已经开了。",
+        "mistake_hint": "别把“开了”放最前，“荷花”要先出来。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": true,
@@ -765,7 +794,8 @@
           "correct_index": 0,
           "hint_emoji": "🌱"
         },
-        "explanation": "诗里写蒌蒿满地、芦芽刚冒尖，是早春的景象。",
+        "explanation": "“蒌蒿满地芦芽短”写蒌蒿长满地面、芦芽刚冒尖，是早春时节的景象。记窍门：蒌蒿芦芽都是春天长的植物。",
+        "mistake_hint": "芦芽是刚冒出的嫩芽，说明是早春，不是夏天。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": true,
@@ -801,7 +831,8 @@
           "correct_index": 0,
           "hint_emoji": "🐇"
         },
-        "explanation": "农夫捡到一只撞死在树桩上的兔子后，就放下农具守着树桩，结果田地荒芜，被宋国人笑话。",
+        "explanation": "农夫捡到一只撞死在树桩上的兔子后，就放下农具天天守着树桩等兔子，不再种田，结果田地荒芜，被宋国人笑话。记窍门：不种田等兔子，田地当然荒了。",
+        "mistake_hint": "不是因为兔子吃光庄稼，是农夫自己不耕种了。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": true,
@@ -826,7 +857,8 @@
           "correct_index": 0,
           "hint_emoji": "🌾"
         },
-        "explanation": "“守株待兔”比喻不主动努力，妄想不劳而获。",
+        "explanation": "“守株待兔”比喻不主动努力，只想靠侥幸得到好处。它告诉我们不能心存侥幸，要靠自己的努力。记窍门：等兔子是碰运气，努力才靠谱。",
+        "mistake_hint": "故事不是讲“遇到兔子要抓住”，而是讽刺不肯努力的人。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": true,
@@ -851,7 +883,8 @@
           "correct_index": 0,
           "hint_emoji": "🏺"
         },
-        "explanation": "铁罐看不起陶罐，态度傲慢；陶罐则很谦虚。",
+        "explanation": "《陶罐和铁罐》里，铁罐仗着自己坚硬，常常奚落陶罐，态度非常傲慢；陶罐则很谦虚。记窍门：铁罐傲慢，陶罐谦虚。",
+        "mistake_hint": "铁罐不是胆小或善良，它看不起陶罐，是傲慢的。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": true,
@@ -876,7 +909,8 @@
           "correct_index": 0,
           "hint_emoji": "🦌"
         },
-        "explanation": "美丽的鹿角差点让鹿送了命，难看的鹿腿却帮它狮口逃生：各有长短，不能只看外表。",
+        "explanation": "《鹿角和鹿腿》里，美丽的鹿角差点让鹿送了命，难看的鹿腿却帮它狮口逃生。它告诉我们事物各有长短，不能只看外表。记窍门：各有长短，别只看外表。",
+        "mistake_hint": "不能说鹿角没用或鹿腿慢，它们各有长处和短处。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": true,
@@ -903,7 +937,8 @@
             0
           ]
         },
-        "explanation": "原文：兔走触株，折颈而死。",
+        "explanation": "《守株待兔》原文是“兔走触株，折颈而死”：兔子跑过来撞在树桩上，折断脖子死了。记窍门：先兔跑，再撞树桩，最后死。",
+        "mistake_hint": "别把“折颈而死”放前面，原文顺序是兔走、触株、折颈而死。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": true,
@@ -928,7 +963,8 @@
           "correct_index": 0,
           "hint_emoji": "🧭"
         },
-        "explanation": "方向错了，马越好、车夫技术越高，离目的地反而越远。",
+        "explanation": "《南辕北辙》中那个人想去楚国却往相反方向走，马越好、车夫技术越高，离目的地就越远。记窍门：方向错了，越努力越远。",
+        "mistake_hint": "方向错了不会很快到达，只会离目的地越来越远。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": true,
@@ -953,7 +989,8 @@
           ],
           "correct_index": 0
         },
-        "explanation": "听到的是“守株待兔”。",
+        "explanation": "听到的是“守株待兔”，寓言写农夫守着树桩等兔子，比喻不劳而获。记窍门：守株待兔、亡羊补牢、刻舟求剑、画蛇添足都是寓言成语。",
+        "mistake_hint": "听清“守株待兔”四个字，别和“亡羊补牢”混在一起。",
         "audio_only": true,
         "hint_after_answer": true,
         "play_after_answer": true
@@ -977,7 +1014,8 @@
           "correct_index": 0,
           "hint_emoji": "🌊"
         },
-        "explanation": "《池子与河流》是俄国作家克雷洛夫写的一首寓言诗，用对话讲道理。",
+        "explanation": "《池子与河流》是俄国作家克雷洛夫写的一首寓言诗，用池子和河流的对话讲道理。记窍门：有对话、有道理，就是寓言诗。",
+        "mistake_hint": "它不是记叙文或说明文，是用诗句写的寓言。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": true,
@@ -1002,7 +1040,8 @@
           "correct_index": 0,
           "hint_emoji": "🐍"
         },
-        "explanation": "“画蛇添足”出自古代寓言：给蛇画上脚，反而弄巧成拙。",
+        "explanation": "“画蛇添足”出自古代寓言：给蛇画上脚，反而弄巧成拙。四面八方、五颜六色、春暖花开都不是寓言故事。记窍门：寓言成语背后有个小故事。",
+        "mistake_hint": "“四面八方”表示方向，“五颜六色”表示颜色，没有故事。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": true,
@@ -1027,7 +1066,8 @@
           "correct_index": 0,
           "hint_emoji": "🐑"
         },
-        "explanation": "“牢”在成语中指羊圈；“亡羊补牢”比喻出了问题及时补救。",
+        "explanation": "“亡羊补牢”的“牢”指羊圈：羊丢了以后，赶紧把羊圈修好，比喻出了问题及时补救。记窍门：羊圈破了要补，所以牢是羊圈。",
+        "mistake_hint": "“牢”不是监牢，古文中指关牲口的圈。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": true,
@@ -1063,7 +1103,8 @@
           "correct_index": 0,
           "hint_emoji": "🌍"
         },
-        "explanation": "Where are you from? 用来询问对方来自哪里。",
+        "explanation": "Where are you from? 意思是“你来自哪里？”：Where 在哪里，from 来自。记窍门：问来自哪里，就用 Where are you from?。",
+        "mistake_hint": "What's your name? 是问名字，How old are you? 是问年龄，别混。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": true,
@@ -1088,7 +1129,8 @@
           "correct_index": 0,
           "hint_emoji": "🇨🇳"
         },
-        "explanation": "I'm from China. 意思是“我来自中国”。",
+        "explanation": "I'm from China. 意思是“我来自中国。”：I'm 我是，from 来自，China 中国。记窍门：from 后面接国家或城市。",
+        "mistake_hint": "China 是中国，不是加拿大 Canada，别选错。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": true,
@@ -1113,7 +1155,8 @@
           "correct_index": 0,
           "hint_emoji": "👨"
         },
-        "explanation": "man 男人，woman 女人，boy 男孩。",
+        "explanation": "man 是“男人”，woman 是“女人”，boy 是“男孩”。Who's that man? 是问“那个男人是谁？”记窍门：man 和 woman 相对，man 是男的。",
+        "mistake_hint": "man 和 woman 容易混，woman 多了 wo，指女人。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": true,
@@ -1138,7 +1181,8 @@
           "correct_index": 0,
           "hint_emoji": "👩"
         },
-        "explanation": "she 她，mother 妈妈。",
+        "explanation": "She's my mother. 意思是“她是我的妈妈。”：She 指女性，mother 是妈妈。记窍门：She's = She is，指“她是”。",
+        "mistake_hint": "He 是“他”，She 是“她”，别把男女弄错。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": true,
@@ -1163,7 +1207,8 @@
           "correct_index": 0,
           "hint_emoji": "👵"
         },
-        "explanation": "grandma 奶奶、外婆；grandpa 爷爷、外公。",
+        "explanation": "grandma 是“奶奶或外婆”，grandpa 是“爷爷或外公”。记窍门：ma 像妈妈，grandma 是女性长辈。",
+        "mistake_hint": "grandma 和 grandpa 只差最后一个字母，ma 是奶奶，pa 是爷爷。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": true,
@@ -1188,7 +1233,8 @@
           "correct_index": 0,
           "hint_emoji": "🦒"
         },
-        "explanation": "giraffe 长颈鹿，tall 高。",
+        "explanation": "The giraffe is tall. 意思是“长颈鹿很高。”：giraffe 长颈鹿，tall 高。记窍门：长颈鹿脖子长，所以是高的。",
+        "mistake_hint": "tall 是高，不是矮 short，别把意思弄反。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": true,
@@ -1213,7 +1259,8 @@
           ],
           "correct_index": 1
         },
-        "explanation": "听到的是 father（爸爸）。",
+        "explanation": "听到的是 father（爸爸）。mother 是妈妈，brother 是兄弟，sister 是姐妹。记窍门：father 开头 /fɑː/，声音较长。",
+        "mistake_hint": "father 和 mother 都是家人，听清开头 /f/ 和 /m/。",
         "audio_only": true,
         "hint_after_answer": true,
         "play_after_answer": true
@@ -1231,7 +1278,8 @@
           "target_text": "Where are you from?",
           "min_score": 60
         },
-        "explanation": "Where are you from? 意思是“你来自哪里？”。",
+        "explanation": "跟读 Where are you from? 意思是“你来自哪里？”Where 读 /weə(r)/，from 结尾的 m 要闭嘴。记窍门：问别人来自哪里就用这句。",
+        "mistake_hint": "from 的 o 发 /ɒ/，别读成 /frɒm/ 之外的音。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": true,
@@ -1260,7 +1308,8 @@
             2
           ]
         },
-        "explanation": "句子顺序：This is my family.",
+        "explanation": "介绍事物用 This is...：This（这）+ is（是）+ my（我的）+ family（家庭）。记窍门：This is my... 就是“这是我的……”。",
+        "mistake_hint": "别把 my 放最前，句子开头是 This is。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": true,
@@ -1285,7 +1334,8 @@
           "correct_index": 0,
           "hint_emoji": "🐘"
         },
-        "explanation": "大象鼻子很长：elephant。",
+        "explanation": "It has a long nose. 意思是“它有一个长鼻子”，说的是大象 elephant。记窍门：鼻子长长的动物是象。",
+        "mistake_hint": "duck 鸭子、cat 猫都没有长鼻子，只有 elephant 有象鼻。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": true,
@@ -1321,7 +1371,8 @@
           "correct_index": 0,
           "hint_emoji": "⚽"
         },
-        "explanation": "Where is my ball? 意思是“我的球在哪里？”。",
+        "explanation": "Where is my ball? 意思是“我的球在哪里？”：Where 在哪里，my 我的，ball 球。记窍门：问东西在哪里就用 Where is...?",
+        "mistake_hint": "别选“你的球”，my 是“我的”，不是 your。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": true,
@@ -1346,7 +1397,8 @@
           "correct_index": 0,
           "hint_emoji": "🧢"
         },
-        "explanation": "on 在……上面，in 在……里面，under 在……下面。",
+        "explanation": "on 表示“在……上面”，指在某个表面上；in 在里面，under 在下面。记窍门：cap 在 desk 上，用 on。",
+        "mistake_hint": "on 和 under 是一对，一个在上一个在下，别选反。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": true,
@@ -1371,7 +1423,8 @@
           "correct_index": 0,
           "hint_emoji": "🪑"
         },
-        "explanation": "under 在……下面，chair 椅子。",
+        "explanation": "under 是“在……下面”，chair 是椅子，所以 The ball is under the chair. 是“球在椅子下面。”记窍门：under 就是下面。",
+        "mistake_hint": "under 是下面不是上面，on 才是上面。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": true,
@@ -1396,7 +1449,8 @@
           "correct_index": 0,
           "hint_emoji": "🍐"
         },
-        "explanation": "Do you like ...? 是助动词 do 开头的一般疑问句，肯定回答 Yes, I do.",
+        "explanation": "Do you like pears? 是“你喜欢梨吗？”用 Do you...? 提问，肯定回答 Yes, I do.；否定回答 No, I don't.。记窍门：Do 问就用 do 答。",
+        "mistake_hint": "肯定回答不能选 No, I don't.，那是表示不喜欢。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": true,
@@ -1421,7 +1475,8 @@
           "correct_index": 0,
           "hint_emoji": "🍓"
         },
-        "explanation": "strawberry 草莓，grape 葡萄，watermelon 西瓜，orange 橙子。",
+        "explanation": "strawberry 是“草莓”，grape 是葡萄，watermelon 是西瓜，orange 是橙子。记窍门：strawberry 里有 berry，是浆果一类的草莓。",
+        "mistake_hint": "grape 是葡萄，watermelon 是西瓜，别和草莓记混。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": true,
@@ -1446,7 +1501,8 @@
           "correct_index": 0,
           "hint_emoji": "🔢"
         },
-        "explanation": "15 是 fifteen；50 是 fifty，13 是 thirteen，14 是 fourteen。",
+        "explanation": "数字 15 是 fifteen；50 是 fifty，13 是 thirteen，14 是 fourteen。记窍门：十几多以 -teen 结尾，整十以 -ty 结尾。",
+        "mistake_hint": "fifteen 和 fifty 容易混，-teen 是十几，-ty 是几十。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": true,
@@ -1471,7 +1527,8 @@
           ],
           "correct_index": 0
         },
-        "explanation": "听到的是 eleven（11）。",
+        "explanation": "听到的是 eleven（11）。twelve 是 12，thirteen 是 13，twenty 是 20。记窍门：eleven 是 11，twelve 是 12。",
+        "mistake_hint": "eleven 和 twelve 读音相近，听清开头 /ɪˈlev/ 和 /twel/。",
         "audio_only": true,
         "hint_after_answer": true,
         "play_after_answer": true
@@ -1489,7 +1546,8 @@
           "target_text": "Do you like oranges?",
           "min_score": 60
         },
-        "explanation": "Do you like oranges? 意思是“你喜欢橙子吗？”。",
+        "explanation": "跟读 Do you like oranges? 意思是“你喜欢橙子吗？”oranges 是 orange 的复数，结尾读 /ɪz/，句末用升调。记窍门：问句句末要往上扬。",
+        "mistake_hint": "oranges 是复数，要读出末尾的 /z/，不能只说 orange。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": true,
@@ -1520,7 +1578,8 @@
             3
           ]
         },
-        "explanation": "句子顺序：It is in the box.",
+        "explanation": "句子顺序是 It is（它是）+ in（在里面）+ the box（盒子）。连起来是“它在盒子里。”记窍门：先说谁，再说在哪里。",
+        "mistake_hint": "别把 in 放最前，It is 要先说。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": true,
@@ -1545,7 +1604,8 @@
           "correct_index": 0,
           "hint_emoji": "🍎"
         },
-        "explanation": "How many ...? 用来询问数量：有多少个苹果？",
+        "explanation": "How many 用来问数量，How many apples? 就是“有多少个苹果？”记窍门：看到 How many 就问“多少个”。",
+        "mistake_hint": "Where 是问地点，How many 是问数量，别弄混。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": true,
@@ -1581,7 +1641,8 @@
           "correct_index": 0,
           "hint_emoji": "➗"
         },
-        "explanation": "60 ÷ 3 = 20，9 ÷ 3 = 3，20 + 3 = 23。",
+        "explanation": "把 69 拆成 60 和 9：60 ÷ 3 = 20，9 ÷ 3 = 3，20 + 3 = 23，所以 69 ÷ 3 = 23。记窍门：两位数除以一位数，可以分成整十和个位分别除。",
+        "mistake_hint": "别只算 9 ÷ 3 忘了 60 ÷ 3，结果会小很多。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": false,
@@ -1606,7 +1667,8 @@
           "correct_index": 0,
           "hint_emoji": "✖️"
         },
-        "explanation": "24 × 10 = 240，24 × 2 = 48，240 + 48 = 288。",
+        "explanation": "把 12 拆成 10 和 2：24 × 10 = 240，24 × 2 = 48，240 + 48 = 288。记窍门：两位数乘两位数，拆成整十和个位分别乘。",
+        "mistake_hint": "别漏掉 24 × 10 的 0，也别算完相加时弄错。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": false,
@@ -1630,7 +1692,8 @@
           ],
           "answer": 21
         },
-        "explanation": "84 ÷ 4 = 21（个）。",
+        "explanation": "84 个苹果平均分给 4 个班，就是 84 ÷ 4：80 ÷ 4 = 20，4 ÷ 4 = 1，20 + 1 = 21 个。记窍门：平均分用除法。",
+        "mistake_hint": "别用 84 × 4，平均分要除，不是乘。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": false,
@@ -1655,7 +1718,8 @@
           "correct_index": 0,
           "hint_emoji": "📐"
         },
-        "explanation": "9 × 6 = 54（平方米）。",
+        "explanation": "长方形面积 = 长 × 宽，所以 9 × 6 = 54 平方米。记窍门：面积是面的大小，用长乘宽。",
+        "mistake_hint": "别选 30，那是周长（9 + 6）× 2，面积要长 × 宽。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": false,
@@ -1680,7 +1744,8 @@
           "correct_index": 0,
           "hint_emoji": "🟨"
         },
-        "explanation": "5 × 5 = 25（平方分米）。",
+        "explanation": "正方形面积 = 边长 × 边长，所以 5 × 5 = 25 平方分米。记窍门：正方形面积是边长的平方。",
+        "mistake_hint": "别选 20，那是周长 5 × 4，面积要 5 × 5。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": false,
@@ -1705,7 +1770,8 @@
           "correct_index": 1,
           "hint_emoji": "📏"
         },
-        "explanation": "1 米 = 10 分米，所以 1 平方米 = 10 × 10 = 100 平方分米。",
+        "explanation": "1 米 = 10 分米，面积单位要平方：1 平方米 = 10 × 10 = 100 平方分米。记窍门：长度进率 10，面积进率 100。",
+        "mistake_hint": "别直接填 10，面积单位是长度的平方，要乘两次 10。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": false,
@@ -1730,7 +1796,8 @@
           ],
           "correct_index": 2
         },
-        "explanation": "56 ÷ 4 = 14。",
+        "explanation": "听到的是 56 ÷ 4：40 ÷ 4 = 10，16 ÷ 4 = 4，10 + 4 = 14，所以答案是 14。记窍门：两位数除以一位数，拆成整十和个位算。",
+        "mistake_hint": "别听成 56 ÷ 7 算成 8，听清除数 4。",
         "audio_only": true,
         "hint_after_answer": true,
         "play_after_answer": true
@@ -1753,7 +1820,8 @@
           ],
           "answer": 90
         },
-        "explanation": "18 × 5 = 90（个）。",
+        "explanation": "每盒 18 个鸡蛋，5 盒就是 5 个 18，用乘法 18 × 5 = 90 个。记窍门：求几个相同加数的和用乘法。",
+        "mistake_hint": "别用 18 + 5 = 23，5 盒是 5 个 18。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": false,
@@ -1778,7 +1846,8 @@
           "correct_index": 0,
           "hint_emoji": "➗"
         },
-        "explanation": "50 ÷ 5 = 10，35 ÷ 5 = 7，10 + 7 = 17。",
+        "explanation": "把 85 拆成 50 和 35：50 ÷ 5 = 10，35 ÷ 5 = 7，10 + 7 = 17，所以 85 ÷ 5 = 17。记窍门：除法可以拆成好算的部分。",
+        "mistake_hint": "别算成 15，50 ÷ 5 = 10，35 ÷ 5 = 7，合起来是 17。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": false,
@@ -1803,7 +1872,8 @@
           "correct_index": 0,
           "hint_emoji": "📚"
         },
-        "explanation": "96 ÷ 3 = 32（本）。",
+        "explanation": "96 本书平均放到 3 个书架，用除法：90 ÷ 3 = 30，6 ÷ 3 = 2，30 + 2 = 32 本。记窍门：平均分用除法。",
+        "mistake_hint": "别用乘法 96 × 3，平均分要除。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": false,
@@ -1839,7 +1909,8 @@
           "correct_index": 1,
           "hint_emoji": "📅"
         },
-        "explanation": "有 31 天的月份是大月：1、3、5、7、8、10、12 月，共 7 个。",
+        "explanation": "一年中 31 天的月份是大月：1、3、5、7、8、10、12 月，共 7 个。记窍门：一三五七八十腊，三十一天永不差。",
+        "mistake_hint": "别忘了 7 月和 8 月都是大月，连着两个 31 天。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": false,
@@ -1864,7 +1935,8 @@
           "correct_index": 1,
           "hint_emoji": "🗓️"
         },
-        "explanation": "闰年 2 月有 29 天，平年 2 月有 28 天。",
+        "explanation": "闰年 2 月有 29 天，平年 2 月有 28 天。2016 年是闰年，所以 2 月有 29 天。记窍门：闰年二月多一天。",
+        "mistake_hint": "别写成 28，28 是平年二月的天数。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": false,
@@ -1889,7 +1961,8 @@
           "correct_index": 1,
           "hint_emoji": "🕐"
         },
-        "explanation": "12 × 3 = 36（个月）。",
+        "explanation": "1 年有 12 个月，3 年就是 3 个 12：12 × 3 = 36 个月。记窍门：1 年 12 个月，几年乘 12。",
+        "mistake_hint": "别用 12 + 3 = 15，3 年是 3 个 12 个月。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": false,
@@ -1914,7 +1987,8 @@
           "correct_index": 0,
           "hint_emoji": "🔢"
         },
-        "explanation": "0.5 读作零点五。",
+        "explanation": "小数 0.5 读作“零点五”：先读整数部分 0，再读“点”，最后读小数部分 5。记窍门：小数点读作“点”。",
+        "mistake_hint": "别读成“五点零”，整数部分是 0，读零点五。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": false,
@@ -1939,7 +2013,8 @@
           "correct_index": 0,
           "hint_emoji": "💰"
         },
-        "explanation": "3.8 元就是 3 元 8 角。",
+        "explanation": "3.8 元中，整数部分 3 表示 3 元，小数点后第一位 8 表示 8 角，所以是 3 元 8 角。记窍门：元的小数点后第一位是角。",
+        "mistake_hint": "别选 3 元 8 分，小数点后第一位是角不是分。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": false,
@@ -1964,7 +2039,8 @@
           "correct_index": 0,
           "hint_emoji": "📊"
         },
-        "explanation": "2.4 < 2.5 < 2.6。",
+        "explanation": "2.4 和 2.6 之间的小数有 2.5：2.4 < 2.5 < 2.6。记窍门：比大小先看整数部分，再看小数部分。",
+        "mistake_hint": "2.3 比 2.4 小，2.7 比 2.6 大，都不在中间。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": false,
@@ -1989,7 +2065,8 @@
           ],
           "correct_index": 2
         },
-        "explanation": "小明左面是东，说明他面朝南，后面就是北。",
+        "explanation": "小明左面是东，说明他面朝南（面朝南时左东右西），后面就是北。记窍门：面向南方，左东右西，后北。",
+        "mistake_hint": "别把方向弄反，面朝南时背后是北。",
         "audio_only": true,
         "hint_after_answer": true,
         "play_after_answer": true
@@ -2013,7 +2090,8 @@
           "correct_index": 1,
           "hint_emoji": "👕"
         },
-        "explanation": "2 × 3 = 6（种）。",
+        "explanation": "每件上衣都能和 3 条裤子搭配，2 件上衣就是 2 个 3：2 × 3 = 6 种。记窍门：搭配问题用乘法。",
+        "mistake_hint": "别用 2 + 3 = 5，每件上衣要配 3 条裤子。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": false,
@@ -2038,7 +2116,8 @@
           "correct_index": 0,
           "hint_emoji": "🔢"
         },
-        "explanation": "十位可以是 1 或 2，组成 10、12、20、21，共 4 个。",
+        "explanation": "十位不能是 0，只能是 1 或 2：十位是 1 有 10、12；十位是 2 有 20、21，一共 4 个。记窍门：两位数最高位不能是 0。",
+        "mistake_hint": "别把 0 放在十位，组成 01、02 就不是两位数了。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": false,
@@ -2063,7 +2142,8 @@
           "correct_index": 0,
           "hint_emoji": "📅"
         },
-        "explanation": "平年全年 365 天，闰年全年 366 天。",
+        "explanation": "平年一年有 365 天，闰年一年有 366 天。平年二月 28 天，闰年二月 29 天。记窍门：平年 365，闰年 366。",
+        "mistake_hint": "别选 366，那是闰年的天数，平年是 365。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": false,

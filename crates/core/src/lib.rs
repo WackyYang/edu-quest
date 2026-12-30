@@ -191,6 +191,48 @@ mod tests {
     }
 
     #[test]
+    fn every_question_has_teaching_explanation() {
+        let banks = [
+            include_str!("../../../assets/curriculum/g1_s1.json"),
+            include_str!("../../../assets/curriculum/g1_s2.json"),
+            include_str!("../../../assets/curriculum/g2_s1.json"),
+            include_str!("../../../assets/curriculum/g2_s2.json"),
+            include_str!("../../../assets/curriculum/g3_s1.json"),
+            include_str!("../../../assets/curriculum/g3_s2.json"),
+            include_str!("../../../assets/curriculum/g4_s1.json"),
+            include_str!("../../../assets/curriculum/g4_s2.json"),
+            include_str!("../../../assets/curriculum/g5_s1.json"),
+            include_str!("../../../assets/curriculum/g5_s2.json"),
+            include_str!("../../../assets/curriculum/g6_s1.json"),
+            include_str!("../../../assets/curriculum/g6_s2.json"),
+        ];
+        let mut count = 0usize;
+        for raw in banks {
+            let lessons = load_lessons_from_json(raw).expect("bank should parse cleanly");
+            for lesson in lessons {
+                for q in lesson.questions {
+                    let len = q.explanation.trim().chars().count();
+                    assert!(
+                        (40..=100).contains(&len),
+                        "题目 {} 的 explanation 长度 {} 字，不在 40–100 字之间",
+                        q.id,
+                        len
+                    );
+                    if let Some(hint) = q.mistake_hint.as_deref() {
+                        assert!(
+                            !hint.trim().is_empty() && hint.chars().count() <= 80,
+                            "题目 {} 的 mistake_hint 为空或过长",
+                            q.id
+                        );
+                    }
+                    count += 1;
+                }
+            }
+        }
+        assert_eq!(count, 960);
+    }
+
+    #[test]
     fn progress_stops_when_all_lessons_completed() {
         let raw = include_str!("../../../assets/curriculum/g1_s1.json");
         let lessons = load_lessons_from_json(raw).unwrap();

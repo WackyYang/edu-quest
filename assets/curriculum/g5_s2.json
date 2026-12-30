@@ -26,7 +26,8 @@
           ],
           "correct_index": 2
         },
-        "explanation": "“燕山”读 yān shān；“燕子”读 yàn zi。",
+        "explanation": "“燕山”的“燕”读 yān，第一声，是地名；“燕子”的“燕”读 yàn。记窍门：地名燕山读 yān，燕子读 yàn。",
+        "mistake_hint": "容易把“燕山”读成 yàn shān，燕山读一声 yān。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": true,
@@ -50,7 +51,8 @@
           ],
           "correct_index": 3
         },
-        "explanation": "“擂鼓”读 léi gǔ；“擂台”读 lèi tái。",
+        "explanation": "“擂鼓”的“擂”读 léi，第二声，表示敲击；“擂台”的“擂”读 lèi。记窍门：敲鼓读 léi，擂台读 lèi。",
+        "mistake_hint": "容易把“擂鼓”读成 lèi gǔ，擂鼓读 léi gǔ。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": true,
@@ -74,7 +76,8 @@
           ],
           "correct_index": 0
         },
-        "explanation": "“绰起”读 chāo qǐ；“绰约”读 chuò yuē。",
+        "explanation": "“绰起”的“绰”读 chāo，第一声，表示抓起、提起；“绰约”的“绰”读 chuò。记窍门：绰起读 chāo，绰约读 chuò。",
+        "mistake_hint": "容易把“绰起”读成 chuò，绰起读 chāo。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": true,
@@ -98,7 +101,8 @@
           ],
           "correct_index": 1
         },
-        "explanation": "“哗啦啦”读 huā lā lā；“喧哗”读 xuān huá。",
+        "explanation": "“哗啦啦”的“哗”读 huā，第一声，模拟流水声；“喧哗”的“哗”读 huá。记窍门：拟声词读 huā，喧哗读 huá。",
+        "mistake_hint": "容易把“哗啦啦”读成 huá，拟声词里的哗读 huā。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": true,
@@ -122,7 +126,8 @@
           ],
           "correct_index": 0
         },
-        "explanation": "“载重”读 zài zhòng；“记载”读 jì zǎi。",
+        "explanation": "“载重”的“载”读 zài，表示装载；“记载”的“载”读 zǎi。记窍门：装载读 zài，记载读 zǎi。",
+        "mistake_hint": "容易把“载重”读成 zǎi zhòng，载重读 zài。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": true,
@@ -146,7 +151,8 @@
           ],
           "correct_index": 3
         },
-        "explanation": "“晃眼”读 huǎng yǎn；“摇晃”读 yáo huàng。",
+        "explanation": "“晃眼”的“晃”读 huǎng，第三声，表示光线刺眼；“摇晃”的“晃”读 huàng。记窍门：晃眼读 huǎng，摇晃读 huàng。",
+        "mistake_hint": "容易把“晃眼”读成 huàng yǎn，晃眼读三声 huǎng。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": true,
@@ -170,7 +176,8 @@
           ],
           "correct_index": 3
         },
-        "explanation": "“血泊”读 xuè pō；“停泊”读 tíng bó。",
+        "explanation": "“血泊”的“泊”读 pō，指一大滩血；“停泊”的“泊”读 bó。记窍门：血泊读 pō，停泊读 bó。",
+        "mistake_hint": "容易把“血泊”读成 xuè bó，血泊的泊读 pō。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": true,
@@ -194,7 +201,8 @@
           ],
           "correct_index": 2
         },
-        "explanation": "“监考”读 jiān kǎo；“监生”读 jiàn shēng。",
+        "explanation": "“监考”的“监”读 jiān，第一声，表示监督、监视；“监生”读 jiàn。记窍门：监考读 jiān，监生读 jiàn。",
+        "mistake_hint": "容易把“监考”读成 jiàn kǎo，监考的监读一声 jiān。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": true,
@@ -219,7 +227,8 @@
           ],
           "correct_index": 3
         },
-        "explanation": "听到的是 léi gǔ（擂鼓）。",
+        "explanation": "听到的是 léi gǔ（擂鼓）：“擂”读 léi，二声，表示敲击。记窍门：擂鼓读 léi，擂台读 lèi。",
+        "mistake_hint": "容易听成 lèi gǔ，擂鼓的擂读二声 léi。",
         "audio_only": true,
         "hint_after_answer": true,
         "play_after_answer": true
@@ -237,7 +246,8 @@
           "target_text": "燕山",
           "min_score": 60
         },
-        "explanation": "“燕山”读 yān shān。",
+        "explanation": "跟读“燕山”读 yān shān：“燕”读第一声 yān，“山”读一声。记窍门：燕山是地名，燕读 yān。",
+        "mistake_hint": "别把“燕山”读成 yàn shān，地名燕山读 yān。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": true,
@@ -272,7 +282,8 @@
           ],
           "correct_index": 0
         },
-        "explanation": "“徘徊”读 pái huái。",
+        "explanation": "“徘徊”读 pái huái：“徊”读 huái，第二声，表示在一个地方走来走去。记窍门：徘徊和“怀”同音。",
+        "mistake_hint": "容易读成 huí 或 wěi，徊读 huái。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": true,
@@ -296,7 +307,8 @@
           ],
           "correct_index": 3
         },
-        "explanation": "“涟漪”读 lián yī。",
+        "explanation": "“涟漪”读 lián yī：“漪”读 yī，第一声，指水面上细小的波纹。记窍门：涟漪的漪和“衣”同音。",
+        "mistake_hint": "容易读成 yǐ 或 yì，漪读一声 yī。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": true,
@@ -320,7 +332,8 @@
           ],
           "correct_index": 3
         },
-        "explanation": "“妒忌”读 dù jì。",
+        "explanation": "“妒忌”读 dù jì：“忌”读 jì，第四声，表示心里嫉妒别人。记窍门：妒忌的忌和“记”同音。",
+        "mistake_hint": "容易读成 jǐ 或 jí，忌读四声 jì。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": true,
@@ -344,7 +357,8 @@
           ],
           "correct_index": 1
         },
-        "explanation": "“踉跄”读 liàng qiàng。",
+        "explanation": "“踉跄”读 liàng qiàng：“跄”读 qiàng，第四声，形容走路不稳。记窍门：踉跄形容脚步歪斜。",
+        "mistake_hint": "容易读成 qiāng 或 qiáng，跄读四声 qiàng。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": true,
@@ -368,7 +382,8 @@
           ],
           "correct_index": 0
         },
-        "explanation": "“镌刻”读 juān kè。",
+        "explanation": "“镌刻”读 juān kè：“镌”读 juān，第一声，表示雕刻。记窍门：镌刻就是把字刻上去。",
+        "mistake_hint": "容易读成 juàn 或 zhuān，镌读一声 juān。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": true,
@@ -392,7 +407,8 @@
           ],
           "correct_index": 3
         },
-        "explanation": "“玷污”读 diàn wū。",
+        "explanation": "“玷污”读 diàn wū：“玷”读 diàn，第四声，表示弄脏、使有污点。记窍门：玷污的玷和“店”同音。",
+        "mistake_hint": "容易读成 zhān 或 diǎn，玷读四声 diàn。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": true,
@@ -416,7 +432,8 @@
           ],
           "correct_index": 0
         },
-        "explanation": "“秉性”读 bǐng xìng。",
+        "explanation": "“秉性”读 bǐng xìng：“秉”读 bǐng，第三声，后鼻音，指本性、性格。记窍门：秉性就是天生的性格。",
+        "mistake_hint": "容易读成 bìn 或 bìng，秉是后鼻音 bǐng。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": true,
@@ -440,7 +457,8 @@
           ],
           "correct_index": 2
         },
-        "explanation": "“咆哮”读 páo xiào。",
+        "explanation": "“咆哮”读 páo xiào：“咆”读 páo，第二声，形容猛兽怒吼或水流轰鸣。记窍门：咆哮的咆和“袍”同音。",
+        "mistake_hint": "容易读成 pào 或 bāo，咆读二声 páo。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": true,
@@ -465,7 +483,8 @@
           ],
           "correct_index": 0
         },
-        "explanation": "听到的是 lián yī（涟漪）。",
+        "explanation": "听到的是 lián yī（涟漪）：“漪”读一声 yī，表示水面细小的波纹。记窍门：涟漪读 lián yī，都是平声。",
+        "mistake_hint": "容易听成 lián yí 或 lián yì，漪读一声 yī。",
         "audio_only": true,
         "hint_after_answer": true,
         "play_after_answer": true
@@ -483,7 +502,8 @@
           "target_text": "徘徊",
           "min_score": 60
         },
-        "explanation": "“徘徊”读 pái huái。",
+        "explanation": "跟读“徘徊”读 pái huái：“徘”读二声，“徊”读二声，表示来回走动。记窍门：徘徊的徊和“怀”同音。",
+        "mistake_hint": "别把“徊”读成 huí，徘徊读 pái huái。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": true,
@@ -518,7 +538,8 @@
           ],
           "correct_index": 0
         },
-        "explanation": "“绩麻”是把麻搓成线。",
+        "explanation": "“昼出耘田夜绩麻”中“绩麻”是把麻搓成线，这是白天耘田、晚上在家做的农活。记窍门：绩是搓麻线，不是织布。",
+        "mistake_hint": "“绩麻”不是织布或种麻，它是把麻搓成线。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": true,
@@ -542,7 +563,8 @@
           ],
           "correct_index": 1
         },
-        "explanation": "“解”在这里是“懂得”的意思。",
+        "explanation": "“童孙未解供耕织，也傍桑阴学种瓜”中“解”是懂得的意思：小孩子还不懂得耕田织布。记窍门：解在这里表示懂得。",
+        "mistake_hint": "“解”不是解开或分开，它在这里是“懂得”。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": true,
@@ -566,7 +588,8 @@
           ],
           "correct_index": 0
         },
-        "explanation": "《稚子弄冰》是杨万里的作品。",
+        "explanation": "《稚子弄冰》是南宋诗人杨万里的作品，他用童趣的笔调写小孩把冰块当锣敲。记窍门：杨万里爱写儿童，写过《小池》。",
+        "mistake_hint": "雷震写《村晚》，范成大写《四时田园杂兴》，别把作者记混。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": true,
@@ -590,7 +613,8 @@
           ],
           "correct_index": 1
         },
-        "explanation": "《村晚》是宋代雷震的作品。",
+        "explanation": "《村晚》是宋代诗人雷震的作品，写乡村傍晚池塘边的景色和牧童骑牛吹笛的悠闲。记窍门：雷震《村晚》，草满池塘水满陂。",
+        "mistake_hint": "陆游写《示儿》，杨万里写《稚子弄冰》，别把作者弄混。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": true,
@@ -614,7 +638,8 @@
           ],
           "correct_index": 0
         },
-        "explanation": "“信口”是随口的意思。",
+        "explanation": "“牧童归去横牛背，短笛无腔信口吹”中“信口”是随口的意思：小牧童随心所意地吹着短笛。记窍门：信口就是随口。",
+        "mistake_hint": "“信口”不是相信或书信，它是“随口、随意”。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": true,
@@ -638,7 +663,8 @@
           ],
           "correct_index": 3
         },
-        "explanation": "《草船借箭》选自罗贯中的《三国演义》。",
+        "explanation": "《草船借箭》选自罗贯中的《三国演义》，写了诸葛亮用草船向曹操借箭的故事。记窍门：三国故事，魏蜀吴争雄。",
+        "mistake_hint": "《红楼梦》《西游记》《水浒传》是另外三部名著，别选错。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": true,
@@ -662,7 +688,8 @@
           ],
           "correct_index": 2
         },
-        "explanation": "诸葛亮利用大雾和曹操多疑的特点，用草船借到了十万支箭。",
+        "explanation": "诸葛亮算准江上会有大雾，又知道曹操生性多疑不会贸然出兵，所以利用大雾和曹操的多疑，用草船借到了箭。记窍门：天时加对手性格，算得准。",
+        "mistake_hint": "草船借箭靠的是大雾和曹操的多疑，不是鲁肃帮助或船只速度。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": true,
@@ -686,7 +713,8 @@
           ],
           "correct_index": 0
         },
-        "explanation": "《景阳冈》中打虎的英雄是武松。",
+        "explanation": "《景阳冈》中打虎的英雄是武松，他喝了十八碗酒上冈，赤手空拳打死了老虎。记窍门：武松打虎，景阳冈上成了英雄。",
+        "mistake_hint": "李逵也打过虎，但《景阳冈》写的是武松打虎。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": true,
@@ -711,7 +739,8 @@
           ],
           "correct_index": 1
         },
-        "explanation": "听到的是成语“草船借箭”。",
+        "explanation": "听到的是“草船借箭”，出自《三国演义》，讲诸葛亮巧妙借到十万支箭的故事。记窍门：草船借箭是诸葛亮的智慧。",
+        "mistake_hint": "“完璧归赵”“三顾茅庐”“负荆请罪”都是三国外的故事，听清“草船借箭”。",
         "audio_only": true,
         "hint_after_answer": true,
         "play_after_answer": true
@@ -743,7 +772,8 @@
             3
           ]
         },
-        "explanation": "这是《村晚》的后两句。",
+        "explanation": "《村晚》后两句是“牧童归去横牛背，短笛无腔信口吹”：牧童回家横坐在牛背上，随口吹着短笛。记窍门：先牧童归去，再横牛背吹笛。",
+        "mistake_hint": "别把“短笛”放最前，先写牧童回家，再写他吹笛。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": true,
@@ -778,7 +808,8 @@
           ],
           "correct_index": 0
         },
-        "explanation": "《祖父的园子》选自萧红的《呼兰河传》。",
+        "explanation": "《祖父的园子》选自萧红的《呼兰河传》，写“我”在祖父园子里自由自在的童年生活。记窍门：萧红写呼兰河，祖父的园子。",
+        "mistake_hint": "《骆驼祥子》是老舍的，《城南旧事》是林海音的，别选错。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": true,
@@ -802,7 +833,8 @@
           ],
           "correct_index": 3
         },
-        "explanation": "《祖父的园子》的作者是萧红。",
+        "explanation": "《祖父的园子》的作者是萧红，她是现代女作家，被称为“民国才女”之一。记窍门：萧红写《呼兰河传》。",
+        "mistake_hint": "老舍写《骆驼祥子》，鲁迅写《朝花夕拾》，别把作者弄混。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": true,
@@ -826,7 +858,8 @@
           ],
           "correct_index": 1
         },
-        "explanation": "外祖父最珍爱的是一幅墨梅图。",
+        "explanation": "《梅花魂》中，外祖父最珍爱的是一幅墨梅图，画上的梅花寄托着他对祖国的思念。记窍门：墨梅图上画梅花，寄托思乡情。",
+        "mistake_hint": "外祖父珍爱的不是照片或书法，而是那幅墨梅图。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": true,
@@ -850,7 +883,8 @@
           ],
           "correct_index": 2
         },
-        "explanation": "被刘伯承坚强意志感动的是沃克医生。",
+        "explanation": "《军神》中，沃克医生给刘伯承做手术，被他不用麻药还数清刀数的坚强意志深深感动。记窍门：沃克医生称刘伯承为“军神”。",
+        "mistake_hint": "被感动的是做手术的沃克医生，不是警卫员或护士。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": true,
@@ -874,7 +908,8 @@
           ],
           "correct_index": 3
         },
-        "explanation": "《自相矛盾》选自《韩非子》。",
+        "explanation": "《自相矛盾》选自《韩非子》，是法家代表人物韩非的著作，讲说话做事不能前后矛盾。记窍门：韩非子讲寓言，自相矛盾。",
+        "mistake_hint": "《孟子》《庄子》《论语》是儒家、道家经典，《自相矛盾》出自《韩非子》。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": true,
@@ -898,7 +933,8 @@
           ],
           "correct_index": 1
         },
-        "explanation": "“誉”在这里是夸耀、夸赞的意思。",
+        "explanation": "“誉之曰：‘吾盾之坚，物莫能陷也’”中“誉”是夸耀、夸赞，卖盾的人大声夸自己的盾很坚固。记窍门：誉在这里是夸耀。",
+        "mistake_hint": "“誉”不是荣誉或赞美别人，这里是卖盾人在自夸。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": true,
@@ -922,7 +958,8 @@
           ],
           "correct_index": 1
         },
-        "explanation": "杨氏之子回答：“未闻孔雀是夫子家禽。”",
+        "explanation": "《杨氏之子》中，孔君平指着杨梅说“此是君家果”，杨氏之子巧妙回答“未闻孔雀是夫子家禽”。记窍门：以孔雀对杨梅，机智回敬。",
+        "mistake_hint": "“此是君家果”是孔君平说的，回答要说“未闻孔雀是夫子家禽”。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": true,
@@ -946,7 +983,8 @@
           ],
           "correct_index": 2
         },
-        "explanation": "《手指》是丰子恺的散文。",
+        "explanation": "《手指》是现代作家、画家丰子恺的散文，语言幽默风趣，把五根手指写得各有特点。记窍门：丰子恺能写能画，文章有趣。",
+        "mistake_hint": "叶圣陶、冰心、老舍都是作家，但《手指》是丰子恺写的。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": true,
@@ -971,7 +1009,8 @@
           ],
           "correct_index": 0
         },
-        "explanation": "听到的是成语“自相矛盾”。",
+        "explanation": "听到的是“自相矛盾”，出自《韩非子》，比喻说话做事前后冲突、不能自圆其说。记窍门：自相矛盾出自《韩非子》。",
+        "mistake_hint": "“守株待兔”“掩耳盗铃”“画蛇添足”都是别的寓言，听清“自相矛盾”。",
         "audio_only": true,
         "hint_after_answer": true,
         "play_after_answer": true
@@ -1001,7 +1040,8 @@
             4
           ]
         },
-        "explanation": "这是《杨氏之子》中杨氏之子的妙答。",
+        "explanation": "杨氏之子的妙答是“未闻孔雀是夫子家禽”：没听说过孔雀是您家的鸟。记窍门：未闻、孔雀、是、夫子、家禽。",
+        "mistake_hint": "别把“夫子”放前面，回答按“未闻孔雀是夫子家禽”排。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": true,
@@ -1036,7 +1076,8 @@
           ],
           "correct_index": 2
         },
-        "explanation": "When do you get up? 用 at + 时间回答：I get up at 6:30.",
+        "explanation": "When do you get up? 问“你什么时候起床？”，用 at + 具体时间回答：I get up at 6:30. 记窍门：When 问时间，用 at + 点钟。",
+        "mistake_hint": "Yes, I do. 回答的是 Do you...?，不能回答 When 问句。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": true,
@@ -1060,7 +1101,8 @@
           ],
           "correct_index": 3
         },
-        "explanation": "do morning exercises 意为“做早操”。",
+        "explanation": "do morning exercises 是“做早操”，morning 是早晨，exercises 是锻炼；morning exercises 是早操。记窍门：早上的锻炼就是早操。",
+        "mistake_hint": "do homework 是做作业，do morning exercises 是做早操，别弄混。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": true,
@@ -1084,7 +1126,8 @@
           ],
           "correct_index": 2
         },
-        "explanation": "What do you do on the weekend? 用 I often... 回答。",
+        "explanation": "What do you do on the weekend? 问“周末你通常做什么？”，用 I often go for a walk. 回答。记窍门：问做什么，答 I often + 动词。",
+        "mistake_hint": "Yes, I do. 是回答一般疑问句，这里问的是做什么，要用具体活动回答。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": true,
@@ -1108,7 +1151,8 @@
           ],
           "correct_index": 1
         },
-        "explanation": "usually 意为“通常”。",
+        "explanation": "usually 是“通常”，表示频率；always 总是，sometimes 有时，never 从不。记窍门：usually 比 always 少一点，比 sometimes 多一点。",
+        "mistake_hint": "always 是总是，sometimes 是有时，usually 是通常，别记混。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": true,
@@ -1132,7 +1176,8 @@
           ],
           "correct_index": 3
         },
-        "explanation": "Which season do you like best? 用 I like ... best 回答。",
+        "explanation": "Which season do you like best? 问“你最喜欢哪个季节？”，用 I like autumn best. 回答。记窍门：问最喜欢，就用 I like ... best.。",
+        "mistake_hint": "“Because it's cool.”是回答 Why 问句的，不是回答 Which season。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": true,
@@ -1156,7 +1201,8 @@
           ],
           "correct_index": 0
         },
-        "explanation": "go swimming 意为“去游泳”。",
+        "explanation": "go swimming 是“去游泳”，swimming 是游泳；go shopping 去购物，go for a walk 去散步。记窍门：go + 动词 -ing 表示去做某事。",
+        "mistake_hint": "go shopping 是去购物，go swimming 才是去游泳。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": true,
@@ -1180,7 +1226,8 @@
           ],
           "correct_index": 2
         },
-        "explanation": "My birthday is in May. 意为“我的生日在五月”。",
+        "explanation": "My birthday is in May. 意思是“我的生日在五月。”in 用于月份前，表示在某个月。记窍门：in + 月份，on + 具体日期。",
+        "mistake_hint": "May 是五月，不是五月一日，一日要用 on May 1st。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": true,
@@ -1213,7 +1260,8 @@
             3
           ]
         },
-        "explanation": "“我通常七点吃早饭。”的英文是 I usually eat breakfast at 7:00.",
+        "explanation": "英语句子顺序：I（我）+ usually（通常）+ eat（吃）+ breakfast（早饭）+ at 7:00（在七点）。记窍门：usually 放在主语后，时间 at 放最后。",
+        "mistake_hint": "usually 要放在 I 后面、动词前面，别放到句末。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": true,
@@ -1238,7 +1286,8 @@
           ],
           "correct_index": 1
         },
-        "explanation": "听到的是 autumn（秋天）。",
+        "explanation": "听到的是 autumn（秋天）。winter 是冬天，summer 是夏天，spring 是春天。记窍门：autumn 开头是字母 a。",
+        "mistake_hint": "autumn 和 summer 都有 /m/ 音，听清开头 /ˈɔːt/ 和 /ˈsʌm/。",
         "audio_only": true,
         "hint_after_answer": true,
         "play_after_answer": true
@@ -1256,7 +1305,8 @@
           "target_text": "When do you get up?",
           "min_score": 60
         },
-        "explanation": "When do you get up? 意为“你什么时候起床？”。",
+        "explanation": "跟读 When do you get up?（你什么时候起床？）When 读 /wen/，do you 连读，句末用升调。记窍门：When 问时间，回答用 at + 点钟。",
+        "mistake_hint": "get up 要连读，别把两个词读得生硬断开。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": true,
@@ -1291,7 +1341,8 @@
           ],
           "correct_index": 0
         },
-        "explanation": "When is the art show? 用 It's on + 具体日期回答。",
+        "explanation": "When is the art show? 问“美术展是什么时候？”，具体日期前用 on：It's on May 1st. 记窍门：具体某天用 on，月份用 in。",
+        "mistake_hint": "只说月份用 in May，有具体日期要用 on May 1st。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": true,
@@ -1315,7 +1366,8 @@
           ],
           "correct_index": 0
         },
-        "explanation": "twelfth 是 twelve 的序数词形式。",
+        "explanation": "twelfth 是序数词“第十二”，对应的基数词是 twelve（十二）。记窍门：twelve 去 ve 变 f 再加 th。",
+        "mistake_hint": "twentieth 是第二十，two 是二，twelfth 对应 twelve。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": true,
@@ -1339,7 +1391,8 @@
           ],
           "correct_index": 2
         },
-        "explanation": "When is your birthday? 可以回答 It's in June.",
+        "explanation": "When is your birthday? 只问月份时，用 in + 月份：It's in June. 记窍门：in + 月份。",
+        "mistake_hint": "月份前用 in，不用 on、at，It's in June. 才对。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": true,
@@ -1363,7 +1416,8 @@
           ],
           "correct_index": 2
         },
-        "explanation": "fifth 是序数词“第五”。",
+        "explanation": "fifth 是序数词“第五”，由基数词 five 变来；five 是五，fiftieth 是第五十。记窍门：表示顺序用序数词，第五就是 fifth。",
+        "mistake_hint": "five 是“五”，fifth 才是“第五”，别把基数词和序数词混了。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": true,
@@ -1387,7 +1441,8 @@
           ],
           "correct_index": 2
         },
-        "explanation": "New Year's Day 意为“元旦”。",
+        "explanation": "New Year's Day 是“元旦”，指一年中的第一天；“春节”是 Spring Festival。记窍门：New Year 新年，New Year's Day 元旦。",
+        "mistake_hint": "Spring Festival 是春节，New Year's Day 才是元旦。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": true,
@@ -1411,7 +1466,8 @@
           ],
           "correct_index": 0
         },
-        "explanation": "儿童节是六月一日：It's on June 1st.",
+        "explanation": "儿童节是六月一日，具体日期前用 on：It's on June 1st. 记窍门：June 是六月，1st 是第一天。",
+        "mistake_hint": "别用 in June 1st，具体到某一天要用 on。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": true,
@@ -1435,7 +1491,8 @@
           ],
           "correct_index": 2
         },
-        "explanation": "October 意为“十月”。",
+        "explanation": "October 是“十月”，一年中的第十个月；September 九月，November 十一月，August 八月。记窍门：octo 有八，后来排到十月。",
+        "mistake_hint": "September 是九月，November 是十一月，October 是十月。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": true,
@@ -1466,7 +1523,8 @@
             3
           ]
         },
-        "explanation": "“我的生日在三月。”的英文是 My birthday is in March.",
+        "explanation": "英语句子顺序：My（我的）+ birthday（生日）+ is（在）+ in（在……里）+ March（三月）。记窍门：月份前用 in。",
+        "mistake_hint": "别把 in 放最后，in March 要连着放在后面。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": true,
@@ -1491,7 +1549,8 @@
           ],
           "correct_index": 0
         },
-        "explanation": "twelfth 意为“第十二”。",
+        "explanation": "听到的是 twelfth（第十二），读 /twelfθ/，由 twelve 变来。序号“十二”的序数词就是 twelfth。记窍门：twelve 变 twelfth。",
+        "mistake_hint": "twelfth 是第十二，不是十二（twelve）或第二十（twentieth）。",
         "audio_only": true,
         "hint_after_answer": true,
         "play_after_answer": true
@@ -1509,7 +1568,8 @@
           "target_text": "When is your birthday?",
           "min_score": 60
         },
-        "explanation": "When is your birthday? 意为“你的生日是什么时候？”。",
+        "explanation": "跟读 When is your birthday?（你的生日是什么时候？）birthday 重音在前，is 轻轻带过，句末上扬。记窍门：When is 问时间。",
+        "mistake_hint": "birthday 要读清楚 /ˈbɜːrθdeɪ/，中间的 th 要咬舌。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": true,
@@ -1544,7 +1604,8 @@
           ],
           "correct_index": 0
         },
-        "explanation": "24 的因数有 1、2、3、4、6、8、12、24，共 8 个。",
+        "explanation": "24 的因数一对一对找：1 和 24、2 和 12、3 和 8、4 和 6，共 8 个。记窍门：按顺序一对一对地找，不重不漏。",
+        "mistake_hint": "别漏掉 1 和 24，因数要成对地找。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": false,
@@ -1568,7 +1629,8 @@
           ],
           "correct_index": 2
         },
-        "explanation": "11 只有 1 和 11 两个因数，是质数。",
+        "explanation": "质数只有 1 和它本身两个因数。11 的因数只有 1 和 11，是质数；9、15、21 都有别的因数。记窍门：质数只有两个因数。",
+        "mistake_hint": "9 = 3 × 3，15 = 3 × 5，21 = 3 × 7，它们都是合数。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": false,
@@ -1592,7 +1654,8 @@
           ],
           "correct_index": 3
         },
-        "explanation": "12 的因数有 1、2、3、4、6、12，是合数。",
+        "explanation": "合数除了 1 和它本身还有别的因数。12 = 2 × 6 = 3 × 4，是合数；7、13、17 只有两个因数，是质数。记窍门：合数因数多于两个。",
+        "mistake_hint": "12 是偶数且因数多，7、13、17 都是质数。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": false,
@@ -1616,7 +1679,8 @@
           ],
           "correct_index": 1
         },
-        "explanation": "24 和 36 的公因数中最大的是 12。",
+        "explanation": "24 和 36 的公因数有 1、2、3、4、6、12，最大的是 12。记窍门：最大公因数 = 公有的因数中最大的一个。",
+        "mistake_hint": "别选 24 或 36，那不是两者共同的因数。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": false,
@@ -1640,7 +1704,8 @@
           ],
           "correct_index": 3
         },
-        "explanation": "4 和 6 的最小公倍数是 12。",
+        "explanation": "4 的倍数有 4、8、12、16…，6 的倍数有 6、12、18…，最小的公有倍数是 12。记窍门：最小公倍数是公有的倍数中最小的。",
+        "mistake_hint": "别选 24，24 也是公倍数但不是最小的。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": false,
@@ -1664,7 +1729,8 @@
           ],
           "correct_index": 0
         },
-        "explanation": "3 × 3 × 6 = 54（平方厘米）。",
+        "explanation": "正方体有 6 个相同的正方形面，每个面面积 3 × 3 = 9，所以表面积是 9 × 6 = 54 平方厘米。记窍门：正方体表面积 = 棱长 × 棱长 × 6。",
+        "mistake_hint": "别选 27，27 是体积 3 × 3 × 3，表面积要乘 6。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": false,
@@ -1688,7 +1754,8 @@
           ],
           "answer": 40
         },
-        "explanation": "5 × 4 × 2 = 40（立方厘米）。",
+        "explanation": "长方体体积 = 长 × 宽 × 高，所以 5 × 4 × 2 = 40 立方厘米。记窍门：长宽高连乘就是体积。",
+        "mistake_hint": "别选 11，长宽高要相乘不是相加。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": false,
@@ -1712,7 +1779,8 @@
           ],
           "correct_index": 1
         },
-        "explanation": "正方体的体积 = 棱长 × 棱长 × 棱长。",
+        "explanation": "正方体体积 = 棱长 × 棱长 × 棱长，也就是棱长的立方。记窍门：长、宽、高都相等的长方体就是正方体。",
+        "mistake_hint": "棱长 × 6 是表面积，棱长 × 3 不是体积，体积要三个棱长相乘。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": false,
@@ -1737,7 +1805,8 @@
           ],
           "correct_index": 3
         },
-        "explanation": "8 和 12 的最小公倍数是 24。",
+        "explanation": "8 的倍数有 8、16、24…，12 的倍数有 12、24…，最小公倍数是 24。记窍门：找最小的公有倍数。",
+        "mistake_hint": "别选 48 或 12，12 不是 8 的倍数，48 不是最小的。",
         "audio_only": true,
         "hint_after_answer": true,
         "play_after_answer": true
@@ -1760,7 +1829,8 @@
           ],
           "correct_index": 3
         },
-        "explanation": "任何自然数最小的因数都是 1。",
+        "explanation": "任何自然数都能被 1 整除，所以最小的因数是 1；最大的因数是它本身。记窍门：最小因数是 1。",
+        "mistake_hint": "别选它本身，它本身是最大的因数，最小的是 1。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": false,
@@ -1795,7 +1865,8 @@
           ],
           "correct_index": 3
         },
-        "explanation": "平均分成 6 段，每段是全长的 1/6。",
+        "explanation": "把全长看作单位“1”，平均分成 6 段，每段就是全长的 1/6。记窍门：平均分成几段，每段就是几分之一。",
+        "mistake_hint": "别选 5/6，5/6 米是每段的实际长度，题目问的是占全长的几分之几。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": false,
@@ -1819,7 +1890,8 @@
           ],
           "correct_index": 0
         },
-        "explanation": "分数的分子和分母同时乘相同的数（0 除外），分数值不变。",
+        "explanation": "分数的分子和分母同时乘或除以相同的数（0 除外），分数的大小不变，这叫分数的基本性质。记窍门：分子分母同乘同除，大小不变。",
+        "mistake_hint": "别选扩大 2 倍，分子分母同时乘 2，分数值不变。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": false,
@@ -1843,7 +1915,8 @@
           ],
           "correct_index": 3
         },
-        "explanation": "2/5 = 4/10，4/10 > 3/10，所以 2/5 > 3/10。",
+        "explanation": "把 2/5 化成分母是 10 的分数：2/5 = 4/10；4/10 > 3/10，所以 2/5 > 3/10。记窍门：异分母比大小先通分。",
+        "mistake_hint": "别直接比分子 2 和 3，分母不同要先通分。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": false,
@@ -1867,7 +1940,8 @@
           ],
           "correct_index": 1
         },
-        "explanation": "1/4 + 2/4 = 3/4。",
+        "explanation": "同分母分数相加，分母不变，分子相加：1/4 + 2/4 = (1 + 2)/4 = 3/4。记窍门：同分母相加，只把分子相加。",
+        "mistake_hint": "别把分母也相加成 8，分母保持不变。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": false,
@@ -1891,7 +1965,8 @@
           ],
           "correct_index": 2
         },
-        "explanation": "5/6 - 1/3 = 5/6 - 2/6 = 3/6 = 1/2。",
+        "explanation": "先通分：1/3 = 2/6，5/6 - 2/6 = 3/6，再约分得 1/2。记窍门：异分母分数相减先通分。",
+        "mistake_hint": "别直接 5/6 - 1/3 = 4/3，分母不同要先通分。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": false,
@@ -1915,7 +1990,8 @@
           ],
           "correct_index": 2
         },
-        "explanation": "7/4 = 1又3/4。",
+        "explanation": "7/4 化成带分数：7 ÷ 4 = 1 余 3，商 1 是整数部分，余数 3 是分子，分母还是 4，所以是 1 又 3/4。记窍门：分母不变，商做整数，余数做分子。",
+        "mistake_hint": "别写成 1 又 1/4，7 ÷ 4 余 3，分子是 3。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": false,
@@ -1939,7 +2015,8 @@
           ],
           "correct_index": 3
         },
-        "explanation": "12/18 = (12÷6)/(18÷6) = 2/3。",
+        "explanation": "12 和 18 的最大公因数是 6，分子分母同时除以 6：12 ÷ 6 = 2，18 ÷ 6 = 3，得 2/3。记窍门：约分除以最大公因数。",
+        "mistake_hint": "别选 4/6，它还可以继续约分成 2/3。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": false,
@@ -1963,7 +2040,8 @@
           ],
           "correct_index": 3
         },
-        "explanation": "3/4 的分子分母只有公因数 1，是最简分数。",
+        "explanation": "最简分数的分子和分母只有公因数 1。3/4 只有公因数 1；9/12、6/8、10/15 都能再约分。记窍门：不能再约分就是最简。",
+        "mistake_hint": "9/12、6/8、10/15 分子分母还有公因数 3 或 2，不是最简。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": false,
@@ -1988,7 +2066,8 @@
           ],
           "correct_index": 3
         },
-        "explanation": "3/4 + 1/4 = 4/4 = 1。",
+        "explanation": "听到的是 3/4 + 1/4：同分母相加，分子 3 + 1 = 4，得 4/4，也就是 1。记窍门：分子分母相同的分数等于 1。",
+        "mistake_hint": "别选 4/8，同分母相加分母不变，4/4 = 1。",
         "audio_only": true,
         "hint_after_answer": true,
         "play_after_answer": true
@@ -2011,7 +2090,8 @@
           ],
           "correct_index": 0
         },
-        "explanation": "表示气温变化情况最好选用折线统计图。",
+        "explanation": "要表示一周气温的变化情况，用折线统计图最能看出数量的增减变化。记窍门：看变化用折线，看多少用条形。",
+        "mistake_hint": "扇形统计图看部分占整体，条形统计图看数量多少，气温变化用折线。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": false,
