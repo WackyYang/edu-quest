@@ -1017,7 +1017,7 @@ fn App() -> Element {
                                     lesson: lesson,
                                     on_record: move |(q, ok): (Question, bool)| {
                                         let day = current_day(&today);
-                                        let newly = stats.write().record_answer(&day, ok);
+                                        let mut newly = stats.write().record_answer(&day, ok);
                                         if let Some(a) = newly.last() {
                                             new_badge.set(Some(a.title().to_string()));
                                         }
@@ -1647,7 +1647,7 @@ fn App() -> Element {
                                                         }
                                                     }
                                                     let day = current_day(&today);
-                                                    let newly = stats.write().record_answer(&day, ok);
+                                                    let mut newly = stats.write().record_answer(&day, ok);
                                                     if combo_bonus > 0 {
                                                         newly.extend(stats.write().record_combo_bonus(&day, combo_bonus));
                                                     }

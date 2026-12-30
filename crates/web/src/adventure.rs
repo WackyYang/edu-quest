@@ -227,19 +227,19 @@ pub fn AdventureView(
 ) -> Element {
     let session = use_hook(|| Rc::new(RefCell::new(LessonSession::new(lesson.clone()))));
     let world = use_hook(|| Rc::new(RefCell::new(World::new())));
-    let phase = use_signal(|| Phase::Exploring);
-    let battle = use_signal(|| Option::<usize>::None);
-    let hearts = use_signal(|| START_HEARTS);
-    let xp = use_signal(|| 0u32);
-    let combo = use_signal(|| 0u32);
-    let kills = use_signal(|| 0u8);
-    let feedback = use_signal(|| Option::<Advice>::None);
-    let selected = use_signal(|| Option::<usize>::None);
-    let pin_init = use_signal(|| Option::<String>::None);
-    let pin_final = use_signal(|| Option::<String>::None);
-    let pin_tone = use_signal(|| Option::<u8>::None);
-    let word_order = use_signal(Vec::<usize>::new);
-    let math_choice = use_signal(|| Option::<i32>::None);
+    let mut phase = use_signal(|| Phase::Exploring);
+    let mut battle = use_signal(|| Option::<usize>::None);
+    let mut hearts = use_signal(|| START_HEARTS);
+    let mut xp = use_signal(|| 0u32);
+    let mut combo = use_signal(|| 0u32);
+    let mut kills = use_signal(|| 0u8);
+    let mut feedback = use_signal(|| Option::<Advice>::None);
+    let mut selected = use_signal(|| Option::<usize>::None);
+    let mut pin_init = use_signal(|| Option::<String>::None);
+    let mut pin_final = use_signal(|| Option::<String>::None);
+    let mut pin_tone = use_signal(|| Option::<u8>::None);
+    let mut word_order = use_signal(Vec::<usize>::new);
+    let mut math_choice = use_signal(|| Option::<i32>::None);
 
     let ctx = Ctx {
         session: session.clone(),
