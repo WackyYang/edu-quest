@@ -772,7 +772,7 @@ mod tests {
             hint_after_answer: true,
             play_after_answer: true,
             payload,
-            explanation: "解析".to_string(),
+            explanation: "这是一段用于单元测试的示例讲解文字，说明答案的来历并带上一句好记的小窍门，长度足够通过校验。".to_string(),
             mistake_hint: None,
         }
     }
