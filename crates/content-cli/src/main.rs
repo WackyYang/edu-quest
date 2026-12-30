@@ -239,7 +239,54 @@ impl Validator {
                     q.id
                 ));
             }
+            self.validate_explanation(q);
             self.validate_payload(q);
+        }
+    }
+
+    fn validate_explanation(&mut self, q: &edu_quest_core::Question) {
+        let explanation = q.explanation.trim();
+        if explanation.is_empty() {
+            self.errors
+                .push(format!("题目 `{}` 缺少 explanation 讲解", q.id));
+        } else {
+            let len = explanation.chars().count();
+            if !(40..=120).contains(&len) {
+                self.errors.push(format!(
+                    "题目 `{}` 的 explanation 长度 {} 字，应在 40–120 字之间",
+                    q.id, len
+                ));
+            }
+            let normalized = normalize_answer_text(explanation);
+            if answer_texts(q)
+                .iter()
+                .any(|text| normalize_answer_text(text) == normalized)
+            {
+                self.errors.push(format!(
+                    "题目 `{}` 的 explanation 不能只是重复选项或答案，需要讲清为什么",
+                    q.id
+                ));
+            }
+        }
+        if let Some(hint) = q
+            .mistake_hint
+            .as_deref()
+            .map(str::trim)
+            .filter(|hint| !hint.is_empty())
+        {
+            let len = hint.chars().count();
+            if len > 80 {
+                self.errors.push(format!(
+                    "题目 `{}` 的 mistake_hint 长度 {} 字，不宜超过 80 字",
+                    q.id, len
+                ));
+            }
+            if hint == explanation {
+                self.errors.push(format!(
+                    "题目 `{}` 的 mistake_hint 不应与 explanation 完全相同",
+                    q.id
+                ));
+            }
         }
     }
 
@@ -401,6 +448,74 @@ impl Validator {
 fn has_duplicates<T: Eq + std::hash::Hash + Clone>(items: &[T]) -> bool {
     let mut seen = HashSet::new();
     items.iter().any(|item| !seen.insert(item.clone()))
+}
+
+fn normalize_answer_text(text: &str) -> String {
+    text.chars()
+        .filter(|c| !c.is_whitespace() && !"，。！？!?、：:；;（）()“”\"'’‘".contains(*c))
+        .flat_map(char::to_lowercase)
+        .collect()
+}
+
+fn answer_texts(q: &edu_quest_core::Question) -> Vec<String> {
+    match &q.payload {
+        QuestionPayload::MultipleChoice {
+            options,
+            correct_index,
+            ..
+        } => {
+            let mut texts = options.clone();
+            if let Some(answer) = options.get(*correct_index) {
+                texts.push(answer.clone());
+            }
+            texts
+        }
+        QuestionPayload::ListeningChoice {
+            options,
+            correct_index,
+            ..
+        } => {
+            let mut texts = options.clone();
+            if let Some(answer) = options.get(*correct_index) {
+                texts.push(answer.clone());
+            }
+            texts
+        }
+        QuestionPayload::PinyinBuild {
+            target_syllable,
+            answer_initial,
+            answer_final,
+            ..
+        } => vec![
+            target_syllable.clone(),
+            answer_initial.clone(),
+            answer_final.clone(),
+        ],
+        QuestionPayload::WordOrder {
+            tokens,
+            correct_order,
+            ..
+        } => {
+            let ordered: Vec<&str> = correct_order
+                .iter()
+                .filter_map(|&i| tokens.get(i).map(String::as_str))
+                .collect();
+            let mut texts = tokens.clone();
+            if !ordered.is_empty() {
+                texts.push(ordered.join(""));
+                texts.push(ordered.join(" "));
+            }
+            texts
+        }
+        QuestionPayload::MathInput {
+            choices, answer, ..
+        } => {
+            let mut texts: Vec<String> = choices.iter().map(|c| c.to_string()).collect();
+            texts.push(answer.to_string());
+            texts
+        }
+        QuestionPayload::ReadAloud { target_text, .. } => vec![target_text.clone()],
+    }
 }
 
 #[derive(Debug, Deserialize)]
@@ -657,7 +772,7 @@ mod tests {
             hint_after_answer: true,
             play_after_answer: true,
             payload,
-            explanation: "解析".to_string(),
+            explanation: "这是一段用于单元测试的示例讲解文字，说明答案的来历并带上一句好记的小窍门，长度足够通过校验。".to_string(),
             mistake_hint: None,
         }
     }
@@ -708,6 +823,66 @@ mod tests {
         assert!(joined.contains("重复的题目 ID"));
         assert!(joined.contains("数学答案不在选项中"));
         assert!(joined.contains("数学选项有重复"));
+    }
+
+    #[test]
+    fn rejects_missing_short_or_repeated_explanation() {
+        let mut validator = Validator::new();
+        let mut short = sample_question(
+            "q1",
+            QuestionPayload::MultipleChoice {
+                prompt: "p".to_string(),
+                hint_emoji: None,
+                hint_visual: None,
+                options: vec!["日".into(), "月".into()],
+                correct_index: 0,
+            },
+        );
+        short.explanation = "太短".to_string();
+        let mut repeated = sample_question(
+            "q2",
+            QuestionPayload::MultipleChoice {
+                prompt: "p".to_string(),
+                hint_emoji: None,
+                hint_visual: None,
+                options: vec!["日".into(), "月".into()],
+                correct_index: 0,
+            },
+        );
+        repeated.explanation = "日".to_string();
+        let mut blank = sample_question(
+            "q3",
+            QuestionPayload::MultipleChoice {
+                prompt: "p".to_string(),
+                hint_emoji: None,
+                hint_visual: None,
+                options: vec!["日".into(), "月".into()],
+                correct_index: 0,
+            },
+        );
+        blank.explanation = "   ".to_string();
+        blank.mistake_hint = Some("   ".to_string());
+        let lesson = Lesson {
+            id: "g1_s1_math_01".to_string(),
+            subject: Subject::Math,
+            grade: 1,
+            semester: 1,
+            title: "测试".to_string(),
+            subtitle: "测试".to_string(),
+            xp: 25,
+            questions: vec![short, repeated, blank],
+        };
+        let mut missing = Vec::new();
+        validator.validate_lesson(
+            Path::new("g1_s1.json"),
+            &lesson,
+            Path::new("assets/audio"),
+            &mut missing,
+        );
+        let joined = validator.errors.join("\n");
+        assert!(joined.contains("缺少 explanation"));
+        assert!(joined.contains("应在 40–120 字之间"));
+        assert!(joined.contains("不能只是重复选项或答案"));
     }
 
     #[test]

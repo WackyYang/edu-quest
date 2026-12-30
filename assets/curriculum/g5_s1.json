@@ -26,7 +26,8 @@
           ],
           "correct_index": 0
         },
-        "explanation": "“喷香”读 pèn xiāng；“喷水”读 pēn shuǐ。",
+        "explanation": "“喷香”的“喷”读 pèn，表示香气很浓；“喷水”的“喷”读 pēn。记窍门：香气喷香读 pèn，喷水读 pēn。",
+        "mistake_hint": "容易把“喷香”读成 pēn xiāng，喷香读四声 pèn。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": true,
@@ -50,7 +51,8 @@
           ],
           "correct_index": 0
         },
-        "explanation": "“冠军”读 guàn jūn；“衣冠”读 yī guān。",
+        "explanation": "“冠军”的“冠”读 guàn，表示比赛第一名；“衣冠、树冠”的“冠”读 guān。记窍门：冠军读 guàn，帽子读 guān。",
+        "mistake_hint": "容易把“冠军”读成 guān jūn，冠军的冠读四声 guàn。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": true,
@@ -74,7 +76,8 @@
           ],
           "correct_index": 1
         },
-        "explanation": "“削弱”读 xuē ruò；“削铅笔”读 xiāo qiān bǐ。",
+        "explanation": "“削弱”的“削”读 xuē，是书面语；“削铅笔”的“削”读 xiāo，是口语。记窍门：书面读 xuē，口语读 xiāo。",
+        "mistake_hint": "容易把“削弱”读成 xiāo ruò，削弱的削读 xuē。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": true,
@@ -98,7 +101,8 @@
           ],
           "correct_index": 0
         },
-        "explanation": "“勉强”读 miǎn qiǎng。",
+        "explanation": "“勉强”的“强”读 qiǎng，表示不是心甘情愿的；“坚强”的“强”读 qiáng。记窍门：勉强读 qiǎng，坚强读 qiáng。",
+        "mistake_hint": "容易把“勉强”读成 miǎn qiáng，勉强读三声 qiǎng。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": true,
@@ -122,7 +126,8 @@
           ],
           "correct_index": 1
         },
-        "explanation": "“召集”读 zhào jí。",
+        "explanation": "“召集”的“召”读 zhào，第四声，表示叫来、招呼；“召唤”也读 zhào。记窍门：召集、召开都读 zhào。",
+        "mistake_hint": "容易读成 zhāo 或 shào，召读 zhào。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": true,
@@ -146,7 +151,8 @@
           ],
           "correct_index": 0
         },
-        "explanation": "“参差”读 cēn cī，“参差不齐”读 cēn cī bù qí。",
+        "explanation": "“参差不齐”读 cēn cī bù qí：“参”不读 cān，“差”不读 chā，两个字都是第一声。记窍门：参差读 cēn cī，表示长短高低不一样。",
+        "mistake_hint": "容易把“参差”读成 cān chā，它应读 cēn cī。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": true,
@@ -170,7 +176,8 @@
           ],
           "correct_index": 0
         },
-        "explanation": "“划归”读 huà guī；“划船”读 huá chuán。",
+        "explanation": "“划归”的“划”读 huà，表示分出来、归入；“划船”的“划”读 huá。记窍门：划分读 huà，划船读 huá。",
+        "mistake_hint": "容易把“划归”读成 huá guī，划归读四声 huà。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": true,
@@ -194,7 +201,8 @@
           ],
           "correct_index": 0
         },
-        "explanation": "“泊船”读 bó chuán；“湖泊”读 hú pō。",
+        "explanation": "“泊船”的“泊”读 bó，表示船停靠在岸边；“湖泊”的“泊”读 pō。记窍门：停泊读 bó，湖泊读 pō。",
+        "mistake_hint": "容易把“泊船”读成 pō，停泊读 bó。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": true,
@@ -219,7 +227,8 @@
           ],
           "correct_index": 0
         },
-        "explanation": "听到的是 pèn xiāng（喷香）。",
+        "explanation": "听到的是 pèn xiāng（喷香）：“喷”读 pèn，四声，表示香气很浓。记窍门：喷香的喷读 pèn，喷水才读 pēn。",
+        "mistake_hint": "容易听成 pēn xiāng，喷香读 pèn xiāng。",
         "audio_only": true,
         "hint_after_answer": true,
         "play_after_answer": true
@@ -237,7 +246,8 @@
           "target_text": "参差不齐",
           "min_score": 60
         },
-        "explanation": "“参差不齐”读 cēn cī bù qí。",
+        "explanation": "跟读“参差不齐”读 cēn cī bù qí：“参”读 cēn，“差”读 cī，都是第一声。记窍门：参差不齐指长短高低不一。",
+        "mistake_hint": "别把“参差”读成 cān chā，参差读 cēn cī。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": true,
@@ -272,7 +282,8 @@
           ],
           "correct_index": 2
         },
-        "explanation": "“玲珑剔透”读 líng lóng tī tòu。",
+        "explanation": "“剔”读 tī，第一声，表示把肉从骨头上挑出、剔除。记窍门：玲珑剔透的剔读 tī，不读 tì。",
+        "mistake_hint": "容易读成 tì 或 tǐ，剔读一声 tī。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": true,
@@ -296,7 +307,8 @@
           ],
           "correct_index": 2
         },
-        "explanation": "“众星拱月”读 zhòng xīng gǒng yuè。",
+        "explanation": "“拱”读 gǒng，第三声，表示环绕、围着。记窍门：众星拱月就是星星环绕着月亮。",
+        "mistake_hint": "容易读成 gòng 或 gōng，拱读三声 gǒng。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": true,
@@ -320,7 +332,8 @@
           ],
           "correct_index": 1
         },
-        "explanation": "“金碧辉煌”读 jīn bì huī huáng。",
+        "explanation": "“辉煌”的“煌”读 huáng，第二声，表示明亮。记窍门：金碧辉煌的煌和“黄”同音，读 huáng。",
+        "mistake_hint": "容易读成 huǎng 或 wáng，煌读 huáng。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": true,
@@ -344,7 +357,8 @@
           ],
           "correct_index": 3
         },
-        "explanation": "“不可估量”读 bù kě gū liáng。",
+        "explanation": "“不可估量”的“量”读 liáng，表示估计、衡量；“力量”的“量”读 liàng。记窍门：估量读 liáng，力量读 liàng。",
+        "mistake_hint": "容易把“估量”读成 liàng，这里表示估计读 liáng。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": true,
@@ -368,7 +382,8 @@
           ],
           "correct_index": 2
         },
-        "explanation": "“举世闻名”读 jǔ shì wén míng。",
+        "explanation": "“举”读 jǔ，第三声，这里是全、整个的意思。记窍门：举世闻名就是全世界都有名。",
+        "mistake_hint": "容易读成 jù 或 qǔ，举读三声 jǔ。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": true,
@@ -392,7 +407,8 @@
           ],
           "correct_index": 1
         },
-        "explanation": "“呕心沥血”读 ǒu xīn lì xuè。",
+        "explanation": "“沥”读 lì，第四声，表示液体一滴一滴地落下。记窍门：呕心沥血形容费尽心血，沥读 lì。",
+        "mistake_hint": "容易读成 lù 或 xiè，沥的声母是 l，读 lì。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": true,
@@ -416,7 +432,8 @@
           ],
           "correct_index": 2
         },
-        "explanation": "“居高临下”读 jū gāo lín xià。",
+        "explanation": "“临”读 lín，第二声，前鼻音，表示从高处往低处看。记窍门：居高临下的临读 lín。",
+        "mistake_hint": "容易读成 líng，临是前鼻音 lín。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": true,
@@ -440,7 +457,8 @@
           ],
           "correct_index": 0
         },
-        "explanation": "“排山倒海”读 pái shān dǎo hǎi。",
+        "explanation": "“排山倒海”的“倒”读 dǎo，第三声，表示翻倒、倾倒；“倒水”的“倒”读 dào。记窍门：翻倒读 dǎo，倒水读 dào。",
+        "mistake_hint": "容易把“排山倒海”的“倒”读成 dào，这里读 dǎo。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": true,
@@ -465,7 +483,8 @@
           ],
           "correct_index": 0
         },
-        "explanation": "听到的是 jīn bì huī huáng（金碧辉煌）。",
+        "explanation": "听到的是 jīn bì huī huáng（金碧辉煌）：“碧”读 bì，“煌”读 huáng，都是清亮有力的音。记窍门：金碧辉煌形容建筑华丽。",
+        "mistake_hint": "容易把“碧”听成 pì，“煌”听成 huí，注意 bì 和 huáng。",
         "audio_only": true,
         "hint_after_answer": true,
         "play_after_answer": true
@@ -483,7 +502,8 @@
           "target_text": "玲珑剔透",
           "min_score": 60
         },
-        "explanation": "“玲珑剔透”读 líng lóng tī tòu。",
+        "explanation": "跟读“玲珑剔透”读 líng lóng tī tòu：“玲珑”两个后鼻音，“剔”读 tī，“透”读 tòu。记窍门：玲珑剔透形容精致透亮。",
+        "mistake_hint": "别把“剔”读成 tì，玲珑剔透读 tī。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": true,
@@ -518,7 +538,8 @@
           ],
           "correct_index": 1
         },
-        "explanation": "《示儿》是南宋陆游的绝笔诗。",
+        "explanation": "《示儿》是南宋爱国诗人陆游临终前写给儿子的绝笔诗，表达了他盼望收复中原的愿望。记窍门：陆游《示儿》，临终仍念九州同。",
+        "mistake_hint": "林升写《题临安邸》，龚自珍写《己亥杂诗》，别把作者记混。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": true,
@@ -542,7 +563,8 @@
           ],
           "correct_index": 0
         },
-        "explanation": "“乃翁”是父亲的自称，这里指“你们的父亲”。",
+        "explanation": "“王师北定中原日，家祭无忘告乃翁”是陆游对儿子说的话，“乃翁”是父亲的自称，指“你们的父亲”。记窍门：乃翁就是你们的父亲。",
+        "mistake_hint": "“乃翁”不是祖父或老师，它是诗人自指“你们的父亲”。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": true,
@@ -566,7 +588,8 @@
           ],
           "correct_index": 1
         },
-        "explanation": "《题临安邸》是南宋林升的作品。",
+        "explanation": "《题临安邸》是南宋诗人林升题写在临安旅店墙壁上的一首诗，讽刺统治者沉迷享乐。记窍门：林升题壁，写临安邸。",
+        "mistake_hint": "陆游写《示儿》，林升写《题临安邸》，别把作者弄混。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": true,
@@ -590,7 +613,8 @@
           ],
           "correct_index": 2
         },
-        "explanation": "诗句讽刺了南宋统治者沉迷享乐、苟且偷安。",
+        "explanation": "“暖风熏得游人醉，直把杭州作汴州”讽刺南宋统治者只顾在杭州享乐，竟忘了失去的汴州，表达了诗人的讽刺与愤慨。记窍门：暖风醉人，讽刺忘了国耻。",
+        "mistake_hint": "诗人不是赞美统治者，而是讽刺他们沉迷享乐、忘了国耻。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": true,
@@ -614,7 +638,8 @@
           ],
           "correct_index": 1
         },
-        "explanation": "《己亥杂诗》是清代龚自珍的作品。",
+        "explanation": "《己亥杂诗》是清代思想家、诗人龚自珍的作品，其中“落红不是无情物”广为流传。记窍门：龚自珍《己亥杂诗》写落花。",
+        "mistake_hint": "林升是宋代人，陆游是南宋人，龚自珍是清代人，别把朝代弄混。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": true,
@@ -638,7 +663,8 @@
           ],
           "correct_index": 3
         },
-        "explanation": "“落红”指落花，诗人借落花表达奉献精神。",
+        "explanation": "“落红不是无情物，化作春泥更护花”中“落红”指落花，古诗词中“红”常代指花。记窍门：落红是落花，化作春泥护新花。",
+        "mistake_hint": "“落红”不是红叶或落霞，它指落花，诗人借花写奉献。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": true,
@@ -662,7 +688,8 @@
           ],
           "correct_index": 2
         },
-        "explanation": "《落花生》是许地山的散文。",
+        "explanation": "《落花生》是许地山的散文，他的笔名就叫“落华生”，文章借花生讲做人的道理。记窍门：许地山写落花生，笔名落华生。",
+        "mistake_hint": "叶圣陶写《荷花》《爬山虎的脚》，许地山才是《落花生》的作者。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": true,
@@ -695,7 +722,8 @@
             2
           ]
         },
-        "explanation": "这是《示儿》中的名句。",
+        "explanation": "《示儿》后两句是“王师北定中原日，家祭无忘告乃翁”：朝廷军队收复中原时，祭祀别忘了告诉我。记窍门：先王师北定，再家祭告乃翁。",
+        "mistake_hint": "别把“家祭”放前面，诗句先写收复中原，再写告诉父亲。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": true,
@@ -720,7 +748,8 @@
           ],
           "correct_index": 3
         },
-        "explanation": "听到的是《示儿》中的“死去元知万事空”。",
+        "explanation": "听到的是“死去元知万事空”，出自陆游的《示儿》，写他临终前明白人死后万事皆空，只遗憾没能看到国家统一。记窍门：死去元知万事空，但悲不见九州同。",
+        "mistake_hint": "“王师北定中原日”“家祭无忘告乃翁”是后两句，听清第一句。",
         "audio_only": true,
         "hint_after_answer": true,
         "play_after_answer": true
@@ -748,7 +777,8 @@
             0
           ]
         },
-        "explanation": "这是《搭石》中总结全文的句子。",
+        "explanation": "《搭石》结尾句子是“搭石，构成了家乡的一道风景”，写普通的搭石成了家乡最美的画面。记窍门：搭石在最前，构成家乡的一道风景。",
+        "mistake_hint": "别把“一道风景”放最前，先说搭石，再说它构成的风景。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": true,
@@ -783,7 +813,8 @@
           ],
           "correct_index": 3
         },
-        "explanation": "《松鼠》是法国博物学家布封的作品。",
+        "explanation": "《松鼠》是法国博物学家布封的作品，他著有《自然史》，用生动的语言介绍动物。记窍门：布封写松鼠，法国博物学家。",
+        "mistake_hint": "法布尔写《昆虫记》，叶圣陶写《荷花》，别把作者记混。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": true,
@@ -807,7 +838,8 @@
           ],
           "correct_index": 3
         },
-        "explanation": "《松鼠》主要介绍了松鼠的外形、活动和生活习性。",
+        "explanation": "《松鼠》从松鼠的外形写起，再写它怎样活动、搭窝、吃食，主要介绍外形、活动和生活习性。记窍门：外形、活动、习性三方面。",
+        "mistake_hint": "《松鼠》不是介绍价格或饲养方法，而是介绍松鼠的外形和习性。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": true,
@@ -831,7 +863,8 @@
           ],
           "correct_index": 1
         },
-        "explanation": "《慈母情深》是梁晓声的作品。",
+        "explanation": "《慈母情深》是梁晓声的作品，写母亲在极度贫困中仍支持“我”买书，表现了深厚的母爱。记窍门：梁晓声写慈母情深。",
+        "mistake_hint": "冯骥才写《珍珠鸟》，冰心写《繁星》，梁晓声才是《慈母情深》的作者。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": true,
@@ -855,7 +888,8 @@
           ],
           "correct_index": 3
         },
-        "explanation": "《父爱之舟》是吴冠中的散文。",
+        "explanation": "《父爱之舟》是画家吴冠中的散文，文中写了父亲送“我”上学的情景，表现了深沉的父爱。记窍门：吴冠中画舟，也写父爱之舟。",
+        "mistake_hint": "梁晓声写《慈母情深》，吴冠中写《父爱之舟》，别把两位作者弄混。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": true,
@@ -879,7 +913,8 @@
           ],
           "correct_index": 1
         },
-        "explanation": "这句话出自《论语》。",
+        "explanation": "“知之为知之，不知为不知，是知也”出自《论语》，是孔子教导学生要诚实对待知识。记窍门：《论语》记孔子言行，这句讲求真知。",
+        "mistake_hint": "《诗经》是诗歌总集，《史记》是史书，《孟子》是儒家经典，别选错。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": true,
@@ -903,7 +938,8 @@
           ],
           "correct_index": 2
         },
-        "explanation": "“不耻下问”指不以向地位、学问不如自己的人请教为耻。",
+        "explanation": "“不耻下问”的意思是：不以向地位、学问不如自己的人请教为耻，形容虚心好学。记窍门：耻在这里是“以……为耻”。",
+        "mistake_hint": "“不耻下问”不是不好意思提问，而是虚心向别人请教不觉得羞耻。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": true,
@@ -927,7 +963,8 @@
           ],
           "correct_index": 0
         },
-        "explanation": "《少年中国说》是梁启超的作品。",
+        "explanation": "《少年中国说》是近代维新派代表人物梁启超写的，他号饮冰室主人，文章歌颂少年中国。记窍门：梁启超写少年强则国强。",
+        "mistake_hint": "鲁迅、谭嗣同、康有为也是近代名人，但《少年中国说》是梁启超的作品。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": true,
@@ -954,7 +991,8 @@
             1
           ]
         },
-        "explanation": "这是《少年中国说》中的名句。",
+        "explanation": "《少年中国说》名句“少年强则国强”：先有少年强，再有国家强，用“则”连接。记窍门：少年强，则国强。",
+        "mistake_hint": "别把“则”放最后，“则”表示“就”，要放在结果前面。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": true,
@@ -979,7 +1017,8 @@
           ],
           "correct_index": 3
         },
-        "explanation": "听到的是《少年中国说》中的“红日初升，其道大光”。",
+        "explanation": "听到的是“红日初升，其道大光”，出自梁启超的《少年中国说》，把少年中国比作初升的红日。记窍门：红日初升，照得前途光明。",
+        "mistake_hint": "“乳虎啸谷”“潜龙腾渊”“河出伏流”都是后文，听清“红日初升”。",
         "audio_only": true,
         "hint_after_answer": true,
         "play_after_answer": true
@@ -1007,7 +1046,8 @@
             2
           ]
         },
-        "explanation": "这是《论语》中关于学习态度的名句。",
+        "explanation": "《论语》句子是“敏而好学，不耻下问”：聪敏而爱好学习，不以向下请教为耻。记窍门：敏而好学，不耻下问。",
+        "mistake_hint": "别把“敏而”拆开，它要跟在“好学”前面。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": true,
@@ -1042,7 +1082,8 @@
           ],
           "correct_index": 1
         },
-        "explanation": "What's he like? 问“他是什么样的人”，回答用 He's kind and helpful.",
+        "explanation": "What's he like? 问“他是什么样的人”，用 He's kind and helpful.（他善良又乐于助人。）回答性格。记窍门：What's ... like? 问人的性格外貌。",
+        "mistake_hint": "He likes music. 是“他喜欢音乐”，回答的是喜好，不是性格。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": true,
@@ -1066,7 +1107,8 @@
           ],
           "correct_index": 2
         },
-        "explanation": "strict 意为“严格的”。",
+        "explanation": "strict 是“严格的”，形容老师要求很严；friendly 是友好的，quiet 是安静的，funny 是有趣的。记窍门：严格的老师就是 strict。",
+        "mistake_hint": "friendly 是友好的，strict 是严格的，别把两个形容词弄混。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": true,
@@ -1090,7 +1132,8 @@
           ],
           "correct_index": 3
         },
-        "explanation": "Is she...? 的否定回答是 No, she isn't.",
+        "explanation": "Is she young? 用 is 提问，否定回答用 No, she isn't. 记窍门：Is 问就用 is/isn't 来答。",
+        "mistake_hint": "不能用 No, she doesn't.，那是回答 does 开头的问句。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": true,
@@ -1114,7 +1157,8 @@
           ],
           "correct_index": 2
         },
-        "explanation": "polite 意为“有礼貌的”。",
+        "explanation": "polite 是“有礼貌的”，形容一个人说话做事懂礼貌；shy 是害羞的，clever 是聪明的。记窍门：polite 和“有礼貌”对应。",
+        "mistake_hint": "shy 是害羞，clever 是聪明，polite 才是有礼貌。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": true,
@@ -1138,7 +1182,8 @@
           ],
           "correct_index": 3
         },
-        "explanation": "What's your new teacher like? 意为“你的新老师是什么样的？”。",
+        "explanation": "What's your new teacher like? 意思是“你的新老师是什么样的？”：What's ... like? 问人的样子或性格。记窍门：like 在这里表示“怎么样”。",
+        "mistake_hint": "别选“你喜欢你的新老师吗”，那是 Do you like your new teacher?。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": true,
@@ -1162,7 +1207,8 @@
           ],
           "correct_index": 1
         },
-        "explanation": "clever 意为“聪明的”。",
+        "explanation": "clever 是“聪明的”；strict 是严格的，shy 是害羞的，quiet 是安静的。记窍门：clever 和“聪明”对应。",
+        "mistake_hint": "strict 是严格，quiet 是安静，别和 clever 弄混。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": true,
@@ -1186,7 +1232,8 @@
           ],
           "correct_index": 0
         },
-        "explanation": "shy 意为“害羞的”。",
+        "explanation": "shy 是“害羞的”，形容见到生人不敢说话；outgoing 是外向的，strict 是严厉的。记窍门：shy 里有个 h，像害羞地低头。",
+        "mistake_hint": "shy 是害羞，outgoing 是外向，两者正好相反。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": true,
@@ -1217,7 +1264,8 @@
             4
           ]
         },
-        "explanation": "“他是一位乐于助人的老师。”的英文是 He is a helpful teacher.",
+        "explanation": "英语句子顺序：He（他）+ is（是）+ a（一位）+ helpful（乐于助人的）+ teacher（老师）。记窍门：He is a + 形容词 + 名词。",
+        "mistake_hint": "别把 a 放错位置，a 要放在形容词 helpful 的前面。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": true,
@@ -1242,7 +1290,8 @@
           ],
           "correct_index": 3
         },
-        "explanation": "听到的是 strict（严格的）。",
+        "explanation": "听到的是 strict（严格的），读 /strɪkt/；helpful 是乐于助人的，shy 是害羞的，polite 是有礼貌的。记窍门：strict 的开头 /str/ 三个辅音连读。",
+        "mistake_hint": "strict 和 shy 都是形容词，听清开头 /str/ 和 /ʃ/。",
         "audio_only": true,
         "hint_after_answer": true,
         "play_after_answer": true
@@ -1260,7 +1309,8 @@
           "target_text": "What's he like?",
           "min_score": 60
         },
-        "explanation": "What's he like? 意为“他是什么样的？”。",
+        "explanation": "跟读 What's he like?（他是什么样的？）What's 是 What is 的缩写，like 要读得轻，句末上扬。记窍门：问人的性格就用 What's he like?。",
+        "mistake_hint": "What's 要连读成 /wɒts/，不要读成两个词。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": true,
@@ -1295,7 +1345,8 @@
           ],
           "correct_index": 2
         },
-        "explanation": "What can you do? 用 I can + 动词原形回答。",
+        "explanation": "What can you do? 询问“你会做什么？”，回答用 I can + 动词原形：I can sing English songs. 记窍门：can 后面跟动词原形。",
+        "mistake_hint": "“Yes, I can.”是回答 Can you...?，不是回答 What can you do?。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": true,
@@ -1319,7 +1370,8 @@
           ],
           "correct_index": 2
         },
-        "explanation": "dance 意为“跳舞”。",
+        "explanation": "dance 是“跳舞”；sing 唱歌，draw 画画，play the piano 弹琴。记窍门：dance 里有 d，像跟着节拍动起来。",
+        "mistake_hint": "sing 是唱歌，draw 是画画，dance 才是跳舞。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": true,
@@ -1343,7 +1395,8 @@
           ],
           "correct_index": 1
         },
-        "explanation": "Can you...? 的否定回答是 No, I can't.",
+        "explanation": "Can you swim? 用 can 提问，否定回答用 No, I can't. 记窍门：Can 问就用 can/can't 来答。",
+        "mistake_hint": "不能用 No, I don't.，那是回答 Do you...? 的问句。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": true,
@@ -1367,7 +1420,8 @@
           ],
           "correct_index": 3
         },
-        "explanation": "do kung fu 意为“练武术”。",
+        "explanation": "do kung fu 是“练武术”，kung fu 是“功夫”；do housework 是做家务，play football 是踢足球。记窍门：kung fu 就是功夫。",
+        "mistake_hint": "do housework 是做家务，do kung fu 才是练武术。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": true,
@@ -1391,7 +1445,8 @@
           ],
           "correct_index": 0
         },
-        "explanation": "There is... 表示“有……”。",
+        "explanation": "There is... 是“有……”的意思，表示某处有某物：There is a big bed in my room. 就是我房间里有一张大床。记窍门：There be 句型表示“有”。",
+        "mistake_hint": "There 单独是“那里”，和 is 连用才表示“有”，别选“那里”。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": true,
@@ -1415,7 +1470,8 @@
           ],
           "correct_index": 1
         },
-        "explanation": "above 意为“在……上面”。",
+        "explanation": "above 是“在……上面”，强调位置高于，不一定贴着表面；on 是在表面上面，under 在下面。记窍门：above 高于，on 贴着。",
+        "mistake_hint": "above 是在上方，under 是在下面，别把意思记反。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": true,
@@ -1439,7 +1495,8 @@
           ],
           "correct_index": 3
         },
-        "explanation": "The clock is on the wall. 意为“钟在墙上”。",
+        "explanation": "The clock is on the wall. 意思是“钟在墙上。”：clock 钟，on the wall 在墙上。记窍门：on the wall 是贴在墙面上。",
+        "mistake_hint": "别选成“墙在钟旁边”，主语是 clock，说的是钟的位置。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": true,
@@ -1470,7 +1527,8 @@
             0
           ]
         },
-        "explanation": "“我会唱英文歌。”的英文是 I can sing English songs.",
+        "explanation": "英语句子顺序：I（我）+ can（会）+ sing（唱）+ English（英语的）+ songs（歌）。记窍门：can 后用动词原形，songs 要用复数。",
+        "mistake_hint": "can 后面跟动词原形 sing，不能写成 singing。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": true,
@@ -1495,7 +1553,8 @@
           ],
           "correct_index": 1
         },
-        "explanation": "between 意为“在……中间”。",
+        "explanation": "听到的是 between（在……中间），读 /bɪˈtwiːn/；above 在上面，beside 在旁边，behind 在后面。记窍门：between 表示两者之间。",
+        "mistake_hint": "between 和 behind 都以 be 开头，听清 /tw/ 和 /haɪnd/。",
         "audio_only": true,
         "hint_after_answer": true,
         "play_after_answer": true
@@ -1513,7 +1572,8 @@
           "target_text": "I can sing English songs.",
           "min_score": 60
         },
-        "explanation": "I can sing English songs. 意为“我会唱英文歌”。",
+        "explanation": "跟读 I can sing English songs.（我会唱英文歌。）can 读得轻，sing 和 English 连读自然，句末降调。记窍门：can 后接动词原形。",
+        "mistake_hint": "songs 是复数，末尾要读出 /z/，别只说 song。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": true,
@@ -1548,7 +1608,8 @@
           ],
           "correct_index": 1
         },
-        "explanation": "0.8 × 5 = 4。",
+        "explanation": "先算 8 × 5 = 40，0.8 有一位小数，所以积点一位小数得 4.0，也就是 4。记窍门：小数乘整数，先按整数乘，再点小数点。",
+        "mistake_hint": "别点成 0.4，0.8 × 5 等于 4，不是 0.4。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": false,
@@ -1572,7 +1633,8 @@
           ],
           "correct_index": 0
         },
-        "explanation": "2.5 × 0.4 = 1。",
+        "explanation": "先算 25 × 4 = 100，2.5 和 0.4 一共有两位小数，点上小数点得 1.00，也就是 1。记窍门：数清因数一共有几位小数。",
+        "mistake_hint": "别写得 0.1 或 10，2.5 × 0.4 = 1。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": false,
@@ -1596,7 +1658,8 @@
           ],
           "correct_index": 0
         },
-        "explanation": "3.6 ÷ 0.9 = 36 ÷ 9 = 4。",
+        "explanation": "除数 0.9 变成整数 9，被除数 3.6 同时扩大 10 倍变成 36，36 ÷ 9 = 4。记窍门：除数、被除数同时扩大相同倍数，商不变。",
+        "mistake_hint": "别算成 0.4，3.6 ÷ 0.9 = 36 ÷ 9 = 4。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": false,
@@ -1620,7 +1683,8 @@
           ],
           "correct_index": 1
         },
-        "explanation": "4.5 ÷ 3 = 1.5。",
+        "explanation": "4.5 ÷ 3：先算 4 ÷ 3 = 1 余 1，把 5 落下来成 15，15 ÷ 3 = 5，商的小数点和被除数对齐，得 1.5。记窍门：商的小数点和被除数对齐。",
+        "mistake_hint": "别写成 15 或 0.15，4.5 ÷ 3 = 1.5。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": false,
@@ -1644,7 +1708,8 @@
           ],
           "correct_index": 0
         },
-        "explanation": "8 × 3.5 = 28（元）。",
+        "explanation": "单价 × 数量 = 总价：8 × 3.5 = 28 元。记窍门：买几千克就乘几，3.5 千克是 3.5 个 8 元。",
+        "mistake_hint": "别用 8 + 3.5，总价要用乘法算。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": false,
@@ -1668,7 +1733,8 @@
           ],
           "correct_index": 3
         },
-        "explanation": "3.14 × 2 = 6.28。",
+        "explanation": "先算 314 × 2 = 628，3.14 有两位小数，所以积是 6.28。记窍门：因数共两位小数，积就点两位小数。",
+        "mistake_hint": "别点错位数写成 6.38，314 × 2 = 628。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": false,
@@ -1692,7 +1758,8 @@
           ],
           "correct_index": 1
         },
-        "explanation": "0.25 × 4 = 1。",
+        "explanation": "先算 25 × 4 = 100，0.25 有两位小数，积是 1.00，也就是 1。记窍门：0.25 × 4 = 1 要记牢。",
+        "mistake_hint": "别写成 0.1 或 10，0.25 × 4 = 1。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": false,
@@ -1716,7 +1783,8 @@
           ],
           "correct_index": 3
         },
-        "explanation": "乘 0.5 相当于除以 2。",
+        "explanation": "0.5 就是二分之一，一个数乘 0.5 等于把这个数除以 2。记窍门：乘 0.5 = 除以 2，乘 2 = 除以 0.5。",
+        "mistake_hint": "别选“乘 2”，乘 0.5 会越乘越小，相当于除以 2。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": false,
@@ -1741,7 +1809,8 @@
           ],
           "correct_index": 2
         },
-        "explanation": "7.2 ÷ 0.8 = 72 ÷ 8 = 9。",
+        "explanation": "听到的是 7.2 ÷ 0.8，把除数变成整数：72 ÷ 8 = 9，所以答案是 9。记窍门：除数、被除数同时扩大 10 倍，商不变。",
+        "mistake_hint": "别选 0.9，7.2 ÷ 0.8 = 72 ÷ 8 = 9。",
         "audio_only": true,
         "hint_after_answer": true,
         "play_after_answer": true
@@ -1764,7 +1833,8 @@
           ],
           "correct_index": 2
         },
-        "explanation": "1 ÷ 3 = 0.333…，是循环小数。",
+        "explanation": "1 ÷ 3 = 0.333…，数字 3 不断重复出现，是循环小数，可以写成 0.333…。记窍门：循环小数用省略号表示重复。",
+        "mistake_hint": "0.33 只是近似值，不够准确，循环小数要带省略号。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": false,
@@ -1799,7 +1869,8 @@
           ],
           "correct_index": 2
         },
-        "explanation": "3x = 12，两边同时除以 3，得 x = 4。",
+        "explanation": "方程 3x = 12，两边同时除以 3：x = 12 ÷ 3 = 4。记窍门：等式两边同时做相同的运算。",
+        "mistake_hint": "别用 12 × 3 算成 36，求 x 要除以 3。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": false,
@@ -1823,7 +1894,8 @@
           ],
           "correct_index": 3
         },
-        "explanation": "x + 5 = 12，两边同时减 5，得 x = 7。",
+        "explanation": "方程 x + 5 = 12，两边同时减去 5：x = 12 - 5 = 7。记窍门：加法方程用减法解。",
+        "mistake_hint": "别用 12 + 5 算成 17，两边要同时减 5。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": false,
@@ -1847,7 +1919,8 @@
           ],
           "correct_index": 0
         },
-        "explanation": "含有未知数的等式叫方程，2x + 3 = 9 符合条件。",
+        "explanation": "方程必须同时满足两点：含有未知数，而且是等式。2x + 3 = 9 两者都符合。记窍门：方程 = 未知数 + 等号。",
+        "mistake_hint": "3 × 4 = 12 是等式但没有未知数，x + 2 不是等式，都不是方程。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": false,
@@ -1871,7 +1944,8 @@
           ],
           "correct_index": 2
         },
-        "explanation": "平行四边形的面积 = 底 × 高。",
+        "explanation": "平行四边形剪拼成长方形后，长方形的长等于底、宽等于高，所以面积 = 底 × 高。记窍门：平行四边形面积 = 底 × 高。",
+        "mistake_hint": "别选底 × 高 ÷ 2，那是三角形的面积公式。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": false,
@@ -1895,7 +1969,8 @@
           ],
           "correct_index": 1
         },
-        "explanation": "6 × 4 = 24（平方厘米）。",
+        "explanation": "平行四边形面积 = 底 × 高，所以 6 × 4 = 24 平方厘米。记窍门：底乘高就是平行四边形的面积。",
+        "mistake_hint": "别选 12，那是一半，平行四边形不用除以 2。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": false,
@@ -1919,7 +1994,8 @@
           ],
           "answer": 20
         },
-        "explanation": "8 × 5 ÷ 2 = 20（平方分米）。",
+        "explanation": "三角形面积 = 底 × 高 ÷ 2，所以 8 × 5 ÷ 2 = 40 ÷ 2 = 20 平方分米。记窍门：三角形面积是平行四边形的一半。",
+        "mistake_hint": "别选 40，忘了除以 2，三角形要除以 2。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": false,
@@ -1943,7 +2019,8 @@
           ],
           "answer": 15
         },
-        "explanation": "(4 + 6) × 3 ÷ 2 = 15（平方米）。",
+        "explanation": "梯形面积 =（上底 + 下底）× 高 ÷ 2，所以（4 + 6）× 3 ÷ 2 = 10 × 3 ÷ 2 = 15 平方米。记窍门：先算上下底之和，再乘高除以 2。",
+        "mistake_hint": "别选 30，忘了除以 2，梯形面积要除以 2。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": false,
@@ -1967,7 +2044,8 @@
           ],
           "correct_index": 0
         },
-        "explanation": "三角形的面积 = 底 × 高 ÷ 2。",
+        "explanation": "两个完全一样的三角形可以拼成一个平行四边形，所以三角形面积 = 底 × 高 ÷ 2。记窍门：三角形面积是它的一半。",
+        "mistake_hint": "别选底 × 高，那是平行四边形的面积，三角形要除以 2。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": false,
@@ -1992,7 +2070,8 @@
           ],
           "correct_index": 2
         },
-        "explanation": "5 × 4 = 20（平方米）。",
+        "explanation": "听到的是底 5 米、高 4 米求平行四边形的面积：5 × 4 = 20 平方米，所以答案是 20。记窍门：平行四边形面积 = 底 × 高。",
+        "mistake_hint": "别选 10，那是三角形面积，平行四边形不用除以 2。",
         "audio_only": true,
         "hint_after_answer": true,
         "play_after_answer": true
@@ -2015,7 +2094,8 @@
           ],
           "correct_index": 1
         },
-        "explanation": "2x = 8，得 x = 4，所以 x + 3 = 7。",
+        "explanation": "先解 2x = 8：两边除以 2，得 x = 4；再代入 x + 3 = 4 + 3 = 7。记窍门：两步走，先求 x，再代入。",
+        "mistake_hint": "别直接拿 4 当答案，题目问的是 x + 3，要再加 3。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": false,

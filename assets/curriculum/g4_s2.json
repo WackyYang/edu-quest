@@ -26,7 +26,8 @@
           ],
           "correct_index": 2
         },
-        "explanation": "“剥莲蓬”读 bō lián peng；“剥皮”口语中常读 bāo pí。",
+        "explanation": "“剥莲蓬”的“剥”读 bō，是书面语读音；口语说“剥皮”时读 bāo。记窍门：诗文的“剥”读 bō，剥皮读 bāo。",
+        "mistake_hint": "容易把“剥莲蓬”读成 bāo，书面语的“剥”读 bō。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": true,
@@ -50,7 +51,8 @@
           ],
           "correct_index": 3
         },
-        "explanation": "“鸡冠花”读 jī guān huā；“冠军”读 guàn jūn。",
+        "explanation": "“鸡冠花”的“冠”读 guān，指像帽子一样长在顶上的部分；“冠军”的“冠”读 guàn。记窍门：帽子读 guān，冠军读 guàn。",
+        "mistake_hint": "容易把“鸡冠花”读成 jī guàn huā，鸡冠的冠读一声 guān。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": true,
@@ -74,7 +76,8 @@
           ],
           "correct_index": 0
         },
-        "explanation": "“倔强”读 jué jiàng。",
+        "explanation": "“倔强”的“强”读 jiàng，形容性格固执；“坚强”的“强”读 qiáng。记窍门：倔强读 jiàng，坚强读 qiáng。",
+        "mistake_hint": "容易把“倔强”读成 jué qiáng，倔强的强读 jiàng。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": true,
@@ -98,7 +101,8 @@
           ],
           "correct_index": 1
         },
-        "explanation": "“模样”读 mú yàng；“模仿”读 mó fǎng。",
+        "explanation": "“模样”的“模”读 mú，指人的长相或样子；“模仿”的“模”读 mó。记窍门：模样读 mú yàng，模仿读 mó fǎng。",
+        "mistake_hint": "容易把“模样”读成 mó yàng，模样读二声 mú。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": true,
@@ -122,7 +126,8 @@
           ],
           "correct_index": 3
         },
-        "explanation": "“堵塞”读 dǔ sè；“塞住”读 sāi zhù。",
+        "explanation": "“堵塞”的“塞”读 sè，是书面语；“塞住”的“塞”读 sāi，指把东西灌进去；“边塞”读 sài。记窍门：书面读 sè，口语读 sāi。",
+        "mistake_hint": "容易把“堵塞”读成 dǔ sāi，堵塞是书面语读 sè。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": true,
@@ -146,7 +151,8 @@
           ],
           "correct_index": 2
         },
-        "explanation": "“率领”读 shuài lǐng；“效率”读 xiào lǜ。",
+        "explanation": "“率领”的“率”读 shuài，表示带领；“效率”的“率”读 lǜ，表示比率。记窍门：率领读 shuài，效率读 lǜ。",
+        "mistake_hint": "容易把“率领”读成 shuái 或 lǜ，率领读 shuài。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": true,
@@ -170,7 +176,8 @@
           ],
           "correct_index": 0
         },
-        "explanation": "“重荷”读 zhòng hè；“荷花”读 hé huā。",
+        "explanation": "“重荷”的“荷”读 hè，表示沉重的负担；“荷花”的“荷”读 hé，指植物。记窍门：重荷读 hè，荷花读 hé。",
+        "mistake_hint": "容易把“重荷”读成 zhòng hé，负担的荷读四声 hè。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": true,
@@ -194,7 +201,8 @@
           ],
           "correct_index": 1
         },
-        "explanation": "“可恶”读 kě wù；“凶恶”读 xiōng è。",
+        "explanation": "“可恶”的“恶”读 wù，表示讨厌、憎恨；“凶恶”的“恶”读 è，表示凶狠。记窍门：可恶读 wù，凶恶读 è。",
+        "mistake_hint": "容易把“可恶”读成 kě è，表示讨厌时读 wù。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": true,
@@ -219,7 +227,8 @@
           ],
           "correct_index": 2
         },
-        "explanation": "听到的是 bō lián peng（剥莲蓬）。",
+        "explanation": "听到的是 bō lián peng（剥莲蓬）：“剥”读 bō，“蓬”读轻声 peng。记窍门：诗文中剥莲蓬的剥读 bō。",
+        "mistake_hint": "容易听成 bāo lián peng，“剥”在这里读 bō。",
         "audio_only": true,
         "hint_after_answer": true,
         "play_after_answer": true
@@ -237,7 +246,8 @@
           "target_text": "倔强",
           "min_score": 60
         },
-        "explanation": "“倔强”读 jué jiàng。",
+        "explanation": "跟读“倔强”读 jué jiàng：“倔”读二声，“强”读四声 jiàng，表示性格固执。记窍门：倔强的强不读 qiáng。",
+        "mistake_hint": "别把“倔强”读成 jué qiáng，强在这里读 jiàng。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": true,
@@ -272,7 +282,8 @@
           ],
           "correct_index": 3
         },
-        "explanation": "“琥珀”读 hǔ pò。",
+        "explanation": "“琥珀”读 hǔ pò：“珀”读 pò，第四声，声母是 p。记窍门：琥珀是松脂化石，pò 送气。",
+        "mistake_hint": "容易读成 bó 或 pó，珀读 pò，第四声。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": true,
@@ -296,7 +307,8 @@
           ],
           "correct_index": 3
         },
-        "explanation": "“澎湃”读 péng pài。",
+        "explanation": "“澎湃”读 péng pài：“湃”读 pài，第四声，声母是 p。记窍门：澎湃形容波浪撞击，声音要响亮。",
+        "mistake_hint": "容易读成 pāi 或 bài，湃读 pài。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": true,
@@ -320,7 +332,8 @@
           ],
           "correct_index": 1
         },
-        "explanation": "“蜿蜒”读 wān yán。",
+        "explanation": "“蜿蜒”读 wān yán：“蜒”读 yán，第二声。蜿蜒形容弯弯曲曲地延伸，像蛇一样。记窍门：蜒和“延”同音，读 yán。",
+        "mistake_hint": "容易读成 tíng 或 yǎn，蜒读 yán。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": true,
@@ -344,7 +357,8 @@
           ],
           "correct_index": 1
         },
-        "explanation": "“哺育”读 bǔ yù。",
+        "explanation": "“哺育”读 bǔ yù：“哺”读 bǔ，第三声，表示喂养、养育。记窍门：哺育就是喂养长大。",
+        "mistake_hint": "容易读成 pǔ 或 fǔ，哺读 bǔ，声母是 b。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": true,
@@ -368,7 +382,8 @@
           ],
           "correct_index": 2
         },
-        "explanation": "“突兀”读 tū wù。",
+        "explanation": "“突兀”读 tū wù：“兀”读 wù，第四声，形容高耸、突然。记窍门：突兀的兀读 wù，和“务”同音。",
+        "mistake_hint": "容易读成 wū 或 wú，兀读第四声 wù。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": true,
@@ -392,7 +407,8 @@
           ],
           "correct_index": 2
         },
-        "explanation": "“俏丽”读 qiào lì。",
+        "explanation": "“俏丽”读 qiào lì：“俏”读 qiào，第四声，形容俊俏美丽。记窍门：俏丽的俏和“漂亮”的“俏”一样。",
+        "mistake_hint": "容易读成 qiáo，俏读四声 qiào。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": true,
@@ -416,7 +432,8 @@
           ],
           "correct_index": 0
         },
-        "explanation": "“凶恶”读 xiōng è。",
+        "explanation": "“凶恶”的“凶”读 xiōng，第一声，后鼻音。记窍门：凶恶的凶要读得一长一圆，xiōng。",
+        "mistake_hint": "容易读成 xiǒng 或 xōng，凶读 xiōng。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": true,
@@ -440,7 +457,8 @@
           ],
           "correct_index": 3
         },
-        "explanation": "“喜讯”读 xǐ xùn。",
+        "explanation": "“喜讯”的“讯”读 xùn，第四声，前鼻音，表示好消息。记窍门：讯和“信”都是消息。",
+        "mistake_hint": "容易读成 xìn 或 shùn，讯读 xùn。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": true,
@@ -465,7 +483,8 @@
           ],
           "correct_index": 2
         },
-        "explanation": "听到的是 nà mǐ jì shù（纳米技术）。",
+        "explanation": "听到的是 nà mǐ jì shù（纳米技术）：“纳”读 nà，第四声；“术”读 shù，翘舌音。记窍门：纳米技术是小小的科学技术。",
+        "mistake_hint": "容易把“纳”听成 là，“术”听成 sù，注意 nà 和 shù。",
         "audio_only": true,
         "hint_after_answer": true,
         "play_after_answer": true
@@ -483,7 +502,8 @@
           "target_text": "琥珀",
           "min_score": 60
         },
-        "explanation": "“琥珀”读 hǔ pò。",
+        "explanation": "跟读“琥珀”读 hǔ pò：“琥”读三声 hǔ，“珀”读四声 pò。记窍门：琥珀是松脂化石，hǔ pò 两个音要清楚。",
+        "mistake_hint": "别把“珀”读成 bó 或 pò 的四声含糊了，琥珀读 hǔ pò。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": true,
@@ -518,7 +538,8 @@
           ],
           "correct_index": 1
         },
-        "explanation": "《宿新市徐公店》是宋代杨万里的作品。",
+        "explanation": "《宿新市徐公店》是宋代诗人杨万里的作品，他还写过“小荷才露尖尖角”的《小池》。记窍门：杨万里爱写儿童和田园。",
+        "mistake_hint": "辛弃疾和范成大也是宋代词人、诗人，但《宿新市徐公店》是杨万里写的。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": true,
@@ -542,7 +563,8 @@
           ],
           "correct_index": 3
         },
-        "explanation": "“篱落”就是篱笆。",
+        "explanation": "“篱落疏疏一径深”中“篱落”就是篱笆，稀稀落落地围在菜地旁边。记窍门：篱落是篱笆，疏疏是稀稀。",
+        "mistake_hint": "“篱落”不是小路，“一径”才是小路，别弄混。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": true,
@@ -566,7 +588,8 @@
           ],
           "correct_index": 1
         },
-        "explanation": "“走”在古文里是“跑”的意思。",
+        "explanation": "“儿童急走追黄蝶”中“走”在古文里是“跑”的意思：小孩子飞快地跑着追黄蝴蝶。记窍门：古文的“走”多指“跑”。",
+        "mistake_hint": "古文“走”不是走路，是跑，别按现代意思理解。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": true,
@@ -590,7 +613,8 @@
           ],
           "correct_index": 2
         },
-        "explanation": "《四时田园杂兴》是宋代范成大的作品。",
+        "explanation": "《四时田园杂兴（其二十五）》是宋代诗人范成大写的，他写了一组描写四季田园的诗。记窍门：范成大写田园杂兴。",
+        "mistake_hint": "杨万里写《宿新市徐公店》，范成大写《四时田园杂兴》，别把作者弄混。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": true,
@@ -614,7 +638,8 @@
           ],
           "correct_index": 2
         },
-        "explanation": "诗中梅子黄熟、麦花雪白，描写的是初夏景色。",
+        "explanation": "“梅子金黄杏子肥，麦花雪白菜花稀”写梅子黄熟、麦花雪白，是初夏时的田园景色。记窍门：梅子黄、麦花白，正是初夏。",
+        "mistake_hint": "早春还有桃花、柳芽，这首诗写梅子、麦花，应是初夏。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": true,
@@ -638,7 +663,8 @@
           ],
           "correct_index": 2
         },
-        "explanation": "“清平乐”是词牌名，“村居”才是题目。",
+        "explanation": "“清平乐”是词牌名，规定词的曲调和格律；“村居”才是这首词的题目。记窍门：词牌在前，题目在后。",
+        "mistake_hint": "“清平乐”不是作者也不是地名，它是词牌名。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": true,
@@ -662,7 +688,8 @@
           ],
           "correct_index": 1
         },
-        "explanation": "“亡赖”在这里指顽皮、淘气，带有喜爱之情。",
+        "explanation": "“最喜小儿亡赖”中“亡赖”指顽皮、淘气，诗人用喜爱的语气写小儿卧剥莲蓬的样子。记窍门：这里的“亡赖”带着喜爱，是淘气的意思。",
+        "mistake_hint": "“亡赖”不是“不听话”或“生活困难”，它有可爱、淘气的意味。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": true,
@@ -695,7 +722,8 @@
             3
           ]
         },
-        "explanation": "这是《宿新市徐公店》的后两句。",
+        "explanation": "《宿新市徐公店》后两句是“儿童急走追黄蝶，飞入菜花无处寻”，按顺序：儿童、急走、追黄蝶、飞入、菜花、无处寻。记窍门：先追黄蝶，再飞入菜花。",
+        "mistake_hint": "别把“飞入”放前面，先写儿童追蝴蝶，再写蝴蝶飞走了。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": true,
@@ -720,7 +748,8 @@
           ],
           "correct_index": 2
         },
-        "explanation": "听到的是《四时田园杂兴》中的“梅子金黄杏子肥”。",
+        "explanation": "听到的是“梅子金黄杏子肥”，出自范成大的《四时田园杂兴》，写初夏田园里梅子熟了、杏子肥了。记窍门：梅子金黄杏子肥，麦花雪白菜花稀。",
+        "mistake_hint": "“日长篱落无人过”“惟有蜻蜓蛱蝶飞”是后两句，听清第一句。",
         "audio_only": true,
         "hint_after_answer": true,
         "play_after_answer": true
@@ -752,7 +781,8 @@
             3
           ]
         },
-        "explanation": "这是《天窗》中表达情感的句子。",
+        "explanation": "《天窗》句子顺序是“小小的天窗是你唯一的慰藉”：小小的天窗给孩子带来了想象和安慰。记窍门：先说小小的天窗，再说它是慰藉。",
+        "mistake_hint": "别把“慰藉”放前面，先说“小小的天窗”，再说“是……慰藉”。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": true,
@@ -787,7 +817,8 @@
           ],
           "correct_index": 3
         },
-        "explanation": "科学家根据琥珀的样子推测出了很久以前故事发生的经过。",
+        "explanation": "《琥珀》中，科学家根据琥珀里包裹的苍蝇和蜘蛛，推测出了很久以前故事发生的经过。记窍门：看到琥珀推测故事，科学家的想象很合理。",
+        "mistake_hint": "科学家不是推测价格或化学成分，而是推测琥珀形成的故事。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": true,
@@ -811,7 +842,8 @@
           ],
           "correct_index": 1
         },
-        "explanation": "科学家认为鸟类是由恐龙中的一支演化而来的。",
+        "explanation": "《飞向蓝天的恐龙》告诉我们，科学家认为鸟类是由恐龙中的一支演化而来的。记窍门：恐龙中一支长羽毛的变成了鸟。",
+        "mistake_hint": "鸟类不是从鱼或昆虫演化来的，是恐龙的一支。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": true,
@@ -835,7 +867,8 @@
           ],
           "correct_index": 1
         },
-        "explanation": "1 纳米等于十亿分之一米，即 10⁻⁹ 米。",
+        "explanation": "1 纳米等于十亿分之一米，也就是 10⁻⁹ 米，比毫米小得多得多。记窍门：纳米是极小的长度单位。",
+        "mistake_hint": "别选“一百万分之一米”，那是微米级别，纳米还要小一千倍。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": true,
@@ -859,7 +892,8 @@
           ],
           "correct_index": 2
         },
-        "explanation": "故事发生在晋察冀边区的芦花村。",
+        "explanation": "《小英雄雨来》的故事发生在抗日战争时期晋察冀边区的芦花村，雨来机智勇敢地保护了交通员。记窍门：雨来在芦花村，属于晋察冀边区。",
+        "mistake_hint": "雨来不是延安或东北的孩子，故事地点是芦花村。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": true,
@@ -883,7 +917,8 @@
           ],
           "correct_index": 0
         },
-        "explanation": "黄继光是中国人民志愿军战士。",
+        "explanation": "《黄继光》中，黄继光是中国人民志愿军战士，在抗美援朝战争中用胸膛堵住敌人的枪口。记窍门：抗美援朝的是志愿军。",
+        "mistake_hint": "黄继光是志愿军，不是解放军或民兵，别选错。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": true,
@@ -907,7 +942,8 @@
           ],
           "correct_index": 3
         },
-        "explanation": "“囊萤”指用袋子装萤火虫来照明读书。",
+        "explanation": "“囊萤夜读”中“囊萤”是指用袋子装萤火虫来照明读书，写车胤家里穷、刻苦读书。记窍门：囊是袋子，萤是萤火虫。",
+        "mistake_hint": "囊萤不是玩耍或卖灯笼，而是借萤火虫的光读书。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": true,
@@ -931,7 +967,8 @@
           ],
           "correct_index": 0
         },
-        "explanation": "铁杵成针比喻只要有毅力，肯下功夫，就能成功。",
+        "explanation": "“铁杵成针”的故事告诉我们：只要功夫深，铁杵磨成针。只要有毅力、肯下功夫，就能成功。记窍门：坚持不懈，铁杵也能磨成针。",
+        "mistake_hint": "故事不是讲速度或交朋友，而是讲坚持和毅力。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": true,
@@ -955,7 +992,8 @@
           ],
           "correct_index": 3
         },
-        "explanation": "李白遇到老妇人正在磨一根铁杵。",
+        "explanation": "《铁杵成针》中，李白在溪边遇到一位老妇人，她正在磨一根又粗又长的铁杵。记窍门：老妇人磨铁杵，李白被她的坚持感动。",
+        "mistake_hint": "老妇人不是在洗衣服或钓鱼，而是在磨铁杵。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": true,
@@ -980,7 +1018,8 @@
           ],
           "correct_index": 1
         },
-        "explanation": "听到的是成语“囊萤夜读”。",
+        "explanation": "听到的是“囊萤夜读”，讲车胤用袋子装萤火虫照着读书的故事，比喻刻苦学习。记窍门：囊萤夜读、凿壁偷光都是勤奋读书的典故。",
+        "mistake_hint": "“闻鸡起舞”是练武，“悬梁刺股”也是苦读，听清“囊萤夜读”。",
         "audio_only": true,
         "hint_after_answer": true,
         "play_after_answer": true
@@ -1008,7 +1047,8 @@
             1
           ]
         },
-        "explanation": "这是《铁杵成针》的结尾句，意思是李白被她的精神感动，回去完成了学业。",
+        "explanation": "《铁杵成针》结尾是“太白感其意，还卒业”：李白被老妇人的意志感动，回去完成了学业。记窍门：太白、感其意、还、卒业。",
+        "mistake_hint": "别把“卒业”放前面，结尾先说李白被感动，再说回家完成学业。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": true,
@@ -1043,7 +1083,8 @@
           ],
           "correct_index": 3
         },
-        "explanation": "teachers' office 意为“教师办公室”。",
+        "explanation": "teachers' office 是“教师办公室”，teachers' 是复数名词的所有格，表示老师们的。记窍门：teachers' office 就是老师们的办公室。",
+        "mistake_hint": "music room 是音乐教室，library 是图书馆，别选错。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": true,
@@ -1067,7 +1108,8 @@
           ],
           "correct_index": 1
         },
-        "explanation": "问办公室在哪里，用 It's on the second floor. 回答。",
+        "explanation": "Where is the teachers' office? 问地点，用 It's on the second floor. 回答。记窍门：Where 问位置，用 It's on the + 楼层。",
+        "mistake_hint": "问的是单数 office，回答用 It's 不用 They're。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": true,
@@ -1091,7 +1133,8 @@
           ],
           "correct_index": 3
         },
-        "explanation": "first floor 在美式英语中指一楼。",
+        "explanation": "first floor 在美式英语中指“一楼”，first 是“第一”。记窍门：first 第一，first floor 就是第一层。",
+        "mistake_hint": "second floor 是二楼，first floor 才是一楼。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": true,
@@ -1115,7 +1158,8 @@
           ],
           "correct_index": 3
         },
-        "explanation": "“这是我们的图书馆”英文是 This is our library.",
+        "explanation": "“这是我们的图书馆”用 This is our library.：This 这，is 是，our 我们的，library 图书馆。记窍门：介绍某处用 This is...",
+        "mistake_hint": "别选疑问句 Is this a library?，题目要的是介绍句。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": true,
@@ -1139,7 +1183,8 @@
           ],
           "correct_index": 0
         },
-        "explanation": "music room 意为“音乐教室”。",
+        "explanation": "music room 是“音乐教室”，music 是音乐；computer room 是计算机房，art room 是美术教室。记窍门：music 音乐 + room 教室。",
+        "mistake_hint": "art room 是美术教室，music room 才是音乐教室。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": true,
@@ -1163,7 +1208,8 @@
           ],
           "correct_index": 3
         },
-        "explanation": "Do you...? 的肯定回答是 Yes, we do.（或 Yes, I do.）。",
+        "explanation": "Do you have a library? 用 do 提问，肯定回答用 Yes, we do.（是的，我们有。）记窍门：Do 问就用 do 来答。",
+        "mistake_hint": "“Yes, it is.”回答的是 Is it...?，不能回答 Do you...?。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": true,
@@ -1187,7 +1233,8 @@
           ],
           "correct_index": 2
         },
-        "explanation": "next to 意为“在……旁边”。",
+        "explanation": "next to 表示“在……旁边”，next 是紧挨着的意思。记窍门：next to 紧挨着，就是旁边。",
+        "mistake_hint": "on 在上面，under 在下面，in 在里面，next to 是旁边。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": true,
@@ -1220,7 +1267,8 @@
             2
           ]
         },
-        "explanation": "“它在二楼。”的英文是 It is on the second floor.",
+        "explanation": "英语句子顺序：It（它）+ is（在）+ on the second floor（在二楼）。记窍门：先说 It is，再说 on the second floor。",
+        "mistake_hint": "别把 second 放到 the 前面，英语顺序是 on the second floor。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": true,
@@ -1245,7 +1293,8 @@
           ],
           "correct_index": 0
         },
-        "explanation": "听到的是 library（图书馆）。",
+        "explanation": "听到的是 library（图书馆）；playground 是操场，art room 是美术教室，teachers' office 是教师办公室。记窍门：library 开头读 /laɪbr/。",
+        "mistake_hint": "library 和 teachers' office 都出现在学校里，听清开头 /laɪ/。",
         "audio_only": true,
         "hint_after_answer": true,
         "play_after_answer": true
@@ -1263,7 +1312,8 @@
           "target_text": "Where is the teachers' office?",
           "min_score": 60
         },
-        "explanation": "Where is the teachers' office? 意为“教师办公室在哪里？”。",
+        "explanation": "跟读 Where is the teachers' office?（教师办公室在哪里？）teachers' 的 s 后面有个撇号，读 /ˈtiːtʃəz/，句末上扬。记窍门：Where is 问地点。",
+        "mistake_hint": "teachers' office 读的时候 teachers 要带 /z/，别读成 teacher office。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": true,
@@ -1298,7 +1348,8 @@
           ],
           "correct_index": 3
         },
-        "explanation": "tomatoes 意为“西红柿”。",
+        "explanation": "tomatoes 是 tomato 的复数，意思是“西红柿”；potatoes 土豆，carrots 胡萝卜，green beans 豆角。记窍门：tomato 加 -es 变复数。",
+        "mistake_hint": "potatoes 是土豆，tomatoes 才是西红柿，别把两种蔬菜弄混。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": true,
@@ -1322,7 +1373,8 @@
           ],
           "correct_index": 3
         },
-        "explanation": "Are these...? 的肯定回答是 Yes, they are.",
+        "explanation": "Are these carrots? 中 these 是复数，回答用 they：Yes, they are. 记窍门：these/those 是复数，用 they 来回答。",
+        "mistake_hint": "不能回答 Yes, it is.，these 是复数，要用 they。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": true,
@@ -1346,7 +1398,8 @@
           ],
           "correct_index": 3
         },
-        "explanation": "What are these? 用 They're... 回答。",
+        "explanation": "What are these? 问“这些是什么？”，these 是复数，回答用 They're horses.（它们是马。）记窍门：复数问句用 They're 回答。",
+        "mistake_hint": "别回答 It's a horse.，那是单数，题目问的是复数。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": true,
@@ -1370,7 +1423,8 @@
           ],
           "correct_index": 0
         },
-        "explanation": "green beans 意为“豆角”。",
+        "explanation": "green beans 是“豆角”，green 是绿色，beans 是豆类。记窍门：绿色的长豆角，就是 green beans。",
+        "mistake_hint": "green beans 是豆角，不是绿豆，别按字面翻译成绿色豆子。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": true,
@@ -1394,7 +1448,8 @@
           ],
           "correct_index": 3
         },
-        "explanation": "How many horses do you have? 意为“你有多少匹马？”。",
+        "explanation": "How many 用来问数量，How many horses do you have? 就是“你有多少匹马？”记窍门：How many 后面跟复数名词。",
+        "mistake_hint": "Where 问地点，How many 问数量，别弄混。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": true,
@@ -1418,7 +1473,8 @@
           ],
           "correct_index": 1
         },
-        "explanation": "The potatoes are big. 意为“这些土豆很大”。",
+        "explanation": "The potatoes are big. 意思是“这些土豆很大。”potatoes 土豆，big 大。记窍门：potato 变复数加 -es。",
+        "mistake_hint": "tomatoes 是西红柿，potatoes 是土豆，别把两种蔬菜记反。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": true,
@@ -1442,7 +1498,8 @@
           ],
           "correct_index": 1
         },
-        "explanation": "hen 意为“母鸡”。",
+        "explanation": "hen 是“母鸡”，公鸡是 cock，鸭子是 duck，鹅是 goose。记窍门：hen 会下蛋，是母鸡。",
+        "mistake_hint": "hen 是母鸡，cock 是公鸡，别把公母弄混。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": true,
@@ -1469,7 +1526,8 @@
             1
           ]
         },
-        "explanation": "“这些是西红柿吗？”的英文是 Are these tomatoes?",
+        "explanation": "一般疑问句把 Are 放在句首：Are + these + tomatoes? 记窍门：疑问句把 be 动词提前。",
+        "mistake_hint": "别把 Are 放句子中间，疑问句 Are 要放最前面。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": true,
@@ -1494,7 +1552,8 @@
           ],
           "correct_index": 3
         },
-        "explanation": "听到的是 carrot（胡萝卜）。",
+        "explanation": "听到的是 carrot（胡萝卜），结尾有 /t/；onion 洋葱，tomato 西红柿，potato 土豆。记窍门：carrot 开头 /kær/，胡萝卜。",
+        "mistake_hint": "carrot 和 tomato 都是蔬菜，听清开头 /k/ 和 /t/。",
         "audio_only": true,
         "hint_after_answer": true,
         "play_after_answer": true
@@ -1512,7 +1571,8 @@
           "target_text": "Are these carrots?",
           "min_score": 60
         },
-        "explanation": "Are these carrots? 意为“这些是胡萝卜吗？”。",
+        "explanation": "跟读 Are these carrots?（这些是胡萝卜吗？）carrots 是复数，结尾读 /ts/，句末用升调。记窍门：一般疑问句句末上扬。",
+        "mistake_hint": "carrots 要读出复数的 /s/，别只说 carrot。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": true,
@@ -1547,7 +1607,8 @@
           ],
           "correct_index": 3
         },
-        "explanation": "先算 30 × 2 = 60，再算 120 - 60 = 60。",
+        "explanation": "先算乘法 30 × 2 = 60，再算减法 120 - 60 = 60，所以答案是 60。记窍门：没有括号时先乘除后加减。",
+        "mistake_hint": "别先算 120 - 30 得 90 再乘 2，运算顺序不能乱。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": false,
@@ -1571,7 +1632,8 @@
           ],
           "correct_index": 3
         },
-        "explanation": "先算 36 + 64 = 100，再算 100 ÷ 4 = 25。",
+        "explanation": "有括号先算括号里：36 + 64 = 100，再算 100 ÷ 4 = 25。记窍门：有括号先算括号里面的。",
+        "mistake_hint": "别先除后加，括号里的加法要最先算。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": false,
@@ -1595,7 +1657,8 @@
           ],
           "answer": 1700
         },
-        "explanation": "25 × 17 × 4 = (25 × 4) × 17 = 100 × 17 = 1700。",
+        "explanation": "利用乘法交换律先算 25 × 4 = 100，再算 100 × 17 = 1700。记窍门：25 × 4 = 100 是好朋友，看到就先凑。",
+        "mistake_hint": "别硬算 25 × 17，先让 25 和 4 相乘更简便。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": false,
@@ -1619,7 +1682,8 @@
           ],
           "correct_index": 0
         },
-        "explanation": "102 × 45 = 100 × 45 + 2 × 45 = 4500 + 90 = 4590。",
+        "explanation": "把 102 看成 100 + 2：100 × 45 = 4500，2 × 45 = 90，4500 + 90 = 4590。记窍门：102 拆成整百加个位。",
+        "mistake_hint": "别只算 100 × 45 = 4500，还要加上 2 × 45 = 90。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": false,
@@ -1643,7 +1707,8 @@
           ],
           "correct_index": 2
         },
-        "explanation": "乘法分配律：a × (b + c) = a × b + a × c。",
+        "explanation": "乘法分配律是 a × (b + c) = a × b + a × c，所以 25 × (4 + 8) = 25 × 4 + 25 × 8。记窍门：一个数乘和，要分别乘再加。",
+        "mistake_hint": "别选 25 × 4 + 8，25 要同时乘 4 和 8。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": false,
@@ -1667,7 +1732,8 @@
           ],
           "answer": 540
         },
-        "explanation": "45 × 12 = 540（人）。",
+        "explanation": "12 个班，每班 45 人，就是 12 个 45，用乘法 45 × 12 = 540 人。记窍门：求几个相同加数的和用乘法。",
+        "mistake_hint": "别用 45 + 12 = 57，求总人数要用乘法。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": false,
@@ -1691,7 +1757,8 @@
           ],
           "answer": 16
         },
-        "explanation": "240 ÷ 15 = 16（天）。",
+        "explanation": "总页数 240，每天看 15 页，用除法：240 ÷ 15 = 16 天。记窍门：求里面有几个 15，用除法。",
+        "mistake_hint": "别用 240 × 15，求天数要除。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": false,
@@ -1715,7 +1782,8 @@
           ],
           "correct_index": 3
         },
-        "explanation": "0 除以任何不是 0 的数都得 0。",
+        "explanation": "0 除以任何不是 0 的数，商都是 0：0 个东西平均分，每份还是 0。记窍门：0 ÷ 非零数 = 0。",
+        "mistake_hint": "注意除数不能是 0，0 ÷ 0 是没有意义的。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": false,
@@ -1740,7 +1808,8 @@
           ],
           "correct_index": 0
         },
-        "explanation": "300 ÷ 25 = 12。",
+        "explanation": "听到的是 300 ÷ 25，想 25 × 12 = 300，所以答案是 12。记窍门：除法想乘法，25 乘几得 300。",
+        "mistake_hint": "别选 20，25 × 12 才是 300。",
         "audio_only": true,
         "hint_after_answer": true,
         "play_after_answer": true
@@ -1763,7 +1832,8 @@
           ],
           "correct_index": 3
         },
-        "explanation": "只有加减法或只有乘除法时，要从左往右依次计算。",
+        "explanation": "只有加减法或只有乘除法的算式，同一级运算要从左往右依次计算。记窍门：同级运算从左到右。",
+        "mistake_hint": "别先算加法或从右往左，同级运算按从左往右的顺序。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": false,
@@ -1798,7 +1868,8 @@
           ],
           "correct_index": 2
         },
-        "explanation": "0.5 表示 5 个 0.1。",
+        "explanation": "一位小数的计数单位是 0.1，0.5 里面有 5 个 0.1。记窍门：把 0.5 想成 5 个 0.1 相加。",
+        "mistake_hint": "别选 0.5，0.5 = 5 × 0.1，是 5 个 0.1。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": false,
@@ -1822,7 +1893,8 @@
           ],
           "correct_index": 0
         },
-        "explanation": "3.25 的百分位是 5，3.205 的百分位是 0，所以 3.25 > 3.205。",
+        "explanation": "整数部分都是 3，看十分位都是 2，再看百分位：3.25 的百分位是 5，3.205 的百分位是 0，所以 3.25 > 3.205。记窍门：小数比大小，从左往右逐位比。",
+        "mistake_hint": "别只看位数多就认为大，3.205 位数多但百分位是 0。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": false,
@@ -1846,7 +1918,8 @@
           ],
           "correct_index": 1
         },
-        "explanation": "3.6 × 10 = 36。",
+        "explanation": "把 3.6 扩大到原来的 10 倍，小数点向右移动一位，变成 36。记窍门：乘 10 小数点右移一位。",
+        "mistake_hint": "别写成 0.36，那是缩小 10 倍，扩大 10 倍要右移。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": false,
@@ -1870,7 +1943,8 @@
           ],
           "correct_index": 2
         },
-        "explanation": "2.40 + 1.35 = 3.75。",
+        "explanation": "小数加法对齐小数点：2.40 + 1.35 = 3.75。记窍门：把 2.4 写成 2.40，相同数位对齐。",
+        "mistake_hint": "别只加小数部分 4 + 35，小数点要对齐。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": false,
@@ -1894,7 +1968,8 @@
           ],
           "correct_index": 0
         },
-        "explanation": "4.8 - 1.2 = 3.6。",
+        "explanation": "4.8 - 1.2，小数点对齐，4 - 1 = 3，0.8 - 0.2 = 0.6，所以差是 3.6。记窍门：小数减法对齐小数点。",
+        "mistake_hint": "别算成 3.4，8 - 2 = 6，小数部分是 0.6。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": false,
@@ -1918,7 +1993,8 @@
           ],
           "correct_index": 1
         },
-        "explanation": "三角形内角和是 180°。",
+        "explanation": "三角形三个内角的和是 180°，把三个角拼起来正好是一个平角。记窍门：三角形内角和 180°。",
+        "mistake_hint": "别选 360°，那是四边形的内角和，三角形是 180°。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": false,
@@ -1942,7 +2018,8 @@
           ],
           "correct_index": 2
         },
-        "explanation": "第三个角是 180° - 60° - 60° = 60°，三个角都相等，是等边三角形。",
+        "explanation": "三角形内角和 180°，两个角都是 60°，第三个角是 180° - 60° - 60° = 60°，三个角都相等，是等边三角形。记窍门：三个角都是 60° 就是等边三角形。",
+        "mistake_hint": "别选等腰直角三角形，它的两个底角是 45°，不是 60°。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": false,
@@ -1966,7 +2043,8 @@
           ],
           "correct_index": 2
         },
-        "explanation": "小于 90° 的角叫做锐角。",
+        "explanation": "小于 90° 的角叫锐角，等于 90° 的叫直角，大于 90° 小于 180° 的叫钝角。记窍门：锐角尖尖小小的。",
+        "mistake_hint": "别把锐角和直角弄混，锐角要小于 90°。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": false,
@@ -1991,7 +2069,8 @@
           ],
           "correct_index": 2
         },
-        "explanation": "1.2 + 0.8 = 2。",
+        "explanation": "听到的是 1.2 + 0.8：1.2 + 0.8 = 2.0，也就是 2。记窍门：小数点对齐，1 + 0 = 1，0.2 + 0.8 = 1，合起来 2。",
+        "mistake_hint": "别听成 1.2 + 0.8 = 20，小数部分相加等于 1，要进到整数。",
         "audio_only": true,
         "hint_after_answer": true,
         "play_after_answer": true
@@ -2014,7 +2093,8 @@
           ],
           "correct_index": 3
         },
-        "explanation": "小数加减法要把小数点对齐，也就是相同数位对齐。",
+        "explanation": "小数加减法要把小数点对齐，也就是相同数位对齐，这样才能正确相加减。记窍门：小数点对齐，数位就对齐。",
+        "mistake_hint": "别按整数那样把末尾对齐，小数要对齐小数点。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": false,

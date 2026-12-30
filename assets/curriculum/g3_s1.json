@@ -27,7 +27,8 @@
           "correct_index": 0,
           "hint_emoji": "🌱"
         },
-        "explanation": "“长大”读 zhǎng dà；“长短”的“长”读 cháng。",
+        "explanation": "“长大”的“长”表示生长，读 zhǎng；“长短、长江”的“长”读 cháng。记窍门：生长、长高读 zhǎng，长度读 cháng。",
+        "mistake_hint": "容易把“长大”读成 cháng dà，记住长大是生长。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": true,
@@ -52,7 +53,8 @@
           "correct_index": 0,
           "hint_emoji": "🎵"
         },
-        "explanation": "“音乐”读 yīn yuè；“快乐”读 kuài lè。",
+        "explanation": "“音乐”的“乐”读 yuè，和音乐有关；“快乐”的“乐”读 lè，表示高兴。记窍门：音乐听 yuè，快乐笑得 lè。",
+        "mistake_hint": "常见错误是把“音乐”读成 yīn lè，音乐读 yuè。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": true,
@@ -77,7 +79,8 @@
           "correct_index": 0,
           "hint_emoji": "🏖️"
         },
-        "explanation": "“假期”读 jià qī；“真假”读 zhēn jiǎ。",
+        "explanation": "“假期”的“假”读 jià，表示放假；“真假”的“假”读 jiǎ，表示不真实。记窍门：放假读 jià，真假读 jiǎ。",
+        "mistake_hint": "容易把“假期”读成 jiǎ qī，放假是 jià qī。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": true,
@@ -102,7 +105,8 @@
           "correct_index": 0,
           "hint_emoji": "📖"
         },
-        "explanation": "“教书”读 jiāo shū，表示传授知识时读第一声；“教师”读 jiào。",
+        "explanation": "“教书”的“教”读 jiāo，表示把知识传给别人；“教师、教室”的“教”读 jiào。记窍门：教书是动作读一声，教师是名称读四声。",
+        "mistake_hint": "容易把“教书”读成 jiào shū，教书的“教”读一声 jiāo。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": true,
@@ -127,7 +131,8 @@
           "correct_index": 0,
           "hint_emoji": "💇"
         },
-        "explanation": "“发现”读 fā xiàn，“头发”读 tóu fà。",
+        "explanation": "“发现”读 fā xiàn，“发”是发现、发出，读一声；“头发”读 tóu fà，“发”指毛发，读四声。记窍门：发现读 fā，头发读 fà。",
+        "mistake_hint": "“头发”的“发”容易读成一声，头发是 fà。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": true,
@@ -152,7 +157,8 @@
           "correct_index": 0,
           "hint_emoji": "⭐"
         },
-        "explanation": "“爱好”读 ài hào，表示喜欢；其余三个词中的“好”都读 hǎo。",
+        "explanation": "“爱好”的“好”表示喜欢，读四声 hào；好人、好看、你好中的“好”都读三声 hǎo。记窍门：表示喜好时读 hào。",
+        "mistake_hint": "容易把“爱好”读成 ài hǎo，表示喜欢读 hào。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": true,
@@ -177,7 +183,8 @@
           ],
           "correct_index": 1
         },
-        "explanation": "听到的是 shù xué（数学）；“数一数”中的“数”才读 shǔ。",
+        "explanation": "听到的是 shù xué（数学）。“数”表示数目时读 shù；“数一数”表示去数东西，读 shǔ。记窍门：数学读 shù，数数读 shǔ。",
+        "mistake_hint": "容易把“数学”听成 shǔ xué，数学读 shù xué。",
         "audio_only": true,
         "hint_after_answer": true,
         "play_after_answer": true
@@ -195,7 +202,8 @@
           "target_text": "长大",
           "min_score": 60
         },
-        "explanation": "“长大”读 zhǎng dà，“长”表示生长时读 zhǎng。",
+        "explanation": "跟读“长大”读 zhǎng dà：“长”表示生长，读 zhǎng；“大”读四声 dà。记窍门：我长大了，长读 zhǎng，不读 cháng。",
+        "mistake_hint": "别把“长大”读成 cháng dà，长大读 zhǎng dà。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": true,
@@ -220,7 +228,8 @@
           "correct_index": 0,
           "hint_emoji": "🌅"
         },
-        "explanation": "“朝霞”读 zhāo xiá，表示早晨；“朝向”的“朝”读 cháo。",
+        "explanation": "“朝霞”的“朝”读 zhāo，表示早晨；表示向着、对着的“朝”读 cháo，比如朝向。记窍门：早晨读 zhāo，朝向读 cháo。",
+        "mistake_hint": "容易把“朝霞”读成 cháo xiá，朝霞是早晨的霞，读 zhāo。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": true,
@@ -245,7 +254,8 @@
           "correct_index": 0,
           "hint_emoji": "💪"
         },
-        "explanation": "“尽管”读 jǐn guǎn；“尽头”读 jìn tóu。",
+        "explanation": "“尽管”的“尽”读 jǐn，表示即使；“尽头、用尽”的“尽”读 jìn，表示完结。记窍门：尽管读 jǐn，尽头读 jìn。",
+        "mistake_hint": "容易把“尽管”读成 jìn guǎn，尽管读三声 jǐn。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": true,
@@ -281,7 +291,8 @@
           "correct_index": 0,
           "hint_emoji": "🌺"
         },
-        "explanation": "“绒”读 róng，第二声，不要读成 yóng。",
+        "explanation": "“绒”读 róng，第二声，声母是 r，不是 y。记窍门：绒球花毛茸茸，róng 读二声往上扬。",
+        "mistake_hint": "容易把“绒”读成 yóng，声母是 r，不是 y。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": true,
@@ -306,7 +317,8 @@
           "correct_index": 0,
           "hint_emoji": "🏞️"
         },
-        "explanation": "“坝”读 bà，第四声；“坪坝”读 píng bà。",
+        "explanation": "“坝”读 bà，第四声，声母是 b，不送气。记窍门：坪坝读 píng bà，坝像一道拦水的堤。",
+        "mistake_hint": "容易读成 pà，b 和 p 要分清，坝读 bà。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": true,
@@ -331,7 +343,8 @@
           "correct_index": 0,
           "hint_emoji": "🤼"
         },
-        "explanation": "“摔”读 shuāi，翘舌音第一声。",
+        "explanation": "“摔”读 shuāi，声母是翘舌音 sh，第一声。记窍门：摔跤的“摔”要翘舌，一声读得平平的。",
+        "mistake_hint": "容易读成平舌 suāi，摔是翘舌音 shuāi。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": true,
@@ -356,7 +369,8 @@
           "correct_index": 0,
           "hint_emoji": "🎉"
         },
-        "explanation": "“放假”读 fàng jià，“真假”读 zhēn jiǎ。",
+        "explanation": "“放假”的“假”读 jià，表示休息的日子；“真假”的“假”读 jiǎ，表示不真实。记窍门：放假读 jià，真假读 jiǎ。",
+        "mistake_hint": "两个“假”意思不同，放假读 jià，别都读成 jiǎ。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": true,
@@ -381,7 +395,8 @@
           "correct_index": 0,
           "hint_emoji": "🔑"
         },
-        "explanation": "“钥匙”读 yào shi，“匙”在词语里读轻声。",
+        "explanation": "“钥匙”读 yào shi，“匙”在词语里读轻声 shi，又轻又短；单念“汤匙”才读 chí。记窍门：钥匙末尾轻声带过。",
+        "mistake_hint": "容易把“钥匙”的“匙”读成 chí，钥匙读 yào shi。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": true,
@@ -406,7 +421,8 @@
           "correct_index": 0,
           "hint_emoji": "💧"
         },
-        "explanation": "“润”读 rùn，翘舌音第四声。",
+        "explanation": "“润”读 rùn，翘舌音，第四声，声母是 r。记窍门：湿润的润，rùn 四声往下落。",
+        "mistake_hint": "容易和“闰”混淆，读成 yùn，声母是 r 不是 y。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": true,
@@ -431,7 +447,8 @@
           ],
           "correct_index": 0
         },
-        "explanation": "听到的是 huāng yě（荒野）。",
+        "explanation": "听到的是 huāng yě（荒野）：“荒”读一声 huāng，“野”读三声 yě。记窍门：荒野就是野外空旷的地方。",
+        "mistake_hint": "容易把“荒”听成二声 huáng，荒是一声。",
         "audio_only": true,
         "hint_after_answer": true,
         "play_after_answer": true
@@ -449,7 +466,8 @@
           "target_text": "鲜艳",
           "min_score": 60
         },
-        "explanation": "“鲜艳”读 xiān yàn，“艳”是第四声。",
+        "explanation": "跟读“鲜艳”读 xiān yàn：“鲜”读一声，“艳”读第四声，不要读成二声 yán。记窍门：艳是四声，声音往下降。",
+        "mistake_hint": "容易把“艳”读成二声 yán，鲜艳读 xiān yàn。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": true,
@@ -474,7 +492,8 @@
           "correct_index": 0,
           "hint_emoji": "🍃"
         },
-        "explanation": "“拂”读 fú，第二声。",
+        "explanation": "“拂”读 fú，第二声，声母是 f。记窍门：“拂过”就是轻轻擦过，fú 声往上扬。",
+        "mistake_hint": "容易读成 fó，拂读 fú，不是“佛”的音。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": true,
@@ -499,7 +518,8 @@
           "correct_index": 0,
           "hint_emoji": "🌳"
         },
-        "explanation": "“粗”读 cū，平舌音第一声。",
+        "explanation": "“粗”读 cū，平舌音，第一声，声母是 c。记窍门：粗壮的粗，舌头平平的，一声。",
+        "mistake_hint": "容易读成翘舌 chū，粗是平舌音 cū。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": true,
@@ -537,7 +557,8 @@
             0
           ]
         },
-        "explanation": "句子顺序：小鸟在枝头唱歌。",
+        "explanation": "按“谁 + 在哪里 + 做什么”排：小鸟 + 在枝头 + 唱歌。连起来就是“小鸟在枝头唱歌”。记窍门：先说小鸟，再说在枝头，最后说唱歌。",
+        "mistake_hint": "别把“唱歌”放最前，动作要放在地点后面。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": true,
@@ -562,7 +583,8 @@
           "correct_index": 0,
           "hint_emoji": "🌺"
         },
-        "explanation": "“鲜艳”的近义词是“艳丽”，反义词是“暗淡”。",
+        "explanation": "“鲜艳”形容颜色鲜明好看，“艳丽”也指颜色鲜亮，意思最接近；暗淡、陈旧、朴素都与它意思不同。记窍门：近义词找意思相近的。",
+        "mistake_hint": "“暗淡”是鲜艳的反义词，别选成近义词。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": true,
@@ -587,7 +609,8 @@
           "correct_index": 0,
           "hint_emoji": "🤫"
         },
-        "explanation": "“安静”指没有声音，“热闹”指场面活跃、声音大，二者是反义词。",
+        "explanation": "“安静”指没有声音，“热闹”指场面活跃、声音很大，两者意思相反，是一对反义词。记窍门：安静对热闹，就像夜晚对集市。",
+        "mistake_hint": "平静、宁静都是安静的同义词，不是反义词。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": true,
@@ -612,7 +635,8 @@
           "correct_index": 0,
           "hint_emoji": "🏫"
         },
-        "explanation": "课文写了傣族、景颇族、阿昌族、德昂族和汉族的小学生一起上学，体现各民族小朋友团结友爱。",
+        "explanation": "课文写傣族、景颇族、阿昌族、德昂族和汉族的小学生一起上学，说明各民族小朋友团结友爱、亲如一家。记窍门：不同民族同校同班，团结友爱。",
+        "mistake_hint": "课文写的是各民族一起上学，不是只有汉族学生。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": true,
@@ -637,7 +661,8 @@
           "correct_index": 0,
           "hint_emoji": "🧭"
         },
-        "explanation": "三个“从”写出了小学生的家在不同的地方，从四面八方汇聚到学校。",
+        "explanation": "连续三个“从”写出小学生的家在不同的方向，有远有近，从四面八方汇聚到学校来上学。记窍门：三个“从”表示地方多、来处广。",
+        "mistake_hint": "“从同一个村子”不会用三个“从”，三个“从”说明来自四面八方。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": true,
@@ -662,7 +687,8 @@
           "correct_index": 0,
           "hint_emoji": "✍️"
         },
-        "explanation": "《花的学校》节选自印度诗人泰戈尔的散文诗集《新月集》。",
+        "explanation": "《花的学校》选自印度诗人泰戈尔的散文诗集《新月集》，作者是泰戈尔。记窍门：泰戈尔是印度大诗人，还写过《飞鸟集》。",
+        "mistake_hint": "老舍、冰心、叶圣陶都是中国作家，《花的学校》是泰戈尔写的。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": true,
@@ -687,7 +713,8 @@
           ],
           "correct_index": 0
         },
-        "explanation": "听到的是“绚丽多彩”，形容色彩华丽、多种多样。",
+        "explanation": "听到的是“绚丽多彩”，形容色彩华丽、种类繁多，用来描写校园里各种各样的景色。记窍门：绚丽多彩、五颜六色都是写颜色多。",
+        "mistake_hint": "“丰富多彩”多形容活动内容，听清“绚丽多彩”四个字。",
         "audio_only": true,
         "hint_after_answer": true,
         "play_after_answer": true
@@ -713,7 +740,8 @@
             0
           ]
         },
-        "explanation": "句子顺序：花儿在草地上跳舞。",
+        "explanation": "按“谁 + 在哪里 + 做什么”排：花儿 + 在草地上 + 跳舞。连起来是“花儿在草地上跳舞”。记窍门：谁、在哪里、做什么依次排。",
+        "mistake_hint": "别把“跳舞”排前面，动作放在地点后面。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": true,
@@ -738,7 +766,8 @@
           "correct_index": 0,
           "hint_emoji": "🍂"
         },
-        "explanation": "“金桂飘香”写秋天桂花开放；其余分别写春、夏、冬。",
+        "explanation": "“金桂飘香”写秋天桂花开放、香气四溢；春暖花开写春，烈日炎炎写夏，白雪皑皑写冬。记窍门：金桂开在秋天。",
+        "mistake_hint": "“春暖花开”是春天，“烈日炎炎”是夏天，别选错季节。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": true,
@@ -763,7 +792,8 @@
           "correct_index": 0,
           "hint_emoji": "💃"
         },
-        "explanation": "把花儿当作人来写，说它会“跳舞、狂欢”，这是拟人句。",
+        "explanation": "把花儿当作人来写，说它会“跳舞、狂欢”，这是拟人的修辞手法。记窍门：把物写成人，就是拟人。",
+        "mistake_hint": "“小鸟在树上飞”“太阳升起”只是写实，没有把物当人写。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": true,
@@ -799,7 +829,8 @@
           "correct_index": 0,
           "hint_emoji": "✍️"
         },
-        "explanation": "《山行》是唐代诗人杜牧的作品。",
+        "explanation": "《山行》是唐代诗人杜牧写的，他擅长写景，和李商隐并称“小李杜”。记窍门：杜牧《山行》写枫林，李白写《望庐山瀑布》。",
+        "mistake_hint": "苏轼是宋代人，别把杜牧和苏轼记混。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": true,
@@ -824,7 +855,8 @@
           "correct_index": 0,
           "hint_emoji": "⛰️"
         },
-        "explanation": "《山行》：远上寒山石径斜，白云生处有人家。",
+        "explanation": "《山行》前两句是“远上寒山石径斜，白云生处有人家”，写山上石路弯弯，白云深处住着人家。记窍门：石径斜后接白云生处。",
+        "mistake_hint": "“霜叶红于二月花”是最后一句，别和第一句的下一句弄混。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": true,
@@ -849,7 +881,8 @@
           "correct_index": 0,
           "hint_emoji": "🍁"
         },
-        "explanation": "“坐”在这里是“因为”的意思：因为喜爱傍晚枫林的美景而停车。",
+        "explanation": "“停车坐爱枫林晚”的“坐”是“因为”的意思：因为喜爱傍晚的枫林美景，所以停下车来欣赏。记窍门：古文中“坐”常表示“因为”。",
+        "mistake_hint": "这里的“坐”不是坐下，别按字面理解。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": true,
@@ -874,7 +907,8 @@
           "correct_index": 0,
           "hint_emoji": "🍁"
         },
-        "explanation": "“红于”就是“比……更红”，经霜的枫叶比二月的春花还要红。",
+        "explanation": "“霜叶红于二月花”的“于”表示比较，意思是霜染的枫叶比二月的春花还要红。记窍门：红于 = 比……更红。",
+        "mistake_hint": "“于”不是“在”或“于是”，这里表示“比”。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": true,
@@ -899,7 +933,8 @@
           "correct_index": 0,
           "hint_emoji": "✍️"
         },
-        "explanation": "《赠刘景文》是宋代诗人苏轼写给朋友刘景文的诗。",
+        "explanation": "《赠刘景文》是宋代诗人苏轼写给朋友刘景文的诗，苏轼号东坡居士。记窍门：苏轼写“荷尽已无擎雨盖”。",
+        "mistake_hint": "杜牧是《山行》的作者，叶绍翁是《夜书所见》的作者，别弄混。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": true,
@@ -924,7 +959,8 @@
           "correct_index": 0,
           "hint_emoji": "🌸"
         },
-        "explanation": "这两句出自苏轼的《赠刘景文》。",
+        "explanation": "“荷尽已无擎雨盖，菊残犹有傲霜枝”出自苏轼的《赠刘景文》，用荷花和菊花写深秋。记窍门：荷与菊同框，正是赠刘景文。",
+        "mistake_hint": "《山行》写枫叶，《夜书所见》写秋风促织，别选错。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": true,
@@ -949,7 +985,8 @@
           ],
           "correct_index": 0
         },
-        "explanation": "听到的是《山行》第一句：远上寒山石径斜。",
+        "explanation": "听到的是“远上寒山石径斜”，出自杜牧的《山行》，写沿着弯弯的石路上山。记窍门：远上寒山石径斜，白云生处有人家。",
+        "mistake_hint": "“白云生处有人家”是下一句，“霜叶红于二月花”是最后一句。",
         "audio_only": true,
         "hint_after_answer": true,
         "play_after_answer": true
@@ -975,7 +1012,8 @@
             0
           ]
         },
-        "explanation": "《夜书所见》诗句：江上秋风动客情。",
+        "explanation": "《夜书所见》后两句是“知有儿童挑促织，夜深篱落一灯明”，前两句有“江上秋风动客情”。记窍门：江上秋风，牵动游子的思乡情。",
+        "mistake_hint": "别把“动客情”放前面，诗句顺序是江上、秋风、动客情。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": true,
@@ -1000,7 +1038,8 @@
           "correct_index": 0,
           "hint_emoji": "🦗"
         },
-        "explanation": "“促织”就是蟋蟀，儿童夜里提着灯捉蟋蟀。",
+        "explanation": "“促织”就是蟋蟀。古时候儿童夜里提着灯捉蟋蟀，促织的叫声像在催人织布，所以叫促织。记窍门：促织 = 蟋蟀，会唧唧叫。",
+        "mistake_hint": "“促织”不是蜜蜂、蝴蝶或蜻蜓，古文中指蟋蟀。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": true,
@@ -1025,7 +1064,8 @@
           "correct_index": 0,
           "hint_emoji": "✍️"
         },
-        "explanation": "《夜书所见》是宋代诗人叶绍翁的作品。",
+        "explanation": "《夜书所见》是宋代诗人叶绍翁的作品，写秋夜所见所感，表达思乡之情。记窍门：叶绍翁还写过“一枝红杏出墙来”。",
+        "mistake_hint": "苏轼、杜牧、李白不是这首诗的作者，别张冠李戴。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": true,
@@ -1061,7 +1101,8 @@
           "correct_index": 0,
           "hint_emoji": "👋"
         },
-        "explanation": "主语 I 后面用 am：I am Amy.",
+        "explanation": "主语是 I 时，be 动词用 am：I am Amy.（我是艾米。）记窍门：I 配 am，you 配 are，he/she/it 配 is。",
+        "mistake_hint": "容易写成 I is 或 I are，记住 I 后面用 am。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": true,
@@ -1086,7 +1127,8 @@
           "correct_index": 0,
           "hint_emoji": "🌅"
         },
-        "explanation": "Good morning! 是早上见面时的问候语。",
+        "explanation": "Good morning! 意为“早上好！”，是早上见面时的问候语；下午用 Good afternoon!，晚上用 Good evening!。记窍门：morning 是早晨。",
+        "mistake_hint": "Good night! 是晚安，Good afternoon! 是下午好，别弄混。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": true,
@@ -1111,7 +1153,8 @@
           "correct_index": 0,
           "hint_emoji": "📏"
         },
-        "explanation": "ruler 尺子，eraser 橡皮，pencil 铅笔，bag 书包。",
+        "explanation": "ruler 是“尺子”，eraser 是橡皮，pencil 是铅笔，bag 是书包。记窍门：ruler 来自 rule（尺子），量东西用。",
+        "mistake_hint": "pencil 是铅笔，eraser 是橡皮，ruler 才是尺子。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": true,
@@ -1136,7 +1179,8 @@
           "correct_index": 0,
           "hint_emoji": "📚"
         },
-        "explanation": "book 和 ruler 都是文具；red 是颜色，morning 是早晨，hello 是问候语。",
+        "explanation": "book 是书，属于文具；ruler 是尺子，也是文具。red 是颜色，morning 是早晨，hello 是问候语。记窍门：书和尺子都是学习用品。",
+        "mistake_hint": "red 是颜色不是文具，别把它和 book 归为一类。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": true,
@@ -1165,7 +1209,8 @@
             2
           ]
         },
-        "explanation": "自我介绍句型：My name is Amy.",
+        "explanation": "自我介绍用 My name is...：My（我的）+ name（名字）+ is（是）+ Amy（艾米）。记窍门：My name is 是“我叫……”的固定说法。",
+        "mistake_hint": "别把 My 放后面，句子开头是 My name is。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": true,
@@ -1190,7 +1235,8 @@
           "correct_index": 0,
           "hint_emoji": "🔤"
         },
-        "explanation": "字母表从 Aa 开始，到 Zz 结束，共 26 个字母。",
+        "explanation": "英文字母表有 26 个字母，第一个是 Aa，最后一个是 Zz。记窍门：从 A 唱到 Z，开头 A、结尾 Z。",
+        "mistake_hint": "最后一个字母是 Zz，不是 Yy 或 Xx，Yy 是倒数第二个。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": true,
@@ -1215,7 +1261,8 @@
           ],
           "correct_index": 1
         },
-        "explanation": "听到的是 eraser（橡皮）。",
+        "explanation": "听到的是 eraser（橡皮），开头 e 读 /ɪ/；ruler 是尺子，pencil 是铅笔，crayon 是蜡笔。记窍门：eraser 开头音轻短。",
+        "mistake_hint": "eraser 和 ruler 都有 r，听清开头 e 和 r 的区别。",
         "audio_only": true,
         "hint_after_answer": true,
         "play_after_answer": true
@@ -1233,7 +1280,8 @@
           "target_text": "Good morning!",
           "min_score": 60
         },
-        "explanation": "Good morning! 是早上见面时的问候语。",
+        "explanation": "跟读 Good morning!（早上好！）读时 Good 的 d 轻轻带过，morning 重音在前，句末用降调。记窍门：早上见面就说 Good morning!。",
+        "mistake_hint": "Good morning 的 morning 重音在 mor，别读成 mo-RNING。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": true,
@@ -1258,7 +1306,8 @@
           "correct_index": 0,
           "hint_emoji": "🙋"
         },
-        "explanation": "Hello! I'm Lily. 是见面问好并自我介绍；Goodbye 是再见，Thank you 是谢谢，Sorry 是对不起。",
+        "explanation": "第一次见面要问好并自我介绍，可以说 Hello! I'm Lily.（你好！我是莉莉。）Goodbye 是再见，Thank you 是谢谢。记窍门：Hello 打招呼，I'm 介绍自己。",
+        "mistake_hint": "Goodbye 是告别用语，第一次见面不该说再见。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": true,
@@ -1283,7 +1332,8 @@
           "correct_index": 0,
           "hint_emoji": "🔤"
         },
-        "explanation": "B 的小写是 b；d、p、q 是另外几个容易混淆的字母。",
+        "explanation": "大写 B 的小写是 b，圆圈在右边；d 的圆圈在左，p 的圆圈在左下方，q 的圆在左上方。记窍门：b 站右边，d 站左边。",
+        "mistake_hint": "b、d、p、q 容易混，记住 b 的圆圈朝右。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": true,
@@ -1319,7 +1369,8 @@
           "correct_index": 0,
           "hint_emoji": "🔴"
         },
-        "explanation": "red 红色，blue 蓝色，green 绿色，yellow 黄色。",
+        "explanation": "red 是红色，blue 是蓝色，green 是绿色，yellow 是黄色。记窍门：red 短小好记，像小红苹果。",
+        "mistake_hint": "颜色词要一一对应，red 就是红色，别和 green 弄混。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": true,
@@ -1344,7 +1395,8 @@
           "correct_index": 0,
           "hint_emoji": "🟢"
         },
-        "explanation": "green 是绿色，blue 是蓝色，yellow 是黄色，white 是白色。",
+        "explanation": "green 是绿色，blue 是蓝色，yellow 是黄色，white 是白色。记窍门：green 里有 ee，像两片绿叶子。",
+        "mistake_hint": "blue 是蓝色，green 是绿色，别和黄色弄混。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": true,
@@ -1369,7 +1421,8 @@
           "correct_index": 0,
           "hint_emoji": "🎒"
         },
-        "explanation": "have 有，blue 蓝色，bag 书包。",
+        "explanation": "I have a blue bag. 意思是“我有一个蓝色的书包。”：have 有，blue 蓝色，bag 书包。记窍门：have 表示拥有。",
+        "mistake_hint": "blue 是蓝色不是红色，red 才是红色。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": true,
@@ -1394,7 +1447,8 @@
           "correct_index": 0,
           "hint_emoji": "👃"
         },
-        "explanation": "nose 是鼻子，属于身体部位；brown、white、black 都是颜色。",
+        "explanation": "nose 是鼻子，属于身体部位；brown 棕色、white 白色、black 黑色都是颜色。记窍门：nose 长在脸上。",
+        "mistake_hint": "brown、white、black 都是颜色，不是身体部位。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": true,
@@ -1425,7 +1479,8 @@
             0
           ]
         },
-        "explanation": "祈使句：Show me your red crayon.",
+        "explanation": "祈使句先写动词 Show me（给我看看），再说谁的 your、什么颜色的 red、什么东西 crayon。记窍门：Show me 后接 your + 颜色 + 物品。",
+        "mistake_hint": "别把 red 放到 crayon 后面，颜色词要放在蜡笔前面。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": true,
@@ -1450,7 +1505,8 @@
           "correct_index": 0,
           "hint_emoji": "👂"
         },
-        "explanation": "ear 耳朵，复数 ears；eye 眼睛，hand 手，foot 脚。",
+        "explanation": "ear 是耳朵，两只耳朵用复数 ears；eye 是眼睛，hand 是手，foot 是脚。记窍门：ears 是耳朵的复数。",
+        "mistake_hint": "ear 是耳朵，eye 是眼睛，别把两个部位弄混。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": true,
@@ -1475,7 +1531,8 @@
           ],
           "correct_index": 0
         },
-        "explanation": "听到的是 yellow（黄色）。",
+        "explanation": "听到的是 yellow（黄色）。red 是红色，blue 是蓝色，brown 是棕色。记窍门：yellow 开头 /jel/，像在喊“耶”。",
+        "mistake_hint": "yellow 和 brown 都是颜色，听清开头 /j/ 和 /br/。",
         "audio_only": true,
         "hint_after_answer": true,
         "play_after_answer": true
@@ -1493,7 +1550,8 @@
           "target_text": "I see green.",
           "min_score": 60
         },
-        "explanation": "I see green. 意思是“我看见了绿色”。",
+        "explanation": "跟读 I see green. 意思是“我看见了绿色。”see 读 /siː/，green 的 gr 连读要顺滑。记窍门：I see + 颜色 = 我看见了某种颜色。",
+        "mistake_hint": "green 的 gr 不要分开读，连起来才会流畅。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": true,
@@ -1518,7 +1576,8 @@
           "correct_index": 0,
           "hint_emoji": "🖍️"
         },
-        "explanation": "colour 涂色，it 它，brown 棕色。",
+        "explanation": "Colour it brown. 意思是“把它涂成棕色。”：Colour 涂色，it 它，brown 棕色。记窍门：colouring 就是涂颜色。",
+        "mistake_hint": "colour 是涂色不是画画，brown 是棕色不是黑色。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": true,
@@ -1543,7 +1602,8 @@
           "correct_index": 0,
           "hint_emoji": "👆"
         },
-        "explanation": "touch 摸，nose 鼻子。",
+        "explanation": "Touch your nose. 意思是“摸摸你的鼻子。”：Touch 摸，your 你的，nose 鼻子。记窍门：touch 是轻轻碰一碰。",
+        "mistake_hint": "nose 是鼻子，ear 是耳朵，别指错身体部位。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": true,
@@ -1579,7 +1639,8 @@
           "correct_index": 1,
           "hint_emoji": "🧮"
         },
-        "explanation": "个位 5 + 8 = 13，写 3 进 1；十位 4 + 7 + 1 = 12，写 2 进 1；百位 3 + 2 + 1 = 6，所以是 623。",
+        "explanation": "个位 5 + 8 = 13，写 3 进 1；十位 4 + 7 + 1 = 12，写 2 进 1；百位 3 + 2 + 1 = 6，所以是 623。记窍门：哪一位满十就向前一位进一。",
+        "mistake_hint": "十位和百位都别忘了加进位的 1，否则会算成 513 或 523。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": false,
@@ -1604,7 +1665,8 @@
           "correct_index": 0,
           "hint_emoji": "➖"
         },
-        "explanation": "个位 10 - 8 = 2；十位 9 - 4 = 5；百位 5 - 3 = 2，所以是 252。",
+        "explanation": "600 减 348：个位 0 借 1 当 10，10 - 8 = 2；十位 0 借后成 9，9 - 4 = 5；百位剩 5，5 - 3 = 2，所以是 252。记窍门：连续退位要细心。",
+        "mistake_hint": "百位 6 被借走 1 后是 5，别忘了 5 - 3 = 2。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": false,
@@ -1628,7 +1690,8 @@
           ],
           "answer": 48
         },
-        "explanation": "求 4 个 12，用乘法：12 × 4 = 48（支）。",
+        "explanation": "4 盒彩笔，每盒 12 支，就是 4 个 12，用乘法 12 × 4 = 48 支。记窍门：求几个相同加数的和用乘法。",
+        "mistake_hint": "别用 12 + 4 = 16，4 盒是 4 个 12。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": false,
@@ -1653,7 +1716,8 @@
           "correct_index": 0,
           "hint_emoji": "✖️"
         },
-        "explanation": "2×3=6，1×3=3，3×3=9，所以 213 × 3 = 639。",
+        "explanation": "213 × 3：从个位算起，2 × 3 = 6，1 × 3 = 3，3 × 3 = 9，所以 213 × 3 = 639。记窍门：一位数乘三位数，从个位逐位乘。",
+        "mistake_hint": "别从高位乘起却忘进位，213 × 3 每位都不进位，结果是 639。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": false,
@@ -1678,7 +1742,8 @@
           "correct_index": 0,
           "hint_emoji": "🔢"
         },
-        "explanation": "把 27 平均分成 3 份：27 ÷ 3 = 9。",
+        "explanation": "一个数的 3 倍是 27，就是把 27 平均分成 3 份，27 ÷ 3 = 9。记窍门：已知“几倍是多少”求一份，用除法。",
+        "mistake_hint": "别用 27 × 3，求原来的数用除法。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": false,
@@ -1702,7 +1767,8 @@
           ],
           "answer": 63
         },
-        "explanation": "128 - 65 = 63（页）。",
+        "explanation": "用总页数减去已经看的页数：128 - 65。个位 8 - 5 = 3，十位 2 不够减 6，向百位借 1 后 12 - 6 = 6，百位被借走后剩 0，所以是 63 页。记窍门：求剩余用减法。",
+        "mistake_hint": "十位要向百位借 1，别忘了百位的 1 被借走了。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": false,
@@ -1727,7 +1793,8 @@
           ],
           "correct_index": 1
         },
-        "explanation": "305 + 198 = 503。",
+        "explanation": "听到的是 305 + 198：个位 5 + 8 = 13，写 3 进 1；十位 0 + 9 + 1 = 10，写 0 进 1；百位 3 + 1 + 1 = 5，所以是 503。记窍门：连续进位要留意。",
+        "mistake_hint": "十位 0 + 9 + 1 = 10，还要向百位进 1，别漏掉。",
         "audio_only": true,
         "hint_after_answer": true,
         "play_after_answer": true
@@ -1764,7 +1831,8 @@
             ]
           }
         },
-        "explanation": "每次多 5，20 + 5 = 25。",
+        "explanation": "5、10、15、20 每次加 5，所以 20 后面是 20 + 5 = 25。记窍门：五个五个数，找相邻两数的差。",
+        "mistake_hint": "别只加 1，这个规律是每次加 5。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": false,
@@ -1788,7 +1856,8 @@
           ],
           "answer": 45
         },
-        "explanation": "15 × 3 = 45（棵）。",
+        "explanation": "3 排树，每排 15 棵，就是 3 个 15，用乘法 15 × 3 = 45 棵。记窍门：每排同样多，求总数用乘法。",
+        "mistake_hint": "别用 15 + 3 = 18，3 排是 3 个 15。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": false,
@@ -1813,7 +1882,8 @@
           "correct_index": 1,
           "hint_emoji": "📏"
         },
-        "explanation": "298 接近 300，405 接近 400，300 + 400 = 700。",
+        "explanation": "估算时把 298 看作 300，把 405 看作 400，300 + 400 = 700，所以结果最接近 700。记窍门：估算把数看成接近的整百数。",
+        "mistake_hint": "别把 298 看成 200 或 405 看成 500，要看成最接近的整百。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": false,
@@ -1849,7 +1919,8 @@
           "correct_index": 2,
           "hint_emoji": "📏"
         },
-        "explanation": "1 米 = 10 分米 = 100 厘米 = 1000 毫米。",
+        "explanation": "1 米 = 10 分米，1 分米 = 10 厘米，1 厘米 = 10 毫米，所以 1 米 = 1000 毫米。记窍门：每级进率都是 10，三级就是 1000。",
+        "mistake_hint": "别把 1 米直接当成 100 毫米，中间还隔着分米和厘米。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": false,
@@ -1874,7 +1945,8 @@
           "correct_index": 1,
           "hint_emoji": "✏️"
         },
-        "explanation": "铅笔长约 18 厘米；1 米大约是小学生两臂张开的长度。",
+        "explanation": "铅笔大约长 18 厘米；1 米大约是张开双臂的长度，1 分米是一拃左右，18 毫米太短了。记窍门：生活里的长度要先想有多大。",
+        "mistake_hint": "别选“米”，一支铅笔不可能有 18 米长。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": false,
@@ -1899,7 +1971,8 @@
           "correct_index": 1,
           "hint_emoji": "🚶"
         },
-        "explanation": "1 千米 = 1000 米，走 1 千米大约要 15 分钟。",
+        "explanation": "1 千米 = 1000 米。千米也叫公里，用来量比较远的路程。记窍门：千米最大，1 千米就是 1000 米。",
+        "mistake_hint": "别记成 100 米，1 千米是 1000 米。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": false,
@@ -1924,7 +1997,8 @@
           "correct_index": 1,
           "hint_emoji": "⚖️"
         },
-        "explanation": "1 吨 = 1000 千克。",
+        "explanation": "1 吨 = 1000 千克。吨是很大的质量单位，常用来称大卡车、大象这类很重的东西。记窍门：1 吨就是 1000 千克。",
+        "mistake_hint": "别记成 100 千克，吨和千克的进率是 1000。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": false,
@@ -1948,7 +2022,8 @@
           ],
           "answer": 26
         },
-        "explanation": "（8 + 5）× 2 = 26（厘米）。",
+        "explanation": "长方形周长 =（长 + 宽）× 2，所以（8 + 5）× 2 = 13 × 2 = 26 厘米。记窍门：周长是一周的长度，别只加一次长和宽。",
+        "mistake_hint": "别选 13，那是半圈而已，周长要乘 2。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": false,
@@ -1973,7 +2048,8 @@
           "correct_index": 1,
           "hint_emoji": "🟦"
         },
-        "explanation": "6 × 4 = 24（厘米）。",
+        "explanation": "正方形四条边一样长，周长 = 边长 × 4，所以 6 × 4 = 24 厘米。记窍门：正方形周长 = 边长 × 4。",
+        "mistake_hint": "别选 12，那是两条边的长度，四条边要乘 4。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": false,
@@ -1998,7 +2074,8 @@
           ],
           "correct_index": 0
         },
-        "explanation": "平均分成 4 份，每份是四分之一，写作 1/4。",
+        "explanation": "把一个物体平均分成 4 份，每份就是它的四分之一，写作 1/4。记窍门：分母是总份数，分子是取的份数。",
+        "mistake_hint": "注意听清是“四分之一”，不是“二分之一”或“三分之一”。",
         "audio_only": true,
         "hint_after_answer": true,
         "play_after_answer": true
@@ -2022,7 +2099,8 @@
           "correct_index": 0,
           "hint_emoji": "🍰"
         },
-        "explanation": "平均分成 2 份，每份是二分之一，写作 1/2。",
+        "explanation": "把蛋糕平均分成 2 份，每份是这个蛋糕的二分之一，写作 1/2。记窍门：平均分成几份，分母就是几。",
+        "mistake_hint": "别写成 2/1，分数是分子在上、分母在下。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": false,
@@ -2047,7 +2125,8 @@
           "correct_index": 0,
           "hint_emoji": "🍕"
         },
-        "explanation": "分子都是 1 时，分母越小每份越大，所以 1/3 > 1/5。",
+        "explanation": "分子都是 1，分母越小，每一份就越大：1/3 比 1/5 大。记窍门：分子相同，分母小的分数大。",
+        "mistake_hint": "容易以为 5 比 3 大就选 1/5，分母越大每份反而越小。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": false,
@@ -2072,7 +2151,8 @@
           "correct_index": 0,
           "hint_emoji": "📐"
         },
-        "explanation": "1 分米 = 10 厘米，10 厘米 > 9 厘米。",
+        "explanation": "先把 1 分米换算成 10 厘米，再比较：10 厘米 > 9 厘米，所以填 >。记窍门：单位不同先换算再比。",
+        "mistake_hint": "别直接比较 1 和 9，要先统一成厘米再比。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": false,

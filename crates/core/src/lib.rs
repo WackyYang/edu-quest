@@ -191,6 +191,48 @@ mod tests {
     }
 
     #[test]
+    fn every_question_has_teaching_explanation() {
+        let banks = [
+            include_str!("../../../assets/curriculum/g1_s1.json"),
+            include_str!("../../../assets/curriculum/g1_s2.json"),
+            include_str!("../../../assets/curriculum/g2_s1.json"),
+            include_str!("../../../assets/curriculum/g2_s2.json"),
+            include_str!("../../../assets/curriculum/g3_s1.json"),
+            include_str!("../../../assets/curriculum/g3_s2.json"),
+            include_str!("../../../assets/curriculum/g4_s1.json"),
+            include_str!("../../../assets/curriculum/g4_s2.json"),
+            include_str!("../../../assets/curriculum/g5_s1.json"),
+            include_str!("../../../assets/curriculum/g5_s2.json"),
+            include_str!("../../../assets/curriculum/g6_s1.json"),
+            include_str!("../../../assets/curriculum/g6_s2.json"),
+        ];
+        let mut count = 0usize;
+        for raw in banks {
+            let lessons = load_lessons_from_json(raw).expect("bank should parse cleanly");
+            for lesson in lessons {
+                for q in lesson.questions {
+                    let len = q.explanation.trim().chars().count();
+                    assert!(
+                        (40..=100).contains(&len),
+                        "题目 {} 的 explanation 长度 {} 字，不在 40–100 字之间",
+                        q.id,
+                        len
+                    );
+                    if let Some(hint) = q.mistake_hint.as_deref() {
+                        assert!(
+                            !hint.trim().is_empty() && hint.chars().count() <= 80,
+                            "题目 {} 的 mistake_hint 为空或过长",
+                            q.id
+                        );
+                    }
+                    count += 1;
+                }
+            }
+        }
+        assert_eq!(count, 960);
+    }
+
+    #[test]
     fn progress_stops_when_all_lessons_completed() {
         let raw = include_str!("../../../assets/curriculum/g1_s1.json");
         let lessons = load_lessons_from_json(raw).unwrap();
@@ -217,9 +259,18 @@ mod tests {
 
     #[test]
     fn optional_mistake_hint_defaults_to_none() {
+        let minimal = r#"[{"id":"l","subject":"english","grade":1,"semester":1,"title":"t","subtitle":"t","xp":1,"questions":[{"id":"q","node_id":"l","audio_only":false,"hint_after_answer":true,"play_after_answer":true,"payload":{"kind":"read_aloud","prompt":"读一读","target_text":"Hi"},"explanation":"这是一段用于测试可选字段的讲解，长度足够并且说明了答案和记忆小窍门，因此可以顺利解析。"}]}]"#;
+        let lessons = load_lessons_from_json(minimal).unwrap();
+        assert!(lessons[0].questions[0].mistake_hint.is_none());
+
         let raw = include_str!("../../../assets/curriculum/g1_s1.json");
         let lessons = load_lessons_from_json(raw).unwrap();
-        assert!(lessons[0].questions[0].mistake_hint.is_none());
-        assert!(!lessons[0].questions[0].explanation.trim().is_empty());
+        let q = &lessons[0].questions[0];
+        assert!(!q.explanation.trim().is_empty());
+        assert!(q
+            .mistake_hint
+            .as_deref()
+            .map(|hint| !hint.trim().is_empty())
+            .unwrap_or(false));
     }
 }

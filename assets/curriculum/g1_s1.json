@@ -41,7 +41,8 @@
           "answer_final": "a",
           "answer_tone": 1
         },
-        "explanation": "“八”读一声（阴平），声母是 b，韵母是 a，合起来是 bā。",
+        "explanation": "“八”读一声，声调平平的。声母 b 轻轻一碰，韵母 a 张开嘴巴，合起来就是 bā；记口诀：一声平平像直线。",
+        "mistake_hint": "容易漏标声调或在 b、a 之间标错位置，声调要标在 a 上。",
         "audio_key": "audio/py_01.mp3",
         "audio_only": true,
         "hint_after_answer": true,
@@ -65,7 +66,8 @@
           ],
           "correct_index": 2
         },
-        "explanation": "“马”是三声（上声），声调符号像一个小勾钩：mǎ。",
+        "explanation": "“马”读第三声，声音先降下去再升上来，像小马在跑坡。声母 m，韵母 a，声调记号像小勾，写成 mǎ。记口诀：三声拐弯像对勾。",
+        "mistake_hint": "容易和二声 má 混淆，想想小马跑下坡又上坡的弯。",
         "audio_key": "audio/py_02.mp3",
         "audio_only": false,
         "hint_after_answer": true,
@@ -105,7 +107,8 @@
           "answer_final": "a",
           "answer_tone": 4
         },
-        "explanation": "“大”读四声（去声），往下降落：d + à → dà。",
+        "explanation": "“大”读第四声，声音从高处一直往下落。声母 d，韵母 a，在 a 上标去声，合起来是 dà。记口诀：四声下降像跳水。",
+        "mistake_hint": "b 的圆圈在右，d 的圆圈在左，别把声母写反。",
         "audio_key": "audio/py_03.mp3",
         "audio_only": false,
         "hint_after_answer": true,
@@ -145,7 +148,8 @@
           "answer_final": "i",
           "answer_tone": 3
         },
-        "explanation": "“米”读 mǐ，注意声调标在 i 上时要把小圆点去掉。",
+        "explanation": "“米”读第三声 mǐ：声母 m，韵母 i。标调时 i 上的小圆点要去掉，变成戴帽子的 ǐ。记口诀：小 i 有礼貌，帽子一戴点就摘。",
+        "mistake_hint": "常见错误是写了 mǐ 还留着 i 的点，或者把声调标成二声。",
         "audio_key": "audio/py_04.mp3",
         "audio_only": false,
         "hint_after_answer": true,
@@ -170,7 +174,8 @@
           ],
           "correct_index": 1
         },
-        "explanation": "称呼叠词第二个字通常读轻声，所以“爸爸”读 bà ba。",
+        "explanation": "“爸爸”的“爸”本读第四声 bà，但叠词第二个字要读轻声，不标声调，所以写作 bà ba。记口诀：叠词第二字，轻轻带过读轻声。",
+        "mistake_hint": "很多同学会把两个“爸”都标成四声，记得后一个字读轻声。",
         "audio_key": "audio/py_05.mp3",
         "audio_only": false,
         "hint_after_answer": true,
@@ -210,7 +215,8 @@
           "answer_final": "u",
           "answer_tone": 4
         },
-        "explanation": "“兔”读四声 tù，声母是 t，韵母是 u。",
+        "explanation": "“兔”读第四声 tù，声母是 t，韵母是 u，去声标在 u 上。小兔蹦蹦跳，声音也从上往下落。记口诀：四声往下掉。",
+        "mistake_hint": "t 和 d 都是舌尖音，发 t 时要送气，别写成 dù。",
         "audio_key": "audio/py_06.mp3",
         "audio_only": false,
         "hint_after_answer": true,
@@ -239,7 +245,8 @@
           ],
           "correct_index": 0
         },
-        "explanation": "听到的是 bā（八），声母 b，韵母 a，一声。"
+        "explanation": "听到的是 bā（八）：声母 b，韵母 a，一声平平。pā 送气更强，mǎ 是三声，dā 声母不同。记口诀：b 不送气，p 要送气。",
+        "mistake_hint": "b 和 p 容易听混，把手放嘴前，b 吹不动纸，p 能吹动。"
       },
       {
         "id": "py_14",
@@ -257,7 +264,8 @@
           "target_text": "爸爸",
           "min_score": 60
         },
-        "explanation": "爸爸读 bà ba，第二个“爸”读轻声。",
+        "explanation": "跟读“爸爸”读 bà ba：第一个“爸”读第四声，第二个“爸”读轻声，又轻又短。记口诀：叠词后一个字读轻声，像轻轻带过。",
+        "mistake_hint": "容易把两个“爸”都读得很重，第二个字要轻短。",
         "prompt_audio_key": "audio/prompt/py_14.mp3"
       },
       {
@@ -297,7 +305,8 @@
           "answer_final": "i",
           "answer_tone": 1
         },
-        "explanation": "“七”读一声（阴平），声母是 q，韵母是 i，合起来是 qī。",
+        "explanation": "“七”读一声 qī，声母是 q，韵母是 i，一声横线标在 i 上，同时去掉 i 的小点。记口诀：小 i 标调去点，一声平平。",
+        "mistake_hint": "q、j、x 都能和 i 相拼，注意声母读起来是 q 不是 j。",
         "prompt_audio_key": "audio/prompt/py_17.mp3"
       },
       {
@@ -321,7 +330,8 @@
           ],
           "correct_index": 0
         },
-        "explanation": "“五”读三声（上声），拼音是 wǔ。",
+        "explanation": "“五”读第三声 wǔ：w 是声母，u 是韵母，三声先降后升，标作 wǔ。记口诀：三声像小勾，先下再上。",
+        "mistake_hint": "容易写成二声 wú 或四声 wù，读“一二三四五”找找感觉。",
         "prompt_audio_key": "audio/prompt/py_18.mp3"
       }
     ]
@@ -353,7 +363,8 @@
           ],
           "correct_index": 1
         },
-        "explanation": "“日”最初就像画了一个圆圆的太阳，中间有一点代表光芒。",
+        "explanation": "“日”是象形字，古时候画的是一个圆圆的太阳，中间一点表示太阳的光。后来慢慢变成方方的“日”。记窍门：看到圆太阳就想到“日”。",
+        "mistake_hint": "“曰”比“日”扁胖，别把太阳和说话搞混。",
         "audio_key": "audio/zh_01.mp3",
         "audio_only": false,
         "hint_after_answer": true,
@@ -380,7 +391,8 @@
             2
           ]
         },
-        "explanation": "正确诗句是：“白毛浮绿水，红掌拨清波。”",
+        "explanation": "这是《咏鹅》中的诗句：“白毛浮绿水，红掌拨清波。”先写雪白的羽毛浮在绿水上，写的是鹅在水面游的样子。记窍门：先白毛后绿水，先颜色再动作。",
+        "mistake_hint": "别把“浮”放到“绿水”后面，句子要按先事物后动作来排。",
         "audio_key": "audio/zh_02.mp3",
         "audio_only": false,
         "hint_after_answer": true,
@@ -404,7 +416,8 @@
           ],
           "correct_index": 1
         },
-        "explanation": "带有“氵（三点水）”的字大多和水有关，比如江、河、海、洗。",
+        "explanation": "江、河、海都带“氵”，叫三点水。三点水就像三滴小水珠，带这个偏旁的字大多和水有关，比如河、海、洗。记窍门：看到三点水，想想水边的事物。",
+        "mistake_hint": "别选成木字旁，江河和海和树木没有关系。",
         "audio_key": "audio/zh_03.mp3",
         "audio_only": false,
         "hint_after_answer": true,
@@ -428,7 +441,8 @@
           ],
           "correct_index": 1
         },
-        "explanation": "大和小相反，多和少相反，长和短相反，上和下相反。",
+        "explanation": "“大”和“小”意思相反，是一对反义词。可以比一比：大象大，蚂蚁小；大树大，小草小。记窍门：反义词要找意思正好相反的词。",
+        "mistake_hint": "“多”的反义词是“少”，“长”的反义词是“短”，别张冠李戴。",
         "audio_key": "audio/zh_04.mp3",
         "audio_only": false,
         "hint_after_answer": true,
@@ -453,7 +467,8 @@
           ],
           "correct_index": 1
         },
-        "explanation": "体型较大的牲畜常用“头”，比如一头牛、一头大象。",
+        "explanation": "量词“头”常用来数体型比较大的牲畜，比如一头牛、一头大象。小小的动物常用“只”。记窍门：大牛用“头”，小鸟用“只”。",
+        "mistake_hint": "很多同学见动物就用“只”，牛、象这类大牲畜用“头”。",
         "audio_key": "audio/zh_05.mp3",
         "audio_only": false,
         "hint_after_answer": true,
@@ -478,7 +493,8 @@
             0
           ]
         },
-        "explanation": "《静夜思》前两句是：“床前明月光，疑是地上霜。”",
+        "explanation": "《静夜思》开头是“床前明月光，疑是地上霜”。先写床前洒满月光，再写好像地上落了霜。记窍门：先有“床前”，才有看到的“明月光”。",
+        "mistake_hint": "别把顺序颠倒，诗句先说地点，再说看到的月光。",
         "audio_key": "audio/zh_06.mp3",
         "audio_only": false,
         "hint_after_answer": true,
@@ -507,7 +523,8 @@
           ],
           "correct_index": 0
         },
-        "explanation": "听到的是“日”，太阳的“日”。"
+        "explanation": "听到的是“日”，太阳的“日”。它和“目”长得很像：“日”中间一横，像太阳；“目”中间两横，像眼睛。记窍门：太阳一个，眼睛两只。",
+        "mistake_hint": "“日”和“目”容易听混写混，记住日字中间只有一横。"
       },
       {
         "id": "zh_15",
@@ -530,7 +547,8 @@
           ],
           "correct_index": 0
         },
-        "explanation": "“月”像弯弯的月牙，表示月亮。",
+        "explanation": "“月”是象形字，古时候画的就是一弯月牙，弯弯的像小船。后来字形变方，就成了今天的“月”。记窍门：看到弯弯的月牙，就想到“月”字。",
+        "mistake_hint": "别把“月”和“日”混在一起，月牙细长，太阳圆圆。",
         "prompt_audio_key": "audio/prompt/zh_15.mp3"
       },
       {
@@ -554,7 +572,8 @@
           ],
           "correct_index": 0
         },
-        "explanation": "“人、口、手”都是表示人体的字。",
+        "explanation": "“人、口、手”都是我们身体上的：人是整个人，口是嘴巴，手会拿东西。所以这组字大多和人体的部位有关。记窍门：想一想这些字指的东西长在哪里。",
+        "mistake_hint": "别选“植物”，这三个字和花草树木没有直接关系。",
         "prompt_audio_key": "audio/prompt/zh_16.mp3"
       },
       {
@@ -579,7 +598,8 @@
             0
           ]
         },
-        "explanation": "《咏鹅》原句是“曲项向天歌”，写鹅伸长脖子朝着天空叫。",
+        "explanation": "《咏鹅》原句“曲项向天歌”，写白鹅弯着脖子，昂起头朝着天空唱歌。先写样子“曲项”，再写动作“向天歌”。记窍门：按观察顺序排，先样子后动作。",
+        "mistake_hint": "不要把“向天歌”排前面，要先说鹅的脖子，再说它唱歌。",
         "prompt_audio_key": "audio/prompt/zh_17.mp3"
       }
     ]
@@ -611,7 +631,8 @@
           ],
           "correct_index": 1
         },
-        "explanation": "apple 是“苹果”，banana 是“香蕉”，orange 是“橙子”。",
+        "explanation": "apple 是苹果，香蕉是 banana，橙子是 orange，书是 book。记窍门：apple 以 a 开头，读起来圆圆的，像红苹果。",
+        "mistake_hint": "orange 既是橙子也是橙色，别和 apple 记混。",
         "audio_key": "audio/en_01.mp3",
         "audio_only": false,
         "hint_after_answer": true,
@@ -640,7 +661,8 @@
             0
           ]
         },
-        "explanation": "英文顺序是：I（我）+ like（喜欢）+ red（红色的）+ apples（苹果）。",
+        "explanation": "句子按“谁 + 做什么 + 什么样的 + 什么”排：I（我）+ like（喜欢）+ red（红色的）+ apples（苹果）。记窍门：英语先说我喜欢，再说什么东西。",
+        "mistake_hint": "别把 red 放到 apples 后面，颜色词要放在名词前面。",
         "audio_key": "audio/en_02.mp3",
         "audio_only": false,
         "hint_after_answer": true,
@@ -665,7 +687,8 @@
           ],
           "correct_index": 1
         },
-        "explanation": "Good morning! 是“早上好！”，Good night! 是“晚安！”。",
+        "explanation": "早上见到老师要说 Good morning!（早上好！）。Good night! 是晚上睡觉前说的“晚安”，Goodbye! 是再见。记窍门：早上见面说 morning。",
+        "mistake_hint": "Good night 是睡前道别，早上要用 Good morning。",
         "audio_key": "audio/en_03.mp3",
         "audio_only": false,
         "hint_after_answer": true,
@@ -690,7 +713,8 @@
           ],
           "correct_index": 2
         },
-        "explanation": "yellow 是黄色，blue 是蓝色，green 是绿色，black 是黑色。",
+        "explanation": "yellow 是黄色，blue 是蓝色，green 是绿色，black 是黑色。记窍门：yellow 里有两个 l，像两条弯弯的黄色香蕉。",
+        "mistake_hint": "blue 和 green 都是颜色词，别和 yellow 混了。",
         "audio_key": "audio/en_04.mp3",
         "audio_only": false,
         "hint_after_answer": true,
@@ -715,7 +739,8 @@
           ],
           "correct_index": 0
         },
-        "explanation": "表示感谢说 Thank you!（谢谢你！）。",
+        "explanation": "别人帮你捡起铅笔，要表示感谢，用 Thank you!（谢谢你！）。Sorry! 是道歉，Hello! 是打招呼。记窍门：别人帮忙就说 thank you。",
+        "mistake_hint": "别人说谢谢你，你该回答 You are welcome，别回答 Sorry。",
         "audio_key": "audio/en_05.mp3",
         "audio_only": false,
         "hint_after_answer": true,
@@ -744,7 +769,8 @@
             0
           ]
         },
-        "explanation": "The sky（天空）+ is（是）+ blue（蓝色的）。",
+        "explanation": "英语句子先说“谁”，再说“是什么样”：The sky（天空）+ is（是）+ blue（蓝色的）。记窍门：主语放在最前，is 跟着主语走。",
+        "mistake_hint": "别按中文说成 sky is the blue，The 要放在最前面。",
         "audio_key": "audio/en_06.mp3",
         "audio_only": false,
         "hint_after_answer": true,
@@ -773,7 +799,8 @@
           ],
           "correct_index": 1
         },
-        "explanation": "听到的是 apple（苹果），banana 是香蕉，orange 是橙子，pear 是梨。"
+        "explanation": "听到的是 apple（苹果）。banana 是香蕉，orange 是橙子，pear 是梨。记窍门：apple 开头的 a 音短促，和 banana 的 b 不一样。",
+        "mistake_hint": "apple 和 pear 都以辅音开头，多听 /æp/ 的开头辨一辨。"
       },
       {
         "id": "en_14",
@@ -791,7 +818,8 @@
           "target_text": "Good morning!",
           "min_score": 60
         },
-        "explanation": "Good morning! 是早上见面时的问候语，注意 morning 的发音。",
+        "explanation": "Good morning! 是早上见面时的问候语，意思是“早上好！”。读的时候 Good 的 d 轻轻带过，morning 重音在前。记窍门：早上见面，先说 Good morning。",
+        "mistake_hint": "别读成 Good night，night 是晚上睡觉前说的。",
         "prompt_audio_key": "audio/prompt/en_14.mp3"
       },
       {
@@ -815,7 +843,8 @@
           ],
           "correct_index": 0
         },
-        "explanation": "red 的意思是“红色”。",
+        "explanation": "red 的意思是“红色”，blue 是蓝色，green 是绿色，yellow 是黄色。记窍门：red 短小好记，像红红的小苹果。",
+        "mistake_hint": "red 和 read 拼法像但意思不同，red 是颜色红色。",
         "prompt_audio_key": "audio/prompt/en_17.mp3"
       },
       {
@@ -839,7 +868,8 @@
           ],
           "correct_index": 0
         },
-        "explanation": "You are welcome! 的意思是“不客气！”。",
+        "explanation": "别人说 Thank you!（谢谢你！），你回答 You are welcome!（不客气！）。Good night 是晚安，Goodbye 是再见。记窍门：谢谢后面接不客气。",
+        "mistake_hint": "别回答成 Thank you，那样会变成“谢谢我自己”。",
         "prompt_audio_key": "audio/prompt/en_18.mp3"
       }
     ]
@@ -877,7 +907,8 @@
           ],
           "answer": 5
         },
-        "explanation": "3 + 2 = 5，从 3 往后数 2 下：4、5！",
+        "explanation": "左边 3 个苹果，右边 2 个苹果，合起来从 3 往后数两下：4、5，所以 3 + 2 = 5。记窍门：加法往后数，数几下就是加几。",
+        "mistake_hint": "数的时候别把 3 自己漏掉，要从 3 的后面开始数。",
         "audio_key": "audio/ma_01.mp3",
         "audio_only": false,
         "hint_after_answer": true,
@@ -908,7 +939,8 @@
           ],
           "answer": 4
         },
-        "explanation": "7 - 3 = 4，还剩下 4 颗星星。",
+        "explanation": "原来 7 颗星，送走 3 颗就是从 7 往前倒着数三下：6、5、4，还剩 4 颗，所以 7 - 3 = 4。记窍门：减法往前退，数到停下的数就是剩下的。",
+        "mistake_hint": "倒着数时别把原来的 7 算进剩下的数里。",
         "audio_key": "audio/ma_02.mp3",
         "audio_only": false,
         "hint_after_answer": true,
@@ -939,7 +971,8 @@
             "rightCount": 4
           }
         },
-        "explanation": "4 + 4 = 8，2 + 6 也等于 8！其他分别是 7、7、9。",
+        "explanation": "4 + 4 = 8；3 + 4 = 7，2 + 6 = 8，9 - 2 = 7，5 + 4 = 9。只有 2 + 6 也等于 8。记窍门：先算出原式结果，再逐个比一比。",
+        "mistake_hint": "记得把每个选项都算一遍，别只看一个觉得像就选。",
         "audio_key": "audio/ma_03.mp3",
         "audio_only": false,
         "hint_after_answer": true,
@@ -970,7 +1003,8 @@
           ],
           "answer": 9
         },
-        "explanation": "5 + 4 = 9，一共有 9 只小鸭子。",
+        "explanation": "池塘左边 5 只小鸭，右边 4 只，合起来从 5 往后数四下：6、7、8、9，所以 5 + 4 = 9。记窍门：大数记心里，小数往后数。",
+        "mistake_hint": "从 5 开始往后数，别从 6 才开始数而少算一只。",
         "audio_key": "audio/ma_04.mp3",
         "audio_only": false,
         "hint_after_answer": true,
@@ -1000,7 +1034,8 @@
             "rightCount": 5
           }
         },
-        "explanation": "记住口诀“大口朝大数，尖尖朝小数”，8 比 5 大，填 > 。",
+        "explanation": "8 比 5 大，所以填大于号“>”。口诀：“大口朝大数，尖尖朝小数”，8 那边开口大，对着 8。记窍门：读一读“8 大于 5”，开口自然朝 8。",
+        "mistake_hint": "容易把 > 写成 <，记住开口大的永远朝大数。",
         "audio_key": "audio/ma_05.mp3",
         "audio_only": false,
         "hint_after_answer": true,
@@ -1031,7 +1066,8 @@
           ],
           "answer": 4
         },
-        "explanation": "6 + 4 = 10，所以 10 - 6 = 4！",
+        "explanation": "因为 6 和 4 组成 10，所以 10 颗草莓吃掉 6 颗，还剩 4 颗。记窍门：减法可以想成凑十的好朋友，6 的好朋友是 4。",
+        "mistake_hint": "别算成 6，吃掉的数量要减掉，不是剩下的数量。",
         "audio_key": "audio/ma_06.mp3",
         "audio_only": false,
         "hint_after_answer": true,
@@ -1060,7 +1096,8 @@
           ],
           "correct_index": 1
         },
-        "explanation": "3 加 2 等于 5。"
+        "explanation": "听到的是 3 加 2，从 3 往后数两下：4、5，所以答案是 5。记窍门：听到“加”就往后数，听到“减”就往前数。",
+        "mistake_hint": "听清是加还是减，加法变成减法结果就错了。"
       },
       {
         "id": "ma_15",
@@ -1090,7 +1127,8 @@
             "rightCount": 3
           }
         },
-        "explanation": "4 + 3 = 7，一共有 7 根香蕉。",
+        "explanation": "盘子里有 4 根，又放进 3 根，合起来是 4 + 3。从 4 往后数三下：5、6、7，所以一共有 7 根。记窍门：“又放进”表示增加，用加法。",
+        "mistake_hint": "“又放进”别理解成拿走，不然会算成 4 - 3。",
         "prompt_audio_key": "audio/prompt/ma_15.mp3"
       },
       {
@@ -1121,7 +1159,8 @@
             "rightCount": 3
           }
         },
-        "explanation": "8 - 3 = 5，还剩 5 个气球。",
+        "explanation": "有 8 个气球，飞走 3 个，从 8 往前倒着数三下：7、6、5，还剩 5 个。记窍门：“飞走、去掉”用减法。",
+        "mistake_hint": "倒着数三下别数错，飞走 3 个就减 3。",
         "prompt_audio_key": "audio/prompt/ma_16.mp3"
       },
       {
@@ -1152,7 +1191,8 @@
           ],
           "correct_index": 1
         },
-        "explanation": "3 和 5 合起来是 8。",
+        "explanation": "3 和 5 合起来是 8。可以数手指：先伸 3 根，再伸 5 根，一共 8 根。记窍门：记住 3 和 5 是一对凑成 8 的好朋友。",
+        "mistake_hint": "3 + 5 和 5 + 3 结果一样都是 8，别算成 9。",
         "prompt_audio_key": "audio/prompt/ma_17.mp3"
       }
     ]
@@ -1199,7 +1239,8 @@
           "answer_final": "e",
           "answer_tone": 1
         },
-        "explanation": "“歌”读一声 gē，声母是 g，韵母是 e。",
+        "explanation": "“歌”读一声 gē：声母 g，韵母 e，一声的横线标在 e 上。唱歌的声音长长的平平的，正好是一声。记窍门：一声平平像一条直路。",
+        "mistake_hint": "g 和 k 容易混，发 g 时嘴唇不送气，比 k 轻。",
         "audio_key": "audio/py_07.mp3",
         "audio_only": false,
         "hint_after_answer": true,
@@ -1239,7 +1280,8 @@
           "answer_final": "u",
           "answer_tone": 3
         },
-        "explanation": "“苦”读三声 kǔ，声母 k 发音时要送气。",
+        "explanation": "“苦”读三声 kǔ：声母 k，韵母 u，声调先降后升，标成 kǔ。发 k 时要有气流送出来。记窍门：三声拐个弯，先低后高。",
+        "mistake_hint": "k 和 g 容易混，把手放嘴前，k 送出的气更多。",
         "audio_key": "audio/py_08.mp3",
         "audio_only": false,
         "hint_after_answer": true,
@@ -1279,7 +1321,8 @@
           "answer_final": "e",
           "answer_tone": 2
         },
-        "explanation": "“河”读二声（阳平）hé，声调往上扬。",
+        "explanation": "“河”读二声 hé：声母 h，韵母 e，声调往上扬，标成 hé。二声像爬上小山坡。记窍门：二声往上扬，像问“什么”的语气。",
+        "mistake_hint": "hé 是二声，别标成三声 hě，读音要往上升。",
         "audio_key": "audio/py_09.mp3",
         "audio_only": false,
         "hint_after_answer": true,
@@ -1304,7 +1347,8 @@
           ],
           "correct_index": 1
         },
-        "explanation": "“山”读 shān（翘舌），“三”才读 sān（平舌）。",
+        "explanation": "“山”读 shān，声母是翘舌音 sh，不是平舌音 s。发 sh 时舌尖要翘起来。记窍门：翘舌 sh 像“狮子”，平舌 s 像“蚕丝”。",
+        "mistake_hint": "平翘舌最容易混，“三”读 sān，“山”读 shān。",
         "audio_key": "audio/py_10.mp3",
         "audio_only": false,
         "hint_after_answer": true,
@@ -1329,7 +1373,8 @@
           ],
           "correct_index": 2
         },
-        "explanation": "zhi, chi, shi, ri, zi, ci, si, yi, wu, yu 等都是整体认读音节，直接读出不拼读。",
+        "explanation": "yu 是整体认读音节，要一口读出来，不用拼。整体认读音节有 zhi、chi、shi、ri、zi、ci、si、yi、wu、yu 等。记窍门：整体认读音节直接喊出来。",
+        "mistake_hint": "ba、ma、ge 都是要拼的两拼音节，别选它们。",
         "audio_key": "audio/py_11.mp3",
         "audio_only": false,
         "hint_after_answer": true,
@@ -1354,7 +1399,8 @@
           ],
           "correct_index": 1
         },
-        "explanation": "有 a 不放过！三拼音节 huā 声调标在 a 上。",
+        "explanation": "“花”读 huā，是 h-u-ā 组成的三拼音节。口诀“有 a 不放过”，声调要标在 a 上。记窍门：三拼音节中间有个介母 u。",
+        "mistake_hint": "别把声调标在 u 上，有 a 时标调一定找 a。",
         "audio_key": "audio/py_12.mp3",
         "audio_only": false,
         "hint_after_answer": true,
@@ -1383,7 +1429,8 @@
           ],
           "correct_index": 0
         },
-        "explanation": "听到的是 shān（山），声母 sh 是翘舌音。"
+        "explanation": "听到的是 shān（山），声母是翘舌音 sh，韵母 an，一声。sān 是平舌的“三”，shāng 韵母不同。记窍门：翘舌 sh 时舌尖往上翘。",
+        "mistake_hint": "听“山”和“三”先分平翘舌，sh 翘舌，s 平舌。"
       },
       {
         "id": "py_16",
@@ -1401,7 +1448,8 @@
           "target_text": "花朵",
           "min_score": 60
         },
-        "explanation": "花朵读 huā duǒ，huā 是三拼音节。",
+        "explanation": "跟读“花朵”读 huā duǒ：huā 是三拼音节 h-u-ā，声调标在 a 上；duǒ 是三声，读时拐个弯。记窍门：三拼音节别漏掉中间的 u。",
+        "mistake_hint": "huā 容易读成两拼音节 ha，中间的 u 要滑过去。",
         "prompt_audio_key": "audio/prompt/py_16.mp3"
       },
       {
@@ -1440,7 +1488,8 @@
           "answer_final": "u",
           "answer_tone": 3
         },
-        "explanation": "“虎”读三声，声母 h，韵母 u，合起来是 hǔ。",
+        "explanation": "“虎”读三声 hǔ：声母 h，韵母 u，标调后写作 hǔ。三声先降后升，像老虎轻轻吼了一声。记窍门：声调标在唯一的韵母 u 上。",
+        "mistake_hint": "别把 h 和 g 搞混，h 发音时喉咙送气。",
         "prompt_audio_key": "audio/prompt/py_19.mp3"
       },
       {
@@ -1479,7 +1528,8 @@
           "answer_final": "u",
           "answer_tone": 1
         },
-        "explanation": "“哭”读一声，声母 k，韵母 u，合起来是 kū。",
+        "explanation": "“哭”读一声 kū：声母 k，韵母 u，一声的横线标在 u 上。一声平平的，像哭声拖得长长的。记窍门：一声平又长。",
+        "mistake_hint": "kū 是一声，别读成三声 kǔ，那是“苦”。",
         "prompt_audio_key": "audio/prompt/py_20.mp3"
       }
     ]
@@ -1511,7 +1561,8 @@
           ],
           "correct_index": 1
         },
-        "explanation": "这些字都带“木字旁”，和树木、木材有关。",
+        "explanation": "“树、林、桃、桥”都带木字旁。“林”是两棵树，“桥”是木头搭的，都离不开树木、木材。记窍门：看到木字旁，就想树木木头。",
+        "mistake_hint": "别把它当成草字头，草字头是“艹”，长得更扁更宽。",
         "audio_key": "audio/zh_07.mp3",
         "audio_only": false,
         "hint_after_answer": true,
@@ -1538,7 +1589,8 @@
             0
           ]
         },
-        "explanation": "“我爱我的祖国。”主谓宾顺序非常清晰！",
+        "explanation": "把词块按“谁 + 做什么 + 什么”排：我爱（谁爱）+ 我的（是谁的）+ 祖国。连起来就是“我爱我的祖国”。记窍门：先说“我”，再说爱，最后说祖国。",
+        "mistake_hint": "别排成“我的祖国我爱”，句子要按主谓宾顺序说通顺。",
         "audio_key": "audio/zh_08.mp3",
         "audio_only": false,
         "hint_after_answer": true,
@@ -1562,7 +1614,8 @@
           ],
           "correct_index": 1
         },
-        "explanation": "黑对白，高对矮，来对去，开对关。",
+        "explanation": "“黑”和“白”是意思相反的一对反义词，就像白天和黑夜。高对矮，来对去，开对关也是这样。记窍门：反义词就是意思相反。",
+        "mistake_hint": "“红、蓝”是颜色，但不是黑的反义词，“亮”也不是。",
         "audio_key": "audio/zh_09.mp3",
         "audio_only": false,
         "hint_after_answer": true,
@@ -1587,7 +1640,8 @@
           ],
           "correct_index": 1
         },
-        "explanation": "书本通常用“本”作量词：一本书、一本画册。",
+        "explanation": "书常用“本”来数：一本书、一本画册、一本故事书。朵数花，条数长东西，座数房子。记窍门：厚厚的书用“本”来数。",
+        "mistake_hint": "别用“只”“条”来数书，书本固定的量词是“本”。",
         "audio_key": "audio/zh_10.mp3",
         "audio_only": false,
         "hint_after_answer": true,
@@ -1614,7 +1668,8 @@
             0
           ]
         },
-        "explanation": "谁（小鱼）+ 在哪里（在水里）+ 做什么（游）。",
+        "explanation": "先说“谁”——小鱼，再说“在哪里”——在水里，最后说“做什么”——游。连起来就是“小鱼在水里游”。记窍门：句子顺序是谁、在哪里、做什么。",
+        "mistake_hint": "别把“游”放前面，“游小鱼”说不通。",
         "audio_key": "audio/zh_11.mp3",
         "audio_only": false,
         "hint_after_answer": true,
@@ -1639,7 +1694,8 @@
           ],
           "correct_index": 1
         },
-        "explanation": "太阳和月亮都在一起，非常明亮，就是“明”！",
+        "explanation": "“日”和“月”合在一起就是“明”。太阳和月亮都会发光，放在一起就更亮了。记窍门：日月同框，就是明亮。",
+        "mistake_hint": "“早”是日加十，“星”是日加生，别把“明”的右边记成别的。",
         "audio_key": "audio/zh_12.mp3",
         "audio_only": false,
         "hint_after_answer": true,
@@ -1668,7 +1724,8 @@
           ],
           "correct_index": 0
         },
-        "explanation": "听到的是“明”，日字旁加月。"
+        "explanation": "听到的是“明”：左边日字旁，右边是“月”，日月合起来就是“明”。朋是两个月，晴是日字旁加青。记窍门：日 + 月 = 明。",
+        "mistake_hint": "“明”和“朋”容易看错，“朋”是两个月并排，“明”是日加月。"
       },
       {
         "id": "zh_18",
@@ -1691,7 +1748,8 @@
           ],
           "correct_index": 1
         },
-        "explanation": "夏天是四季中最热的季节。",
+        "explanation": "四季里夏天最热：知了叫、吃西瓜、穿短袖；冬天最冷，要戴帽穿棉衣。记窍门：夏天热得冒汗，冬天冷得发抖。",
+        "mistake_hint": "别把“秋天”当最热，秋天凉丝丝的，是丰收的季节。",
         "prompt_audio_key": "audio/prompt/zh_18.mp3"
       },
       {
@@ -1715,7 +1773,8 @@
           ],
           "correct_index": 0
         },
-        "explanation": "“上”和“下”是一对反义词。",
+        "explanation": "“上”和“下”是一对反义词：楼梯上面是上，楼梯下面是下。记窍门：上和下一个在上一个在下，正好相反。",
+        "mistake_hint": "“高”的反义词是“低”或“矮”，不是“下”。",
         "prompt_audio_key": "audio/prompt/zh_19.mp3"
       },
       {
@@ -1744,7 +1803,8 @@
             2
           ]
         },
-        "explanation": "连起来是“小鸟在树上唱歌”。",
+        "explanation": "先说“谁”——小鸟，再说“在哪里”——在树上，最后说“做什么”——唱歌。连起来是“小鸟在树上唱歌”。记窍门：句子顺序是谁、在哪里、做什么。",
+        "mistake_hint": "别排成“小鸟唱歌在树上”，“在树上”要紧跟“小鸟”后面。",
         "prompt_audio_key": "audio/prompt/zh_20.mp3"
       }
     ]
@@ -1776,7 +1836,8 @@
           ],
           "correct_index": 1
         },
-        "explanation": "cat 是小猫，dog 是小狗，bird 是小鸟，fish 是鱼。",
+        "explanation": "cat 是小猫，dog 是小狗，bird 是小鸟，fish 是鱼。记窍门：cat 里的 c 像小猫蜷着身子，喵喵叫的就是 cat。",
+        "mistake_hint": "dog 是小狗，cat 是小猫，别把两种动物换过来。",
         "audio_key": "audio/en_07.mp3",
         "audio_only": false,
         "hint_after_answer": true,
@@ -1801,7 +1862,8 @@
           ],
           "correct_index": 2
         },
-        "explanation": "one(1), two(2), three(3), four(4), five(5)！",
+        "explanation": "英语数字 one(1)、two(2)、three(3)、four(4)、five(5)，所以 five 是 5。记窍门：five 里有 f，像伸开五根手指。",
+        "mistake_hint": "four 在 five 前面，别把 four 当成 5。",
         "audio_key": "audio/en_08.mp3",
         "audio_only": false,
         "hint_after_answer": true,
@@ -1830,7 +1892,8 @@
             0
           ]
         },
-        "explanation": "It is（它是）+ a cute dog（一只可爱的小狗）。",
+        "explanation": "英语句子顺序：It（它）+ is（是）+ a cute（一只可爱的）+ dog（小狗）。a 放在形容词前面。记窍门：先主语、再 is、最后说是什么。",
+        "mistake_hint": "别把 a 放到 cute 后面，a 要放在 a cute dog 的最前面。",
         "audio_key": "audio/en_09.mp3",
         "audio_only": false,
         "hint_after_answer": true,
@@ -1855,7 +1918,8 @@
           ],
           "correct_index": 1
         },
-        "explanation": "book 是书，pencil 是铅笔，ruler 是尺子，eraser 是橡皮。",
+        "explanation": "book 是书，pencil 是铅笔，ruler 是尺子，eraser 是橡皮。记窍门：book 里两个 o 像两只圆眼睛，正盯着书看。",
+        "mistake_hint": "pencil 是铅笔，别和 book 记反了。",
         "audio_key": "audio/en_10.mp3",
         "audio_only": false,
         "hint_after_answer": true,
@@ -1879,7 +1943,8 @@
           ],
           "correct_index": 0
         },
-        "explanation": "How are you?（你好吗？）常用 I am fine, thank you!（我很好，谢谢！）回答。",
+        "explanation": "How are you? 是问“你好吗？”，最常见的回答是 I am fine, thank you!（我很好，谢谢！）。记窍门：别人问你好不好，先说我很好。",
+        "mistake_hint": "别回答 Goodbye，Goodbye 是再见，不是回答“你好吗”。",
         "audio_key": "audio/en_11.mp3",
         "audio_only": false,
         "hint_after_answer": true,
@@ -1904,7 +1969,8 @@
           ],
           "correct_index": 3
         },
-        "explanation": "2 + 8 = 10，英文 10 是 ten！",
+        "explanation": "2 + 8 = 10，英语 10 读作 ten。nine 是 9，eight 是 8，seven 是 7。记窍门：ten 和中文“十”一样短促好记。",
+        "mistake_hint": "nine 是 9，ten 是 10，别把 nine 当成 10。",
         "audio_key": "audio/en_12.mp3",
         "audio_only": false,
         "hint_after_answer": true,
@@ -1933,7 +1999,8 @@
           ],
           "correct_index": 2
         },
-        "explanation": "听到的是 cat（小猫），dog 是小狗，bird 是小鸟，fish 是鱼。"
+        "explanation": "听到的是 cat（小猫）。dog 是小狗，bird 是小鸟，fish 是鱼。记窍门：cat 的 c 发 /k/，开头轻而短。",
+        "mistake_hint": "cat 和 dog 都是小动物，听清开头 /k/ 和 /d/ 的区别。"
       },
       {
         "id": "en_16",
@@ -1951,7 +2018,8 @@
           "target_text": "It is a cute dog.",
           "min_score": 60
         },
-        "explanation": "It is a cute dog. 意思是“它是一只可爱的小狗”，cute 读 /kjuːt/。",
+        "explanation": "跟读 It is a cute dog. 意思是“它是一只可爱的小狗”。cute 读 /kjuːt/，dog 读 /dɔːɡ/，句末用降调。记窍门：cute 里的 u 读“优”。",
+        "mistake_hint": "别把 It is 读成 It's，句子写的是分开的 It is。",
         "prompt_audio_key": "audio/prompt/en_16.mp3"
       },
       {
@@ -1975,7 +2043,8 @@
           ],
           "correct_index": 1
         },
-        "explanation": "dog 的意思是“小狗”。",
+        "explanation": "dog 的意思是“小狗”，duck 是鸭子，cat 是小猫，fish 是鱼。记窍门：dog 读起来像“道格”，是汪汪叫的小狗。",
+        "mistake_hint": "duck 和 dog 都以 d 开头，中间是 o 的是小狗。",
         "prompt_audio_key": "audio/prompt/en_19.mp3"
       },
       {
@@ -1999,7 +2068,8 @@
           ],
           "correct_index": 2
         },
-        "explanation": "eight 表示数字 8。",
+        "explanation": "英语数字 eight 表示 8，它排在 seven(7) 的后面、nine(9) 的前面。记窍门：eight 里的 gh 不发音，读起来像“埃特”。",
+        "mistake_hint": "eight 是 8，别和 nine(9) 记混，七上八下要记牢。",
         "prompt_audio_key": "audio/prompt/en_20.mp3"
       }
     ]
@@ -2037,7 +2107,8 @@
             "rightCount": 4
           }
         },
-        "explanation": "把 4 拆成 1 和 3：先算 9 + 1 = 10，再算 10 + 3 = 13！",
+        "explanation": "把 4 拆成 1 和 3：先算 9 + 1 = 10，再算 10 + 3 = 13。记窍门：看到 9 就想 1，凑成 10 更好算。",
+        "mistake_hint": "别把 4 拆成 2 和 2，9 只差 1 就凑成 10，要拆出 1。",
         "audio_key": "audio/ma_07.mp3",
         "audio_only": false,
         "hint_after_answer": true,
@@ -2074,7 +2145,8 @@
             ]
           }
         },
-        "explanation": "这是双数规律，每个数比前一个多 2：8 + 2 = 10！",
+        "explanation": "2、4、6、8 是双数，每次都比前一个多 2，所以 8 后面是 8 + 2 = 10。记窍门：双数一个一个数：2、4、6、8、10。",
+        "mistake_hint": "别只加 1，这个规律是每次加 2。",
         "audio_key": "audio/ma_08.mp3",
         "audio_only": false,
         "hint_after_answer": true,
@@ -2105,7 +2177,8 @@
             "rightCount": 5
           }
         },
-        "explanation": "8 + 2 = 10，10 + 3 = 13。",
+        "explanation": "把 5 拆成 2 和 3：先算 8 + 2 = 10，再算 10 + 3 = 13。记窍门：8 缺 2 凑成 10，所以从 5 里拿出 2。",
+        "mistake_hint": "别把 8 拆开，拆小数 5 更方便凑成 10。",
         "audio_key": "audio/ma_09.mp3",
         "audio_only": false,
         "hint_after_answer": true,
@@ -2136,7 +2209,8 @@
           ],
           "answer": 12
         },
-        "explanation": "6 + 6 = 12，一共 12 支铅笔。",
+        "explanation": "小明 6 支，小红 6 支，合起来就是 6 + 6。两个 6 相加等于 12。记窍门：6 + 6 记成“六六十二”。",
+        "mistake_hint": "别算成 6 + 6 = 6，两个人都有铅笔，要加起来。",
         "audio_key": "audio/ma_10.mp3",
         "audio_only": false,
         "hint_after_answer": true,
@@ -2167,7 +2241,8 @@
             "rightCount": 5
           }
         },
-        "explanation": "十位上的 1 代表 1 个十，个位上的 5 代表 5 个一。",
+        "explanation": "15 的十位是 1，表示 1 个十；个位是 5，表示 5 个一。合起来就是 1 个十和 5 个一。记窍门：十位看十，个位看一。",
+        "mistake_hint": "别把十位和个位看反，十位在左边、个位在右边。",
         "audio_key": "audio/ma_11.mp3",
         "audio_only": false,
         "hint_after_answer": true,
@@ -2198,7 +2273,8 @@
             "rightCount": 7
           }
         },
-        "explanation": "17 去掉个位上的 7，就只剩下 1 个十，等于 10！",
+        "explanation": "17 是 1 个十和 7 个一，去掉个位上的 7，就剩下 1 个十，也就是 10。记窍门：个位相同相减得 0，只剩十位。",
+        "mistake_hint": "别写成 7，减完后个位是 0，十位的 1 要保留。",
         "audio_key": "audio/ma_12.mp3",
         "audio_only": false,
         "hint_after_answer": true,
@@ -2227,7 +2303,8 @@
           ],
           "correct_index": 1
         },
-        "explanation": "9 + 4 = 13，用凑十法：9 + 1 = 10，10 + 3 = 13。"
+        "explanation": "听到的是 9 加 4，用凑十法：9 + 1 = 10，10 + 3 = 13。记窍门：9 缺 1，从 4 里借 1 凑成 10。",
+        "mistake_hint": "听清数字是 9 和 4，别听成 9 和 5 算成 14。"
       },
       {
         "id": "ma_18",
@@ -2257,7 +2334,8 @@
           ],
           "correct_index": 1
         },
-        "explanation": "9 + 1 = 10，再加上 6 等于 16。",
+        "explanation": "把 7 拆成 1 和 6：先算 9 + 1 = 10，再算 10 + 6 = 16。记窍门：看到 9 就找 1 凑成 10。",
+        "mistake_hint": "别把 7 拆成 2 和 5，9 只需要 1 就凑成 10。",
         "prompt_audio_key": "audio/prompt/ma_18.mp3"
       },
       {
@@ -2294,7 +2372,8 @@
           ],
           "correct_index": 2
         },
-        "explanation": "每次多加 5，20 后面是 25。",
+        "explanation": "5、10、15、20 每次多 5，所以 20 后面是 20 + 5 = 25。记窍门：五个五个地数：5、10、15、20、25。",
+        "mistake_hint": "别只加 1 或加 4，这个规律是每次加 5。",
         "prompt_audio_key": "audio/prompt/ma_19.mp3"
       },
       {
@@ -2325,7 +2404,8 @@
           ],
           "correct_index": 1
         },
-        "explanation": "9 + 1 = 10，再加上 7 等于 17。",
+        "explanation": "把 8 拆成 7 和 1：先算 9 + 1 = 10，再算 10 + 7 = 17。记窍门：看到 9 缺 1，从 8 里拿出 1 凑成 10。",
+        "mistake_hint": "9 和 8 谁凑十都可以，别算出 18 或 16。",
         "prompt_audio_key": "audio/prompt/ma_20.mp3"
       }
     ]
