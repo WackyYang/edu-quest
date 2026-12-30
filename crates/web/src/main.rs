@@ -8,9 +8,11 @@ use edu_quest_core::{
 use gloo_storage::{LocalStorage, Storage};
 
 mod game;
+mod mastery;
 mod mistakes;
 mod motivation;
 mod speech;
+mod srs;
 mod tracing;
 
 const PROGRESS_KEY: &str = "starsprout_rust_progress_v1";
@@ -251,6 +253,8 @@ enum View {
 struct FeedbackState {
     is_correct: bool,
     explanation: String,
+    hint: Option<String>,
+    practice: Option<Question>,
     is_retry: bool,
 }
 
@@ -297,6 +301,7 @@ fn App() -> Element {
     let mut speech_transcript = use_signal(|| Option::<String>::None);
     let mut speech_error = use_signal(|| Option::<String>::None);
     let mut mistake_book = use_signal(mistakes::MistakeBook::load);
+    let mut mastery_store = use_signal(mastery::MasteryStore::load);
     let mut stats = use_signal(motivation::LearningStats::load);
     let mut new_badge = use_signal(|| Option::<String>::None);
     let mut today = use_signal(String::new);
@@ -304,6 +309,7 @@ fn App() -> Element {
     let mut star_store = use_signal(|| game::StarStore::load(BANKS[initial_bank].id));
     let mut run_xp = use_signal(|| 0u32);
     let mut run_wrong_ids = use_signal(Vec::<String>::new);
+    let mut run_done_ids = use_signal(Vec::<String>::new);
     let mut run_started_at = use_signal(|| 0.0f64);
     let mut run_finished_at = use_signal(|| 0.0f64);
     let mut last_stars = use_signal(|| Option::<u8>::None);
@@ -354,6 +360,7 @@ fn App() -> Element {
         combo.set(game::ComboState::default());
         run_xp.set(0);
         run_wrong_ids.set(Vec::new());
+        run_done_ids.set(Vec::new());
         run_started_at.set(game::now_ms());
         run_finished_at.set(0.0);
         last_stars.set(None);
@@ -401,18 +408,25 @@ fn App() -> Element {
             start(lesson);
         }
     };
-    let start_due_review = move |ids: Vec<String>| {
+    let start_due_review = move |_ids: Vec<String>| {
         let day = today.read().clone();
+        let due_ids: Vec<String> = mistakes::due_entries_sorted(&mistake_book.read().entries, &day)
+            .into_iter()
+            .map(|e| e.question_id)
+            .collect();
         start_review_lesson(
-            ids,
+            due_ids,
             format!("daily_{day}"),
             "每日复习关".to_string(),
-            "把今天到期的错题再练一遍，连续答对 2 次就掌握啦".to_string(),
+            "按遗忘曲线复习今天到期的错题，连对后间隔会逐渐拉长".to_string(),
         );
     };
 
     let cur_progress = progress.read().clone();
     let all_done = cur_progress.all_completed(&all_lessons);
+    let mastery_snapshot = mastery_store.read().clone();
+    let recommended = mastery::recommend_lesson(&all_lessons, &cur_progress, &mastery_snapshot)
+        .cloned();
     let book_rows = mistakes::book_rows(
         &all_courses,
         &mistake_book.read().entries,
@@ -572,6 +586,8 @@ fn App() -> Element {
                                         {
                                             let is_done = cur_progress.is_completed(&lesson.id);
                                             let best_stars = star_store.read().best(&lesson.id);
+                                            let (mastered, total_q) = mastery::lesson_progress(&mastery_snapshot, &lesson);
+                                            let mastery_pct = mastery::lesson_percent(&mastery_snapshot, &lesson);
                                             let l_clone = lesson.clone();
                                             rsx! {
                                                 button {
@@ -582,6 +598,15 @@ fn App() -> Element {
                                                         div { class: "text-xs font-extrabold text-slate-400", "{lesson.subject.display_name()} · {lesson.questions.len()} 题 · +{lesson.xp} XP" }
                                                         div { class: "text-base font-extrabold text-slate-800 mt-1", "{lesson.title}" }
                                                         div { class: "text-xs text-slate-500 mt-0.5", "{lesson.subtitle}" }
+                                                        div { class: "mt-2 space-y-1",
+                                                            div { class: "flex items-center justify-between text-[11px] font-extrabold text-emerald-600",
+                                                                span { "已掌握 {mastered}/{total_q}" }
+                                                                span { "{mastery_pct}%" }
+                                                            }
+                                                            div { class: "h-1.5 rounded-full bg-slate-100 overflow-hidden",
+                                                                div { class: "h-full bg-[#58cc02] rounded-full", style: "width: {mastery_pct}%" }
+                                                            }
+                                                        }
                                                         if let Some(stars) = best_stars {
                                                             div { class: "flex items-center gap-0.5 mt-1.5 text-base leading-none",
                                                                 for i in 1..=3u8 {
@@ -602,8 +627,26 @@ fn App() -> Element {
                                 }
                                 }
 
-                                // 右栏：学习激励——今日目标 / 连续打卡 / 近 7 天 / 成就徽章
+                                // 右栏：今日推荐 / 学习激励——今日目标 / 连续打卡 / 近 7 天 / 成就徽章
                                 div { class: "space-y-5",
+                                    if let Some(rec) = recommended.clone() {
+                                        {
+                                            let (m, t) = mastery::lesson_progress(&mastery_snapshot, &rec);
+                                            let start_rec = rec.clone();
+                                            rsx! {
+                                                div { class: "bg-gradient-to-r from-[#e8f7ff] to-[#f0fff4] rounded-3xl border-2 border-[#1cb0f6] p-5 space-y-3",
+                                                    div { class: "text-xs font-extrabold text-[#0284c7]", "✨ 今日推荐" }
+                                                    div { class: "text-lg font-extrabold text-slate-800", "{rec.subject.display_name()} · {rec.title}" }
+                                                    div { class: "text-xs font-semibold text-slate-500", "当前掌握 {m}/{t} 题，先把这一关补牢吧" }
+                                                    button {
+                                                        class: "px-5 py-2.5 rounded-2xl bg-[#58cc02] text-white font-extrabold text-sm border-b-4 border-[#46a302]",
+                                                        onclick: move |_| start_lesson(start_rec.clone()),
+                                                        "开始今日推荐 →"
+                                                    }
+                                                }
+                                            }
+                                        }
+                                    }
                                     motivation::MotivationPanel {
                                         stats: stats_snapshot.clone(),
                                         today: day_key.clone(),
@@ -1040,22 +1083,65 @@ fn App() -> Element {
                                 // 反馈与主按钮
                                 if let Some(f) = fb {
                                     div {
-                                        class: if f.is_correct { "eq-pop p-4 rounded-2xl bg-[#d7ffb8] border-2 border-[#58cc02] flex items-center gap-3" } else { "eq-shake p-4 rounded-2xl bg-[#ffdfe0] border-2 border-[#ff4b4b] flex items-center gap-3" },
-                                        div {
-                                            class: if f.is_correct { "eq-pulse w-14 h-14 rounded-full bg-[#58cc02] text-white flex items-center justify-center text-3xl shrink-0" } else { "w-14 h-14 rounded-full bg-[#ff4b4b] text-white flex items-center justify-center text-3xl shrink-0" },
-                                            if f.is_correct { "🎉" } else { "💪" }
-                                        }
-                                        div { class: "flex-1 min-w-0",
-                                            div { class: "font-extrabold flex items-center gap-2 flex-wrap",
-                                                if f.is_correct { "答对啦！真聪明！" } else { "差一点点，已加入本关末尾再练一次！" }
-                                                if f.is_correct {
-                                                    span { class: "eq-float px-2 py-0.5 rounded-lg bg-white/70 text-[#46a302] text-xs font-extrabold", "+{motivation::XP_PER_CORRECT + combo_now.bonus_xp()} XP" }
+                                        class: if f.is_correct { "eq-pop p-4 rounded-2xl bg-[#d7ffb8] border-2 border-[#58cc02] space-y-3" } else { "eq-shake p-4 rounded-2xl bg-[#ffdfe0] border-2 border-[#ff4b4b] space-y-3" },
+                                        div { class: "flex items-start gap-3",
+                                            div {
+                                                class: if f.is_correct { "eq-pulse w-14 h-14 rounded-full bg-[#58cc02] text-white flex items-center justify-center text-3xl shrink-0" } else { "w-14 h-14 rounded-full bg-[#ff4b4b] text-white flex items-center justify-center text-3xl shrink-0" },
+                                                if f.is_correct { "🎉" } else { "💪" }
+                                            }
+                                            div { class: "flex-1 min-w-0",
+                                                div { class: "font-extrabold flex items-center gap-2 flex-wrap",
+                                                    if f.is_correct { "答对啦！真聪明！" } else { "差一点点，看看讲解，再学一次就记住啦！" }
+                                                    if f.is_correct {
+                                                        span { class: "eq-float px-2 py-0.5 rounded-lg bg-white/70 text-[#46a302] text-xs font-extrabold", "+{motivation::XP_PER_CORRECT + combo_now.bonus_xp()} XP" }
+                                                    }
+                                                    if f.is_correct && combo_now.is_hot() {
+                                                        span { class: "eq-pop px-2 py-0.5 rounded-lg bg-orange-500/90 text-white text-xs font-extrabold", "🔥 连击 ×{combo_now.current} · 加成 +{combo_now.bonus_xp()} XP" }
+                                                    }
                                                 }
-                                                if f.is_correct && combo_now.is_hot() {
-                                                    span { class: "eq-pop px-2 py-0.5 rounded-lg bg-orange-500/90 text-white text-xs font-extrabold", "🔥 连击 ×{combo_now.current} · 加成 +{combo_now.bonus_xp()} XP" }
+                                                if f.is_correct {
+                                                    div { class: "text-xs mt-1 font-semibold text-[#2f7a00]", "{f.explanation}" }
                                                 }
                                             }
-                                            div { class: "text-xs mt-1", "{f.explanation}" }
+                                        }
+                                        if !f.is_correct {
+                                            div { class: "p-3 rounded-2xl bg-white/80 border border-rose-200 space-y-1.5",
+                                                div { class: "text-xs font-extrabold text-rose-500", "📖 题目讲解" }
+                                                div { class: "text-sm font-bold text-slate-800 leading-relaxed", "{f.explanation}" }
+                                                if let Some(hint) = f.hint.clone() {
+                                                    div { class: "text-xs font-semibold text-amber-700", "💡 {hint}" }
+                                                }
+                                            }
+                                        }
+                                        div { class: "flex flex-wrap items-center justify-end gap-2",
+                                        if !f.is_correct {
+                                            if let Some(pq) = f.practice.clone() {
+                                                {
+                                                    let pq_click = pq.clone();
+                                                    rsx! {
+                                                        button {
+                                                            class: "px-4 py-3 rounded-2xl bg-white border-2 border-[#1cb0f6] text-[#0284c7] font-extrabold text-sm",
+                                                            onclick: move |_| {
+                                                                let practice = pq_click.clone();
+                                                                if let Some(s) = session.write().as_mut() {
+                                                                    s.advance(false);
+                                                                    s.inject_practice(practice.clone());
+                                                                }
+                                                                reset_inputs();
+                                                                play_question_audio(&practice);
+                                                                if let Some(s) = session.read().as_ref() {
+                                                                    if let Some(up) = s.upcoming() {
+                                                                        prefetch_question_audio(&up.question);
+                                                                    }
+                                                                }
+                                                            },
+                                                            "再练一道 →"
+                                                        }
+                                                    }
+                                                }
+                                            } else {
+                                                span { class: "text-xs font-bold text-slate-500", "本关同类题已做完啦" }
+                                            }
                                         }
                                         button {
                                             class: if f.is_correct { "px-5 py-3 rounded-2xl bg-[#58cc02] text-white font-extrabold shrink-0 border-b-4 border-[#46a302]" } else { "px-5 py-3 rounded-2xl bg-[#ff9600] text-white font-extrabold shrink-0 border-b-4 border-[#d67c00]" },
@@ -1114,6 +1200,7 @@ fn App() -> Element {
                                             },
                                             if f.is_correct { "下一题" } else { "继续" }
                                         }
+                                        }
                                     }
                                 } else {
                                     div { class: "flex justify-end",
@@ -1168,6 +1255,38 @@ fn App() -> Element {
                                                     if let Some(a) = newly.last() {
                                                         new_badge.set(Some(a.title().to_string()));
                                                     }
+                                                    let mut done_ids = run_done_ids.read().clone();
+                                                    if !done_ids.iter().any(|id| id == &q.id) {
+                                                        done_ids.push(q.id.clone());
+                                                    }
+                                                    run_done_ids.set(done_ids.clone());
+                                                    let mastery_lesson_id = if q.node_id.is_empty() {
+                                                        session
+                                                            .read()
+                                                            .as_ref()
+                                                            .map(|s| s.lesson.id.clone())
+                                                            .unwrap_or_default()
+                                                    } else {
+                                                        q.node_id.clone()
+                                                    };
+                                                    mastery_store
+                                                        .write()
+                                                        .record(&mastery_lesson_id, &q.id, ok);
+                                                    mastery_store.read().save();
+                                                    let practice = if ok {
+                                                        None
+                                                    } else {
+                                                        let fallback_lesson =
+                                                            session.read().as_ref().map(|s| s.lesson.clone());
+                                                        fallback_lesson.as_ref().and_then(|lesson| {
+                                                            mastery::pick_practice_question(
+                                                                &all_courses,
+                                                                lesson,
+                                                                &q,
+                                                                &done_ids,
+                                                            )
+                                                        })
+                                                    };
                                                     let mut mastered = false;
                                                     let mut book_cleared = false;
                                                     {
@@ -1196,13 +1315,15 @@ fn App() -> Element {
                                                             .unwrap_or(0);
                                                         format!("{} 跟读得分：{} 分。", q.explanation, score)
                                                     } else if mastered {
-                                                        format!("{} 🎉 已连续答对 2 次，移出错题本！", q.explanation)
+                                                        format!("{} 🎉 按遗忘曲线全部过关，移出错题本！", q.explanation)
                                                     } else {
                                                         q.explanation.clone()
                                                     };
                                                     feedback.set(Some(FeedbackState {
                                                         is_correct: ok,
                                                         explanation,
+                                                        hint: if ok { None } else { q.mistake_hint.clone() },
+                                                        practice,
                                                         is_retry: queued.is_retry,
                                                     }));
                                                     if check_play_after {
@@ -1233,7 +1354,7 @@ fn App() -> Element {
                                         ids,
                                         format!("redo_{first}_{day}"),
                                         "错题重做".to_string(),
-                                        "把错题再做一遍，连续答对 2 次就掌握啦".to_string(),
+                                        "把错题再做一遍，答对后会按遗忘曲线安排下次复习".to_string(),
                                     );
                                 },
                                 on_redo_due: move |ids: Vec<String>| start_due_review(ids),
@@ -1350,7 +1471,7 @@ fn App() -> Element {
                                                             ids.clone(),
                                                             format!("{tag}_{day}"),
                                                             "错题再练".to_string(),
-                                                            "把刚才答错的题再练一遍，连续答对 2 次就掌握啦".to_string(),
+                                                            "把刚才答错的题再练一遍，答对后会按遗忘曲线安排下次复习".to_string(),
                                                         );
                                                     },
                                                     "复习错题（{wrong_count}）"

@@ -3,9 +3,9 @@ use edu_quest_core::{Lesson, Question, Subject};
 use gloo_storage::{LocalStorage, Storage};
 use serde::{Deserialize, Serialize};
 
+use crate::srs;
+
 pub const MISTAKES_KEY: &str = "starsprout_mistake_book_v1";
-/// 连续答对多少次算“已掌握”并移出错题本
-pub const MASTER_STREAK: u32 = 2;
 
 #[derive(Debug, Clone, PartialEq, Eq, Serialize, Deserialize)]
 pub struct MistakeEntry {
@@ -16,14 +16,37 @@ pub struct MistakeEntry {
     pub last_practiced_date: String,
     pub wrong_count: u32,
     pub consecutive_correct: u32,
+    /// 当前遗忘曲线档位（0..=4，对应 1/3/7/15/30 天）。
+    #[serde(default)]
+    pub stage: u32,
+    /// 下一次到期复习日期（YYYY-MM-DD）。
+    #[serde(default)]
+    pub due_date: String,
 }
 
 impl MistakeEntry {
-    /// 昨天及更早练习过的错题今天到期；今天刚答错的题留在错题本里，明天才进入复习关。
+    /// 老数据没有 due_date 时按当前档位从最近练习日推算。
+    pub fn effective_due_date(&self) -> String {
+        if !self.due_date.is_empty() {
+            return self.due_date.clone();
+        }
+        if self.last_practiced_date.is_empty() {
+            return String::new();
+        }
+        srs::add_days(
+            &self.last_practiced_date,
+            srs::interval_for_stage(self.stage),
+        )
+    }
+
+    /// 到期日不晚于今天即为今日到期（按到期先后排序）。
     pub fn is_due(&self, today: &str) -> bool {
-        !today.is_empty()
-            && self.last_practiced_date.as_str() < today
-            && self.consecutive_correct < MASTER_STREAK
+        let due = self.effective_due_date();
+        !today.is_empty() && !due.is_empty() && due.as_str() <= today
+    }
+
+    pub fn interval_days(&self) -> u32 {
+        srs::interval_for_stage(self.stage)
     }
 }
 
@@ -35,7 +58,18 @@ pub struct MistakeBook {
 
 impl MistakeBook {
     pub fn load() -> Self {
-        LocalStorage::get(MISTAKES_KEY).unwrap_or_default()
+        let mut book: Self = LocalStorage::get(MISTAKES_KEY).unwrap_or_default();
+        let mut dirty = false;
+        for entry in &mut book.entries {
+            if entry.due_date.is_empty() {
+                entry.due_date = entry.effective_due_date();
+                dirty = true;
+            }
+        }
+        if dirty {
+            book.save();
+        }
+        book
     }
 
     pub fn save(&self) {
@@ -43,6 +77,7 @@ impl MistakeBook {
     }
 
     pub fn record_wrong(&mut self, question_id: &str, subject: Subject, today: &str) {
+        let due = srs::add_days(today, srs::interval_for_stage(0));
         if let Some(entry) = self
             .entries
             .iter_mut()
@@ -52,6 +87,8 @@ impl MistakeBook {
             entry.last_wrong_date = today.to_string();
             entry.last_practiced_date = today.to_string();
             entry.consecutive_correct = 0;
+            entry.stage = 0;
+            entry.due_date = due;
         } else {
             self.entries.push(MistakeEntry {
                 question_id: question_id.to_string(),
@@ -61,11 +98,13 @@ impl MistakeBook {
                 last_practiced_date: today.to_string(),
                 wrong_count: 1,
                 consecutive_correct: 0,
+                stage: 0,
+                due_date: due,
             });
         }
     }
 
-    /// 记录一次复习答对；连续答对达到 MASTER_STREAK 次时移出错题本并返回 true。
+    /// 记录一次复习答对：按 1/3/7/15/30 天推进间隔；答对最后一档后毕业移出错题本并返回 true。
     pub fn record_correct(&mut self, question_id: &str, today: &str) -> bool {
         let Some(pos) = self
             .entries
@@ -77,11 +116,16 @@ impl MistakeBook {
         let entry = &mut self.entries[pos];
         entry.consecutive_correct += 1;
         entry.last_practiced_date = today.to_string();
-        if entry.consecutive_correct >= MASTER_STREAK {
-            self.entries.remove(pos);
-            true
-        } else {
-            false
+        match srs::next_stage(entry.stage) {
+            Some(next) => {
+                entry.stage = next;
+                entry.due_date = srs::add_days(today, srs::interval_for_stage(next));
+                false
+            }
+            None => {
+                self.entries.remove(pos);
+                true
+            }
         }
     }
 
@@ -105,6 +149,8 @@ pub struct BookRow {
     pub last_practiced_date: String,
     pub wrong_count: u32,
     pub consecutive_correct: u32,
+    pub due_date: String,
+    pub interval_days: u32,
     pub due: bool,
 }
 
@@ -122,16 +168,31 @@ pub fn book_rows(lessons: &[Lesson], entries: &[MistakeEntry], today: &str) -> V
                 last_practiced_date: entry.last_practiced_date.clone(),
                 wrong_count: entry.wrong_count,
                 consecutive_correct: entry.consecutive_correct,
+                due_date: entry.effective_due_date(),
+                interval_days: entry.interval_days(),
                 due: entry.is_due(today),
             })
         })
         .collect();
     rows.sort_by(|a, b| {
-        b.due.cmp(&a.due)
+        b.due
+            .cmp(&a.due)
+            .then_with(|| a.due_date.cmp(&b.due_date))
             .then_with(|| b.first_wrong_date.cmp(&a.first_wrong_date))
             .then_with(|| b.wrong_count.cmp(&a.wrong_count))
     });
     rows
+}
+
+/// 每日复习关只抽今天到期的题，并按到期日从早到晚排序。
+pub fn due_entries_sorted(entries: &[MistakeEntry], today: &str) -> Vec<MistakeEntry> {
+    let mut due: Vec<MistakeEntry> = entries
+        .iter()
+        .filter(|e| e.is_due(today))
+        .cloned()
+        .collect();
+    due.sort_by(|a, b| a.effective_due_date().cmp(&b.effective_due_date()));
+    due
 }
 
 fn find_question<'a>(lessons: &'a [Lesson], question_id: &str) -> Option<(Subject, &'a Question)> {
@@ -239,11 +300,17 @@ pub fn ReviewHomeCard(
     }
 
     if total > 0 {
+        let next_due = rows
+            .iter()
+            .map(|r| r.due_date.clone())
+            .filter(|d| !d.is_empty())
+            .min()
+            .unwrap_or_default();
         return rsx! {
             div { class: "bg-white rounded-3xl border-2 border-amber-200 p-5 flex flex-wrap items-center justify-between gap-3",
                 div {
                     div { class: "text-xs font-extrabold text-amber-500", "📚 每日复习关 · 今日暂无到期" }
-                    div { class: "text-base font-extrabold text-slate-800 mt-0.5", "错题本里还有 {total} 道题，明天会提醒你复习" }
+                    div { class: "text-base font-extrabold text-slate-800 mt-0.5", "错题本里还有 {total} 道题，下一道 {next_due} 到期" }
                 }
                 button {
                     class: "px-4 py-2.5 rounded-2xl bg-amber-50 border-2 border-amber-200 text-amber-700 font-bold text-sm",
@@ -258,7 +325,7 @@ pub fn ReviewHomeCard(
         div { class: "bg-white rounded-3xl border-2 border-dashed border-slate-200 p-5 flex flex-wrap items-center justify-between gap-3",
             div {
                 div { class: "text-xs font-extrabold text-slate-400", "📚 每日复习关" }
-                div { class: "text-base font-extrabold text-slate-700 mt-0.5", "错题本空空的，答错的题会自动收进来，第二天优先复习" }
+                div { class: "text-base font-extrabold text-slate-700 mt-0.5", "错题本空空的，答错的题会按 1/3/7/15/30 天遗忘曲线提醒复习" }
             }
             button {
                 class: "px-4 py-2.5 rounded-2xl bg-slate-100 text-slate-600 font-bold text-sm",
@@ -308,7 +375,7 @@ pub fn MistakeBookView(
                     }
                     div {
                         div { class: "text-2xl font-extrabold text-slate-800", "📕 错题本" }
-                        div { class: "text-xs font-semibold text-slate-500", "共 {rows.len()} 道错题 · 今日到期 {due_ids.len()} 道 · 连续答对 {MASTER_STREAK} 次自动移出" }
+                        div { class: "text-xs font-semibold text-slate-500", "共 {rows.len()} 道错题 · 今日到期 {due_ids.len()} 道 · 按 1/3/7/15/30 天遗忘曲线复习" }
                     }
                 }
                 if !rows.is_empty() {
@@ -354,7 +421,7 @@ pub fn MistakeBookView(
                 div { class: "bg-white rounded-3xl border-2 border-dashed border-slate-200 p-10 text-center space-y-3",
                     div { class: "text-5xl", "🌱" }
                     div { class: "text-lg font-extrabold text-slate-700", "错题本是空的" }
-                    div { class: "text-sm text-slate-500", "平时闯关答错的题会按日期收在这里，第二天优先安排复习。" }
+                    div { class: "text-sm text-slate-500", "平时闯关答错的题会收在这里，按遗忘曲线安排复习：1 → 3 → 7 → 15 → 30 天。" }
                     button {
                         class: "px-5 py-2.5 rounded-2xl bg-[#58cc02] text-white font-extrabold text-sm border-b-4 border-[#46a302]",
                         onclick: move |_| on_back.call(()),
@@ -406,14 +473,14 @@ pub fn MistakeBookView(
                                                         if row.due {
                                                             span { class: "px-2 py-0.5 rounded-lg bg-amber-100 text-amber-700 text-xs font-extrabold", "今日到期" }
                                                         }
-                                                        span { class: "text-xs font-bold text-slate-400", "答错 {row.wrong_count} 次 · 已连对 {row.consecutive_correct}/{MASTER_STREAK}" }
+                                                        span { class: "text-xs font-bold text-slate-400", "答错 {row.wrong_count} 次 · 已连对 {row.consecutive_correct} 次" }
                                                     }
                                                     div { class: "font-extrabold text-slate-800", "{row.prompt}" }
                                                     div { class: "text-xs text-slate-500", "{row.explanation}" }
                                                 }
                                             }
                                             div { class: "flex items-center justify-between gap-2 pt-1",
-                                                span { class: "text-xs text-slate-400", "首次答错 {row.first_wrong_date} · 最近练习 {row.last_practiced_date}" }
+                                                span { class: "text-xs text-slate-400", "首次答错 {row.first_wrong_date} · 下次复习 {row.due_date}（间隔 {row.interval_days} 天）" }
                                                 div { class: "flex items-center gap-2",
                                                     button {
                                                         class: "px-4 py-2 rounded-xl bg-[#58cc02] text-white font-extrabold text-xs border-b-2 border-[#46a302]",
@@ -465,29 +532,53 @@ mod tests {
     }
 
     #[test]
-    fn two_consecutive_correct_answers_master_the_mistake() {
+    fn spaced_repetition_advances_intervals_and_graduates() {
         let mut book = MistakeBook::default();
         book.record_wrong("zh_01", Subject::Chinese, "2026-12-28");
+        assert_eq!(book.entries[0].due_date, "2026-12-29");
+        // 答对第 1 次 → 3 天后
         assert!(!book.record_correct("zh_01", "2026-12-29"));
-        assert_eq!(book.entries.len(), 1);
-        assert_eq!(book.entries[0].consecutive_correct, 1);
-        // 今天已经复习过一次，今天不再到期，明天继续
-        assert!(!book.entries[0].is_due("2026-12-29"));
-        assert!(book.entries[0].is_due("2026-12-30"));
-
-        assert!(book.record_correct("zh_01", "2026-12-30"));
+        assert_eq!(book.entries[0].stage, 1);
+        assert_eq!(book.entries[0].due_date, "2027-01-01");
+        assert!(!book.entries[0].is_due("2026-12-31"));
+        assert!(book.entries[0].is_due("2027-01-01"));
+        // 答对第 2 次 → 7 天后
+        assert!(!book.record_correct("zh_01", "2027-01-01"));
+        assert_eq!(book.entries[0].due_date, "2027-01-08");
+        // 答对第 3 次 → 15 天后
+        assert!(!book.record_correct("zh_01", "2027-01-08"));
+        assert_eq!(book.entries[0].due_date, "2027-01-23");
+        // 答对第 4 次 → 30 天后
+        assert!(!book.record_correct("zh_01", "2027-01-23"));
+        assert_eq!(book.entries[0].due_date, "2027-02-22");
+        // 答对第 5 次 → 毕业移出
+        assert!(book.record_correct("zh_01", "2027-02-22"));
         assert!(book.entries.is_empty());
     }
 
     #[test]
-    fn wrong_answer_resets_the_correct_streak() {
+    fn wrong_answer_resets_interval_to_one_day() {
         let mut book = MistakeBook::default();
         book.record_wrong("zh_01", Subject::Chinese, "2026-12-28");
         book.record_correct("zh_01", "2026-12-29");
-        book.record_wrong("zh_01", Subject::Chinese, "2026-12-29");
+        assert_eq!(book.entries[0].stage, 1);
+        book.record_wrong("zh_01", Subject::Chinese, "2026-12-30");
         assert_eq!(book.entries[0].consecutive_correct, 0);
         assert_eq!(book.entries[0].wrong_count, 2);
+        assert_eq!(book.entries[0].stage, 0);
+        assert_eq!(book.entries[0].due_date, "2026-12-31");
         assert_eq!(book.entries[0].first_wrong_date, "2026-12-28");
+    }
+
+    #[test]
+    fn due_entries_are_sorted_by_due_date() {
+        let mut book = MistakeBook::default();
+        book.record_wrong("q_late", Subject::Chinese, "2026-12-28");
+        book.record_wrong("q_early", Subject::Chinese, "2026-12-26");
+        book.record_wrong("q_future", Subject::Chinese, "2026-12-30");
+        let due = due_entries_sorted(&book.entries, "2026-12-30");
+        let ids: Vec<&str> = due.iter().map(|e| e.question_id.as_str()).collect();
+        assert_eq!(ids, vec!["q_early", "q_late"]);
     }
 
     #[test]
