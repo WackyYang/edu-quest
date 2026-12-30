@@ -485,7 +485,7 @@ fn App() -> Element {
 
                         rsx! {
                             div { class: "grid grid-cols-1 lg:grid-cols-2 gap-5 items-start",
-                                // 左栏：选择课本 / 每日复习 / 学科筛选 / 闯关路线与关卡卡
+                                // 左栏：选择课本 / 学科筛选 / 闯关路线与关卡卡
                                 div { class: "space-y-5",
                                 // 年级 / 学期选择
                                 div { class: "bg-white rounded-3xl border-2 border-slate-200 p-4 space-y-3",
@@ -524,14 +524,6 @@ fn App() -> Element {
                                             }
                                         }
                                     }
-                                }
-
-                                // 每日复习关入口（有待复习错题时优先展示）
-                                mistakes::ReviewHomeCard {
-                                    rows: book_rows.clone(),
-                                    today_ready: !today.read().is_empty(),
-                                    on_start: move |ids: Vec<String>| start_due_review(ids),
-                                    on_open_book: move |_| view.set(View::Book),
                                 }
 
                                 // 学科筛选
@@ -627,7 +619,7 @@ fn App() -> Element {
                                 }
                                 }
 
-                                // 右栏：今日推荐 / 学习激励——今日目标 / 连续打卡 / 近 7 天 / 成就徽章
+                                // 右栏：今日推荐 / 每日复习 / 学习激励——今日目标 / 连续打卡 / 近 7 天 / 成就徽章
                                 div { class: "space-y-5",
                                     if let Some(rec) = recommended.clone() {
                                         {
@@ -646,6 +638,13 @@ fn App() -> Element {
                                                 }
                                             }
                                         }
+                                    }
+                                    // 每日复习关入口（有待复习错题时优先展示）
+                                    mistakes::ReviewHomeCard {
+                                        rows: book_rows.clone(),
+                                        today_ready: !today.read().is_empty(),
+                                        on_start: move |ids: Vec<String>| start_due_review(ids),
+                                        on_open_book: move |_| view.set(View::Book),
                                     }
                                     motivation::MotivationPanel {
                                         stats: stats_snapshot.clone(),
