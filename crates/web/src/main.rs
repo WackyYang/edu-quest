@@ -1,3 +1,4 @@
+mod adventure;
 mod audio;
 
 use dioxus::prelude::*;
@@ -249,6 +250,7 @@ enum View {
     Summary,
     Book,
     Quest,
+    Adventure,
 }
 
 /// 当前正在进行的「世界地图闯关」上下文：结算时据此判定是否通关并解锁下一关。
@@ -559,6 +561,23 @@ fn App() -> Element {
                                         }
                                     }
                                     span { class: "w-12 h-12 rounded-2xl bg-amber-400 text-white flex items-center justify-center text-2xl shrink-0 border-b-4 border-amber-500", "👑" }
+                                }
+                                // 横版冒险竖切原型入口
+                                button {
+                                    class: "w-full text-left rounded-3xl border-2 border-emerald-300 bg-gradient-to-r from-emerald-50 via-white to-lime-50 hover:border-emerald-400 p-4 flex items-center justify-between gap-4 shadow-sm cursor-pointer",
+                                    onclick: move |_| {
+                                        quest_world.set(None);
+                                        audio::stop();
+                                        view.set(View::Adventure);
+                                    },
+                                    div { class: "min-w-0 space-y-1",
+                                        div { class: "flex items-center gap-2 flex-wrap",
+                                            span { class: "text-base font-extrabold text-slate-800", "🎮 横版冒险（试玩）" }
+                                            span { class: "px-2 py-0.5 rounded-lg bg-emerald-100 text-emerald-700 text-[11px] font-extrabold", "拼音岛 · 竖切原型" }
+                                        }
+                                        div { class: "text-xs font-bold text-slate-500", "左右走地图，靠近怪物自动弹出题目：答对攻击、答错掉 ❤️，打败 2 只怪走到终点通关" }
+                                    }
+                                    span { class: "w-12 h-12 rounded-2xl bg-emerald-400 text-white flex items-center justify-center text-2xl shrink-0 border-b-4 border-emerald-500", "🏃" }
                                 }
                                 // 年级 / 学期选择
                                 div { class: "bg-white rounded-3xl border-2 border-slate-200 p-4 space-y-3",
@@ -983,6 +1002,45 @@ fn App() -> Element {
                                     }
                                 }
                             }
+                        }
+                    }
+
+                    View::Adventure => {
+                        let adv_lesson = all_courses
+                            .iter()
+                            .find(|l| l.id == "g1_s1_pinyin_01")
+                            .cloned()
+                            .or_else(|| quest::world_lessons(&all_courses, Subject::Pinyin).into_iter().next());
+                        match adv_lesson {
+                            Some(lesson) => rsx! {
+                                adventure::AdventureView {
+                                    lesson: lesson,
+                                    on_record: move |(q, ok): (Question, bool)| {
+                                        let day = current_day(&today);
+                                        let mut newly = stats.write().record_answer(&day, ok);
+                                        if let Some(a) = newly.last() {
+                                            new_badge.set(Some(a.title().to_string()));
+                                        }
+                                        let mastery_lesson_id = if q.node_id.is_empty() {
+                                            "g1_s1_pinyin_01".to_string()
+                                        } else {
+                                            q.node_id.clone()
+                                        };
+                                        mastery_store.write().record(&mastery_lesson_id, &q.id, ok);
+                                        mastery_store.read().save();
+                                        let mut book = mistake_book.write();
+                                        if !ok {
+                                            book.record_wrong(&q.id, Subject::Pinyin, &day);
+                                        }
+                                        book.save();
+                                    },
+                                    on_exit: move |_| {
+                                        audio::stop();
+                                        view.set(View::Map);
+                                    },
+                                }
+                            },
+                            None => rsx! { div { class: "text-center text-slate-500 font-bold py-10", "未找到拼音岛关卡" } },
                         }
                     }
 
