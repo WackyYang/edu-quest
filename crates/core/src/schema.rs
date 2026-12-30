@@ -146,7 +146,7 @@ pub struct Question {
     pub payload: QuestionPayload,
     /// 作答后展示的讲解：为什么是这个答案、怎么一步步得出，并带一句记忆小窍门。
     pub explanation: String,
-    /// 常见错因提示（可选），例如「很多同学分不清 b 和 d」。
+    /// 常见错因提示（可选）：答错后与 explanation 一起显示，例如「很多同学分不清 b 和 d」。
     #[serde(default)]
     pub mistake_hint: Option<String>,
 }

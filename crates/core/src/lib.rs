@@ -244,4 +244,33 @@ mod tests {
         assert!(progress.all_completed(&lessons));
         assert!(progress.next_incomplete(&lessons).is_none());
     }
+
+    #[test]
+    fn practice_question_is_queued_next_and_counted() {
+        let raw = include_str!("../../../assets/curriculum/g1_s1.json");
+        let lessons = load_lessons_from_json(raw).unwrap();
+        let mut session = LessonSession::new(lessons[0].clone());
+        let total = session.initial_total();
+        let practice = lessons[0].questions[2].clone();
+        session.inject_practice(practice.clone());
+        assert_eq!(session.initial_total(), total + 1);
+        assert_eq!(session.current().unwrap().question.id, practice.id);
+    }
+
+    #[test]
+    fn optional_mistake_hint_defaults_to_none() {
+        let minimal = r#"[{"id":"l","subject":"english","grade":1,"semester":1,"title":"t","subtitle":"t","xp":1,"questions":[{"id":"q","node_id":"l","audio_only":false,"hint_after_answer":true,"play_after_answer":true,"payload":{"kind":"read_aloud","prompt":"读一读","target_text":"Hi"},"explanation":"这是一段用于测试可选字段的讲解，长度足够并且说明了答案和记忆小窍门，因此可以顺利解析。"}]}]"#;
+        let lessons = load_lessons_from_json(minimal).unwrap();
+        assert!(lessons[0].questions[0].mistake_hint.is_none());
+
+        let raw = include_str!("../../../assets/curriculum/g1_s1.json");
+        let lessons = load_lessons_from_json(raw).unwrap();
+        let q = &lessons[0].questions[0];
+        assert!(!q.explanation.trim().is_empty());
+        assert!(q
+            .mistake_hint
+            .as_deref()
+            .map(|hint| !hint.trim().is_empty())
+            .unwrap_or(false));
+    }
 }
