@@ -2097,7 +2097,7 @@
       {
         "id": "g1_s1_math_02_q04",
         "node_id": "g1_s1_math_02",
-        "speak_text": "10 - 3 = ?",
+        "speak_text": "10 减 3 等于几？",
         "speak_lang": "zh-CN",
         "phonetic": "小提示：10 减 3",
         "audio_key": "audio/g1_s1_math_02_q04.mp3",
@@ -2106,7 +2106,7 @@
         "play_after_answer": false,
         "payload": {
           "kind": "math_input",
-          "prompt": "10 - 3 = ?",
+          "prompt": "10 减 3 等于几？",
           "hint_visual": {
             "leftEmoji": "⭐",
             "leftCount": 10,
@@ -2129,7 +2129,7 @@
       {
         "id": "g1_s1_math_02_q05",
         "node_id": "g1_s1_math_02",
-        "speak_text": "9 - 4 = ?",
+        "speak_text": "9 减 4 等于几？",
         "speak_lang": "zh-CN",
         "phonetic": "小提示：9 减 4",
         "audio_key": "audio/g1_s1_math_02_q05.mp3",
@@ -2138,7 +2138,7 @@
         "play_after_answer": false,
         "payload": {
           "kind": "math_input",
-          "prompt": "9 - 4 = ?",
+          "prompt": "9 减 4 等于几？",
           "hint_visual": {
             "leftEmoji": "⭐",
             "leftCount": 9,
@@ -2225,7 +2225,7 @@
       {
         "id": "g1_s1_math_02_q08",
         "node_id": "g1_s1_math_02",
-        "speak_text": "10 - 6 = ?",
+        "speak_text": "10 减 6 等于几？",
         "speak_lang": "zh-CN",
         "phonetic": "小提示：6 和几凑十",
         "audio_key": "audio/g1_s1_math_02_q08.mp3",
@@ -2234,7 +2234,7 @@
         "play_after_answer": false,
         "payload": {
           "kind": "math_input",
-          "prompt": "10 - 6 = ?",
+          "prompt": "10 减 6 等于几？",
           "hint_visual": {
             "leftEmoji": "⭐",
             "leftCount": 10,

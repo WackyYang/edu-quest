@@ -2137,7 +2137,7 @@
       {
         "id": "g5_s1_math_02_q08",
         "node_id": "g5_s1_math_02",
-        "speak_text": "解方程：2x - 3 = 7，x 等于多少？",
+        "speak_text": "解方程：2x 减 3 = 7，x 等于多少？",
         "speak_lang": "zh-CN",
         "phonetic": "小提示：先加 3 再除以 2",
         "audio_key": "audio/g5_s1_math_02_q08.mp3",
@@ -2146,7 +2146,7 @@
         "play_after_answer": false,
         "payload": {
           "kind": "multiple_choice",
-          "prompt": "解方程：2x - 3 = 7，x 等于多少？",
+          "prompt": "解方程：2x 减 3 = 7，x 等于多少？",
           "options": [
             "4",
             "5",

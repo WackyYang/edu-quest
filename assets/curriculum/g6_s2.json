@@ -1762,7 +1762,7 @@
       {
         "id": "g6_s2_math_01_q02",
         "node_id": "g6_s2_math_01",
-        "speak_text": "比较大小：-3 ○ -5",
+        "speak_text": "比较大小：负3和负5，填大于、小于还是等于？",
         "speak_lang": "zh-CN",
         "phonetic": "小提示：画数轴比一比",
         "audio_key": "audio/g6_s2_math_01_q02.mp3",
@@ -1771,7 +1771,7 @@
         "play_after_answer": false,
         "payload": {
           "kind": "multiple_choice",
-          "prompt": "比较大小：-3 ○ -5",
+          "prompt": "比较大小：负3和负5，填大于、小于还是等于？",
           "options": [
             ">",
             "<",
@@ -1937,7 +1937,7 @@
       {
         "id": "g6_s2_math_01_q09",
         "node_id": "g6_s2_math_01",
-        "speak_text": "比 -2 小 1 的数是几？",
+        "speak_text": "比负2小1的数是几？",
         "speak_lang": "zh-CN",
         "phonetic": "小提示：-2 再减 1",
         "audio_key": "audio/g6_s2_math_01_q09.mp3",
@@ -1946,7 +1946,7 @@
         "play_after_answer": false,
         "payload": {
           "kind": "multiple_choice",
-          "prompt": "比 -2 小 1 的数是几？",
+          "prompt": "比负2小1的数是几？",
           "options": [
             "-1",
             "-3",

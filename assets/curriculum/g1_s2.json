@@ -1852,7 +1852,7 @@
       {
         "id": "g1_s2_math_01_q06",
         "node_id": "g1_s2_math_01",
-        "speak_text": "16 - 6 = ?",
+        "speak_text": "16 减 6 等于几？",
         "speak_lang": "zh-CN",
         "phonetic": "小提示：16 去掉 6",
         "audio_key": "audio/g1_s2_math_01_q06.mp3",
@@ -1861,7 +1861,7 @@
         "play_after_answer": false,
         "payload": {
           "kind": "math_input",
-          "prompt": "16 - 6 = ?",
+          "prompt": "16 减 6 等于几？",
           "hint_visual": {
             "leftEmoji": "⭐",
             "leftCount": 16,
