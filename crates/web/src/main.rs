@@ -14,6 +14,7 @@ mod mistakes;
 mod motivation;
 mod quest;
 mod reading;
+mod reset;
 mod speech;
 mod srs;
 mod tracing;
@@ -372,6 +373,20 @@ struct QuestRun {
     is_boss: bool,
 }
 
+/// 重置确认弹窗的目标：单个关卡，或「重置全部进度」的两步确认。
+#[derive(Clone, PartialEq)]
+enum ResetTarget {
+    Node {
+        subject: Subject,
+        node_id: String,
+        title: String,
+        question_ids: Vec<String>,
+        hanzi_chars: Vec<String>,
+    },
+    AllFirst,
+    AllSecond,
+}
+
 #[derive(Clone)]
 struct FeedbackState {
     is_correct: bool,
@@ -445,6 +460,8 @@ fn App() -> Element {
     let mut hanzi_stage1 = use_signal(Vec::<hanzi::HanziEntry>::new);
     let mut hanzi_lessons = use_signal(Vec::<Lesson>::new);
     let mut hanzi_error = use_signal(|| Option::<String>::None);
+    let mut reset_target = use_signal(|| Option::<ResetTarget>::None);
+    let mut toast = use_signal(|| Option::<String>::None);
 
     use_future(move || async move {
         match hanzi::load_stage(1).await {
@@ -609,6 +626,40 @@ fn App() -> Element {
         launch_quest_lesson(subject, node_index, is_boss, lesson)
     };
 
+    let cur_bank_id = current_bank.id;
+    let mut show_toast = move |msg: String| {
+        toast.set(Some(msg.clone()));
+        spawn(async move {
+            let _ = wasm_bindgen_futures::JsFuture::from(sleep_ms(2600)).await;
+            let still_same = toast.read().as_deref() == Some(msg.as_str());
+            if still_same {
+                toast.set(None);
+            }
+        });
+    };
+    let mut apply_lesson_reset =
+        move |subject: Subject, node_id: &str, question_ids: &[String], hanzi_chars: &[String]| {
+            reset::reset_lesson(subject, node_id, question_ids, hanzi_chars);
+            quest_store.set(quest::QuestStore::load());
+            mastery_store.set(mastery::MasteryStore::load());
+            mistake_book.set(mistakes::MistakeBook::load());
+            hanzi_store.set(hanzi::HanziStore::load());
+            star_store.set(game::StarStore::load(cur_bank_id));
+        };
+    let mut apply_full_reset = move || {
+        reset::reset_all_progress();
+        quest_store.set(quest::QuestStore::load());
+        mastery_store.set(mastery::MasteryStore::load());
+        mistake_book.set(mistakes::MistakeBook::load());
+        hanzi_store.set(hanzi::HanziStore::load());
+        progress.set(load_progress(cur_bank_id));
+        star_store.set(game::StarStore::load(cur_bank_id));
+        stats.set(motivation::LearningStats::load());
+        quest_run.set(None);
+        session.set(None);
+        reset_inputs();
+    };
+
     let cur_progress = progress.read().clone();
     let all_done = cur_progress.all_completed(&all_lessons);
     let mastery_snapshot = mastery_store.read().clone();
@@ -656,6 +707,73 @@ fn App() -> Element {
                 div { class: "fixed top-20 left-1/2 -translate-x-1/2 z-30 eq-pop bg-amber-100 border-2 border-amber-300 text-amber-800 rounded-2xl px-5 py-3 shadow-md flex items-center gap-3 font-extrabold",
                     span { "🏅 解锁新成就：{badge}" }
                     button { class: "text-amber-500 font-bold", onclick: move |_| new_badge.set(None), "✕" }
+                }
+            }
+
+            if let Some(target) = reset_target.read().clone() {
+                {
+                    let (heading, body, cancel_label, confirm_label) = match target.clone() {
+                        ResetTarget::Node { title, .. } => (
+                            format!("确定要重置「{title}」吗？"),
+                            "这一关的已通过/最佳成绩/星级、题目掌握度、本关错题和（汉字关）认字写字记录都会被清空，本关会重新变为可挑战。后面已经通关的关卡保持通关，不会回锁。".to_string(),
+                            "取消".to_string(),
+                            "确认重置".to_string(),
+                        ),
+                        ResetTarget::AllFirst => (
+                            "确定要重置全部进度吗？".to_string(),
+                            "将清空所有闯关进度、星级、掌握度、错题本、汉字认字/写字记录和学习统计（XP、打卡、成就）；每日目标等设置会保留。".to_string(),
+                            "取消".to_string(),
+                            "继续".to_string(),
+                        ),
+                        ResetTarget::AllSecond => (
+                            "再次确认：清空全部学习进度".to_string(),
+                            "此操作不可恢复！所有关卡进度、错题和汉字记录都会被清空（每日目标等设置保留）。".to_string(),
+                            "返回".to_string(),
+                            "确认清空".to_string(),
+                        ),
+                    };
+                    rsx! {
+                        div { class: "fixed inset-0 z-40 bg-slate-900/40 flex items-center justify-center p-4",
+                            div { class: "bg-white rounded-3xl border-2 border-slate-200 max-w-md w-full p-6 space-y-4 shadow-xl",
+                                div { class: "text-lg font-extrabold text-slate-800", "{heading}" }
+                                div { class: "text-sm font-bold text-slate-500 leading-relaxed", "{body}" }
+                                div { class: "flex justify-end gap-2",
+                                    button {
+                                        class: "px-4 py-2 rounded-2xl bg-white border-2 border-slate-200 text-slate-600 text-sm font-extrabold cursor-pointer",
+                                        onclick: move |_| reset_target.set(None),
+                                        "{cancel_label}"
+                                    }
+                                    button {
+                                        class: "px-4 py-2 rounded-2xl bg-rose-500 text-white text-sm font-extrabold border-b-4 border-rose-700 cursor-pointer",
+                                        onclick: move |_| {
+                                            match target.clone() {
+                                                ResetTarget::Node { subject, node_id, title, question_ids, hanzi_chars } => {
+                                                    apply_lesson_reset(subject, &node_id, &question_ids, &hanzi_chars);
+                                                    reset_target.set(None);
+                                                    show_toast(format!("已重置「{title}」"));
+                                                }
+                                                ResetTarget::AllFirst => {
+                                                    reset_target.set(Some(ResetTarget::AllSecond));
+                                                }
+                                                ResetTarget::AllSecond => {
+                                                    apply_full_reset();
+                                                    reset_target.set(None);
+                                                    show_toast("已清空全部学习进度（每日目标设置保留）".to_string());
+                                                }
+                                            }
+                                        },
+                                        "{confirm_label}"
+                                    }
+                                }
+                            }
+                        }
+                    }
+                }
+            }
+
+            if let Some(msg) = toast.read().clone() {
+                div { class: "fixed bottom-6 left-1/2 -translate-x-1/2 z-50 eq-pop bg-slate-800 text-white text-sm font-extrabold px-5 py-3 rounded-2xl shadow-lg",
+                    "{msg}"
                 }
             }
 
@@ -741,6 +859,17 @@ fn App() -> Element {
                                                     }
                                                 }
                                             }
+                                        }
+                                    }
+                                    div { class: "rounded-3xl border-2 border-slate-200 bg-white p-5 flex items-center justify-between gap-3 flex-wrap",
+                                        div {
+                                            div { class: "text-sm font-extrabold text-slate-700", "🧹 进度管理" }
+                                            div { class: "text-xs font-bold text-slate-400 mt-0.5", "想从头再练？可以清空全部闯关进度、错题和汉字记录（每日目标等设置会保留）" }
+                                        }
+                                        button {
+                                            class: "px-4 py-2 rounded-2xl bg-white border-2 border-rose-200 text-rose-500 text-sm font-extrabold hover:bg-rose-50 cursor-pointer",
+                                            onclick: move |_| reset_target.set(Some(ResetTarget::AllFirst)),
+                                            "重置全部进度"
                                         }
                                     }
                                 }
@@ -1009,11 +1138,33 @@ fn App() -> Element {
                                                             } else {
                                                                 None
                                                             };
+                                                            let mastery_done = lesson
+                                                                .as_ref()
+                                                                .map(|l| mastery::lesson_progress(&mastery_snapshot, l).0)
+                                                                .unwrap_or(0);
+                                                            let hanzi_touched = lesson
+                                                                .as_ref()
+                                                                .filter(|l| hanzi::is_stage1_lesson(&l.id))
+                                                                .is_some_and(|l| {
+                                                                    let (r, w) = hanzi_store.read().progress_of(&hanzi::level_chars(l));
+                                                                    r > 0 || w > 0
+                                                                });
+                                                            let has_progress = passed || best.is_some() || mastery_done > 0 || hanzi_touched;
+                                                            let reset_node_id = node_id.clone();
+                                                            let reset_title = title.clone();
+                                                            let reset_question_ids: Vec<String> = lesson
+                                                                .as_ref()
+                                                                .map(|l| l.questions.iter().map(|q| q.id.clone()).collect())
+                                                                .unwrap_or_default();
+                                                            let reset_hanzi_chars: Vec<String> = lesson
+                                                                .as_ref()
+                                                                .filter(|l| hanzi::is_stage1_lesson(&l.id))
+                                                                .map(hanzi::level_chars)
+                                                                .unwrap_or_default();
                                                             rsx! {
-                                                                button {
+                                                                div {
                                                                     key: "node-{node_id}",
                                                                     class: "{card_cls}",
-                                                                    disabled: !unlocked,
                                                                     onclick: move |_| {
                                                                         if unlocked {
                                                                             quest_notice.set(None);
@@ -1036,9 +1187,28 @@ fn App() -> Element {
                                                                     },
                                                                     div { class: "flex items-start justify-between gap-2",
                                                                         span { class: "{badge_cls}", if boss { "👑" } else { "{node_index + 1}" } }
-                                                                        span {
-                                                                            class: "{status_cls}",
-                                                                            if passed { "⭐ 已通过" } else if unlocked { "▶ 可挑战" } else { "🔒 未解锁" }
+                                                                        div { class: "flex items-center gap-1",
+                                                                            span {
+                                                                                class: "{status_cls}",
+                                                                                if passed { "⭐ 已通过" } else if unlocked { "▶ 可挑战" } else { "🔒 未解锁" }
+                                                                            }
+                                                                            if has_progress {
+                                                                                button {
+                                                                                    class: "w-6 h-6 rounded-lg bg-white/90 border border-slate-200 text-slate-400 text-xs font-extrabold hover:text-rose-500 hover:border-rose-300 cursor-pointer shrink-0",
+                                                                                    title: "重置这一关",
+                                                                                    onclick: move |evt: MouseEvent| {
+                                                                                        evt.stop_propagation();
+                                                                                        reset_target.set(Some(ResetTarget::Node {
+                                                                                            subject,
+                                                                                            node_id: reset_node_id.clone(),
+                                                                                            title: reset_title.clone(),
+                                                                                            question_ids: reset_question_ids.clone(),
+                                                                                            hanzi_chars: reset_hanzi_chars.clone(),
+                                                                                        }));
+                                                                                    },
+                                                                                    "↻"
+                                                                                }
+                                                                            }
                                                                         }
                                                                     }
                                                                     div { class: if boss { "text-base font-extrabold text-amber-800 mt-2" } else { "text-base font-extrabold text-slate-800 mt-2" }, "{title}" }

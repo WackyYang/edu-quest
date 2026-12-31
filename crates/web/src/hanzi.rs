@@ -198,6 +198,13 @@ impl HanziStore {
         (recognized, written)
     }
 
+    /// 清掉一组字的认/写状态（重置汉字关卡用）。
+    pub fn clear_chars(&mut self, chars: &[String]) {
+        for c in chars {
+            self.chars.remove(c);
+        }
+    }
+
     /// 给定一组字，返回其中（已认识，会写）的数量。
     pub fn progress_of(&self, chars: &[String]) -> (usize, usize) {
         let mut recognized = 0;

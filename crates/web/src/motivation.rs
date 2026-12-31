@@ -284,6 +284,13 @@ impl LearningStats {
         newly
     }
 
+    /// 重置全部进度时清空 XP、连续打卡、成就等统计，保留每日目标设置。
+    pub fn reset_progress_keep_goal(&mut self) {
+        let goal = self.daily_goal;
+        *self = Self::default();
+        self.daily_goal = goal;
+    }
+
     pub fn recent_days(&self, today: &str, count: usize) -> Vec<DayXp> {
         let today = ensure_day(today);
         let Some((y, m, d)) = parse_date(&today) else {
