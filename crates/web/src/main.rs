@@ -440,6 +440,7 @@ fn App() -> Element {
     let mut quest_store = use_signal(|| quest::QuestStore::load_or_migrate(&initial_courses));
     let mut quest_run = use_signal(|| Option::<QuestRun>::None);
     let mut quest_world = use_signal(|| Option::<Subject>::None);
+    let mut quest_notice = use_signal(|| Option::<String>::None);
     let mut hanzi_store = use_signal(hanzi::HanziStore::load);
     let mut hanzi_stage1 = use_signal(Vec::<hanzi::HanziEntry>::new);
     let mut hanzi_error = use_signal(|| Option::<String>::None);
@@ -562,23 +563,11 @@ fn App() -> Element {
         );
     };
 
-    // 世界地图闯关：普通关直接用对应课本关卡，Boss 关现抽 10 题混合考。
-    let mut start_quest_node = move |subject: Subject, node_index: usize| {
-        let courses = all_courses_signal.read().clone();
-        let hanzi_lessons = hanzi::build_unit1_lessons(&hanzi_stage1.read());
-        let lessons = quest::world_lessons_with(&courses, subject, &hanzi_lessons);
-        let is_boss = quest::is_boss(node_index, lessons.len());
-        let lesson = if is_boss {
-            let segment = quest::segment_of(node_index);
-            match quest::build_boss_lesson(subject, segment, &lessons, quest::rand_below) {
-                Some(lesson) => lesson,
-                None => return,
-            }
-        } else {
-            match lessons.get(node_index).cloned() {
-                Some(lesson) => lesson,
-                None => return,
-            }
+    // 进入一个已经解析好的世界地图节点关卡；返回是否成功进入，失败时由调用方给出提示。
+    let mut launch_quest_lesson =
+        move |subject: Subject, node_index: usize, is_boss: bool, lesson: Option<Lesson>| -> bool {
+        let Some(lesson) = lesson else {
+            return false;
         };
         let mut start = start_lesson;
         start(lesson);
@@ -588,6 +577,26 @@ fn App() -> Element {
             is_boss,
         }));
         view.set(View::Lesson);
+        true
+    };
+
+    // 按当前关卡列表重新解析某节点（结算页的「下一关 / 再挑战一次」用）。
+    let mut start_quest_node = move |subject: Subject, node_index: usize| -> bool {
+        let courses = all_courses_signal.read().clone();
+        let hanzi_lessons = hanzi::build_unit1_lessons(&hanzi_stage1.read());
+        let lessons = quest::world_lessons_with(&courses, subject, &hanzi_lessons);
+        let is_boss = quest::is_boss(node_index, lessons.len());
+        let lesson = if is_boss {
+            quest::build_boss_lesson(
+                subject,
+                quest::segment_of(node_index),
+                &lessons,
+                quest::rand_below,
+            )
+        } else {
+            lessons.get(node_index).cloned()
+        };
+        launch_quest_lesson(subject, node_index, is_boss, lesson)
     };
 
     let cur_progress = progress.read().clone();
@@ -694,6 +703,7 @@ fn App() -> Element {
                                                         class: "text-left rounded-3xl border-2 border-slate-200 bg-white overflow-hidden shadow-sm hover:border-[#1cb0f6] hover:-translate-y-0.5 transition cursor-pointer flex flex-col",
                                                         onclick: move |_| {
                                                             audio::stop();
+                                                            quest_notice.set(None);
                                                             quest_world.set(Some(world_subject));
                                                             view.set(View::Quest);
                                                         },
@@ -851,9 +861,34 @@ fn App() -> Element {
                                         }
                                     }
                                 }
+                                if let Some(notice) = quest_notice.read().clone() {
+                                    div { class: "rounded-2xl bg-amber-50 border-2 border-amber-200 p-4 text-sm font-extrabold text-amber-800 flex items-center justify-between gap-3 flex-wrap",
+                                        span { "{notice}" }
+                                        button {
+                                            class: "px-3 py-1.5 rounded-xl bg-white border-2 border-amber-300 text-amber-800 text-xs font-extrabold",
+                                            onclick: move |_| quest_notice.set(None),
+                                            "知道了"
+                                        }
+                                    }
+                                }
                                 if subject == Subject::Chinese {
                                     if let Some(err) = hanzi_error.read().clone() {
-                                        div { class: "rounded-2xl bg-rose-50 border-2 border-rose-200 p-4 text-sm font-extrabold text-rose-600", "字表加载失败：{err}（请刷新页面重试）" }
+                                        div { class: "rounded-2xl bg-rose-50 border-2 border-rose-200 p-4 text-sm font-extrabold text-rose-600 flex items-center justify-between gap-3 flex-wrap",
+                                            span { "第 1 单元字表加载失败：{err}（暂时只能玩下面 12 册语文关卡，可重试加载）" }
+                                            button {
+                                                class: "px-3 py-1.5 rounded-xl bg-white border-2 border-rose-300 text-rose-600 text-xs font-extrabold",
+                                                onclick: move |_| {
+                                                    hanzi_error.set(None);
+                                                    spawn(async move {
+                                                        match hanzi::load_stage(1).await {
+                                                            Ok(entries) => hanzi_stage1.set(entries),
+                                                            Err(err) => hanzi_error.set(Some(err)),
+                                                        }
+                                                    });
+                                                },
+                                                "重试加载"
+                                            }
+                                        }
                                     } else if hanzi_unit_lessons.is_empty() {
                                         div { class: "rounded-2xl bg-white border-2 border-slate-200 p-4 text-sm font-extrabold text-slate-500", "正在加载汉字森林第 1 单元 100 字字表，暂时先显示 12 册语文关卡…" }
                                     }
@@ -953,6 +988,13 @@ fn App() -> Element {
                                                             } else {
                                                                 "完成上一关解锁".to_string()
                                                             };
+                                                            let click_lesson = lesson.clone();
+                                                            let click_boss = boss;
+                                                            let click_segment = if boss {
+                                                                Some(lessons.get(start..end).cloned().unwrap_or_default())
+                                                            } else {
+                                                                None
+                                                            };
                                                             rsx! {
                                                                 button {
                                                                     key: "node-{node_id}",
@@ -960,7 +1002,22 @@ fn App() -> Element {
                                                                     disabled: !unlocked,
                                                                     onclick: move |_| {
                                                                         if unlocked {
-                                                                            start_quest_node(subject, node_index);
+                                                                            quest_notice.set(None);
+                                                                            let lesson_to_start = if click_boss {
+                                                                                click_segment.as_deref().and_then(|seg| {
+                                                                                    quest::build_boss_lesson_from_segment(
+                                                                                        subject,
+                                                                                        quest::segment_of(node_index),
+                                                                                        seg,
+                                                                                        quest::rand_below,
+                                                                                    )
+                                                                                })
+                                                                            } else {
+                                                                                click_lesson.clone()
+                                                                            };
+                                                                            if !launch_quest_lesson(subject, node_index, click_boss, lesson_to_start) {
+                                                                                quest_notice.set(Some("这一关的题目还没准备好，请稍候再试；如果一直进不去，请刷新页面重试。".to_string()));
+                                                                            }
                                                                         }
                                                                     },
                                                                     div { class: "flex items-start justify-between gap-2",
@@ -1697,18 +1754,22 @@ fn App() -> Element {
                                                         let st = game::stars_for_accuracy(sum.first_try_accuracy);
                                                         stars_now = Some(st);
                                                         if let Some(qr) = quest_now {
-                                                            let quest_courses = all_courses_signal.read().clone();
-                                                            let quest_hanzi = hanzi::build_unit1_lessons(&hanzi_stage1.read());
-                                                            let quest_lessons = quest::world_lessons_with(
-                                                                &quest_courses,
-                                                                qr.subject,
-                                                                &quest_hanzi,
-                                                            );
-                                                            if let Some(node_id) = quest::world_node_id(
-                                                                qr.subject,
-                                                                &quest_lessons,
-                                                                qr.node_index,
-                                                            ) {
+                                                            let played_id = session
+                                                                .read()
+                                                                .as_ref()
+                                                                .map(|s| s.lesson.id.clone())
+                                                                .unwrap_or_default();
+                                                            let node_id = if qr.is_boss {
+                                                                Some(quest::boss_id(
+                                                                    qr.subject,
+                                                                    quest::segment_of(qr.node_index),
+                                                                ))
+                                                            } else if !played_id.is_empty() {
+                                                                Some(played_id)
+                                                            } else {
+                                                                None
+                                                            };
+                                                            if let Some(node_id) = node_id {
                                                                 quest_store.write().record_result(
                                                                     qr.subject,
                                                                     &node_id,
@@ -2070,6 +2131,9 @@ fn App() -> Element {
                             div { class: "max-w-md mx-auto text-center bg-white rounded-3xl border-2 border-slate-200 p-7 space-y-5",
                                 div { class: "text-5xl", "{hero}" }
                                 h2 { class: "text-2xl font-extrabold text-slate-800", "{heading}" }
+                                if let Some(notice) = quest_notice.read().clone() {
+                                    div { class: "rounded-2xl bg-amber-50 border-2 border-amber-200 px-4 py-3 text-xs font-extrabold text-amber-800", "{notice}" }
+                                }
                                 if let Some(note) = quest_note {
                                     div {
                                         class: if quest_passed { "eq-pop rounded-2xl bg-amber-50 border-2 border-amber-300 px-4 py-3 text-xs font-extrabold text-amber-800" } else { "rounded-2xl bg-rose-50 border-2 border-rose-200 px-4 py-3 text-xs font-extrabold text-rose-600" },
@@ -2138,7 +2202,11 @@ fn App() -> Element {
                                             if let Some(next_index) = next_quest_node {
                                                 button {
                                                     class: "w-full py-3.5 rounded-2xl bg-[#58cc02] text-white font-extrabold border-b-4 border-[#46a302]",
-                                                    onclick: move |_| start_quest_node(qr.subject, next_index),
+                                                    onclick: move |_| {
+                                                        if !start_quest_node(qr.subject, next_index) {
+                                                            quest_notice.set(Some("下一关的题目还没准备好，请稍候再试；如果一直进不去，请刷新页面重试。".to_string()));
+                                                        }
+                                                    },
                                                     if quest::is_boss(next_index, quest_total) {
                                                         "下一关：👑 Boss 综合挑战 →"
                                                     } else {
@@ -2149,7 +2217,11 @@ fn App() -> Element {
                                         } else {
                                             button {
                                                 class: "w-full py-3.5 rounded-2xl bg-[#ff9600] text-white font-extrabold border-b-4 border-[#d67c00]",
-                                                onclick: move |_| start_quest_node(qr.subject, qr.node_index),
+                                                onclick: move |_| {
+                                                    if !start_quest_node(qr.subject, qr.node_index) {
+                                                        quest_notice.set(Some("这一关的题目还没准备好，请稍候再试；如果一直进不去，请刷新页面重试。".to_string()));
+                                                    }
+                                                },
                                                 if qr.is_boss { "再挑战一次 Boss" } else { "再挑战一次" }
                                             }
                                         }
