@@ -459,6 +459,7 @@ fn App() -> Element {
     let mut quest_store = use_signal(|| quest::QuestStore::load_or_migrate(&initial_courses));
     let mut quest_run = use_signal(|| Option::<QuestRun>::None);
     let mut quest_world = use_signal(|| Option::<Subject>::None);
+    let mut quest_segment = use_signal(|| Option::<usize>::None);
     let mut quest_notice = use_signal(|| Option::<String>::None);
     let mut hanzi_store = use_signal(hanzi::HanziStore::load);
     let mut hanzi_stage1 = use_signal(Vec::<hanzi::HanziEntry>::new);
@@ -835,6 +836,7 @@ fn App() -> Element {
                                                         onclick: move |_| {
                                                             audio::stop();
                                                             quest_notice.set(None);
+                                                            quest_segment.set(None);
                                                             quest_world.set(Some(world_subject));
                                                             view.set(View::Quest);
                                                         },
@@ -949,6 +951,12 @@ fn App() -> Element {
                         let bosses = prog.defeated_bosses(subject, total);
                         let all_clear = total > 0 && passed_count >= total;
                         let revealed = prog.revealed_segments(subject, &lessons);
+                        let default_segment = prog
+                            .next_node(subject, &lessons)
+                            .map(quest::segment_of)
+                            .unwrap_or(0);
+                        let active_segment =
+                            quest::active_segment(*quest_segment.read(), default_segment, revealed);
                         let (recognized, written) = hanzi_store.read().counts(1);
                         let r_pct = ((recognized as u32 * 100) / 1600).min(100);
                         let w_pct = ((written as u32 * 100) / 800).min(100);
@@ -1044,7 +1052,32 @@ fn App() -> Element {
                                 if all_clear {
                                     div { class: "eq-pop rounded-2xl bg-amber-100 border-2 border-amber-300 text-amber-800 text-sm font-extrabold px-4 py-3 text-center", "🎉 这张世界地图已全部通关，所有 Boss 都被你击败啦！" }
                                 }
-                                for segment in 0..revealed {
+                                if revealed > 1 {
+                                    div { class: "flex items-center justify-between gap-2 flex-wrap",
+                                        button {
+                                            class: if active_segment == 0 { "px-3 py-2 rounded-2xl bg-white border-2 border-slate-200 text-slate-400 text-xs font-extrabold cursor-not-allowed" } else { "px-3 py-2 rounded-2xl bg-white border-2 border-slate-200 text-slate-600 text-xs font-extrabold cursor-pointer hover:bg-slate-50" },
+                                            disabled: active_segment == 0,
+                                            onclick: move |_| {
+                                                if active_segment > 0 {
+                                                    quest_segment.set(Some(active_segment - 1));
+                                                }
+                                            },
+                                            "← 上一段"
+                                        }
+                                        span { class: "text-xs font-extrabold text-slate-500", "第 {active_segment + 1} 段 · 已解锁 {revealed} / {total_segments} 段" }
+                                        button {
+                                            class: if active_segment + 1 >= revealed { "px-3 py-2 rounded-2xl bg-white border-2 border-slate-200 text-slate-400 text-xs font-extrabold cursor-not-allowed" } else { "px-3 py-2 rounded-2xl bg-white border-2 border-slate-200 text-slate-600 text-xs font-extrabold cursor-pointer hover:bg-slate-50" },
+                                            disabled: active_segment + 1 >= revealed,
+                                            onclick: move |_| {
+                                                if active_segment + 1 < revealed {
+                                                    quest_segment.set(Some(active_segment + 1));
+                                                }
+                                            },
+                                            "下一段 →"
+                                        }
+                                    }
+                                }
+                                for segment in active_segment..(active_segment + 1).min(revealed) {
                                     {
                                         let (start, end) = quest::segment_range_total(segment, total);
                                         let defeated = prog.boss_defeated(subject, segment);
@@ -1333,6 +1366,7 @@ fn App() -> Element {
                                         onclick: move |_| {
                                             audio::stop();
                                             if let Some(qr) = *quest_run.read() {
+                                                quest_segment.set(Some(quest::segment_of(qr.node_index)));
                                                 quest_world.set(Some(qr.subject));
                                                 view.set(View::Quest);
                                             } else {
@@ -2516,6 +2550,7 @@ fn App() -> Element {
                                             class: "w-full py-3 rounded-2xl bg-slate-100 text-slate-700 font-extrabold",
                                             onclick: move |_| {
                                                 audio::stop();
+                                                quest_segment.set(Some(quest::segment_of(qr.node_index)));
                                                 quest_world.set(Some(qr.subject));
                                                 view.set(View::Quest);
                                             },

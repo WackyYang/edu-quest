@@ -857,3 +857,14 @@ mod tests {
         assert_eq!(math.best_accuracy(&legacy_order[0].id), Some(100));
     }
 }
+
+pub fn active_segment(
+    selected: Option<usize>,
+    default_segment: usize,
+    revealed_segments: usize,
+) -> usize {
+    if revealed_segments == 0 {
+        return 0;
+    }
+    selected.unwrap_or(default_segment).min(revealed_segments - 1)
+}
