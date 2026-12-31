@@ -100,6 +100,11 @@ impl StarStore {
         self.best.get(lesson_id).copied()
     }
 
+    /// 清掉某关的最佳星级，返回是否原本有记录。
+    pub fn clear(&mut self, lesson_id: &str) -> bool {
+        self.best.remove(lesson_id).is_some()
+    }
+
     /// 记录一次通关星级，只保留更高的成绩。
     pub fn record(&mut self, lesson_id: &str, stars: u8) -> u8 {
         let stars = stars.clamp(1, 3);

@@ -435,6 +435,14 @@ impl QuestStore {
         let _ = LocalStorage::set(QUEST_KEY, self);
     }
 
+    /// 清掉某个关卡的已通过状态与最佳成绩（重置关卡用）。
+    pub fn clear_node(&mut self, subject: Subject, node_id: &str) {
+        if let Some(world) = self.worlds.get_mut(subject_key(subject)) {
+            world.best.remove(node_id);
+            world.passed.retain(|id| id != node_id);
+        }
+    }
+
     pub fn world(&self, subject: Subject) -> WorldProgress {
         self.worlds
             .get(subject_key(subject))
