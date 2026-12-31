@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""为汉字森林第一单元 100 字生成单字读音 MP3（assets/audio/hanzi/）。
+"""为汉字森林第一学段 1600 字生成单字读音 MP3（assets/audio/hanzi/）。
 
 用法：
     python3 scripts/generate_hanzi_audio.py
@@ -12,7 +12,7 @@ import sys
 STAGE1 = "assets/hanzi/stage1.json"
 OUT_DIR = "assets/audio/hanzi"
 VOICE = "zh-CN-XiaoxiaoNeural"
-MAX_CONCURRENCY = 2
+MAX_CONCURRENCY = 4
 
 
 def slug(ch: str) -> str:
@@ -35,7 +35,7 @@ async def main():
     import edge_tts
 
     with open(STAGE1, encoding="utf-8") as f:
-        entries = json.load(f)[:100]
+        entries = json.load(f)
     os.makedirs(OUT_DIR, exist_ok=True)
     sem = asyncio.Semaphore(MAX_CONCURRENCY)
     stats = {"generated": 0, "skipped": 0, "failed": 0}

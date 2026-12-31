@@ -9,23 +9,44 @@ use serde::{Deserialize, Serialize};
 pub const HANZI_KEY: &str = "starsprout_hanzi_v1";
 /// 描红得分达到此分数记为「会写」。
 pub const TRACE_PASS_SCORE: u32 = 80;
-/// 第一学段第 1 单元：10 关 × 10 字 = 100 字。
-pub const UNIT1_LEVEL_COUNT: usize = 10;
-pub const UNIT1_CHARS: usize = 100;
+/// 第一学段：16 个认字单元（1600 字）+ 8 个写字单元（800 字）。
+pub const STAGE1_RECOGNITION_CHARS: usize = 1600;
+pub const STAGE1_WRITING_CHARS: usize = 800;
+pub const RECOGNITION_UNITS: usize = 16;
+pub const WRITING_UNITS: usize = 8;
+pub const LEVELS_PER_UNIT: usize = 10;
 pub const CHARS_PER_LEVEL: usize = 10;
 
-/// 第一学段第 1 单元 10 关的主题（与 stage1.json 前 100 字对应）。
-pub const UNIT1_THEMES: [(&str, &str); UNIT1_LEVEL_COUNT] = [
-    ("数字与一画", "从一二三开始，认识构形最简单的独体字"),
-    ("动手做一做", "刀、力、工、土……学习常见动作与工具字"),
-    ("上下大小", "认方位、比大小，积累生活中最常见的字"),
-    ("门窗与家人", "门、子、女、马……身边的人和事物"),
-    ("天空与大地", "天、云、木、车，认识自然与出行"),
-    ("身体与自然", "日、月、目、贝，认识身体和自然物"),
-    ("水火与手脚", "水、火、手、牛，边认字边想画面"),
-    ("父母与时间", "父、母、今、月，学习家人与时间"),
-    ("方向与文具", "方、心、书、玉，认识方向和文具"),
-    ("左右与田野", "左、右、田、电，完成首批 100 字"),
+/// 16 个认字单元的主题（与 stage1.json 中每 100 字对应）。
+pub const RECOGNITION_UNIT_THEMES: [(&str, &str); RECOGNITION_UNITS] = [
+    ("象形独体字", "一二三、日月水火，先认识构形最简单的基本字"),
+    ("家人与生活", "爸妈爷奶、吃穿住行，身边最常用的字"),
+    ("自然与校园", "花草虫鱼、校园文具，边认字边想画面"),
+    ("阅读高频字（一）", "这、为、要、能……读书看报最常遇到的词"),
+    ("阅读高频字（二）", "认、命、真、员，学新知识时常见的高频字"),
+    ("学习与表达", "记、言、报、听，学习和表达离不开的字"),
+    ("行动与品格", "讲、告、练、勇，做事和成长中的常用字"),
+    ("生活与观察", "请、看、听、找，日常生活里的动作和观察"),
+    ("情感与变化", "欢、静、奇、爱，表达心情和变化的字"),
+    ("想象与分享", "烟、绿、唱、笑，生活想象与分享的字"),
+    ("工具与器物", "镜、刀、车、书，认识身边的工具与物品"),
+    ("成长与探索", "校、桥、海、梦，校园、旅行与梦想的字"),
+    ("自然与情感", "梅、竹、茶、暖，自然景物与细腻情感"),
+    ("探索与意志", "博、探、坚、勇，探索世界与锻炼意志"),
+    ("万物与精神", "山、水、光、仁，自然万物与美好品格"),
+    ("综合巩固", "前 15 个单元高频字的综合复习与巩固"),
+];
+
+/// 8 个写字单元的主题（与 stage_w = 1 的 800 字顺序对应）。
+pub const WRITING_UNIT_THEMES: [(&str, &str); WRITING_UNITS] = [
+    ("基本笔画与独体字", "从一、二、三开始，按笔顺写好简单独体字"),
+    ("身体、家人与自然", "口耳目手足、爸妈爷奶，写身边熟悉的字"),
+    ("自然与校园生活", "花草、鱼虫、校车，写好生活里的字"),
+    ("阅读高频字书写", "练写阅读中最常遇到的高频字"),
+    ("学习与表达书写", "写好记录、表达想法时会用到的字"),
+    ("生活与情感书写", "写出生活与心情，把每个字写端正"),
+    ("事物与自然书写", "描写身边事物和自然景物的字"),
+    ("综合巩固书写", "把前面写过的字再练一遍，越写越漂亮"),
 ];
 
 #[derive(Debug, Clone, Default, Serialize, Deserialize)]
@@ -332,40 +353,150 @@ fn pinyin_question(
     }
 }
 
-/// 从 stage1.json 的前 100 字现场生成第一学段第 1 单元的 10 关。
-pub fn build_unit1_lessons(stage1: &[HanziEntry]) -> Vec<Lesson> {
-    let pool = &stage1[..stage1.len().min(UNIT1_CHARS)];
-    if pool.len() < CHARS_PER_LEVEL {
-        return Vec::new();
+fn trace_question(lesson_id: &str, qid: usize, entry: &HanziEntry) -> Question {
+    let py = entry.py.clone();
+    let c = entry.c.clone();
+    let word = word_text(entry);
+    Question {
+        id: format!("{lesson_id}_q{qid:02}"),
+        node_id: lesson_id.to_string(),
+        speak_text: Some(c.clone()),
+        speak_lang: "zh-CN".to_string(),
+        phonetic: Some(format!("拼音：{py}")),
+        audio_key: Some(format!("audio/hanzi/{}.mp3", audio_slug(&c))),
+        prompt_audio_key: None,
+        audio_only: false,
+        hint_after_answer: false,
+        play_after_answer: true,
+        payload: QuestionPayload::TraceWrite {
+            prompt: format!("按笔顺描一描「{c}」。"),
+            hint_emoji: Some("✍️".to_string()),
+            min_score: TRACE_PASS_SCORE as u8,
+        },
+        explanation: format!(
+            "「{c}」读 {py}，可以组词“{word}”。先跟着笔顺描一描，再自己写一遍，字形就记住啦。"
+        ),
+        mistake_hint: Some(format!(
+            "描红时看清“{c}”的笔顺和每一笔的位置，尽量压在虚线上。"
+        )),
+        hanzi: Some(vec![c.clone()]),
+        trace_char: Some(c),
+        skill: Vec::new(),
     }
-    let mut lessons = Vec::new();
-    for level in 0..UNIT1_LEVEL_COUNT {
-        let start = level * CHARS_PER_LEVEL;
-        let end = (start + CHARS_PER_LEVEL).min(pool.len());
-        let chunk = &pool[start..end];
-        if chunk.len() < CHARS_PER_LEVEL {
-            break;
-        }
-        let lesson_id = format!("hanzi_s1_u1_l{}", level + 1);
-        let mut questions = Vec::new();
-        for (i, entry) in chunk.iter().enumerate() {
-            let base_qid = i * 2 + 1;
-            questions.push(listening_question(&lesson_id, base_qid, entry, pool));
-            questions.push(pinyin_question(&lesson_id, base_qid + 1, entry, pool));
-        }
-        let (title, subtitle) = UNIT1_THEMES[level.min(UNIT1_LEVEL_COUNT - 1)];
-        lessons.push(Lesson {
-            id: lesson_id,
-            subject: Subject::Chinese,
-            grade: if level < 5 { 1 } else { 2 },
-            semester: if level % 2 == 0 { 1 } else { 2 },
-            title: format!("第 {} 关 · {}", level + 1, title),
-            subtitle: format!("{subtitle} · 10 字 20 题"),
-            xp: 20,
-            questions,
-        });
+}
+
+/// 从 stage1.json 现场生成第一学段的 16 个认字单元（160 关）+ 8 个写字单元（80 关）。
+/// 第 1 单元 10 关的 lesson id 保持 hanzi_s1_u1_l1..l10。
+pub fn build_stage1_lessons(stage1: &[HanziEntry]) -> Vec<Lesson> {
+    let recognition = build_recognition_lessons(stage1);
+    let writing = build_writing_lessons(stage1);
+    let expected_recognition = RECOGNITION_UNITS * LEVELS_PER_UNIT;
+    let expected_writing = WRITING_UNITS * LEVELS_PER_UNIT;
+    if recognition.len() != expected_recognition || writing.len() != expected_writing {
+        let mut lessons = recognition;
+        lessons.extend(writing);
+        return lessons;
+    }
+    let mut lessons = Vec::with_capacity(expected_recognition + expected_writing);
+    for unit in 0..WRITING_UNITS {
+        let rec_start = unit * 2 * LEVELS_PER_UNIT;
+        lessons.extend_from_slice(&recognition[rec_start..rec_start + 2 * LEVELS_PER_UNIT]);
+        let write_start = unit * LEVELS_PER_UNIT;
+        lessons.extend_from_slice(&writing[write_start..write_start + LEVELS_PER_UNIT]);
     }
     lessons
+}
+
+fn build_recognition_lessons(stage1: &[HanziEntry]) -> Vec<Lesson> {
+    let total = stage1.len().min(STAGE1_RECOGNITION_CHARS);
+    let unit_size = LEVELS_PER_UNIT * CHARS_PER_LEVEL;
+    let units = (total / unit_size).min(RECOGNITION_UNITS);
+    let mut lessons = Vec::new();
+    for unit in 0..units {
+        let unit_start = unit * unit_size;
+        let unit_end = (unit_start + unit_size).min(total);
+        let unit_pool = &stage1[unit_start..unit_end];
+        let (theme, theme_sub) = RECOGNITION_UNIT_THEMES[unit];
+        for level in 0..LEVELS_PER_UNIT {
+            let start = level * CHARS_PER_LEVEL;
+            let end = (start + CHARS_PER_LEVEL).min(unit_pool.len());
+            let chunk = &unit_pool[start..end];
+            if chunk.len() < CHARS_PER_LEVEL {
+                break;
+            }
+            let lesson_id = format!("hanzi_s1_u{}_l{}", unit + 1, level + 1);
+            let mut questions = Vec::new();
+            for (i, entry) in chunk.iter().enumerate() {
+                let base_qid = i * 2 + 1;
+                questions.push(listening_question(&lesson_id, base_qid, entry, unit_pool));
+                questions.push(pinyin_question(&lesson_id, base_qid + 1, entry, unit_pool));
+            }
+            lessons.push(Lesson {
+                id: lesson_id,
+                subject: Subject::Chinese,
+                grade: if unit < RECOGNITION_UNITS / 2 { 1 } else { 2 },
+                semester: if unit % 2 == 0 { 1 } else { 2 },
+                title: format!("认字单元 {} · {theme} · 第 {} 关", unit + 1, level + 1),
+                subtitle: format!("{theme_sub} · 10 字 20 题"),
+                xp: 20,
+                questions,
+            });
+        }
+    }
+    lessons
+}
+
+fn build_writing_lessons(stage1: &[HanziEntry]) -> Vec<Lesson> {
+    let write_pool: Vec<HanziEntry> = stage1
+        .iter()
+        .filter(|entry| entry.stage_w == 1)
+        .cloned()
+        .collect();
+    let total = write_pool.len().min(STAGE1_WRITING_CHARS);
+    let unit_size = LEVELS_PER_UNIT * CHARS_PER_LEVEL;
+    let units = (total / unit_size).min(WRITING_UNITS);
+    let mut lessons = Vec::new();
+    for unit in 0..units {
+        let unit_start = unit * unit_size;
+        let unit_end = (unit_start + unit_size).min(total);
+        let unit_pool = &write_pool[unit_start..unit_end];
+        let (theme, theme_sub) = WRITING_UNIT_THEMES[unit];
+        for level in 0..LEVELS_PER_UNIT {
+            let start = level * CHARS_PER_LEVEL;
+            let end = (start + CHARS_PER_LEVEL).min(unit_pool.len());
+            let chunk = &unit_pool[start..end];
+            if chunk.len() < CHARS_PER_LEVEL {
+                break;
+            }
+            let lesson_id = format!("hanzi_s1_w{}_l{}", unit + 1, level + 1);
+            let mut questions = Vec::new();
+            for (i, entry) in chunk.iter().enumerate() {
+                questions.push(trace_question(&lesson_id, i + 1, entry));
+            }
+            questions.push(pinyin_question(
+                &lesson_id,
+                chunk.len() + 1,
+                &chunk[0],
+                unit_pool,
+            ));
+            lessons.push(Lesson {
+                id: lesson_id,
+                subject: Subject::Chinese,
+                grade: if unit < WRITING_UNITS / 2 { 1 } else { 2 },
+                semester: if unit % 2 == 0 { 1 } else { 2 },
+                title: format!("写字单元 {} · {theme} · 第 {} 关", unit + 1, level + 1),
+                subtitle: format!("{theme_sub} · 10 字描红 11 题"),
+                xp: 20,
+                questions,
+            });
+        }
+    }
+    lessons
+}
+
+/// 是否为动态生成的学段一汉字关（认字/写字）。
+pub fn is_stage1_lesson(lesson_id: &str) -> bool {
+    lesson_id.starts_with("hanzi_s1_")
 }
 
 /// 某一关的字列表，用于关卡卡片展示「本关 10 字」。
@@ -379,4 +510,46 @@ pub fn level_chars(lesson: &Lesson) -> Vec<String> {
         .collect::<std::collections::BTreeSet<_>>()
         .into_iter()
         .collect()
+}
+
+#[cfg(test)]
+mod tests {
+    use super::*;
+
+    fn stage1() -> Vec<HanziEntry> {
+        let raw = include_str!("../../../assets/hanzi/stage1.json");
+        serde_json::from_str(raw).unwrap()
+    }
+
+    #[test]
+    fn builds_stage1_full_lessons() {
+        let entries = stage1();
+        let lessons = build_stage1_lessons(&entries);
+        assert_eq!(lessons.len(), 240);
+        assert_eq!(lessons[0].id, "hanzi_s1_u1_l1");
+        assert_eq!(lessons[9].id, "hanzi_s1_u1_l10");
+        assert_eq!(lessons[10].id, "hanzi_s1_u2_l1");
+        assert_eq!(lessons[20].id, "hanzi_s1_w1_l1");
+        assert_eq!(lessons[29].id, "hanzi_s1_w1_l10");
+        assert_eq!(lessons[30].id, "hanzi_s1_u3_l1");
+        assert_eq!(lessons[239].id, "hanzi_s1_w8_l10");
+
+        let ids: std::collections::BTreeSet<_> =
+            lessons.iter().map(|l| l.id.clone()).collect();
+        assert_eq!(ids.len(), 240);
+
+        let mut chars = std::collections::BTreeSet::new();
+        let mut write_chars = std::collections::BTreeSet::new();
+        for lesson in &lessons {
+            if lesson.id.contains("_u") {
+                assert_eq!(lesson.questions.len(), 20);
+                chars.extend(level_chars(lesson));
+            } else {
+                assert_eq!(lesson.questions.len(), 11);
+                write_chars.extend(level_chars(lesson));
+            }
+        }
+        assert_eq!(chars.len(), 1600);
+        assert_eq!(write_chars.len(), 800);
+    }
 }

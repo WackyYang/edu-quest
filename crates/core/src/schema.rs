@@ -184,6 +184,14 @@ pub enum QuestionPayload {
         passages: Vec<ReadingPassage>,
         question: ReadingQuestion,
     },
+    /// 描红题：照着笔顺描写 trace_char 对应的汉字，描红得分达到 min_score 即过关。
+    TraceWrite {
+        prompt: String,
+        #[serde(default)]
+        hint_emoji: Option<String>,
+        #[serde(default = "default_trace_score")]
+        min_score: u8,
+    },
 }
 
 impl QuestionPayload {
@@ -197,7 +205,8 @@ impl QuestionPayload {
             | QuestionPayload::WordBuild { prompt, .. }
             | QuestionPayload::ReadAloud { prompt, .. }
             | QuestionPayload::StoryRead { prompt, .. }
-            | QuestionPayload::PinyinReading { prompt, .. } => prompt,
+            | QuestionPayload::PinyinReading { prompt, .. }
+            | QuestionPayload::TraceWrite { prompt, .. } => prompt,
         }
     }
 }
@@ -247,6 +256,10 @@ fn default_lang() -> String {
 
 fn default_min_score() -> u8 {
     60
+}
+
+fn default_trace_score() -> u8 {
+    80
 }
 
 #[derive(Debug, Clone, PartialEq, Eq, Serialize, Deserialize)]
