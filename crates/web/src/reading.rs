@@ -141,3 +141,94 @@ pub fn PinyinReadingView(
         }
     }
 }
+
+/// 分级绘本阅读：逐句图文，点句子听这一句，也可以整篇播放；读完后作答读后问题。
+#[component]
+pub fn StoryReadView(
+    title: String,
+    story_audio_key: Option<String>,
+    story_text: String,
+    pages: Vec<edu_quest_core::StoryPage>,
+    question: ReadingQuestion,
+    selected: Option<usize>,
+    answered: bool,
+    on_select: EventHandler<usize>,
+) -> Element {
+    let correct_index = question.correct_index;
+    rsx! {
+        div { class: "space-y-5",
+            div { class: "rounded-3xl border-2 border-violet-200 bg-gradient-to-b from-violet-50/70 to-white p-4 space-y-3",
+                div { class: "flex items-center justify-between gap-2",
+                    div { class: "text-sm font-extrabold text-violet-700", "📖 {title}" }
+                    button {
+                        class: "px-3 py-1.5 rounded-xl bg-[#1cb0f6] hover:bg-sky-500 active:translate-y-0.5 text-white text-xs font-extrabold shadow-sm",
+                        onclick: move |_| {
+                            audio::play(story_audio_key.as_deref(), Some(story_text.as_str()), "en-US");
+                        },
+                        "🔊 听整篇"
+                    }
+                }
+                div { class: "space-y-2",
+                    for (pi, page) in pages.iter().enumerate() {
+                        {
+                            let page_audio = page.audio_key.clone();
+                            let page_text = page.text.clone();
+                            let page_emoji = page.emoji.clone().unwrap_or_default();
+                            rsx! {
+                                button {
+                                    key: "story-page-{pi}",
+                                    class: "w-full text-left px-3 py-3 rounded-2xl border-2 border-slate-200 bg-white hover:border-[#1cb0f6] hover:bg-sky-50 transition flex items-center gap-3",
+                                    title: "点一下听这一句",
+                                    onclick: move |_| {
+                                        audio::play(page_audio.as_deref(), Some(page_text.as_str()), "en-US");
+                                    },
+                                    if !page_emoji.is_empty() {
+                                        span { class: "text-3xl sm:text-4xl leading-none shrink-0", "{page_emoji}" }
+                                    }
+                                    span { class: "text-lg sm:text-xl font-extrabold text-slate-800 leading-snug", "{page.text}" }
+                                    span { class: "ml-auto text-lg shrink-0", "🔈" }
+                                }
+                            }
+                        }
+                    }
+                }
+                div { class: "text-[11px] font-bold text-slate-400", "👆 点句子听老师读这一句，读完再回答下面的问题" }
+            }
+
+            div { class: "rounded-2xl bg-amber-50 border-2 border-amber-200 p-4 space-y-3",
+                div { class: "flex items-center gap-2 text-xs font-extrabold text-amber-700",
+                    span { class: "px-2.5 py-1 rounded-xl bg-white border border-amber-200", "📝 读一读，想一想" }
+                }
+                div { class: "text-sm sm:text-base font-extrabold text-slate-800", "{question.prompt}" }
+                div { class: "grid grid-cols-1 sm:grid-cols-2 gap-3",
+                    for (idx, opt) in question.options.clone().into_iter().enumerate() {
+                        {
+                            let is_selected = selected == Some(idx);
+                            let cls = if answered {
+                                if idx == correct_index {
+                                    "p-4 rounded-2xl border-2 border-[#58cc02] bg-[#d7ffb8] text-left font-extrabold text-lg eq-pop"
+                                } else if is_selected {
+                                    "p-4 rounded-2xl border-2 border-[#ff4b4b] bg-[#ffdfe0] text-left font-extrabold text-lg eq-shake"
+                                } else {
+                                    "p-4 rounded-2xl border-2 border-slate-200 bg-white text-left font-extrabold text-lg opacity-50"
+                                }
+                            } else if is_selected {
+                                "p-4 rounded-2xl border-2 border-[#1cb0f6] bg-sky-50 text-left font-extrabold text-lg"
+                            } else {
+                                "p-4 rounded-2xl border-2 border-slate-200 bg-white hover:bg-slate-50 text-left font-extrabold text-lg"
+                            };
+                            rsx! {
+                                button {
+                                    key: "sq-{idx}",
+                                    class: "{cls}",
+                                    onclick: move |_| on_select.call(idx),
+                                    "{idx + 1}. {opt}"
+                                }
+                            }
+                        }
+                    }
+                }
+            }
+        }
+    }
+}

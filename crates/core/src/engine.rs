@@ -147,9 +147,11 @@ impl LessonSession {
                 | QuestionPayload::ListeningChoice { correct_index, .. },
                 Answer::Choice(idx),
             ) => idx == correct_index,
-            (QuestionPayload::PinyinReading { question, .. }, Answer::Choice(idx)) => {
-                idx == &question.correct_index
-            }
+            (
+                QuestionPayload::PinyinReading { question, .. }
+                | QuestionPayload::StoryRead { question, .. },
+                Answer::Choice(idx),
+            ) => idx == &question.correct_index,
             (
                 QuestionPayload::ReadAloud {
                     target_text,
