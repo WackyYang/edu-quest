@@ -991,7 +991,7 @@ fn App() -> Element {
                                                             let click_lesson = lesson.clone();
                                                             let click_boss = boss;
                                                             let click_segment = if boss {
-                                                                Some(lessons.get(start..end).cloned().unwrap_or_default())
+                                                                Some(lessons.get(start..end).map(|seg| seg.to_vec()).unwrap_or_default())
                                                             } else {
                                                                 None
                                                             };
