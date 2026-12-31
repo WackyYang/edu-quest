@@ -204,6 +204,12 @@ pub struct Question {
     /// 常见错因提示（可选）：答错后与 explanation 一起显示，例如「很多同学分不清 b 和 d」。
     #[serde(default)]
     pub mistake_hint: Option<String>,
+    /// 本题对应的目标汉字（汉字森林动态生成题目使用），如 ["日"]。
+    #[serde(default)]
+    pub hanzi: Option<Vec<String>>,
+    /// 描红目标字（显式字段，避免从题干猜字）。
+    #[serde(default)]
+    pub trace_char: Option<String>,
 }
 
 fn default_lang() -> String {

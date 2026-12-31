@@ -452,6 +452,8 @@ mod tests {
                 explanation: "c 发 /k/，a 发 /æ/，t 发 /t/，连起来拼成 cat；先听清三个音再依次放入字母磁贴。"
                     .to_string(),
                 mistake_hint: None,
+                hanzi: None,
+                trace_char: None,
             }],
         };
         let mut session = LessonSession::new(lesson);

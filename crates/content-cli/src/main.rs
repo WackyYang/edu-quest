@@ -41,6 +41,7 @@ struct Args {
     all_dir: Option<PathBuf>,
     skeleton: Option<PathBuf>,
     audio_dir: Option<PathBuf>,
+    hanzi_dir: Option<PathBuf>,
 }
 
 fn parse_args() -> Result<Args, String> {
@@ -60,16 +61,20 @@ fn parse_args() -> Result<Args, String> {
                 let dir = iter.next().ok_or("--audio-dir 需要一个目录参数")?;
                 args.audio_dir = Some(PathBuf::from(dir));
             }
+            "--hanzi" => {
+                let dir = iter.next().ok_or("--hanzi 需要一个目录参数")?;
+                args.hanzi_dir = Some(PathBuf::from(dir));
+            }
             "-h" | "--help" => {
                 println!(
-                    "用法：\n  edu-quest-content-cli [题库.json ...]\n  edu-quest-content-cli --all <curriculum 目录> [--skeleton <骨架.json>] [--audio-dir <音频目录>]"
+                    "用法：\n  edu-quest-content-cli [题库.json ...]\n  edu-quest-content-cli --all <curriculum 目录> [--skeleton <骨架.json>] [--audio-dir <音频目录>]\n  edu-quest-content-cli --hanzi <assets/hanzi 目录>"
                 );
                 process::exit(0);
             }
             other => args.paths.push(PathBuf::from(other)),
         }
     }
-    if args.paths.is_empty() && args.all_dir.is_none() {
+    if args.paths.is_empty() && args.all_dir.is_none() && args.hanzi_dir.is_none() {
         args.paths.push(PathBuf::from("assets/curriculum/g1_s1.json"));
     }
     Ok(args)
@@ -811,6 +816,121 @@ fn print_coverage(
     }
 }
 
+fn validate_hanzi(dir: &Path) -> Result<String, Vec<String>> {
+    let expected_stage = [(1u8, 1600usize), (2, 900), (3, 500)];
+    let expected_cum_r = [1600usize, 2500, 3000];
+    let expected_cum_w = [800usize, 1600, 2500];
+    let mut errors: Vec<String> = Vec::new();
+    let mut seen: HashSet<String> = HashSet::new();
+    let mut all: Vec<(String, u8, u8)> = Vec::new();
+
+    for (stage, expected) in expected_stage {
+        let path = dir.join(format!("stage{stage}.json"));
+        let raw = match fs::read_to_string(&path) {
+            Ok(raw) => raw,
+            Err(err) => {
+                errors.push(format!("无法读取字表 `{}`: {}", path.display(), err));
+                continue;
+            }
+        };
+        let value: Value = match serde_json::from_str(&raw) {
+            Ok(value) => value,
+            Err(err) => {
+                errors.push(format!("字表 `{}` JSON 解析失败: {}", path.display(), err));
+                continue;
+            }
+        };
+        let items = match value.as_array() {
+            Some(items) => items,
+            None => {
+                errors.push(format!("字表 `{}` 顶层必须是数组", path.display()));
+                continue;
+            }
+        };
+        if items.len() != expected {
+            errors.push(format!(
+                "学段 {} 字数 {}，应为 {}",
+                stage,
+                items.len(),
+                expected
+            ));
+        }
+        for item in items {
+            let c = item.get("c").and_then(|v| v.as_str()).unwrap_or("");
+            if c.chars().count() != 1 || !('一'..='鿿').contains(&c.chars().next().unwrap_or(' ')) {
+                errors.push(format!("学段 {} 存在非法汉字 `{}`", stage, c));
+            }
+            if !seen.insert(c.to_string()) {
+                errors.push(format!("汉字 `{}` 重复出现", c));
+            }
+            let py = item.get("py").and_then(|v| v.as_str()).unwrap_or("").trim();
+            if py.is_empty() {
+                errors.push(format!("汉字 `{}` 缺少拼音 py", c));
+            }
+            let strokes = item.get("strokes").and_then(|v| v.as_u64()).unwrap_or(0);
+            if !(1..=30).contains(&strokes) {
+                errors.push(format!("汉字 `{}` 笔画数异常: {}", c, strokes));
+            }
+            let words = item.get("words").and_then(|v| v.as_array());
+            match words {
+                Some(words) if !words.is_empty() => {
+                    for w in words {
+                        let word = w.as_str().unwrap_or("");
+                        if word.chars().count() != 2 || !word.contains(c) {
+                            errors.push(format!("汉字 `{}` 的组词 `{}` 必须是含本字的二字词", c, word));
+                        }
+                    }
+                }
+                _ => errors.push(format!("汉字 `{}` 缺少 words 组词", c)),
+            }
+            let sr = item.get("stage_r").and_then(|v| v.as_u64()).unwrap_or(0) as u8;
+            let sw = item.get("stage_w").and_then(|v| v.as_u64()).unwrap_or(255) as u8;
+            if sr != stage {
+                errors.push(format!("汉字 `{}` 的 stage_r ({}) 与所在学段 {} 不一致", c, sr, stage));
+            }
+            if sw > 3 || (sw > 0 && sw < sr) {
+                errors.push(format!("汉字 `{}` 的 stage_w ({}) 不合法（会写必须不早于认识）", c, sw));
+            }
+            all.push((c.to_string(), sr, sw));
+        }
+    }
+
+    if errors.is_empty() {
+        for i in 0..3 {
+            let stage = (i + 1) as u8;
+            let r = all.iter().filter(|(_, sr, _)| *sr <= stage).count();
+            let w = all
+                .iter()
+                .filter(|(_, _, sw)| *sw > 0 && *sw <= stage)
+                .count();
+            if r != expected_cum_r[i] {
+                errors.push(format!(
+                    "学段 {} 累计认识 {} 字，应为 {}",
+                    stage, r, expected_cum_r[i]
+                ));
+            }
+            if w != expected_cum_w[i] {
+                errors.push(format!(
+                    "学段 {} 累计会写 {} 字，应为 {}",
+                    stage, w, expected_cum_w[i]
+                ));
+            }
+        }
+        // 会写 ⊆ 认识：不认识的字不可能出现会写阶段。
+        if all.iter().any(|(_, sr, sw)| *sw > 0 && *sw < *sr) {
+            errors.push("存在会写阶段早于认识阶段的字".to_string());
+        }
+    }
+
+    if errors.is_empty() {
+        Ok(format!(
+            "汉字字表校验通过：学段一/二/三 = 1600/2500/3000 认识，800/1600/2500 会写，无重复字"
+        ))
+    } else {
+        Err(errors)
+    }
+}
+
 fn main() {
     let args = match parse_args() {
         Ok(args) => args,
@@ -924,6 +1044,13 @@ fn main() {
         println!("提示：未找到课程骨架 JSON，跳过覆盖率报告（可传入 --skeleton）");
     }
 
+    if let Some(dir) = &args.hanzi_dir {
+        match validate_hanzi(dir) {
+            Ok(summary) => println!("{}", summary),
+            Err(hanzi_errors) => errors.extend(hanzi_errors),
+        }
+    }
+
     if !errors.is_empty() {
         eprintln!("校验发现 {} 个错误：", errors.len());
         for err in &errors {
@@ -965,6 +1092,8 @@ mod tests {
             payload,
             explanation: "这是一段用于单元测试的示例讲解文字，说明答案的来历并带上一句好记的小窍门，长度足够通过校验。".to_string(),
             mistake_hint: None,
+            hanzi: None,
+            trace_char: None,
         }
     }
 
