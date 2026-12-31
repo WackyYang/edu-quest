@@ -276,6 +276,7 @@ fn listening_question(
         payload: QuestionPayload::ListeningChoice {
             prompt: "听一听，选出你听到的字。".to_string(),
             hint_emoji: Some("🎧".to_string()),
+            option_icons: None,
             options,
             correct_index,
         },
@@ -314,6 +315,9 @@ fn pinyin_question(
             prompt: format!("看拼音「{py}」，选出正确的字。"),
             hint_emoji: Some("🔤".to_string()),
             hint_visual: None,
+            option_icons: None,
+            sight_word: None,
+            flash_ms: None,
             options,
             correct_index,
         },
