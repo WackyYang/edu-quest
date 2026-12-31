@@ -19,6 +19,8 @@ jobs:
         run: cargo test -p edu-quest-content-cli
       - name: Validate all curriculum JSON banks (dedupe + coverage report)
         run: cargo run -p edu-quest-content-cli -- --all assets/curriculum
+      - name: Validate hanzi tables (1600/2500/3000 recognized, 800/1600/2500 written)
+        run: cargo run -p edu-quest-content-cli -- --hanzi assets/hanzi
       - name: Check web crate compiles to Wasm
         run: cargo check -p edu-quest-web --target wasm32-unknown-unknown
 

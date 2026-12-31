@@ -6,6 +6,11 @@ pub fn target_char(subject: Subject, question: &Question) -> Option<String> {
     if !matches!(subject, Subject::Chinese | Subject::Pinyin) {
         return None;
     }
+    if let Some(ch) = question.trace_char.as_deref() {
+        if let Some(c) = ch.chars().find(|c| ('\u{4e00}'..='\u{9fff}').contains(c)) {
+            return Some(c.to_string());
+        }
+    }
     let is_cjk = |c: char| ('\u{4e00}'..='\u{9fff}').contains(&c);
 
     let quoted = |text: &str| -> Option<char> {
@@ -274,7 +279,11 @@ fn build_script(key: &str, character: &str) -> String {
 
 /// 汉字描红面板：优先用 hanzi-writer 做笔顺引导；CDN/字库加载失败时自动降级为纯 Canvas 底字描红。
 #[component]
-pub fn TracingPanel(character: String, dom_key: String) -> Element {
+pub fn TracingPanel(
+    character: String,
+    dom_key: String,
+    #[props(default)] on_score: EventHandler<u32>,
+) -> Element {
     let mut mode = use_signal(|| "canvas".to_string());
     let mut feedback = use_signal(|| Option::<TracingFeedback>::None);
 
@@ -310,6 +319,9 @@ pub fn TracingPanel(character: String, dom_key: String) -> Element {
                     .unwrap_or(false);
                 let is_hw = msg.get("mode").and_then(|v| v.as_str()) == Some("hw");
                 let mistakes = msg.get("mistakes").and_then(|v| v.as_u64()).unwrap_or(0);
+                if !empty {
+                    on_score.call(score);
+                }
                 feedback.set(Some(if empty {
                     TracingFeedback {
                         title: "先在米字格里写一写吧".to_string(),
