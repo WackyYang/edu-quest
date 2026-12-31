@@ -43,16 +43,32 @@ thread_local! {
     static STATE: RefCell<AudioState> = RefCell::new(AudioState::default());
 }
 
+/// Android WebView（含 Via 等壳浏览器）不提供 `speechSynthesis` / `SpeechSynthesisUtterance`，
+/// 访问后调用 `cancel()` / `speak()` 会抛出 JS 异常，打断当前点击事件。这里先做特性检测。
+fn speech_synthesis() -> Option<web_sys::SpeechSynthesis> {
+    let window = web_sys::window()?;
+    let synth = js_sys::Reflect::get(window.as_ref(), &JsValue::from_str("speechSynthesis")).ok()?;
+    if synth.is_undefined() || synth.is_null() {
+        return None;
+    }
+    window.speech_synthesis().ok()
+}
+
+fn has_speech_utterance() -> bool {
+    match js_sys::Reflect::get(&js_sys::global(), &JsValue::from_str("SpeechSynthesisUtterance")) {
+        Ok(value) => !value.is_undefined() && !value.is_null(),
+        Err(_) => false,
+    }
+}
+
 fn clear_current(state: &mut AudioState) {
     if let Some(audio) = state.current.take() {
         let _ = audio.pause();
         audio.set_src("");
         let _ = audio.load();
     }
-    if let Some(window) = web_sys::window() {
-        if let Ok(synth) = window.speech_synthesis() {
-            synth.cancel();
-        }
+    if let Some(synth) = speech_synthesis() {
+        synth.cancel();
     }
 }
 
@@ -72,9 +88,9 @@ fn speak_fallback(generation: u64, pending: &PendingAudio) {
         if state.generation != generation {
             return;
         }
-        if let Some(window) = web_sys::window() {
-            if let Ok(synth) = window.speech_synthesis() {
-                synth.cancel();
+        if let Some(synth) = speech_synthesis() {
+            synth.cancel();
+            if has_speech_utterance() {
                 if let Ok(utterance) = SpeechSynthesisUtterance::new_with_text(text) {
                     utterance.set_lang(&pending.speak_lang);
                     utterance.set_rate(0.92);
