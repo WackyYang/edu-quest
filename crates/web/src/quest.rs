@@ -122,6 +122,7 @@ fn base_lessons(all: &[Lesson], subject: Subject) -> Vec<Lesson> {
 /// - 汉字森林：学段一 240 关（16 个认字单元 + 8 个写字单元）在前，12 册语文关 24 关在后；
 /// - 数学王国：12 册数学关 24 关（重写为课标内容）与 math_path.json 新增 16 关按 path_order 组成 40 关新路径；
 /// - 拼音岛：12 册拼音关卡全部列入。
+#[inline(never)]
 pub fn world_lessons_with(
     all: &[Lesson],
     subject: Subject,
@@ -150,6 +151,49 @@ pub fn world_lessons_with(
 
 pub fn world_lessons(all: &[Lesson], subject: Subject) -> Vec<Lesson> {
     world_lessons_with(all, subject, &[])
+}
+
+/// 四张世界地图的关卡列表缓存：字表加载完成后构建一次，渲染与点击时按引用读取，
+/// 不再每次渲染都重新克隆汉字森林的 240 关（约 4000 题）。
+pub struct WorldCache {
+    pub pinyin: Vec<Lesson>,
+    pub chinese: Vec<Lesson>,
+    pub english: Vec<Lesson>,
+    pub math: Vec<Lesson>,
+}
+
+impl WorldCache {
+    #[inline(never)]
+    pub fn build(all: &[Lesson], hanzi_lessons: &[Lesson]) -> Self {
+        Self {
+            pinyin: world_lessons_with(all, Subject::Pinyin, hanzi_lessons),
+            chinese: world_lessons_with(all, Subject::Chinese, hanzi_lessons),
+            english: world_lessons_with(all, Subject::English, hanzi_lessons),
+            math: world_lessons_with(all, Subject::Math, hanzi_lessons),
+        }
+    }
+
+    pub fn for_subject(&self, subject: Subject) -> &[Lesson] {
+        match subject {
+            Subject::Pinyin => &self.pinyin,
+            Subject::Chinese => &self.chinese,
+            Subject::English => &self.english,
+            Subject::Math => &self.math,
+        }
+    }
+}
+
+/// 地图一次只渲染一个段：默认展示下一个可挑战关卡所在的段（新地图即第 1 段），
+/// 手动翻段时限制在已揭示的段范围内，避免旧进度把 264 关一次性铺到页面上。
+pub fn active_segment(
+    selected: Option<usize>,
+    default_segment: usize,
+    revealed_segments: usize,
+) -> usize {
+    if revealed_segments == 0 {
+        return 0;
+    }
+    selected.unwrap_or(default_segment).min(revealed_segments - 1)
 }
 
 pub fn segment_count(total_nodes: usize) -> usize {
@@ -825,6 +869,46 @@ mod tests {
         let mut progress = WorldProgress::default();
         progress.record_result(&lessons[17].id, 90);
         assert_eq!(progress.revealed_segments(Subject::Math, &lessons), 3);
+    }
+
+    #[test]
+    fn world_cache_matches_world_lessons_for_every_subject() {
+        let sample = sample_lessons();
+        let base = sample
+            .iter()
+            .find(|lesson| lesson.subject == Subject::English)
+            .unwrap()
+            .clone();
+        let hanzi: Vec<Lesson> = (0..240)
+            .map(|i| {
+                let mut lesson = base.clone();
+                lesson.subject = Subject::Chinese;
+                lesson.id = format!("hanzi_s1_u{}_l{}", i / 10 + 1, i % 10 + 1);
+                lesson
+            })
+            .collect();
+        let cache = WorldCache::build(&sample, &hanzi);
+        for subject in [Subject::Pinyin, Subject::Chinese, Subject::English, Subject::Math] {
+            let expected = world_lessons_with(&sample, subject, &hanzi);
+            assert_eq!(cache.for_subject(subject), &expected[..]);
+        }
+        let old_chinese = sample
+            .iter()
+            .filter(|lesson| lesson.subject == Subject::Chinese)
+            .count();
+        assert_eq!(cache.for_subject(Subject::Chinese).len(), 240 + old_chinese);
+    }
+
+    #[test]
+    fn active_segment_defaults_and_clamps_to_revealed() {
+        // 新地图：默认第 1 段。
+        assert_eq!(active_segment(None, 0, 1), 0);
+        // 旧进度落在最后一段：revealed 很大，但默认仍显示下一关所在段；手动翻段不超过已揭示范围。
+        assert_eq!(active_segment(None, 0, 33), 0);
+        assert_eq!(active_segment(Some(4), 0, 33), 4);
+        assert_eq!(active_segment(Some(40), 0, 33), 32);
+        assert_eq!(active_segment(None, 100, 3), 2);
+        assert_eq!(active_segment(Some(1), 0, 0), 0);
     }
 
     #[test]
