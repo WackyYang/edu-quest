@@ -1828,7 +1828,7 @@
       {
         "id": "g4_s2_math_01_q06",
         "node_id": "g4_s2_math_01",
-        "speak_text": "(48 - 16) ÷ 4 = ?",
+        "speak_text": "(48 减 16) ÷ 4 等于几？",
         "speak_lang": "zh-CN",
         "phonetic": "小提示：48 - 16 = 32",
         "audio_key": "audio/g4_s2_math_01_q06.mp3",
@@ -1837,7 +1837,7 @@
         "play_after_answer": false,
         "payload": {
           "kind": "math_input",
-          "prompt": "(48 - 16) ÷ 4 = ?",
+          "prompt": "(48 减 16) ÷ 4 等于几？",
           "choices": [
             6,
             8,
@@ -1928,7 +1928,7 @@
       {
         "id": "g4_s2_math_01_q10",
         "node_id": "g4_s2_math_01",
-        "speak_text": "100 - 25 × 2 = ?",
+        "speak_text": "100 减 25 × 2 等于几？",
         "speak_lang": "zh-CN",
         "phonetic": "小提示：先 25 × 2 = 50",
         "audio_key": "audio/g4_s2_math_01_q10.mp3",
@@ -1937,7 +1937,7 @@
         "play_after_answer": false,
         "payload": {
           "kind": "math_input",
-          "prompt": "100 - 25 × 2 = ?",
+          "prompt": "100 减 25 × 2 等于几？",
           "choices": [
             50,
             150,
@@ -1990,7 +1990,7 @@
       {
         "id": "g4_s2_math_02_q02",
         "node_id": "g4_s2_math_02",
-        "speak_text": "5.2 - 1.8 = ?",
+        "speak_text": "5.2 减 1.8 等于几？",
         "speak_lang": "zh-CN",
         "phonetic": "小提示：个位借 1 当 10",
         "audio_key": "audio/g4_s2_math_02_q02.mp3",
@@ -1999,7 +1999,7 @@
         "play_after_answer": false,
         "payload": {
           "kind": "multiple_choice",
-          "prompt": "5.2 - 1.8 = ?",
+          "prompt": "5.2 减 1.8 等于几？",
           "options": [
             "3.4",
             "3.6",
@@ -2040,7 +2040,7 @@
       {
         "id": "g4_s2_math_02_q04",
         "node_id": "g4_s2_math_02",
-        "speak_text": "计算 10 - 3.6 时，正确的写法是什么？",
+        "speak_text": "计算 10 减 3.6 时，正确的写法是什么？",
         "speak_lang": "zh-CN",
         "phonetic": "小提示：整数添 .0 再减",
         "audio_key": "audio/g4_s2_math_02_q04.mp3",
@@ -2049,7 +2049,7 @@
         "play_after_answer": false,
         "payload": {
           "kind": "multiple_choice",
-          "prompt": "计算 10 - 3.6 时，正确的写法是什么？",
+          "prompt": "计算 10 减 3.6 时，正确的写法是什么？",
           "options": [
             "把 10 写成 10.0 再减",
             "把 10 写成 1.0 再减",
@@ -2065,7 +2065,7 @@
       {
         "id": "g4_s2_math_02_q05",
         "node_id": "g4_s2_math_02",
-        "speak_text": "9.1 - 4.5 = ?",
+        "speak_text": "9.1 减 4.5 等于几？",
         "speak_lang": "zh-CN",
         "phonetic": "小提示：十分位借位",
         "audio_key": "audio/g4_s2_math_02_q05.mp3",
@@ -2074,7 +2074,7 @@
         "play_after_answer": false,
         "payload": {
           "kind": "multiple_choice",
-          "prompt": "9.1 - 4.5 = ?",
+          "prompt": "9.1 减 4.5 等于几？",
           "options": [
             "4.6",
             "5.6",
@@ -2115,7 +2115,7 @@
       {
         "id": "g4_s2_math_02_q07",
         "node_id": "g4_s2_math_02",
-        "speak_text": "15.6 - 7.9 = ?",
+        "speak_text": "15.6 减 7.9 等于几？",
         "speak_lang": "zh-CN",
         "phonetic": "小提示：连续退位要小心",
         "audio_key": "audio/g4_s2_math_02_q07.mp3",
@@ -2124,7 +2124,7 @@
         "play_after_answer": false,
         "payload": {
           "kind": "multiple_choice",
-          "prompt": "15.6 - 7.9 = ?",
+          "prompt": "15.6 减 7.9 等于几？",
           "options": [
             "7.7",
             "8.7",

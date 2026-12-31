@@ -12,7 +12,7 @@
       {
         "id": "math_path_01_q01",
         "node_id": "math_path_01",
-        "speak_text": "15 - 9 = ?",
+        "speak_text": "15 减 9 等于几？",
         "speak_lang": "zh-CN",
         "phonetic": "小提示：10 - 9 = 1，1 + 5",
         "audio_key": "audio/math_path_01_q01.mp3",
@@ -21,7 +21,7 @@
         "play_after_answer": false,
         "payload": {
           "kind": "math_input",
-          "prompt": "15 - 9 = ?",
+          "prompt": "15 减 9 等于几？",
           "hint_visual": {
             "leftEmoji": "🍎",
             "leftCount": 15,
@@ -44,7 +44,7 @@
       {
         "id": "math_path_01_q02",
         "node_id": "math_path_01",
-        "speak_text": "12 - 8 = ?",
+        "speak_text": "12 减 8 等于几？",
         "speak_lang": "zh-CN",
         "phonetic": "小提示：10 - 8 = 2，2 + 2",
         "audio_key": "audio/math_path_01_q02.mp3",
@@ -53,7 +53,7 @@
         "play_after_answer": false,
         "payload": {
           "kind": "math_input",
-          "prompt": "12 - 8 = ?",
+          "prompt": "12 减 8 等于几？",
           "hint_visual": {
             "leftEmoji": "🍎",
             "leftCount": 12,
@@ -76,7 +76,7 @@
       {
         "id": "math_path_01_q03",
         "node_id": "math_path_01",
-        "speak_text": "17 - 9 = ?",
+        "speak_text": "17 减 9 等于几？",
         "speak_lang": "zh-CN",
         "phonetic": "小提示：10 - 9 = 1，1 + 7",
         "audio_key": "audio/math_path_01_q03.mp3",
@@ -85,7 +85,7 @@
         "play_after_answer": false,
         "payload": {
           "kind": "math_input",
-          "prompt": "17 - 9 = ?",
+          "prompt": "17 减 9 等于几？",
           "hint_visual": {
             "leftEmoji": "🍎",
             "leftCount": 17,
@@ -108,7 +108,7 @@
       {
         "id": "math_path_01_q04",
         "node_id": "math_path_01",
-        "speak_text": "计算 13 - 7 时，把 13 拆成 10 和 3，先算哪一步？",
+        "speak_text": "计算 13 减 7 时，把 13 拆成 10 和 3，先算哪一步？",
         "speak_lang": "zh-CN",
         "phonetic": "小提示：先用 10 减 7",
         "audio_key": "audio/math_path_01_q04.mp3",
@@ -117,7 +117,7 @@
         "play_after_answer": false,
         "payload": {
           "kind": "multiple_choice",
-          "prompt": "计算 13 - 7 时，把 13 拆成 10 和 3，先算哪一步？",
+          "prompt": "计算 13 减 7 时，把 13 拆成 10 和 3，先算哪一步？",
           "options": [
             "10 - 7 = 3",
             "7 - 3 = 4",
@@ -133,7 +133,7 @@
       {
         "id": "math_path_01_q05",
         "node_id": "math_path_01",
-        "speak_text": "16 - 8 = ?",
+        "speak_text": "16 减 8 等于几？",
         "speak_lang": "zh-CN",
         "phonetic": "小提示：10 - 8 = 2，2 + 6",
         "audio_key": "audio/math_path_01_q05.mp3",
@@ -142,7 +142,7 @@
         "play_after_answer": false,
         "payload": {
           "kind": "math_input",
-          "prompt": "16 - 8 = ?",
+          "prompt": "16 减 8 等于几？",
           "hint_visual": {
             "leftEmoji": "🍎",
             "leftCount": 16,
@@ -165,7 +165,7 @@
       {
         "id": "math_path_01_q06",
         "node_id": "math_path_01",
-        "speak_text": "平十法算 15 - 8：先算 15 - 5 = 10，再算 10 - 3 = 7。这把 8 分成了哪两个数？",
+        "speak_text": "平十法算 15 减 8：先算 15 减 5 = 10，再算 10 减 3 = 7。这把 8 分成了哪两个数？",
         "speak_lang": "zh-CN",
         "phonetic": "小提示：15 减到 10 要用 5",
         "audio_key": "audio/math_path_01_q06.mp3",
@@ -174,7 +174,7 @@
         "play_after_answer": false,
         "payload": {
           "kind": "multiple_choice",
-          "prompt": "平十法算 15 - 8：先算 15 - 5 = 10，再算 10 - 3 = 7。这把 8 分成了哪两个数？",
+          "prompt": "平十法算 15 减 8：先算 15 减 5 = 10，再算 10 减 3 = 7。这把 8 分成了哪两个数？",
           "options": [
             "5 和 3",
             "4 和 4",
@@ -190,7 +190,7 @@
       {
         "id": "math_path_01_q07",
         "node_id": "math_path_01",
-        "speak_text": "14 - 6 = ?",
+        "speak_text": "14 减 6 等于几？",
         "speak_lang": "zh-CN",
         "phonetic": "小提示：10 - 6 = 4，4 + 4",
         "audio_key": "audio/math_path_01_q07.mp3",
@@ -199,7 +199,7 @@
         "play_after_answer": false,
         "payload": {
           "kind": "math_input",
-          "prompt": "14 - 6 = ?",
+          "prompt": "14 减 6 等于几？",
           "hint_visual": {
             "leftEmoji": "🍎",
             "leftCount": 14,
@@ -270,7 +270,7 @@
       {
         "id": "math_path_01_q10",
         "node_id": "math_path_01",
-        "speak_text": "18 - 9 = ?",
+        "speak_text": "18 减 9 等于几？",
         "speak_lang": "zh-CN",
         "phonetic": "小提示：10 - 9 = 1，1 + 8",
         "audio_key": "audio/math_path_01_q10.mp3",
@@ -279,7 +279,7 @@
         "play_after_answer": false,
         "payload": {
           "kind": "math_input",
-          "prompt": "18 - 9 = ?",
+          "prompt": "18 减 9 等于几？",
           "hint_visual": {
             "leftEmoji": "🍎",
             "leftCount": 18,
@@ -314,7 +314,7 @@
       {
         "id": "math_path_02_q01",
         "node_id": "math_path_02",
-        "speak_text": "8 + 5 - 3 = ?",
+        "speak_text": "8 加 5 减 3 等于几？",
         "speak_lang": "zh-CN",
         "phonetic": "小提示：先 8 + 5 = 13",
         "audio_key": "audio/math_path_02_q01.mp3",
@@ -323,7 +323,7 @@
         "play_after_answer": false,
         "payload": {
           "kind": "math_input",
-          "prompt": "8 + 5 - 3 = ?",
+          "prompt": "8 加 5 减 3 等于几？",
           "hint_visual": {
             "leftEmoji": "⭐",
             "leftCount": 8,
@@ -346,7 +346,7 @@
       {
         "id": "math_path_02_q02",
         "node_id": "math_path_02",
-        "speak_text": "13 - 6 + 4 = ?",
+        "speak_text": "13 减 6 加 4 等于几？",
         "speak_lang": "zh-CN",
         "phonetic": "小提示：先 13 - 6 = 7",
         "audio_key": "audio/math_path_02_q02.mp3",
@@ -355,7 +355,7 @@
         "play_after_answer": false,
         "payload": {
           "kind": "math_input",
-          "prompt": "13 - 6 + 4 = ?",
+          "prompt": "13 减 6 加 4 等于几？",
           "hint_visual": {
             "leftEmoji": "⭐",
             "leftCount": 13,
@@ -550,7 +550,7 @@
       {
         "id": "math_path_02_q10",
         "node_id": "math_path_02",
-        "speak_text": "14 - 8 - 2 = ?",
+        "speak_text": "14 减 8 减 2 等于几？",
         "speak_lang": "zh-CN",
         "phonetic": "小提示：14 - 8 = 6，6 - 2",
         "audio_key": "audio/math_path_02_q10.mp3",
@@ -559,7 +559,7 @@
         "play_after_answer": false,
         "payload": {
           "kind": "math_input",
-          "prompt": "14 - 8 - 2 = ?",
+          "prompt": "14 减 8 减 2 等于几？",
           "hint_visual": {
             "leftEmoji": "⭐",
             "leftCount": 14,
@@ -731,7 +731,7 @@
       {
         "id": "math_path_03_q07",
         "node_id": "math_path_03",
-        "speak_text": "15 - 8 等于几？在数轴上从 15 往左数 8 格点出来。",
+        "speak_text": "15 减 8 等于几？在数轴上从 15 往左数 8 格点出来。",
         "speak_lang": "zh-CN",
         "phonetic": "小提示：15 - 8",
         "audio_key": "audio/math_path_03_q07.mp3",
@@ -740,7 +740,7 @@
         "play_after_answer": false,
         "payload": {
           "kind": "number_line",
-          "prompt": "15 - 8 等于几？在数轴上从 15 往左数 8 格点出来。",
+          "prompt": "15 减 8 等于几？在数轴上从 15 往左数 8 格点出来。",
           "min": 0,
           "max": 20,
           "step": 1,
@@ -868,7 +868,7 @@
       {
         "id": "math_path_04_q02",
         "node_id": "math_path_04",
-        "speak_text": "16 - 9 = ?",
+        "speak_text": "16 减 9 等于几？",
         "speak_lang": "zh-CN",
         "phonetic": "小提示：10 - 9 = 1，1 + 6",
         "audio_key": "audio/math_path_04_q02.mp3",
@@ -877,7 +877,7 @@
         "play_after_answer": false,
         "payload": {
           "kind": "math_input",
-          "prompt": "16 - 9 = ?",
+          "prompt": "16 减 9 等于几？",
           "hint_visual": {
             "leftEmoji": "🍎",
             "leftCount": 16,
@@ -1015,7 +1015,7 @@
       {
         "id": "math_path_04_q08",
         "node_id": "math_path_04",
-        "speak_text": "12 - 4 - 3 = ?",
+        "speak_text": "12 减 4 减 3 等于几？",
         "speak_lang": "zh-CN",
         "phonetic": "小提示：12 - 4 = 8，8 - 3",
         "audio_key": "audio/math_path_04_q08.mp3",
@@ -1024,7 +1024,7 @@
         "play_after_answer": false,
         "payload": {
           "kind": "math_input",
-          "prompt": "12 - 4 - 3 = ?",
+          "prompt": "12 减 4 减 3 等于几？",
           "hint_visual": {
             "leftEmoji": "⭐",
             "leftCount": 12,
@@ -1134,7 +1134,7 @@
       {
         "id": "math_path_05_q02",
         "node_id": "math_path_05",
-        "speak_text": "80 - 50 = ?",
+        "speak_text": "80 减 50 等于几？",
         "speak_lang": "zh-CN",
         "phonetic": "小提示：8 个十 - 5 个十",
         "audio_key": "audio/math_path_05_q02.mp3",
@@ -1143,7 +1143,7 @@
         "play_after_answer": false,
         "payload": {
           "kind": "math_input",
-          "prompt": "80 - 50 = ?",
+          "prompt": "80 减 50 等于几？",
           "choices": [
             20,
             30,
@@ -1191,7 +1191,7 @@
       {
         "id": "math_path_05_q04",
         "node_id": "math_path_05",
-        "speak_text": "56 - 20 = ?",
+        "speak_text": "56 减 20 等于几？",
         "speak_lang": "zh-CN",
         "phonetic": "小提示：56 减 2 个十",
         "audio_key": "audio/math_path_05_q04.mp3",
@@ -1200,7 +1200,7 @@
         "play_after_answer": false,
         "payload": {
           "kind": "math_input",
-          "prompt": "56 - 20 = ?",
+          "prompt": "56 减 20 等于几？",
           "choices": [
             26,
             36,
@@ -1313,7 +1313,7 @@
       {
         "id": "math_path_05_q09",
         "node_id": "math_path_05",
-        "speak_text": "90 - 40 = ?",
+        "speak_text": "90 减 40 等于几？",
         "speak_lang": "zh-CN",
         "phonetic": "小提示：9 个十 - 4 个十",
         "audio_key": "audio/math_path_05_q09.mp3",
@@ -1322,7 +1322,7 @@
         "play_after_answer": false,
         "payload": {
           "kind": "math_input",
-          "prompt": "90 - 40 = ?",
+          "prompt": "90 减 40 等于几？",
           "choices": [
             40,
             50,
@@ -1642,7 +1642,7 @@
       {
         "id": "math_path_07_q01",
         "node_id": "math_path_07",
-        "speak_text": "52 - 27 = ?",
+        "speak_text": "52 减 27 等于几？",
         "speak_lang": "zh-CN",
         "phonetic": "小提示：个位 12 - 7 = 5",
         "audio_key": "audio/math_path_07_q01.mp3",
@@ -1651,7 +1651,7 @@
         "play_after_answer": false,
         "payload": {
           "kind": "math_input",
-          "prompt": "52 - 27 = ?",
+          "prompt": "52 减 27 等于几？",
           "choices": [
             24,
             25,
@@ -1667,7 +1667,7 @@
       {
         "id": "math_path_07_q02",
         "node_id": "math_path_07",
-        "speak_text": "81 - 46 = ?",
+        "speak_text": "81 减 46 等于几？",
         "speak_lang": "zh-CN",
         "phonetic": "小提示：个位 11 - 6 = 5",
         "audio_key": "audio/math_path_07_q02.mp3",
@@ -1676,7 +1676,7 @@
         "play_after_answer": false,
         "payload": {
           "kind": "math_input",
-          "prompt": "81 - 46 = ?",
+          "prompt": "81 减 46 等于几？",
           "choices": [
             35,
             45,
@@ -1692,7 +1692,7 @@
       {
         "id": "math_path_07_q03",
         "node_id": "math_path_07",
-        "speak_text": "计算 63 - 28 时，个位 3 减 8 不够减，应该怎么办？",
+        "speak_text": "计算 63 减 28 时，个位 3 减 8 不够减，应该怎么办？",
         "speak_lang": "zh-CN",
         "phonetic": "小提示：借一当十",
         "audio_key": "audio/math_path_07_q03.mp3",
@@ -1701,7 +1701,7 @@
         "play_after_answer": false,
         "payload": {
           "kind": "multiple_choice",
-          "prompt": "计算 63 - 28 时，个位 3 减 8 不够减，应该怎么办？",
+          "prompt": "计算 63 减 28 时，个位 3 减 8 不够减，应该怎么办？",
           "options": [
             "从十位借 1 当 10",
             "把 3 变成 8",
@@ -1717,7 +1717,7 @@
       {
         "id": "math_path_07_q04",
         "node_id": "math_path_07",
-        "speak_text": "70 - 36 = ?",
+        "speak_text": "70 减 36 等于几？",
         "speak_lang": "zh-CN",
         "phonetic": "小提示：个位 10 - 6 = 4",
         "audio_key": "audio/math_path_07_q04.mp3",
@@ -1726,7 +1726,7 @@
         "play_after_answer": false,
         "payload": {
           "kind": "math_input",
-          "prompt": "70 - 36 = ?",
+          "prompt": "70 减 36 等于几？",
           "choices": [
             34,
             44,
@@ -1815,7 +1815,7 @@
       {
         "id": "math_path_07_q08",
         "node_id": "math_path_07",
-        "speak_text": "45 - 18 = ?",
+        "speak_text": "45 减 18 等于几？",
         "speak_lang": "zh-CN",
         "phonetic": "小提示：个位 15 - 8 = 7",
         "audio_key": "audio/math_path_07_q08.mp3",
@@ -1824,7 +1824,7 @@
         "play_after_answer": false,
         "payload": {
           "kind": "math_input",
-          "prompt": "45 - 18 = ?",
+          "prompt": "45 减 18 等于几？",
           "choices": [
             27,
             37,
@@ -1840,7 +1840,7 @@
       {
         "id": "math_path_07_q09",
         "node_id": "math_path_07",
-        "speak_text": "51 - 24 与下面哪个算式得数相同？",
+        "speak_text": "51 减 24 与下面哪个算式得数相同？",
         "speak_lang": "zh-CN",
         "phonetic": "小提示：51 - 24 = 27",
         "audio_key": "audio/math_path_07_q09.mp3",
@@ -1849,7 +1849,7 @@
         "play_after_answer": false,
         "payload": {
           "kind": "multiple_choice",
-          "prompt": "51 - 24 与下面哪个算式得数相同？",
+          "prompt": "51 减 24 与下面哪个算式得数相同？",
           "options": [
             "50 - 24",
             "40 - 13",
@@ -1865,7 +1865,7 @@
       {
         "id": "math_path_07_q10",
         "node_id": "math_path_07",
-        "speak_text": "100 - 47 = ?",
+        "speak_text": "100 减 47 等于几？",
         "speak_lang": "zh-CN",
         "phonetic": "小提示：个位 10 - 7 = 3",
         "audio_key": "audio/math_path_07_q10.mp3",
@@ -1874,7 +1874,7 @@
         "play_after_answer": false,
         "payload": {
           "kind": "math_input",
-          "prompt": "100 - 47 = ?",
+          "prompt": "100 减 47 等于几？",
           "choices": [
             43,
             53,
@@ -1934,7 +1934,7 @@
       {
         "id": "math_path_08_q02",
         "node_id": "math_path_08",
-        "speak_text": "82 - 26 - 18 = ?",
+        "speak_text": "82 减 26 减 18 等于几？",
         "speak_lang": "zh-CN",
         "phonetic": "小提示：82 - 26 = 56",
         "audio_key": "audio/math_path_08_q02.mp3",
@@ -1943,7 +1943,7 @@
         "play_after_answer": false,
         "payload": {
           "kind": "math_input",
-          "prompt": "82 - 26 - 18 = ?",
+          "prompt": "82 减 26 减 18 等于几？",
           "choices": [
             28,
             38,
@@ -1984,7 +1984,7 @@
       {
         "id": "math_path_08_q04",
         "node_id": "math_path_08",
-        "speak_text": "48 + 25 - 30 = ?",
+        "speak_text": "48 加 25 减 30 等于几？",
         "speak_lang": "zh-CN",
         "phonetic": "小提示：48 + 25 = 73",
         "audio_key": "audio/math_path_08_q04.mp3",
@@ -1993,7 +1993,7 @@
         "play_after_answer": false,
         "payload": {
           "kind": "math_input",
-          "prompt": "48 + 25 - 30 = ?",
+          "prompt": "48 加 25 减 30 等于几？",
           "choices": [
             43,
             42,
@@ -2107,7 +2107,7 @@
       {
         "id": "math_path_08_q09",
         "node_id": "math_path_08",
-        "speak_text": "100 - 35 - 28 = ?",
+        "speak_text": "100 减 35 减 28 等于几？",
         "speak_lang": "zh-CN",
         "phonetic": "小提示：100 - 35 = 65",
         "audio_key": "audio/math_path_08_q09.mp3",
@@ -2116,7 +2116,7 @@
         "play_after_answer": false,
         "payload": {
           "kind": "math_input",
-          "prompt": "100 - 35 - 28 = ?",
+          "prompt": "100 减 35 减 28 等于几？",
           "choices": [
             37,
             47,
@@ -2469,7 +2469,7 @@
       {
         "id": "math_path_10_q02",
         "node_id": "math_path_10",
-        "speak_text": "73 - 28 = ?",
+        "speak_text": "73 减 28 等于几？",
         "speak_lang": "zh-CN",
         "phonetic": "小提示：个位 13 - 8 = 5",
         "audio_key": "audio/math_path_10_q02.mp3",
@@ -2478,7 +2478,7 @@
         "play_after_answer": false,
         "payload": {
           "kind": "math_input",
-          "prompt": "73 - 28 = ?",
+          "prompt": "73 减 28 等于几？",
           "choices": [
             35,
             45,
@@ -2542,7 +2542,7 @@
       {
         "id": "math_path_10_q05",
         "node_id": "math_path_10",
-        "speak_text": "82 - 27 - 16 = ?",
+        "speak_text": "82 减 27 减 16 等于几？",
         "speak_lang": "zh-CN",
         "phonetic": "小提示：82 - 27 = 55",
         "audio_key": "audio/math_path_10_q05.mp3",
@@ -2551,7 +2551,7 @@
         "play_after_answer": false,
         "payload": {
           "kind": "math_input",
-          "prompt": "82 - 27 - 16 = ?",
+          "prompt": "82 减 27 减 16 等于几？",
           "choices": [
             29,
             39,
@@ -2617,7 +2617,7 @@
       {
         "id": "math_path_10_q08",
         "node_id": "math_path_10",
-        "speak_text": "56 + 18 - 27 = ?",
+        "speak_text": "56 加 18 减 27 等于几？",
         "speak_lang": "zh-CN",
         "phonetic": "小提示：56 + 18 = 74",
         "audio_key": "audio/math_path_10_q08.mp3",
@@ -2626,7 +2626,7 @@
         "play_after_answer": false,
         "payload": {
           "kind": "math_input",
-          "prompt": "56 + 18 - 27 = ?",
+          "prompt": "56 加 18 减 27 等于几？",
           "choices": [
             46,
             47,
