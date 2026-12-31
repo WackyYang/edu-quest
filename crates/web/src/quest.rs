@@ -74,6 +74,9 @@ pub fn subject_key(subject: Subject) -> &'static str {
 /// 英语新学习路径（P2 CVC 拼读 + P4 高频词）的关卡 ID 前缀，源文件 english_path.json。
 pub const ENGLISH_PATH_PREFIX: &str = "english_path_";
 
+/// 数学王国新课标学习路径新增关卡的 ID 前缀，源文件 math_path.json。
+pub const MATH_PATH_PREFIX: &str = "math_path_";
+
 /// 英语学习路径的关卡顺序：P2 CVC → P3 拼读进阶 → P4 高频词 → 分级绘本。
 fn english_path_rank(id: &str) -> u8 {
     if id.starts_with("english_path_p2_") {
@@ -99,15 +102,26 @@ fn base_lessons(all: &[Lesson], subject: Subject) -> Vec<Lesson> {
         })
         .cloned()
         .collect();
-    // 稳定排序：同学期两关保持题库原有先后顺序。
-    out.sort_by_key(|lesson| (lesson.grade, lesson.semester));
+    // 数学王国按新课标路径的 path_order 排序（缺省时退回年级/学期）；其他学科按年级/学期稳定排序。
+    if subject == Subject::Math {
+        out.sort_by_key(|lesson| {
+            (
+                lesson.path_order.unwrap_or(u32::MAX),
+                lesson.grade,
+                lesson.semester,
+            )
+        });
+    } else {
+        out.sort_by_key(|lesson| (lesson.grade, lesson.semester));
+    }
     out
 }
 
 /// 动态生成一张世界地图的全部关卡：
 /// - 英语城堡：新学习路径（P2/P3/P4/绘本）在前，12 册英语关 24 关在后；
 /// - 汉字森林：学段一 240 关（16 个认字单元 + 8 个写字单元）在前，12 册语文关 24 关在后；
-/// - 拼音岛 / 数学王国：12 册对应学科关卡全部列入。
+/// - 数学王国：12 册数学关 24 关（重写为课标内容）与 math_path.json 新增 16 关按 path_order 组成 40 关新路径；
+/// - 拼音岛：12 册拼音关卡全部列入。
 pub fn world_lessons_with(
     all: &[Lesson],
     subject: Subject,
@@ -284,6 +298,7 @@ pub fn build_boss_lesson_from_segment(
         title: format!("Boss 综合挑战 · 第 {} 段", segment + 1),
         subtitle,
         xp: 80,
+        path_order: None,
         questions,
     })
 }
@@ -462,7 +477,10 @@ impl QuestStore {
     fn legacy_world_lessons(all: &[Lesson], subject: Subject) -> Vec<Lesson> {
         let mut out: Vec<Lesson> = all
             .iter()
-            .filter(|lesson| lesson.subject == subject)
+            .filter(|lesson| {
+                lesson.subject == subject
+                    && !(subject == Subject::Math && lesson.id.starts_with(MATH_PATH_PREFIX))
+            })
             .cloned()
             .collect();
         out.sort_by_key(|lesson| (lesson.grade, lesson.semester));
@@ -655,6 +673,7 @@ mod tests {
                 title: format!("第 {} 关", i + 1),
                 subtitle: String::new(),
                 xp: 20,
+                path_order: None,
                 questions: Vec::new(),
             })
             .collect();
@@ -713,6 +732,57 @@ mod tests {
         assert!(progress.record_result(&boss_node, 80));
         assert!(progress.is_unlocked(Subject::Chinese, &world, 8));
         assert_eq!(progress.revealed_segments(Subject::Chinese, &world), 2);
+    }
+
+    #[test]
+    fn math_world_orders_by_path_order_and_matches_new_path() {
+        let sample = sample_lessons();
+        let base = sample
+            .iter()
+            .find(|lesson| lesson.subject == Subject::Math)
+            .unwrap()
+            .clone();
+        let mut all: Vec<Lesson> = Vec::new();
+        // 24 个旧关卡 id 打乱插入，带 path_order。
+        for i in 0..24u32 {
+            let mut lesson = base.clone();
+            lesson.id = format!("old_math_{i:02}");
+            lesson.path_order = Some(i * 2 + 1);
+            all.push(lesson);
+        }
+        let path: Vec<Lesson> =
+            load_lessons_from_json(include_str!("../../../assets/curriculum/math_path.json")).unwrap();
+        assert_eq!(path.len(), 16);
+        assert!(path
+            .iter()
+            .all(|l| l.path_order.is_some() && l.subject == Subject::Math));
+        let mut positioned: Vec<Lesson> = path.clone();
+        for lesson in positioned.iter_mut() {
+            lesson.path_order = Some(lesson.path_order.unwrap() * 2);
+        }
+        all.extend(positioned);
+        let world = world_lessons(&all, Subject::Math);
+        assert_eq!(world.len(), 40);
+        let orders: Vec<u32> = world.iter().map(|l| l.path_order.unwrap()).collect();
+        let mut sorted = orders.clone();
+        sorted.sort_unstable();
+        assert_eq!(orders, sorted);
+        assert_eq!(segment_count(world.len()), 5);
+        assert!(is_boss(7, 40) && is_boss(15, 40) && is_boss(39, 40));
+        assert!(!is_boss(38, 40));
+
+        let mut progress = WorldProgress::default();
+        for i in 0..7 {
+            let node_id = world_node_id(Subject::Math, &world, i).unwrap();
+            assert!(progress.is_unlocked(Subject::Math, &world, i));
+            assert!(progress.record_result(&node_id, 90));
+            assert!(progress.is_unlocked(Subject::Math, &world, i + 1));
+        }
+        let boss_node = world_node_id(Subject::Math, &world, 7).unwrap();
+        assert_eq!(boss_node, boss_id(Subject::Math, 0));
+        assert!(progress.record_result(&boss_node, 80));
+        assert!(progress.is_unlocked(Subject::Math, &world, 8));
+        assert_eq!(progress.revealed_segments(Subject::Math, &world), 2);
     }
 
     #[test]

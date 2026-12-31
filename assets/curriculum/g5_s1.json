@@ -1692,259 +1692,260 @@
     "subject": "math",
     "grade": 5,
     "semester": 1,
-    "title": "小数乘法与除法",
-    "subtitle": "小数乘法、小数除法与循环小数",
+    "title": "S4-04 小数乘法与除法",
+    "subtitle": "小数乘整数、小数除以小数",
     "xp": 25,
+    "path_order": 28,
     "questions": [
       {
-        "id": "g5s1_ma_01",
+        "id": "g5_s1_math_01_q01",
         "node_id": "g5_s1_math_01",
-        "speak_text": "0.8 乘 5 等于多少？",
+        "speak_text": "0.8 × 4 = ?",
         "speak_lang": "zh-CN",
-        "phonetic": "提示：先算 8 × 5 = 40，再点上小数点",
-        "audio_key": "audio/g5s1_ma_01.mp3",
-        "payload": {
-          "kind": "multiple_choice",
-          "prompt": "计算：0.8 × 5 = ?",
-          "options": [
-            "0.4",
-            "4",
-            "40",
-            "4.5"
-          ],
-          "correct_index": 1
-        },
-        "explanation": "先算 8 × 5 = 40，0.8 有一位小数，所以积点一位小数得 4.0，也就是 4。记窍门：小数乘整数，先按整数乘，再点小数点。",
-        "mistake_hint": "别点成 0.4，0.8 × 5 等于 4，不是 0.4。",
+        "phonetic": "小提示：8 × 4 = 32 再点一位小数",
+        "audio_key": "audio/g5_s1_math_01_q01.mp3",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": false,
-        "prompt_audio_key": "audio/prompt/g5s1_ma_01.mp3"
-      },
-      {
-        "id": "g5s1_ma_02",
-        "node_id": "g5_s1_math_01",
-        "speak_text": "2.5 乘 0.4 等于多少？",
-        "speak_lang": "zh-CN",
-        "phonetic": "提示：先算 25 × 4 = 100，再看一共有两位小数",
-        "audio_key": "audio/g5s1_ma_02.mp3",
         "payload": {
           "kind": "multiple_choice",
-          "prompt": "计算：2.5 × 0.4 = ?",
+          "prompt": "0.8 × 4 = ?",
           "options": [
-            "1",
-            "0.1",
-            "10",
-            "0.01"
-          ],
-          "correct_index": 0
-        },
-        "explanation": "先算 25 × 4 = 100，2.5 和 0.4 一共有两位小数，点上小数点得 1.00，也就是 1。记窍门：数清因数一共有几位小数。",
-        "mistake_hint": "别写得 0.1 或 10，2.5 × 0.4 = 1。",
-        "audio_only": false,
-        "hint_after_answer": true,
-        "play_after_answer": false,
-        "prompt_audio_key": "audio/prompt/g5s1_ma_02.mp3"
-      },
-      {
-        "id": "g5s1_ma_03",
-        "node_id": "g5_s1_math_01",
-        "speak_text": "3.6 除以 0.9 等于多少？",
-        "speak_lang": "zh-CN",
-        "phonetic": "提示：根据商不变的性质，把除数变成整数",
-        "audio_key": "audio/g5s1_ma_03.mp3",
-        "payload": {
-          "kind": "multiple_choice",
-          "prompt": "计算：3.6 ÷ 0.9 = ?",
-          "options": [
-            "4",
-            "0.4",
-            "40",
+            "3.2",
+            "0.32",
+            "32",
             "3.6"
           ],
           "correct_index": 0
         },
-        "explanation": "除数 0.9 变成整数 9，被除数 3.6 同时扩大 10 倍变成 36，36 ÷ 9 = 4。记窍门：除数、被除数同时扩大相同倍数，商不变。",
-        "mistake_hint": "别算成 0.4，3.6 ÷ 0.9 = 36 ÷ 9 = 4。",
+        "explanation": "先算 8 × 4 = 32，因为 0.8 是一位小数，积也有一位小数，所以 0.8 × 4 = 3.2。",
+        "mistake_hint": "先按整数算 8 × 4 = 32，再点上一位小数得 3.2。",
+        "prompt_audio_key": "audio/prompt/g5_s1_math_01_q01.mp3"
+      },
+      {
+        "id": "g5_s1_math_01_q02",
+        "node_id": "g5_s1_math_01",
+        "speak_text": "2.5 × 3 = ?",
+        "speak_lang": "zh-CN",
+        "phonetic": "小提示：25 × 3 = 75",
+        "audio_key": "audio/g5_s1_math_01_q02.mp3",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": false,
-        "prompt_audio_key": "audio/prompt/g5s1_ma_03.mp3"
-      },
-      {
-        "id": "g5s1_ma_04",
-        "node_id": "g5_s1_math_01",
-        "speak_text": "4.5 除以 3 等于多少？",
-        "speak_lang": "zh-CN",
-        "phonetic": "提示：整数部分除完，商的小数点要和被除数的小数点对齐",
-        "audio_key": "audio/g5s1_ma_04.mp3",
         "payload": {
           "kind": "multiple_choice",
-          "prompt": "计算：4.5 ÷ 3 = ?",
+          "prompt": "2.5 × 3 = ?",
           "options": [
-            "1.2",
-            "1.5",
-            "15",
-            "0.15"
-          ],
-          "correct_index": 1
-        },
-        "explanation": "4.5 ÷ 3：先算 4 ÷ 3 = 1 余 1，把 5 落下来成 15，15 ÷ 3 = 5，商的小数点和被除数对齐，得 1.5。记窍门：商的小数点和被除数对齐。",
-        "mistake_hint": "别写成 15 或 0.15，4.5 ÷ 3 = 1.5。",
-        "audio_only": false,
-        "hint_after_answer": true,
-        "play_after_answer": false,
-        "prompt_audio_key": "audio/prompt/g5s1_ma_04.mp3"
-      },
-      {
-        "id": "g5s1_ma_05",
-        "node_id": "g5_s1_math_01",
-        "speak_text": "每千克苹果 8 元，买 3.5 千克要付多少元？",
-        "speak_lang": "zh-CN",
-        "phonetic": "提示：单价 × 数量 = 总价",
-        "audio_key": "audio/g5s1_ma_05.mp3",
-        "payload": {
-          "kind": "multiple_choice",
-          "prompt": "每千克苹果 8 元，买 3.5 千克要付多少元？",
-          "options": [
-            "28 元",
-            "24.5 元",
-            "32 元",
-            "26 元"
+            "7.5",
+            "6.5",
+            "0.75",
+            "75"
           ],
           "correct_index": 0
         },
-        "explanation": "单价 × 数量 = 总价：8 × 3.5 = 28 元。记窍门：买几千克就乘几，3.5 千克是 3.5 个 8 元。",
-        "mistake_hint": "别用 8 + 3.5，总价要用乘法算。",
+        "explanation": "先算 25 × 3 = 75，2.5 是一位小数，积也有一位小数，所以 2.5 × 3 = 7.5。",
+        "mistake_hint": "25 × 3 = 75，点上一位小数得 7.5。",
+        "prompt_audio_key": "audio/prompt/g5_s1_math_01_q02.mp3"
+      },
+      {
+        "id": "g5_s1_math_01_q03",
+        "node_id": "g5_s1_math_01",
+        "speak_text": "先算 12 × 5 = 60，再点上小数点：1.2 × 0.5 = ?",
+        "speak_lang": "zh-CN",
+        "phonetic": "小提示：两位小数",
+        "audio_key": "audio/g5_s1_math_01_q03.mp3",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": false,
-        "prompt_audio_key": "audio/prompt/g5s1_ma_05.mp3"
-      },
-      {
-        "id": "g5s1_ma_06",
-        "node_id": "g5_s1_math_01",
-        "speak_text": "3.14 乘 2 等于多少？",
-        "speak_lang": "zh-CN",
-        "phonetic": "提示：先算 314 × 2，再点两位小数",
-        "audio_key": "audio/g5s1_ma_06.mp3",
         "payload": {
           "kind": "multiple_choice",
-          "prompt": "计算：3.14 × 2 = ?",
+          "prompt": "先算 12 × 5 = 60，再点上小数点：1.2 × 0.5 = ?",
           "options": [
-            "6.38",
-            "6.14",
-            "7.28",
-            "6.28"
+            "0.6",
+            "6",
+            "0.06",
+            "0.65"
           ],
-          "correct_index": 3
+          "correct_index": 0
         },
-        "explanation": "先算 314 × 2 = 628，3.14 有两位小数，所以积是 6.28。记窍门：因数共两位小数，积就点两位小数。",
-        "mistake_hint": "别点错位数写成 6.38，314 × 2 = 628。",
+        "explanation": "1.2 是一位小数，0.5 是一位小数，积应有两位小数，所以 1.2 × 0.5 = 0.60 = 0.6。",
+        "mistake_hint": "两个因数一共有两位小数，积是 0.60，化简得 0.6。",
+        "prompt_audio_key": "audio/prompt/g5_s1_math_01_q03.mp3"
+      },
+      {
+        "id": "g5_s1_math_01_q04",
+        "node_id": "g5_s1_math_01",
+        "speak_text": "3.6 ÷ 4 = ?",
+        "speak_lang": "zh-CN",
+        "phonetic": "小提示：36 ÷ 4 = 9",
+        "audio_key": "audio/g5_s1_math_01_q04.mp3",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": false,
-        "prompt_audio_key": "audio/prompt/g5s1_ma_06.mp3"
-      },
-      {
-        "id": "g5s1_ma_07",
-        "node_id": "g5_s1_math_01",
-        "speak_text": "0.25 乘 4 等于多少？",
-        "speak_lang": "zh-CN",
-        "phonetic": "提示：25 × 4 = 100",
-        "audio_key": "audio/g5s1_ma_07.mp3",
         "payload": {
           "kind": "multiple_choice",
-          "prompt": "计算：0.25 × 4 = ?",
+          "prompt": "3.6 ÷ 4 = ?",
           "options": [
-            "0.1",
-            "1",
-            "0.25",
-            "10"
+            "0.9",
+            "9",
+            "0.09",
+            "1.9"
+          ],
+          "correct_index": 0
+        },
+        "explanation": "3.6 是 36 个 0.1，36 个 0.1 平均分成 4 份，每份是 9 个 0.1，也就是 0.9。",
+        "mistake_hint": "36 个 0.1 除以 4 得 9 个 0.1，也就是 0.9。",
+        "prompt_audio_key": "audio/prompt/g5_s1_math_01_q04.mp3"
+      },
+      {
+        "id": "g5_s1_math_01_q05",
+        "node_id": "g5_s1_math_01",
+        "speak_text": "7.2 ÷ 0.9 = ?",
+        "speak_lang": "zh-CN",
+        "phonetic": "小提示：同时扩大 10 倍",
+        "audio_key": "audio/g5_s1_math_01_q05.mp3",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": false,
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "7.2 ÷ 0.9 = ?",
+          "options": [
+            "0.8",
+            "8",
+            "80",
+            "7.2"
           ],
           "correct_index": 1
         },
-        "explanation": "先算 25 × 4 = 100，0.25 有两位小数，积是 1.00，也就是 1。记窍门：0.25 × 4 = 1 要记牢。",
-        "mistake_hint": "别写成 0.1 或 10，0.25 × 4 = 1。",
+        "explanation": "把除数 0.9 扩大到原来的 10 倍变成 9，被除数 7.2 也扩大 10 倍变成 72，72 ÷ 9 = 8。",
+        "mistake_hint": "除数和被除数同时扩大 10 倍：72 ÷ 9 = 8。",
+        "prompt_audio_key": "audio/prompt/g5_s1_math_01_q05.mp3"
+      },
+      {
+        "id": "g5_s1_math_01_q06",
+        "node_id": "g5_s1_math_01",
+        "speak_text": "一个数乘 0.5，相当于这个数除以几？",
+        "speak_lang": "zh-CN",
+        "phonetic": "小提示：0.5 就是一半",
+        "audio_key": "audio/g5_s1_math_01_q06.mp3",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": false,
-        "prompt_audio_key": "audio/prompt/g5s1_ma_07.mp3"
-      },
-      {
-        "id": "g5s1_ma_08",
-        "node_id": "g5_s1_math_01",
-        "speak_text": "一个数乘 0.5，相当于把这个数怎么样？",
-        "speak_lang": "zh-CN",
-        "phonetic": "提示：0.5 等于二分之一",
-        "audio_key": "audio/g5s1_ma_08.mp3",
         "payload": {
           "kind": "multiple_choice",
-          "prompt": "一个数乘 0.5，相当于把这个数？",
+          "prompt": "一个数乘 0.5，相当于这个数除以几？",
           "options": [
-            "乘 2",
-            "除以 0.5",
-            "加上 0.5",
-            "除以 2"
+            "2",
+            "5",
+            "0.5",
+            "10"
           ],
-          "correct_index": 3
+          "correct_index": 0
         },
-        "explanation": "0.5 就是二分之一，一个数乘 0.5 等于把这个数除以 2。记窍门：乘 0.5 = 除以 2，乘 2 = 除以 0.5。",
-        "mistake_hint": "别选“乘 2”，乘 0.5 会越乘越小，相当于除以 2。",
+        "explanation": "乘 0.5 就是乘 1/2，和一个数除以 2 的结果相同。例如 8 × 0.5 = 4，8 ÷ 2 = 4。",
+        "mistake_hint": "乘 0.5 是求一半，和除以 2 一样。",
+        "prompt_audio_key": "audio/prompt/g5_s1_math_01_q06.mp3"
+      },
+      {
+        "id": "g5_s1_math_01_q07",
+        "node_id": "g5_s1_math_01",
+        "speak_text": "一支笔 2.5 元，买 4 支需要多少元？",
+        "speak_lang": "zh-CN",
+        "phonetic": "小提示：2.5 × 4",
+        "audio_key": "audio/g5_s1_math_01_q07.mp3",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": false,
-        "prompt_audio_key": "audio/prompt/g5s1_ma_08.mp3"
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "一支笔 2.5 元，买 4 支需要多少元？",
+          "options": [
+            "10 元",
+            "8 元",
+            "6.5 元",
+            "100 元"
+          ],
+          "correct_index": 0
+        },
+        "explanation": "求总价用乘法：2.5 × 4 = 10（元）。先算 25 × 4 = 100，再点上一位小数得 10.0 元。",
+        "mistake_hint": "25 × 4 = 100，点上小数点得 10.0 元，即 10 元。",
+        "prompt_audio_key": "audio/prompt/g5_s1_math_01_q07.mp3"
       },
       {
-        "id": "g5s1_ma_09",
+        "id": "g5_s1_math_01_q08",
         "node_id": "g5_s1_math_01",
-        "speak_text": "7.2 除以 0.8 等于多少？",
+        "speak_text": "0.36 ÷ 6 = ?",
         "speak_lang": "zh-CN",
-        "phonetic": "听力提示：7.2 ÷ 0.8",
-        "audio_key": "audio/g5s1_ma_09.mp3",
+        "phonetic": "小提示：36 ÷ 6 = 6",
+        "audio_key": "audio/g5_s1_math_01_q08.mp3",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": false,
         "payload": {
-          "kind": "listening_choice",
-          "prompt": "听一听，选出正确的答案。",
-          "hint_emoji": "🎧",
+          "kind": "multiple_choice",
+          "prompt": "0.36 ÷ 6 = ?",
           "options": [
-            "8",
+            "0.06",
+            "0.6",
+            "6",
+            "0.12"
+          ],
+          "correct_index": 0
+        },
+        "explanation": "36 个 0.01 平均分成 6 份，每份是 6 个 0.01，也就是 0.06。",
+        "mistake_hint": "36 ÷ 6 = 6，点上两位小数得 0.06。",
+        "prompt_audio_key": "audio/prompt/g5_s1_math_01_q08.mp3"
+      },
+      {
+        "id": "g5_s1_math_01_q09",
+        "node_id": "g5_s1_math_01",
+        "speak_text": "5.4 ÷ 0.6 = ?",
+        "speak_lang": "zh-CN",
+        "phonetic": "小提示：54 ÷ 6",
+        "audio_key": "audio/g5_s1_math_01_q09.mp3",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": false,
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "5.4 ÷ 0.6 = ?",
+          "options": [
             "0.9",
             "9",
-            "90"
+            "90",
+            "5.4"
           ],
-          "correct_index": 2
+          "correct_index": 1
         },
-        "explanation": "听到的是 7.2 ÷ 0.8，把除数变成整数：72 ÷ 8 = 9，所以答案是 9。记窍门：除数、被除数同时扩大 10 倍，商不变。",
-        "mistake_hint": "别选 0.9，7.2 ÷ 0.8 = 72 ÷ 8 = 9。",
-        "audio_only": true,
-        "hint_after_answer": true,
-        "play_after_answer": true
+        "explanation": "把除数和被除数同时扩大 10 倍：54 ÷ 6 = 9，所以 5.4 ÷ 0.6 = 9。",
+        "mistake_hint": "54 ÷ 6 = 9，除数和被除数同时扩大 10 倍，商不变。",
+        "prompt_audio_key": "audio/prompt/g5_s1_math_01_q09.mp3"
       },
       {
-        "id": "g5s1_ma_10",
+        "id": "g5_s1_math_01_q10",
         "node_id": "g5_s1_math_01",
-        "speak_text": "1 除以 3 的商用循环小数表示是什么？",
+        "speak_text": "零点六乘五等于几？",
         "speak_lang": "zh-CN",
-        "phonetic": "提示：1 ÷ 3 的商是无限重复的 3",
-        "audio_key": "audio/g5s1_ma_10.mp3",
-        "payload": {
-          "kind": "multiple_choice",
-          "prompt": "计算 1 ÷ 3 的商用循环小数表示是？",
-          "options": [
-            "0.3",
-            "0.33",
-            "0.333…",
-            "3.33…"
-          ],
-          "correct_index": 2
-        },
-        "explanation": "1 ÷ 3 = 0.333…，数字 3 不断重复出现，是循环小数，可以写成 0.333…。记窍门：循环小数用省略号表示重复。",
-        "mistake_hint": "0.33 只是近似值，不够准确，循环小数要带省略号。",
-        "audio_only": false,
+        "phonetic": "听力提示：0.6 × 5",
+        "audio_key": "audio/g5_s1_math_01_q10.mp3",
+        "audio_only": true,
         "hint_after_answer": true,
-        "play_after_answer": false,
-        "prompt_audio_key": "audio/prompt/g5s1_ma_10.mp3"
+        "play_after_answer": true,
+        "payload": {
+          "kind": "listening_choice",
+          "prompt": "听一听，选出答案。",
+          "hint_emoji": "🎧",
+          "options": [
+            "3",
+            "0.3",
+            "30",
+            "0.03"
+          ],
+          "correct_index": 0
+        },
+        "explanation": "听到“零点六乘五”：先算 6 × 5 = 30，0.6 是一位小数，积也有一位小数，得 3.0，也就是 3。",
+        "mistake_hint": "6 × 5 = 30，点上一位小数得 3.0，结果是 3。"
       }
     ]
   },
@@ -1953,259 +1954,260 @@
     "subject": "math",
     "grade": 5,
     "semester": 1,
-    "title": "简易方程与多边形面积",
-    "subtitle": "用字母表示数、解方程、平行四边形与梯形面积",
+    "title": "S5-05 简易方程与多边形面积",
+    "subtitle": "用字母表示数、解方程与面积公式",
     "xp": 25,
+    "path_order": 37,
     "questions": [
       {
-        "id": "g5s1_ma_11",
+        "id": "g5_s1_math_02_q01",
         "node_id": "g5_s1_math_02",
-        "speak_text": "方程 3x 等于 12 的解是什么？",
+        "speak_text": "当 x = 5 时，3x + 2 等于多少？",
         "speak_lang": "zh-CN",
-        "phonetic": "提示：方程两边同时除以 3",
-        "audio_key": "audio/g5s1_ma_11.mp3",
+        "phonetic": "小提示：3 × 5 + 2",
+        "audio_key": "audio/g5_s1_math_02_q01.mp3",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": false,
         "payload": {
           "kind": "multiple_choice",
-          "prompt": "方程 3x = 12 的解是？",
+          "prompt": "当 x = 5 时，3x + 2 等于多少？",
           "options": [
-            "x = 15",
-            "x = 9",
-            "x = 4",
-            "x = 36"
+            "10",
+            "15",
+            "17",
+            "20"
           ],
           "correct_index": 2
         },
-        "explanation": "方程 3x = 12，两边同时除以 3：x = 12 ÷ 3 = 4。记窍门：等式两边同时做相同的运算。",
-        "mistake_hint": "别用 12 × 3 算成 36，求 x 要除以 3。",
+        "explanation": "把 x = 5 代入式子：3 × 5 + 2 = 15 + 2 = 17。代值时要先算乘法再算加法。",
+        "mistake_hint": "3x 表示 3 乘 x，3 × 5 = 15，再加 2 得 17。",
+        "prompt_audio_key": "audio/prompt/g5_s1_math_02_q01.mp3"
+      },
+      {
+        "id": "g5_s1_math_02_q02",
+        "node_id": "g5_s1_math_02",
+        "speak_text": "解方程：x + 8 = 20，x 等于多少？",
+        "speak_lang": "zh-CN",
+        "phonetic": "小提示：20 - 8",
+        "audio_key": "audio/g5_s1_math_02_q02.mp3",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": false,
-        "prompt_audio_key": "audio/prompt/g5s1_ma_11.mp3"
-      },
-      {
-        "id": "g5s1_ma_12",
-        "node_id": "g5_s1_math_02",
-        "speak_text": "方程 x 加 5 等于 12 的解是什么？",
-        "speak_lang": "zh-CN",
-        "phonetic": "提示：方程两边同时减去 5",
-        "audio_key": "audio/g5s1_ma_12.mp3",
         "payload": {
           "kind": "multiple_choice",
-          "prompt": "方程 x + 5 = 12 的解是？",
+          "prompt": "解方程：x + 8 = 20，x 等于多少？",
           "options": [
-            "x = 5",
-            "x = 17",
-            "x = 12",
-            "x = 7"
-          ],
-          "correct_index": 3
-        },
-        "explanation": "方程 x + 5 = 12，两边同时减去 5：x = 12 - 5 = 7。记窍门：加法方程用减法解。",
-        "mistake_hint": "别用 12 + 5 算成 17，两边要同时减 5。",
-        "audio_only": false,
-        "hint_after_answer": true,
-        "play_after_answer": false,
-        "prompt_audio_key": "audio/prompt/g5s1_ma_12.mp3"
-      },
-      {
-        "id": "g5s1_ma_13",
-        "node_id": "g5_s1_math_02",
-        "speak_text": "下面哪个是方程？",
-        "speak_lang": "zh-CN",
-        "phonetic": "提示：方程必须含有未知数，而且是等式",
-        "audio_key": "audio/g5s1_ma_13.mp3",
-        "payload": {
-          "kind": "multiple_choice",
-          "prompt": "下面哪个是方程？",
-          "options": [
-            "2x + 3 = 9",
-            "3 × 4 = 12",
-            "5 + 3 = 8",
-            "x + 2"
+            "12",
+            "28",
+            "20",
+            "8"
           ],
           "correct_index": 0
         },
-        "explanation": "方程必须同时满足两点：含有未知数，而且是等式。2x + 3 = 9 两者都符合。记窍门：方程 = 未知数 + 等号。",
-        "mistake_hint": "3 × 4 = 12 是等式但没有未知数，x + 2 不是等式，都不是方程。",
+        "explanation": "等式两边同时减去 8：x = 20 − 8 = 12。验算 12 + 8 = 20，正确。",
+        "mistake_hint": "求加数用减法：20 − 8 = 12，不要算成 20 + 8。",
+        "prompt_audio_key": "audio/prompt/g5_s1_math_02_q02.mp3"
+      },
+      {
+        "id": "g5_s1_math_02_q03",
+        "node_id": "g5_s1_math_02",
+        "speak_text": "解方程：4x = 36，x 等于多少？",
+        "speak_lang": "zh-CN",
+        "phonetic": "小提示：36 ÷ 4",
+        "audio_key": "audio/g5_s1_math_02_q03.mp3",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": false,
-        "prompt_audio_key": "audio/prompt/g5s1_ma_13.mp3"
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "解方程：4x = 36，x 等于多少？",
+          "options": [
+            "8",
+            "9",
+            "32",
+            "40"
+          ],
+          "correct_index": 1
+        },
+        "explanation": "等式两边同时除以 4：x = 36 ÷ 4 = 9。验算 4 × 9 = 36，正确。",
+        "mistake_hint": "4x 表示 4 乘 x，所以用 36 ÷ 4 = 9。",
+        "prompt_audio_key": "audio/prompt/g5_s1_math_02_q03.mp3"
       },
       {
-        "id": "g5s1_ma_14",
+        "id": "g5_s1_math_02_q04",
         "node_id": "g5_s1_math_02",
         "speak_text": "平行四边形的面积公式是什么？",
         "speak_lang": "zh-CN",
-        "phonetic": "提示：把平行四边形剪拼成长方形来推导",
-        "audio_key": "audio/g5s1_ma_14.mp3",
+        "phonetic": "小提示：底 × 高",
+        "audio_key": "audio/g5_s1_math_02_q04.mp3",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": false,
         "payload": {
           "kind": "multiple_choice",
-          "prompt": "平行四边形的面积公式是？",
+          "prompt": "平行四边形的面积公式是什么？",
           "options": [
-            "边长 × 4",
-            "底 × 高 ÷ 2",
             "底 × 高",
-            "（上底+下底）× 高 ÷ 2"
-          ],
-          "correct_index": 2
-        },
-        "explanation": "平行四边形剪拼成长方形后，长方形的长等于底、宽等于高，所以面积 = 底 × 高。记窍门：平行四边形面积 = 底 × 高。",
-        "mistake_hint": "别选底 × 高 ÷ 2，那是三角形的面积公式。",
-        "audio_only": false,
-        "hint_after_answer": true,
-        "play_after_answer": false,
-        "prompt_audio_key": "audio/prompt/g5s1_ma_14.mp3"
-      },
-      {
-        "id": "g5s1_ma_15",
-        "node_id": "g5_s1_math_02",
-        "speak_text": "一个平行四边形底 6 厘米、高 4 厘米，面积是多少？",
-        "speak_lang": "zh-CN",
-        "phonetic": "提示：用底乘高",
-        "audio_key": "audio/g5s1_ma_15.mp3",
-        "payload": {
-          "kind": "multiple_choice",
-          "prompt": "一个平行四边形底 6 厘米、高 4 厘米，面积是？",
-          "options": [
-            "10 平方厘米",
-            "24 平方厘米",
-            "20 平方厘米",
-            "12 平方厘米"
-          ],
-          "correct_index": 1
-        },
-        "explanation": "平行四边形面积 = 底 × 高，所以 6 × 4 = 24 平方厘米。记窍门：底乘高就是平行四边形的面积。",
-        "mistake_hint": "别选 12，那是一半，平行四边形不用除以 2。",
-        "audio_only": false,
-        "hint_after_answer": true,
-        "play_after_answer": false,
-        "prompt_audio_key": "audio/prompt/g5s1_ma_15.mp3"
-      },
-      {
-        "id": "g5s1_ma_16",
-        "node_id": "g5_s1_math_02",
-        "speak_text": "一个三角形底 8 分米、高 5 分米，面积是多少平方分米？",
-        "speak_lang": "zh-CN",
-        "phonetic": "提示：三角形面积 = 底 × 高 ÷ 2",
-        "audio_key": "audio/g5s1_ma_16.mp3",
-        "payload": {
-          "kind": "math_input",
-          "prompt": "一个三角形底 8 分米、高 5 分米，面积是多少平方分米？",
-          "choices": [
-            40,
-            20,
-            13,
-            30
-          ],
-          "answer": 20
-        },
-        "explanation": "三角形面积 = 底 × 高 ÷ 2，所以 8 × 5 ÷ 2 = 40 ÷ 2 = 20 平方分米。记窍门：三角形面积是平行四边形的一半。",
-        "mistake_hint": "别选 40，忘了除以 2，三角形要除以 2。",
-        "audio_only": false,
-        "hint_after_answer": true,
-        "play_after_answer": false,
-        "prompt_audio_key": "audio/prompt/g5s1_ma_16.mp3"
-      },
-      {
-        "id": "g5s1_ma_17",
-        "node_id": "g5_s1_math_02",
-        "speak_text": "一个梯形上底 4 米、下底 6 米、高 3 米，面积是多少平方米？",
-        "speak_lang": "zh-CN",
-        "phonetic": "提示：梯形面积 =（上底 + 下底）× 高 ÷ 2",
-        "audio_key": "audio/g5s1_ma_17.mp3",
-        "payload": {
-          "kind": "math_input",
-          "prompt": "一个梯形上底 4 米、下底 6 米、高 3 米，面积是多少平方米？",
-          "choices": [
-            12,
-            30,
-            15,
-            18
-          ],
-          "answer": 15
-        },
-        "explanation": "梯形面积 =（上底 + 下底）× 高 ÷ 2，所以（4 + 6）× 3 ÷ 2 = 10 × 3 ÷ 2 = 15 平方米。记窍门：先算上下底之和，再乘高除以 2。",
-        "mistake_hint": "别选 30，忘了除以 2，梯形面积要除以 2。",
-        "audio_only": false,
-        "hint_after_answer": true,
-        "play_after_answer": false,
-        "prompt_audio_key": "audio/prompt/g5s1_ma_17.mp3"
-      },
-      {
-        "id": "g5s1_ma_18",
-        "node_id": "g5_s1_math_02",
-        "speak_text": "三角形的面积公式是什么？",
-        "speak_lang": "zh-CN",
-        "phonetic": "提示：两个完全一样的三角形可以拼成一个平行四边形",
-        "audio_key": "audio/g5s1_ma_18.mp3",
-        "payload": {
-          "kind": "multiple_choice",
-          "prompt": "三角形面积 =",
-          "options": [
             "底 × 高 ÷ 2",
-            "底 × 高",
-            "底 + 高",
-            "（上底+下底）× 高 ÷ 2"
+            "(上底 + 下底) × 高 ÷ 2",
+            "边长 × 4"
           ],
           "correct_index": 0
         },
-        "explanation": "两个完全一样的三角形可以拼成一个平行四边形，所以三角形面积 = 底 × 高 ÷ 2。记窍门：三角形面积是它的一半。",
-        "mistake_hint": "别选底 × 高，那是平行四边形的面积，三角形要除以 2。",
+        "explanation": "把平行四边形沿高剪开平移可拼成长方形，长方形的长相当于底，宽相当于高，所以面积 = 底 × 高。",
+        "mistake_hint": "平行四边形面积 = 底 × 高，不用除以 2，三角形才除以 2。",
+        "prompt_audio_key": "audio/prompt/g5_s1_math_02_q04.mp3"
+      },
+      {
+        "id": "g5_s1_math_02_q05",
+        "node_id": "g5_s1_math_02",
+        "speak_text": "一个平行四边形的底是 6 厘米，高是 4 厘米，面积是多少平方厘米？",
+        "speak_lang": "zh-CN",
+        "phonetic": "小提示：6 × 4",
+        "audio_key": "audio/g5_s1_math_02_q05.mp3",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": false,
-        "prompt_audio_key": "audio/prompt/g5s1_ma_18.mp3"
-      },
-      {
-        "id": "g5s1_ma_19",
-        "node_id": "g5_s1_math_02",
-        "speak_text": "一个平行四边形底 5 米、高 4 米，面积是多少平方米？",
-        "speak_lang": "zh-CN",
-        "phonetic": "听力提示：底 5 米，高 4 米",
-        "audio_key": "audio/g5s1_ma_19.mp3",
         "payload": {
-          "kind": "listening_choice",
-          "prompt": "听一听，选出正确的答案。",
-          "hint_emoji": "🎧",
+          "kind": "multiple_choice",
+          "prompt": "一个平行四边形的底是 6 厘米，高是 4 厘米，面积是多少平方厘米？",
           "options": [
-            "18",
             "10",
-            "20",
-            "9"
+            "12",
+            "24",
+            "20"
           ],
           "correct_index": 2
         },
-        "explanation": "听到的是底 5 米、高 4 米求平行四边形的面积：5 × 4 = 20 平方米，所以答案是 20。记窍门：平行四边形面积 = 底 × 高。",
-        "mistake_hint": "别选 10，那是三角形面积，平行四边形不用除以 2。",
-        "audio_only": true,
-        "hint_after_answer": true,
-        "play_after_answer": true
+        "explanation": "平行四边形面积 = 底 × 高 = 6 × 4 = 24（平方厘米）。记窍门：平行四边形的面积不用除以 2。",
+        "mistake_hint": "底乘高：6 × 4 = 24 平方厘米，不是周长。",
+        "prompt_audio_key": "audio/prompt/g5_s1_math_02_q05.mp3"
       },
       {
-        "id": "g5s1_ma_20",
+        "id": "g5_s1_math_02_q06",
         "node_id": "g5_s1_math_02",
-        "speak_text": "如果 2x 等于 8，那么 x 加 3 等于多少？",
+        "speak_text": "一个三角形的底是 8 厘米，高是 5 厘米，面积是多少平方厘米？",
         "speak_lang": "zh-CN",
-        "phonetic": "提示：先求出 x 的值",
-        "audio_key": "audio/g5s1_ma_20.mp3",
-        "payload": {
-          "kind": "multiple_choice",
-          "prompt": "如果 2x = 8，那么 x + 3 = ?",
-          "options": [
-            "4",
-            "7",
-            "11",
-            "5"
-          ],
-          "correct_index": 1
-        },
-        "explanation": "先解 2x = 8：两边除以 2，得 x = 4；再代入 x + 3 = 4 + 3 = 7。记窍门：两步走，先求 x，再代入。",
-        "mistake_hint": "别直接拿 4 当答案，题目问的是 x + 3，要再加 3。",
+        "phonetic": "小提示：底 × 高 ÷ 2",
+        "audio_key": "audio/g5_s1_math_02_q06.mp3",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": false,
-        "prompt_audio_key": "audio/prompt/g5s1_ma_20.mp3"
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "一个三角形的底是 8 厘米，高是 5 厘米，面积是多少平方厘米？",
+          "options": [
+            "40",
+            "20",
+            "13",
+            "10"
+          ],
+          "correct_index": 1
+        },
+        "explanation": "三角形面积 = 底 × 高 ÷ 2 = 8 × 5 ÷ 2 = 20（平方厘米）。别忘了除以 2。",
+        "mistake_hint": "三角形面积是平行四边形的一半，要除以 2，8 × 5 ÷ 2 = 20。",
+        "prompt_audio_key": "audio/prompt/g5_s1_math_02_q06.mp3"
+      },
+      {
+        "id": "g5_s1_math_02_q07",
+        "node_id": "g5_s1_math_02",
+        "speak_text": "一个梯形的上底是 3 厘米，下底是 5 厘米，高是 4 厘米，面积是多少平方厘米？",
+        "speak_lang": "zh-CN",
+        "phonetic": "小提示：(3 + 5) × 4 ÷ 2",
+        "audio_key": "audio/g5_s1_math_02_q07.mp3",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": false,
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "一个梯形的上底是 3 厘米，下底是 5 厘米，高是 4 厘米，面积是多少平方厘米？",
+          "options": [
+            "16",
+            "32",
+            "12",
+            "20"
+          ],
+          "correct_index": 0
+        },
+        "explanation": "梯形面积 = (上底 + 下底) × 高 ÷ 2 = (3 + 5) × 4 ÷ 2 = 8 × 4 ÷ 2 = 16（平方厘米）。",
+        "mistake_hint": "先算上下底之和 8，乘高 4 得 32，再除以 2 得 16。",
+        "prompt_audio_key": "audio/prompt/g5_s1_math_02_q07.mp3"
+      },
+      {
+        "id": "g5_s1_math_02_q08",
+        "node_id": "g5_s1_math_02",
+        "speak_text": "解方程：2x - 3 = 7，x 等于多少？",
+        "speak_lang": "zh-CN",
+        "phonetic": "小提示：先加 3 再除以 2",
+        "audio_key": "audio/g5_s1_math_02_q08.mp3",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": false,
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "解方程：2x - 3 = 7，x 等于多少？",
+          "options": [
+            "4",
+            "5",
+            "10",
+            "2"
+          ],
+          "correct_index": 1
+        },
+        "explanation": "两边同时加 3 得 2x = 10，再同时除以 2 得 x = 5。验算：2 × 5 − 3 = 7，正确。",
+        "mistake_hint": "先加 3 得 2x = 10，再除以 2 得 x = 5。",
+        "prompt_audio_key": "audio/prompt/g5_s1_math_02_q08.mp3"
+      },
+      {
+        "id": "g5_s1_math_02_q09",
+        "node_id": "g5_s1_math_02",
+        "speak_text": "一个等腰三角形的底是 10 厘米，高是 6 厘米，面积是多少平方厘米？",
+        "speak_lang": "zh-CN",
+        "phonetic": "小提示：10 × 6 ÷ 2",
+        "audio_key": "audio/g5_s1_math_02_q09.mp3",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": false,
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "一个等腰三角形的底是 10 厘米，高是 6 厘米，面积是多少平方厘米？",
+          "options": [
+            "30",
+            "60",
+            "15",
+            "40"
+          ],
+          "correct_index": 0
+        },
+        "explanation": "等腰三角形面积同样用底 × 高 ÷ 2：10 × 6 ÷ 2 = 30（平方厘米）。",
+        "mistake_hint": "三角形面积要除以 2，10 × 6 ÷ 2 = 30 平方厘米。",
+        "prompt_audio_key": "audio/prompt/g5_s1_math_02_q09.mp3"
+      },
+      {
+        "id": "g5_s1_math_02_q10",
+        "node_id": "g5_s1_math_02",
+        "speak_text": "一个长方形的长是 8 米，宽是 5 米，它的面积和周长分别是多少？",
+        "speak_lang": "zh-CN",
+        "phonetic": "小提示：面积乘、周长加后乘 2",
+        "audio_key": "audio/g5_s1_math_02_q10.mp3",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": false,
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "一个长方形的长是 8 米，宽是 5 米，它的面积和周长分别是多少？",
+          "options": [
+            "40 平方米、26 米",
+            "40 平方米、13 米",
+            "26 平方米、40 米",
+            "20 平方米、26 米"
+          ],
+          "correct_index": 0
+        },
+        "explanation": "面积 = 8 × 5 = 40（平方米），周长 = (8 + 5) × 2 = 26（米），注意面积用平方米、周长用米。",
+        "mistake_hint": "面积 8 × 5 = 40 平方米，周长 (8 + 5) × 2 = 26 米，两个公式不同。",
+        "prompt_audio_key": "audio/prompt/g5_s1_math_02_q10.mp3"
       }
     ]
   }

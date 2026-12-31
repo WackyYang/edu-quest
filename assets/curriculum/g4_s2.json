@@ -1688,259 +1688,267 @@
     "subject": "math",
     "grade": 4,
     "semester": 2,
-    "title": "四则运算与运算定律",
-    "subtitle": "四则混合运算、运算定律与解决问题",
+    "title": "S4-05 四则混合运算与运算定律",
+    "subtitle": "先乘除后加减、简便运算",
     "xp": 25,
+    "path_order": 29,
     "questions": [
       {
-        "id": "g4s2_ma_01",
+        "id": "g4_s2_math_01_q01",
         "node_id": "g4_s2_math_01",
-        "speak_text": "120 减 30 乘 2 等于多少？",
+        "speak_text": "25 × 4 + 36 = ?",
         "speak_lang": "zh-CN",
-        "phonetic": "提示：先算乘法，再算减法",
-        "audio_key": "audio/g4s2_ma_01.mp3",
-        "payload": {
-          "kind": "multiple_choice",
-          "prompt": "计算：120 - 30 × 2 = ?",
-          "options": [
-            "120",
-            "180",
-            "90",
-            "60"
-          ],
-          "correct_index": 3
-        },
-        "explanation": "先算乘法 30 × 2 = 60，再算减法 120 - 60 = 60，所以答案是 60。记窍门：没有括号时先乘除后加减。",
-        "mistake_hint": "别先算 120 - 30 得 90 再乘 2，运算顺序不能乱。",
+        "phonetic": "小提示：先 25 × 4 = 100",
+        "audio_key": "audio/g4_s2_math_01_q01.mp3",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": false,
-        "prompt_audio_key": "audio/prompt/g4s2_ma_01.mp3"
+        "payload": {
+          "kind": "math_input",
+          "prompt": "25 × 4 + 36 = ?",
+          "hint_visual": {
+            "leftEmoji": "⭐",
+            "leftCount": 25,
+            "op": "+",
+            "rightEmoji": "⭐",
+            "rightCount": 4
+          },
+          "choices": [
+            126,
+            136,
+            146,
+            156
+          ],
+          "answer": 136
+        },
+        "explanation": "先乘除后加减：25 × 4 = 100，100 + 36 = 136。记窍门：没有括号时，先算乘除再算加减。",
+        "mistake_hint": "先算 25 × 4 = 100，再加 36 得 136，不是 25 × 40。",
+        "prompt_audio_key": "audio/prompt/g4_s2_math_01_q01.mp3"
       },
       {
-        "id": "g4s2_ma_02",
+        "id": "g4_s2_math_01_q02",
         "node_id": "g4_s2_math_01",
-        "speak_text": "括号里 36 加 64，再除以 4，等于多少？",
+        "speak_text": "125 × 8 × 4 = ?",
         "speak_lang": "zh-CN",
-        "phonetic": "提示：有括号要先算括号里面的",
-        "audio_key": "audio/g4s2_ma_02.mp3",
+        "phonetic": "小提示：125 × 8 = 1000",
+        "audio_key": "audio/g4_s2_math_01_q02.mp3",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": false,
+        "payload": {
+          "kind": "math_input",
+          "prompt": "125 × 8 × 4 = ?",
+          "choices": [
+            4000,
+            3000,
+            1000,
+            400
+          ],
+          "answer": 4000
+        },
+        "explanation": "用乘法结合律先算 125 × 8 = 1000，再算 1000 × 4 = 4000。记窍门：125 × 8 是一对好朋友。",
+        "mistake_hint": "先算 125 × 8 = 1000，再乘 4 得 4000。",
+        "prompt_audio_key": "audio/prompt/g4_s2_math_01_q02.mp3"
+      },
+      {
+        "id": "g4_s2_math_01_q03",
+        "node_id": "g4_s2_math_01",
+        "speak_text": "25 × (4 + 6) = ?",
+        "speak_lang": "zh-CN",
+        "phonetic": "小提示：先算括号里",
+        "audio_key": "audio/g4_s2_math_01_q03.mp3",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": false,
         "payload": {
           "kind": "multiple_choice",
-          "prompt": "计算：(36 + 64) ÷ 4 = ?",
+          "prompt": "25 × (4 + 6) = ?",
           "options": [
-            "16",
-            "36",
             "100",
-            "25"
+            "250",
+            "150",
+            "110"
           ],
-          "correct_index": 3
+          "correct_index": 1
         },
-        "explanation": "有括号先算括号里：36 + 64 = 100，再算 100 ÷ 4 = 25。记窍门：有括号先算括号里面的。",
-        "mistake_hint": "别先除后加，括号里的加法要最先算。",
+        "explanation": "先算括号里的 4 + 6 = 10，再算 25 × 10 = 250。有括号要先算括号里面的。",
+        "mistake_hint": "有括号先算括号里 4 + 6 = 10，再算 25 × 10 = 250。",
+        "prompt_audio_key": "audio/prompt/g4_s2_math_01_q03.mp3"
+      },
+      {
+        "id": "g4_s2_math_01_q04",
+        "node_id": "g4_s2_math_01",
+        "speak_text": "36 + 47 + 64 = ?",
+        "speak_lang": "zh-CN",
+        "phonetic": "小提示：36 + 64 = 100",
+        "audio_key": "audio/g4_s2_math_01_q04.mp3",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": false,
-        "prompt_audio_key": "audio/prompt/g4s2_ma_02.mp3"
-      },
-      {
-        "id": "g4s2_ma_03",
-        "node_id": "g4_s2_math_01",
-        "speak_text": "25 乘 17 乘 4 等于多少？",
-        "speak_lang": "zh-CN",
-        "phonetic": "提示：先算 25 × 4 = 100 更简便",
-        "audio_key": "audio/g4s2_ma_03.mp3",
         "payload": {
           "kind": "math_input",
-          "prompt": "25 × 17 × 4 = ?",
+          "prompt": "36 + 47 + 64 = ?",
           "choices": [
-            1700,
-            1500,
-            170,
-            1600
+            137,
+            147,
+            157,
+            127
           ],
-          "answer": 1700
+          "answer": 147
         },
-        "explanation": "利用乘法交换律先算 25 × 4 = 100，再算 100 × 17 = 1700。记窍门：25 × 4 = 100 是好朋友，看到就先凑。",
-        "mistake_hint": "别硬算 25 × 17，先让 25 和 4 相乘更简便。",
+        "explanation": "用加法交换律和结合律：36 + 64 = 100，100 + 47 = 147。凑整能让计算更快。",
+        "mistake_hint": "先算 36 + 64 = 100，再加 47 得 147。",
+        "prompt_audio_key": "audio/prompt/g4_s2_math_01_q04.mp3"
+      },
+      {
+        "id": "g4_s2_math_01_q05",
+        "node_id": "g4_s2_math_01",
+        "speak_text": "下面哪道算式运用了乘法分配律？",
+        "speak_lang": "zh-CN",
+        "phonetic": "小提示：分别乘括号里的数",
+        "audio_key": "audio/g4_s2_math_01_q05.mp3",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": false,
-        "prompt_audio_key": "audio/prompt/g4s2_ma_03.mp3"
-      },
-      {
-        "id": "g4s2_ma_04",
-        "node_id": "g4_s2_math_01",
-        "speak_text": "102 乘 45 等于多少？",
-        "speak_lang": "zh-CN",
-        "phonetic": "提示：把 102 看成 100 + 2",
-        "audio_key": "audio/g4s2_ma_04.mp3",
         "payload": {
           "kind": "multiple_choice",
-          "prompt": "102 × 45 = ?",
+          "prompt": "下面哪道算式运用了乘法分配律？",
           "options": [
-            "4590",
-            "4690",
-            "4950",
-            "4500"
+            "25 × (4 + 2) = 25 × 4 + 25 × 2",
+            "25 × 4 × 2 = 25 × 2 × 4",
+            "25 + 4 + 2 = 25 + 2 + 4",
+            "25 × 4 = 4 × 25"
           ],
           "correct_index": 0
         },
-        "explanation": "把 102 看成 100 + 2：100 × 45 = 4500，2 × 45 = 90，4500 + 90 = 4590。记窍门：102 拆成整百加个位。",
-        "mistake_hint": "别只算 100 × 45 = 4500，还要加上 2 × 45 = 90。",
+        "explanation": "乘法分配律：一个数乘两个数的和，等于这个数分别乘这两个数再相加。所以 25 × (4 + 2) = 25 × 4 + 25 × 2 运用了分配律。",
+        "mistake_hint": "分配律是把括号外的数分别乘括号里的每个数再相加。",
+        "prompt_audio_key": "audio/prompt/g4_s2_math_01_q05.mp3"
+      },
+      {
+        "id": "g4_s2_math_01_q06",
+        "node_id": "g4_s2_math_01",
+        "speak_text": "(48 - 16) ÷ 4 = ?",
+        "speak_lang": "zh-CN",
+        "phonetic": "小提示：48 - 16 = 32",
+        "audio_key": "audio/g4_s2_math_01_q06.mp3",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": false,
-        "prompt_audio_key": "audio/prompt/g4s2_ma_04.mp3"
-      },
-      {
-        "id": "g4s2_ma_05",
-        "node_id": "g4_s2_math_01",
-        "speak_text": "下面哪个算式运用了乘法分配律？",
-        "speak_lang": "zh-CN",
-        "phonetic": "提示：乘法分配律是一个数乘两个数的和",
-        "audio_key": "audio/g4s2_ma_05.mp3",
-        "payload": {
-          "kind": "multiple_choice",
-          "prompt": "下面哪个算式运用了乘法分配律？",
-          "options": [
-            "25 × 4 × 8 = 25 × 8 × 4",
-            "25 + 4 + 8 = 25 + 8 + 4",
-            "25 × (4 + 8) = 25 × 4 + 25 × 8",
-            "25 × (4 + 8) = 25 × 4 + 8"
-          ],
-          "correct_index": 2
-        },
-        "explanation": "乘法分配律是 a × (b + c) = a × b + a × c，所以 25 × (4 + 8) = 25 × 4 + 25 × 8。记窍门：一个数乘和，要分别乘再加。",
-        "mistake_hint": "别选 25 × 4 + 8，25 要同时乘 4 和 8。",
-        "audio_only": false,
-        "hint_after_answer": true,
-        "play_after_answer": false,
-        "prompt_audio_key": "audio/prompt/g4s2_ma_05.mp3"
-      },
-      {
-        "id": "g4s2_ma_06",
-        "node_id": "g4_s2_math_01",
-        "speak_text": "学校组织 12 个班去春游，每班 45 人，一共有多少人？",
-        "speak_lang": "zh-CN",
-        "phonetic": "提示：求 12 个 45 是多少，用乘法",
-        "audio_key": "audio/g4s2_ma_06.mp3",
         "payload": {
           "kind": "math_input",
-          "prompt": "学校组织 12 个班去春游，每班 45 人，一共有多少人？",
+          "prompt": "(48 - 16) ÷ 4 = ?",
           "choices": [
-            450,
-            504,
-            540,
-            560
+            6,
+            8,
+            10,
+            12
           ],
-          "answer": 540
+          "answer": 8
         },
-        "explanation": "12 个班，每班 45 人，就是 12 个 45，用乘法 45 × 12 = 540 人。记窍门：求几个相同加数的和用乘法。",
-        "mistake_hint": "别用 45 + 12 = 57，求总人数要用乘法。",
+        "explanation": "先算括号里的 48 − 16 = 32，再算 32 ÷ 4 = 8。有括号先算括号里面。",
+        "mistake_hint": "先算括号里 48 − 16 = 32，32 ÷ 4 = 8。",
+        "prompt_audio_key": "audio/prompt/g4_s2_math_01_q06.mp3"
+      },
+      {
+        "id": "g4_s2_math_01_q07",
+        "node_id": "g4_s2_math_01",
+        "speak_text": "计算 999 + 76 的简便方法是什么？",
+        "speak_lang": "zh-CN",
+        "phonetic": "小提示：999 接近 1000",
+        "audio_key": "audio/g4_s2_math_01_q07.mp3",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": false,
-        "prompt_audio_key": "audio/prompt/g4s2_ma_06.mp3"
-      },
-      {
-        "id": "g4s2_ma_07",
-        "node_id": "g4_s2_math_01",
-        "speak_text": "一本书有 240 页，小明每天看 15 页，多少天可以看完？",
-        "speak_lang": "zh-CN",
-        "phonetic": "提示：用总页数除以每天看的页数",
-        "audio_key": "audio/g4s2_ma_07.mp3",
-        "payload": {
-          "kind": "math_input",
-          "prompt": "一本书有 240 页，小明每天看 15 页，多少天可以看完？",
-          "choices": [
-            15,
-            17,
-            14,
-            16
-          ],
-          "answer": 16
-        },
-        "explanation": "总页数 240，每天看 15 页，用除法：240 ÷ 15 = 16 天。记窍门：求里面有几个 15，用除法。",
-        "mistake_hint": "别用 240 × 15，求天数要除。",
-        "audio_only": false,
-        "hint_after_answer": true,
-        "play_after_answer": false,
-        "prompt_audio_key": "audio/prompt/g4s2_ma_07.mp3"
-      },
-      {
-        "id": "g4s2_ma_08",
-        "node_id": "g4_s2_math_01",
-        "speak_text": "0 除以任何不是 0 的数，商是多少？",
-        "speak_lang": "zh-CN",
-        "phonetic": "提示：0 个东西平均分，每份还是 0",
-        "audio_key": "audio/g4s2_ma_08.mp3",
         "payload": {
           "kind": "multiple_choice",
-          "prompt": "0 除以任何不是 0 的数，商是？",
+          "prompt": "计算 999 + 76 的简便方法是什么？",
           "options": [
-            "1",
-            "不能计算",
-            "任何数",
-            "0"
-          ],
-          "correct_index": 3
-        },
-        "explanation": "0 除以任何不是 0 的数，商都是 0：0 个东西平均分，每份还是 0。记窍门：0 ÷ 非零数 = 0。",
-        "mistake_hint": "注意除数不能是 0，0 ÷ 0 是没有意义的。",
-        "audio_only": false,
-        "hint_after_answer": true,
-        "play_after_answer": false,
-        "prompt_audio_key": "audio/prompt/g4s2_ma_08.mp3"
-      },
-      {
-        "id": "g4s2_ma_09",
-        "node_id": "g4_s2_math_01",
-        "speak_text": "300 除以 25 等于多少？",
-        "speak_lang": "zh-CN",
-        "phonetic": "听力提示：300 ÷ 25",
-        "audio_key": "audio/g4s2_ma_09.mp3",
-        "payload": {
-          "kind": "listening_choice",
-          "prompt": "听一听，选出正确的答案。",
-          "hint_emoji": "🎧",
-          "options": [
-            "12",
-            "10",
-            "20",
-            "15"
+            "把 999 看成 1000 - 1",
+            "把 76 看成 100 - 24",
+            "直接相加",
+            "把 999 看成 900 + 99"
           ],
           "correct_index": 0
         },
-        "explanation": "听到的是 300 ÷ 25，想 25 × 12 = 300，所以答案是 12。记窍门：除法想乘法，25 乘几得 300。",
-        "mistake_hint": "别选 20，25 × 12 才是 300。",
-        "audio_only": true,
-        "hint_after_answer": true,
-        "play_after_answer": true
+        "explanation": "999 接近 1000，先算 1000 + 76 = 1076，再减去多算的 1，得 1075。",
+        "mistake_hint": "999 看成 1000 − 1，1000 + 76 = 1076，再减 1 得 1075。",
+        "prompt_audio_key": "audio/prompt/g4_s2_math_01_q07.mp3"
       },
       {
-        "id": "g4s2_ma_10",
+        "id": "g4_s2_math_01_q08",
         "node_id": "g4_s2_math_01",
-        "speak_text": "没有括号的加减算式要按什么顺序计算？",
+        "speak_text": "42 ÷ 6 × 5 = ?",
         "speak_lang": "zh-CN",
-        "phonetic": "提示：同级运算的顺序",
-        "audio_key": "audio/g4s2_ma_10.mp3",
-        "payload": {
-          "kind": "multiple_choice",
-          "prompt": "在一个没有括号的算式里，如果只有加、减法，要（ ）计算。",
-          "options": [
-            "从右往左",
-            "先算加法",
-            "任意顺序",
-            "从左往右"
-          ],
-          "correct_index": 3
-        },
-        "explanation": "只有加减法或只有乘除法的算式，同一级运算要从左往右依次计算。记窍门：同级运算从左到右。",
-        "mistake_hint": "别先算加法或从右往左，同级运算按从左往右的顺序。",
+        "phonetic": "小提示：先 42 ÷ 6 = 7",
+        "audio_key": "audio/g4_s2_math_01_q08.mp3",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": false,
-        "prompt_audio_key": "audio/prompt/g4s2_ma_10.mp3"
+        "payload": {
+          "kind": "math_input",
+          "prompt": "42 ÷ 6 × 5 = ?",
+          "choices": [
+            30,
+            35,
+            40,
+            45
+          ],
+          "answer": 35
+        },
+        "explanation": "只有乘除法时从左往右算：42 ÷ 6 = 7，7 × 5 = 35。不能先算 6 × 5。",
+        "mistake_hint": "只有乘除要从左往右算，不能先算 6 × 5 = 30。",
+        "prompt_audio_key": "audio/prompt/g4_s2_math_01_q08.mp3"
+      },
+      {
+        "id": "g4_s2_math_01_q09",
+        "node_id": "g4_s2_math_01",
+        "speak_text": "下面哪道算式的结果与 15 × 99 相等？",
+        "speak_lang": "zh-CN",
+        "phonetic": "小提示：99 = 100 - 1",
+        "audio_key": "audio/g4_s2_math_01_q09.mp3",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": false,
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "下面哪道算式的结果与 15 × 99 相等？",
+          "options": [
+            "15 × 100 - 15",
+            "15 × 100 - 99",
+            "15 × 100",
+            "15 × 99 + 15"
+          ],
+          "correct_index": 0
+        },
+        "explanation": "99 接近 100，15 × 99 = 15 × (100 − 1) = 15 × 100 − 15 = 1500 − 15 = 1485。",
+        "mistake_hint": "99 = 100 − 1，用乘法分配律得 15 × 100 − 15。",
+        "prompt_audio_key": "audio/prompt/g4_s2_math_01_q09.mp3"
+      },
+      {
+        "id": "g4_s2_math_01_q10",
+        "node_id": "g4_s2_math_01",
+        "speak_text": "100 - 25 × 2 = ?",
+        "speak_lang": "zh-CN",
+        "phonetic": "小提示：先 25 × 2 = 50",
+        "audio_key": "audio/g4_s2_math_01_q10.mp3",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": false,
+        "payload": {
+          "kind": "math_input",
+          "prompt": "100 - 25 × 2 = ?",
+          "choices": [
+            50,
+            150,
+            75,
+            25
+          ],
+          "answer": 50
+        },
+        "explanation": "先算乘法 25 × 2 = 50，再算 100 − 50 = 50。记窍门：先乘除后加减。",
+        "mistake_hint": "先算 25 × 2 = 50，再算 100 − 50 = 50。",
+        "prompt_audio_key": "audio/prompt/g4_s2_math_01_q10.mp3"
       }
     ]
   },
@@ -1949,259 +1957,260 @@
     "subject": "math",
     "grade": 4,
     "semester": 2,
-    "title": "小数与三角形",
-    "subtitle": "小数的意义和性质、小数加减法、三角形",
+    "title": "S4-03 小数加减法",
+    "subtitle": "小数点对齐，相同数位相加减",
     "xp": 25,
+    "path_order": 27,
     "questions": [
       {
-        "id": "g4s2_ma_11",
+        "id": "g4_s2_math_02_q01",
         "node_id": "g4_s2_math_02",
-        "speak_text": "零点五表示几个零点一？",
+        "speak_text": "3.6 + 2.3 = ?",
         "speak_lang": "zh-CN",
-        "phonetic": "提示：一位小数的计数单位是 0.1",
-        "audio_key": "audio/g4s2_ma_11.mp3",
-        "payload": {
-          "kind": "multiple_choice",
-          "prompt": "0.5 表示（ ）个 0.1",
-          "options": [
-            "1",
-            "50",
-            "5",
-            "0.5"
-          ],
-          "correct_index": 2
-        },
-        "explanation": "一位小数的计数单位是 0.1，0.5 里面有 5 个 0.1。记窍门：把 0.5 想成 5 个 0.1 相加。",
-        "mistake_hint": "别选 0.5，0.5 = 5 × 0.1，是 5 个 0.1。",
+        "phonetic": "小提示：小数点对齐",
+        "audio_key": "audio/g4_s2_math_02_q01.mp3",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": false,
-        "prompt_audio_key": "audio/prompt/g4s2_ma_11.mp3"
-      },
-      {
-        "id": "g4s2_ma_12",
-        "node_id": "g4_s2_math_02",
-        "speak_text": "3.25 和 3.205 哪个大？",
-        "speak_lang": "zh-CN",
-        "phonetic": "提示：先比较整数部分，再比较十分位、百分位",
-        "audio_key": "audio/g4s2_ma_12.mp3",
         "payload": {
           "kind": "multiple_choice",
-          "prompt": "比较大小：3.25 ○ 3.205",
+          "prompt": "3.6 + 2.3 = ?",
           "options": [
-            ">",
-            "=",
-            "无法比较",
-            "<"
+            "5.9",
+            "6.9",
+            "5.8",
+            "59"
           ],
           "correct_index": 0
         },
-        "explanation": "整数部分都是 3，看十分位都是 2，再看百分位：3.25 的百分位是 5，3.205 的百分位是 0，所以 3.25 > 3.205。记窍门：小数比大小，从左往右逐位比。",
-        "mistake_hint": "别只看位数多就认为大，3.205 位数多但百分位是 0。",
+        "explanation": "小数加减法要把小数点对齐，也就是相同数位对齐：3.6 + 2.3 = 5.9。对齐后计算不容易错。",
+        "mistake_hint": "小数点对齐后相加：3.6 + 2.3 = 5.9，不是 6.9。",
+        "prompt_audio_key": "audio/prompt/g4_s2_math_02_q01.mp3"
+      },
+      {
+        "id": "g4_s2_math_02_q02",
+        "node_id": "g4_s2_math_02",
+        "speak_text": "5.2 - 1.8 = ?",
+        "speak_lang": "zh-CN",
+        "phonetic": "小提示：个位借 1 当 10",
+        "audio_key": "audio/g4_s2_math_02_q02.mp3",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": false,
-        "prompt_audio_key": "audio/prompt/g4s2_ma_12.mp3"
-      },
-      {
-        "id": "g4s2_ma_13",
-        "node_id": "g4_s2_math_02",
-        "speak_text": "把 3.6 扩大到原来的 10 倍是多少？",
-        "speak_lang": "zh-CN",
-        "phonetic": "提示：小数点向右移动一位",
-        "audio_key": "audio/g4s2_ma_13.mp3",
         "payload": {
           "kind": "multiple_choice",
-          "prompt": "把 3.6 扩大到原来的 10 倍，结果是？",
+          "prompt": "5.2 - 1.8 = ?",
           "options": [
-            "0.36",
-            "36",
-            "3.60",
-            "360"
-          ],
-          "correct_index": 1
-        },
-        "explanation": "把 3.6 扩大到原来的 10 倍，小数点向右移动一位，变成 36。记窍门：乘 10 小数点右移一位。",
-        "mistake_hint": "别写成 0.36，那是缩小 10 倍，扩大 10 倍要右移。",
-        "audio_only": false,
-        "hint_after_answer": true,
-        "play_after_answer": false,
-        "prompt_audio_key": "audio/prompt/g4s2_ma_13.mp3"
-      },
-      {
-        "id": "g4s2_ma_14",
-        "node_id": "g4_s2_math_02",
-        "speak_text": "2.4 加 1.35 等于多少？",
-        "speak_lang": "zh-CN",
-        "phonetic": "提示：把小数点对齐再相加",
-        "audio_key": "audio/g4s2_ma_14.mp3",
-        "payload": {
-          "kind": "multiple_choice",
-          "prompt": "计算：2.4 + 1.35 = ?",
-          "options": [
-            "4.75",
-            "3.39",
-            "3.75",
-            "2.59"
-          ],
-          "correct_index": 2
-        },
-        "explanation": "小数加法对齐小数点：2.40 + 1.35 = 3.75。记窍门：把 2.4 写成 2.40，相同数位对齐。",
-        "mistake_hint": "别只加小数部分 4 + 35，小数点要对齐。",
-        "audio_only": false,
-        "hint_after_answer": true,
-        "play_after_answer": false,
-        "prompt_audio_key": "audio/prompt/g4s2_ma_14.mp3"
-      },
-      {
-        "id": "g4s2_ma_15",
-        "node_id": "g4_s2_math_02",
-        "speak_text": "4.8 减 1.2 等于多少？",
-        "speak_lang": "zh-CN",
-        "phonetic": "提示：小数点对齐，从末位减起",
-        "audio_key": "audio/g4s2_ma_15.mp3",
-        "payload": {
-          "kind": "multiple_choice",
-          "prompt": "4.8 减去 1.2 的差是？",
-          "options": [
-            "3.6",
-            "4.0",
             "3.4",
-            "2.6"
+            "3.6",
+            "4.4",
+            "3.3"
           ],
           "correct_index": 0
         },
-        "explanation": "4.8 - 1.2，小数点对齐，4 - 1 = 3，0.8 - 0.2 = 0.6，所以差是 3.6。记窍门：小数减法对齐小数点。",
-        "mistake_hint": "别算成 3.4，8 - 2 = 6，小数部分是 0.6。",
+        "explanation": "小数点对齐后从十分位算起：2 不够减 8，向个位借 1 当 10，12 − 8 = 4；个位 4 − 1 = 3，结果是 3.4。",
+        "mistake_hint": "十分位 2 不够减 8 要借位，结果是 3.4 不是 4.4。",
+        "prompt_audio_key": "audio/prompt/g4_s2_math_02_q02.mp3"
+      },
+      {
+        "id": "g4_s2_math_02_q03",
+        "node_id": "g4_s2_math_02",
+        "speak_text": "7.8 + 4.6 = ?",
+        "speak_lang": "zh-CN",
+        "phonetic": "小提示：十分位 8 + 6 = 14",
+        "audio_key": "audio/g4_s2_math_02_q03.mp3",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": false,
-        "prompt_audio_key": "audio/prompt/g4s2_ma_15.mp3"
-      },
-      {
-        "id": "g4s2_ma_16",
-        "node_id": "g4_s2_math_02",
-        "speak_text": "三角形三个内角的和是多少度？",
-        "speak_lang": "zh-CN",
-        "phonetic": "提示：把三角形三个角拼在一起正好是一个平角",
-        "audio_key": "audio/g4s2_ma_16.mp3",
         "payload": {
           "kind": "multiple_choice",
-          "prompt": "三角形三个内角的和是？",
+          "prompt": "7.8 + 4.6 = ?",
           "options": [
-            "90°",
-            "180°",
-            "270°",
-            "360°"
+            "11.4",
+            "12.4",
+            "11.2",
+            "12.2"
           ],
           "correct_index": 1
         },
-        "explanation": "三角形三个内角的和是 180°，把三个角拼起来正好是一个平角。记窍门：三角形内角和 180°。",
-        "mistake_hint": "别选 360°，那是四边形的内角和，三角形是 180°。",
+        "explanation": "小数点对齐：十分位 8 + 6 = 14，写 4 进 1；整数部分 7 + 4 + 1 = 12，所以结果是 12.4。",
+        "mistake_hint": "十分位满十向整数部分进 1，7 + 4 + 1 = 12，得 12.4。",
+        "prompt_audio_key": "audio/prompt/g4_s2_math_02_q03.mp3"
+      },
+      {
+        "id": "g4_s2_math_02_q04",
+        "node_id": "g4_s2_math_02",
+        "speak_text": "计算 10 - 3.6 时，正确的写法是什么？",
+        "speak_lang": "zh-CN",
+        "phonetic": "小提示：整数添 .0 再减",
+        "audio_key": "audio/g4_s2_math_02_q04.mp3",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": false,
-        "prompt_audio_key": "audio/prompt/g4s2_ma_16.mp3"
-      },
-      {
-        "id": "g4s2_ma_17",
-        "node_id": "g4_s2_math_02",
-        "speak_text": "一个三角形有两个角都是 60 度，它是什么三角形？",
-        "speak_lang": "zh-CN",
-        "phonetic": "提示：先算出第三个角也是 60°",
-        "audio_key": "audio/g4s2_ma_17.mp3",
         "payload": {
           "kind": "multiple_choice",
-          "prompt": "一个三角形有两个角都是 60°，这个三角形是？",
+          "prompt": "计算 10 - 3.6 时，正确的写法是什么？",
           "options": [
-            "直角三角形",
-            "钝角三角形",
-            "等边三角形",
-            "等腰直角三角形"
+            "把 10 写成 10.0 再减",
+            "把 10 写成 1.0 再减",
+            "直接写 3.6",
+            "把 3.6 写成 36 再减"
           ],
-          "correct_index": 2
+          "correct_index": 0
         },
-        "explanation": "三角形内角和 180°，两个角都是 60°，第三个角是 180° - 60° - 60° = 60°，三个角都相等，是等边三角形。记窍门：三个角都是 60° 就是等边三角形。",
-        "mistake_hint": "别选等腰直角三角形，它的两个底角是 45°，不是 60°。",
+        "explanation": "整数减小数时，可以把整数写成小数部分为 0 的小数：10.0 − 3.6 = 6.4，小数点要对齐。",
+        "mistake_hint": "把 10 写成 10.0，数位对齐后再减，结果是 6.4。",
+        "prompt_audio_key": "audio/prompt/g4_s2_math_02_q04.mp3"
+      },
+      {
+        "id": "g4_s2_math_02_q05",
+        "node_id": "g4_s2_math_02",
+        "speak_text": "9.1 - 4.5 = ?",
+        "speak_lang": "zh-CN",
+        "phonetic": "小提示：十分位借位",
+        "audio_key": "audio/g4_s2_math_02_q05.mp3",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": false,
-        "prompt_audio_key": "audio/prompt/g4s2_ma_17.mp3"
-      },
-      {
-        "id": "g4s2_ma_18",
-        "node_id": "g4_s2_math_02",
-        "speak_text": "小于 90 度的角叫什么角？",
-        "speak_lang": "zh-CN",
-        "phonetic": "提示：按角的大小分类",
-        "audio_key": "audio/g4s2_ma_18.mp3",
         "payload": {
           "kind": "multiple_choice",
-          "prompt": "小于 90° 的角叫做？",
+          "prompt": "9.1 - 4.5 = ?",
           "options": [
-            "直角",
-            "平角",
-            "锐角",
-            "钝角"
+            "4.6",
+            "5.6",
+            "4.4",
+            "5.4"
           ],
-          "correct_index": 2
+          "correct_index": 0
         },
-        "explanation": "小于 90° 的角叫锐角，等于 90° 的叫直角，大于 90° 小于 180° 的叫钝角。记窍门：锐角尖尖小小的。",
-        "mistake_hint": "别把锐角和直角弄混，锐角要小于 90°。",
+        "explanation": "小数点对齐：十分位 1 不够减 5，向个位借 1，11 − 5 = 6；个位 8 − 4 = 4，所以是 4.6。",
+        "mistake_hint": "十分位借位后 11 − 5 = 6，整数部分 8 − 4 = 4，得 4.6。",
+        "prompt_audio_key": "audio/prompt/g4_s2_math_02_q05.mp3"
+      },
+      {
+        "id": "g4_s2_math_02_q06",
+        "node_id": "g4_s2_math_02",
+        "speak_text": "一支笔 3.5 元，一本本子 2.8 元，一共多少元？",
+        "speak_lang": "zh-CN",
+        "phonetic": "小提示：3.5 + 2.8",
+        "audio_key": "audio/g4_s2_math_02_q06.mp3",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": false,
-        "prompt_audio_key": "audio/prompt/g4s2_ma_18.mp3"
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "一支笔 3.5 元，一本本子 2.8 元，一共多少元？",
+          "options": [
+            "6.3 元",
+            "5.3 元",
+            "6.2 元",
+            "5.9 元"
+          ],
+          "correct_index": 0
+        },
+        "explanation": "求一共用加法：3.5 + 2.8，十分位 5 + 8 = 13，写 3 进 1；整数部分 3 + 2 + 1 = 6，所以是 6.3 元。",
+        "mistake_hint": "十分位满十进 1，3 + 2 + 1 = 6，结果是 6.3 元。",
+        "prompt_audio_key": "audio/prompt/g4_s2_math_02_q06.mp3"
       },
       {
-        "id": "g4s2_ma_19",
+        "id": "g4_s2_math_02_q07",
         "node_id": "g4_s2_math_02",
-        "speak_text": "1.2 加 0.8 等于多少？",
+        "speak_text": "15.6 - 7.9 = ?",
         "speak_lang": "zh-CN",
-        "phonetic": "听力提示：1.2 + 0.8",
-        "audio_key": "audio/g4s2_ma_19.mp3",
+        "phonetic": "小提示：连续退位要小心",
+        "audio_key": "audio/g4_s2_math_02_q07.mp3",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": false,
         "payload": {
-          "kind": "listening_choice",
-          "prompt": "听一听，选出正确的答案。",
-          "hint_emoji": "🎧",
+          "kind": "multiple_choice",
+          "prompt": "15.6 - 7.9 = ?",
           "options": [
-            "20",
-            "1.4",
-            "2",
-            "0.10"
+            "7.7",
+            "8.7",
+            "7.8",
+            "8.3"
           ],
-          "correct_index": 2
+          "correct_index": 0
         },
-        "explanation": "听到的是 1.2 + 0.8：1.2 + 0.8 = 2.0，也就是 2。记窍门：小数点对齐，1 + 0 = 1，0.2 + 0.8 = 1，合起来 2。",
-        "mistake_hint": "别听成 1.2 + 0.8 = 20，小数部分相加等于 1，要进到整数。",
+        "explanation": "小数点对齐：十分位 6 不够减 9，向个位借 1，16 − 9 = 7；整数部分 14 − 7 = 7，所以是 7.7。",
+        "mistake_hint": "借位后十分位 16 − 9 = 7，整数部分 14 − 7 = 7，得 7.7。",
+        "prompt_audio_key": "audio/prompt/g4_s2_math_02_q07.mp3"
+      },
+      {
+        "id": "g4_s2_math_02_q08",
+        "node_id": "g4_s2_math_02",
+        "speak_text": "小华有 10 元，买文具用了 6.5 元，还剩多少元？",
+        "speak_lang": "zh-CN",
+        "phonetic": "小提示：10.0 - 6.5",
+        "audio_key": "audio/g4_s2_math_02_q08.mp3",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": false,
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "小华有 10 元，买文具用了 6.5 元，还剩多少元？",
+          "options": [
+            "3.5 元",
+            "4.5 元",
+            "3.6 元",
+            "4.4 元"
+          ],
+          "correct_index": 0
+        },
+        "explanation": "求剩下用减法：10 − 6.5 = 3.5（元）。把 10 写成 10.0，小数点对齐后再减。",
+        "mistake_hint": "10.0 − 6.5 = 3.5 元，整数部分 9 − 6 = 3，十分位 10 − 5 = 5。",
+        "prompt_audio_key": "audio/prompt/g4_s2_math_02_q08.mp3"
+      },
+      {
+        "id": "g4_s2_math_02_q09",
+        "node_id": "g4_s2_math_02",
+        "speak_text": "4.25 + 3.4 = ?",
+        "speak_lang": "zh-CN",
+        "phonetic": "小提示：位数不同末尾补 0",
+        "audio_key": "audio/g4_s2_math_02_q09.mp3",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": false,
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "4.25 + 3.4 = ?",
+          "options": [
+            "7.65",
+            "7.29",
+            "4.59",
+            "7.6"
+          ],
+          "correct_index": 0
+        },
+        "explanation": "小数点对齐：4.25 + 3.40 = 7.65。位数不同时，可以在末尾补 0 再计算。",
+        "mistake_hint": "3.4 写成 3.40，4.25 + 3.40 = 7.65。",
+        "prompt_audio_key": "audio/prompt/g4_s2_math_02_q09.mp3"
+      },
+      {
+        "id": "g4_s2_math_02_q10",
+        "node_id": "g4_s2_math_02",
+        "speak_text": "六点五加二点五等于几？",
+        "speak_lang": "zh-CN",
+        "phonetic": "听力提示：6.5 + 2.5",
+        "audio_key": "audio/g4_s2_math_02_q10.mp3",
         "audio_only": true,
         "hint_after_answer": true,
-        "play_after_answer": true
-      },
-      {
-        "id": "g4s2_ma_20",
-        "node_id": "g4_s2_math_02",
-        "speak_text": "小数加减法计算时要把什么对齐？",
-        "speak_lang": "zh-CN",
-        "phonetic": "提示：相同数位要对齐",
-        "audio_key": "audio/g4s2_ma_20.mp3",
+        "play_after_answer": true,
         "payload": {
-          "kind": "multiple_choice",
-          "prompt": "小数加减法计算时，要把（ ）对齐。",
+          "kind": "listening_choice",
+          "prompt": "听一听，选出答案。",
+          "hint_emoji": "🎧",
           "options": [
-            "第一个数字",
-            "最高位",
-            "末位",
-            "小数点"
+            "8",
+            "9",
+            "9.5",
+            "8.5"
           ],
-          "correct_index": 3
+          "correct_index": 1
         },
-        "explanation": "小数加减法要把小数点对齐，也就是相同数位对齐，这样才能正确相加减。记窍门：小数点对齐，数位就对齐。",
-        "mistake_hint": "别按整数那样把末尾对齐，小数要对齐小数点。",
-        "audio_only": false,
-        "hint_after_answer": true,
-        "play_after_answer": false,
-        "prompt_audio_key": "audio/prompt/g4s2_ma_20.mp3"
+        "explanation": "听到“六点五加二点五”：6.5 + 2.5 = 9.0，所以结果是 9。小数点对齐再相加就不容易错。",
+        "mistake_hint": "6.5 + 2.5 十分位 5 + 5 = 10 进 1，整数部分 6 + 2 + 1 = 9。"
       }
     ]
   }

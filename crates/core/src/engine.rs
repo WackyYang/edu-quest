@@ -189,6 +189,16 @@ impl LessonSession {
             (QuestionPayload::MathInput { answer: expected, .. }, Answer::Math(val)) => {
                 val == expected
             }
+            (QuestionPayload::NumberLine { answer: expected, .. }, Answer::Math(val)) => {
+                val == expected
+            }
+            (
+                QuestionPayload::MakeTen { left, right, .. },
+                Answer::Math(moved),
+            ) => *moved == 10 - left && *moved > 0 && *moved < *right,
+            (QuestionPayload::ShapeChoice { correct_index, .. }, Answer::Choice(idx)) => {
+                idx == correct_index
+            }
             (QuestionPayload::TraceWrite { min_score, .. }, Answer::Trace { score }) => {
                 *score >= u32::from(*min_score)
             }

@@ -501,6 +501,99 @@ impl Validator {
                         .push(format!("题目 `{}` 的数学选项有重复", q.id));
                 }
             }
+            QuestionPayload::NumberLine {
+                hint_visual,
+                min,
+                max,
+                step,
+                answer,
+                start,
+                ..
+            } => {
+                if let Some(visual) = hint_visual {
+                    validate_math_visual(&q.id, visual, &mut self.errors);
+                }
+                if *min >= *max {
+                    self.errors.push(format!(
+                        "数轴题 `{}` 的 min ({}) 应小于 max ({})",
+                        q.id, min, max
+                    ));
+                }
+                if *step <= 0 {
+                    self.errors
+                        .push(format!("数轴题 `{}` 的 step ({}) 必须为正整数", q.id, step));
+                } else {
+                    let ticks = (*max - *min) / *step;
+                    if (*max - *min) % *step != 0 || ticks > 25 {
+                        self.errors.push(format!(
+                            "数轴题 `{}` 的刻度不合法：应在 min..=max 内以 step={} 均分且不超过 26 个刻度",
+                            q.id, step
+                        ));
+                    }
+                }
+                if *answer < *min || *answer > *max || (*answer - *min) % (*step).max(1) != 0 {
+                    self.errors
+                        .push(format!("数轴题 `{}` 的 answer ({}) 不在刻度上", q.id, answer));
+                }
+                if let Some(s) = start {
+                    if *s < *min || *s > *max || (*s - *min) % (*step).max(1) != 0 {
+                        self.errors
+                            .push(format!("数轴题 `{}` 的 start ({}) 不在刻度上", q.id, s));
+                    }
+                }
+            }
+            QuestionPayload::MakeTen { left, right, .. } => {
+                if *left < 5 || *left > 9 {
+                    self.errors
+                        .push(format!("凑十题 `{}` 的 left ({}) 应在 5..=9", q.id, left));
+                }
+                if *right < 2 || *right > 9 {
+                    self.errors
+                        .push(format!("凑十题 `{}` 的 right ({}) 应在 2..=9", q.id, right));
+                }
+                if *left + *right <= 10 || *left + *right >= 20 {
+                    self.errors.push(format!(
+                        "凑十题 `{}` 的 left + right ({}) 应在 11..=19 之间",
+                        q.id,
+                        left + right
+                    ));
+                }
+                if 10 - *left >= *right {
+                    self.errors.push(format!(
+                        "凑十题 `{}` 需要从右边移走的数量必须小于 right",
+                        q.id
+                    ));
+                }
+            }
+            QuestionPayload::ShapeChoice {
+                svg,
+                options,
+                correct_index,
+                option_icons,
+                ..
+            } => {
+                if svg.len() > 8000 || !svg.contains("<svg") || !svg.contains("</svg>") {
+                    self.errors.push(format!(
+                        "图形题 `{}` 的 svg 必须是完整的内联 <svg>…</svg>（不超过 8000 字符）",
+                        q.id
+                    ));
+                }
+                validate_option_icons(&q.id, options, option_icons.as_deref(), &mut self.errors);
+                if options.len() < 2 {
+                    self.errors
+                        .push(format!("图形题 `{}` 至少需要 2 个选项", q.id));
+                }
+                if *correct_index >= options.len() {
+                    self.errors
+                        .push(format!("图形题 `{}` 的 correct_index 越界", q.id));
+                }
+                if has_duplicates(options) {
+                    self.errors.push(format!("图形题 `{}` 的选项有重复", q.id));
+                }
+                if options.iter().any(|o| o.trim().is_empty()) {
+                    self.errors.push(format!("图形题 `{}` 存在空选项", q.id));
+                }
+            }
             QuestionPayload::ListeningChoice {
                 options,
                 correct_index,
@@ -893,6 +986,23 @@ fn answer_texts(q: &edu_quest_core::Question) -> Vec<String> {
             texts
         }
         QuestionPayload::TraceWrite { .. } => q.trace_char.clone().into_iter().collect(),
+        QuestionPayload::NumberLine { answer, .. } => vec![answer.to_string()],
+        QuestionPayload::MakeTen { left, right, .. } => vec![
+            (left + right).to_string(),
+            "10".to_string(),
+            right.to_string(),
+        ],
+        QuestionPayload::ShapeChoice {
+            options,
+            correct_index,
+            ..
+        } => {
+            let mut texts = options.clone();
+            if let Some(answer) = options.get(*correct_index) {
+                texts.push(answer.clone());
+            }
+            texts
+        }
     }
 }
 
@@ -1291,6 +1401,7 @@ mod tests {
             title: "测试".to_string(),
             subtitle: "测试".to_string(),
             xp: 25,
+            path_order: None,
             questions: vec![
                 sample_question(
                     "q1",
@@ -1385,6 +1496,7 @@ mod tests {
             title: "测试".to_string(),
             subtitle: "测试".to_string(),
             xp: 25,
+            path_order: None,
             questions: vec![short, repeated, blank],
         };
         let mut missing = Vec::new();
@@ -1437,6 +1549,7 @@ mod tests {
             title: "测试".to_string(),
             subtitle: "测试".to_string(),
             xp: 25,
+            path_order: None,
             questions: vec![sample_q1, sample_q2],
         };
         let mut missing = Vec::new();
@@ -1460,6 +1573,7 @@ mod tests {
             title: "测试".to_string(),
             subtitle: "测试".to_string(),
             xp: 25,
+            path_order: None,
             questions: vec![sample_question(
                 "q1",
                 QuestionPayload::WordBuild {
@@ -1528,5 +1642,68 @@ mod tests {
         assert!(joined.contains("数量不够"), "{}", joined);
         assert!(joined.contains("option_icons 数量"), "{}", joined);
         assert!(joined.contains("sight_word 必须等于正确选项"), "{}", joined);
+    }
+
+    #[test]
+    fn validates_number_line_make_ten_and_shape_choice_payloads() {
+        let mut validator = Validator::new();
+        let mut nl = sample_question(
+            "q_nl",
+            QuestionPayload::NumberLine {
+                prompt: "p".to_string(),
+                hint_visual: None,
+                min: 5,
+                max: 5,
+                step: 0,
+                answer: 9,
+                start: Some(99),
+            },
+        );
+        nl.play_after_answer = false;
+        let mut mt = sample_question(
+            "q_mt",
+            QuestionPayload::MakeTen {
+                prompt: "p".to_string(),
+                left: 2,
+                right: 3,
+                emoji: None,
+            },
+        );
+        mt.play_after_answer = false;
+        let mut sh = sample_question(
+            "q_sh",
+            QuestionPayload::ShapeChoice {
+                prompt: "p".to_string(),
+                svg: "<div>no</div>".to_string(),
+                option_icons: None,
+                options: vec!["a".into()],
+                correct_index: 3,
+            },
+        );
+        sh.play_after_answer = false;
+        let lesson = Lesson {
+            id: "g1_s1_math_01".to_string(),
+            subject: Subject::Math,
+            grade: 1,
+            semester: 1,
+            title: "测试".to_string(),
+            subtitle: "测试".to_string(),
+            xp: 25,
+            path_order: Some(1),
+            questions: vec![nl, mt, sh],
+        };
+        let mut missing = Vec::new();
+        validator.validate_lesson(
+            Path::new("g1_s1.json"),
+            &lesson,
+            Path::new("assets/audio"),
+            &mut missing,
+        );
+        let joined = validator.errors.join("\n");
+        assert!(joined.contains("min (5) 应小于 max (5)"), "{}", joined);
+        assert!(joined.contains("step (0) 必须为正整数"), "{}", joined);
+        assert!(joined.contains("凑十题 `q_mt` 的 left (2) 应在 5..=9"), "{}", joined);
+        assert!(joined.contains("svg 必须是完整的内联"), "{}", joined);
+        assert!(joined.contains("图形题 `q_sh` 的 correct_index 越界"), "{}", joined);
     }
 }

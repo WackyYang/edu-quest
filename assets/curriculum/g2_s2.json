@@ -1946,265 +1946,281 @@
     "subject": "math",
     "grade": 2,
     "semester": 2,
-    "title": "表内除法与有余数除法",
-    "subtitle": "用乘法口诀求商、余数的认识",
+    "title": "S3-04 有余数的除法",
+    "subtitle": "余数要比除数小",
     "xp": 25,
+    "path_order": 20,
     "questions": [
       {
-        "id": "g2s2_ma_01",
+        "id": "g2_s2_math_01_q01",
         "node_id": "g2_s2_math_01",
-        "speak_text": "24 除以 6 等于多少？",
+        "speak_text": "17 ÷ 5 的商和余数分别是多少？",
         "speak_lang": "zh-CN",
-        "phonetic": "口诀提示：四六二十四",
-        "audio_key": "audio/g2s2_ma_01.mp3",
-        "payload": {
-          "kind": "multiple_choice",
-          "prompt": "计算：24 ÷ 6 = ?",
-          "hint_emoji": "➗",
-          "options": [
-            "3",
-            "4",
-            "5",
-            "6"
-          ],
-          "correct_index": 1
-        },
-        "explanation": "想口诀“四六二十四”，4 × 6 = 24，所以 24 ÷ 6 = 4。记窍门：除法想乘法口诀，几乘 6 得 24。",
-        "mistake_hint": "别算成 3，四六是 24，不是三六十八。",
+        "phonetic": "小提示：5 × 3 = 15",
+        "audio_key": "audio/g2_s2_math_01_q01.mp3",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": false,
-        "prompt_audio_key": "audio/prompt/g2s2_ma_01.mp3"
-      },
-      {
-        "id": "g2s2_ma_02",
-        "node_id": "g2_s2_math_01",
-        "speak_text": "三六十八",
-        "speak_lang": "zh-CN",
-        "phonetic": "口诀提示：三六十八，3 × 6 = 18",
-        "audio_key": "audio/g2s2_ma_02.mp3",
         "payload": {
           "kind": "multiple_choice",
-          "prompt": "用口诀 “三六十八” 计算：18 ÷ 3 = ?",
-          "hint_emoji": "🧮",
+          "prompt": "17 ÷ 5 的商和余数分别是多少？",
           "options": [
-            "3",
-            "6",
-            "9",
-            "12"
-          ],
-          "correct_index": 1
-        },
-        "explanation": "口诀“三六十八”表示 3 × 6 = 18，反过来 18 ÷ 3 = 6。记窍门：除法找乘法口诀，3 乘几得 18。",
-        "mistake_hint": "别选 3，18 ÷ 3 是 3 乘几得 18，答案是 6。",
-        "audio_only": false,
-        "hint_after_answer": true,
-        "play_after_answer": false,
-        "prompt_audio_key": "audio/prompt/g2s2_ma_02.mp3"
-      },
-      {
-        "id": "g2s2_ma_03",
-        "node_id": "g2_s2_math_01",
-        "speak_text": "20 个苹果平均分给 4 个小朋友",
-        "speak_lang": "zh-CN",
-        "phonetic": "口诀提示：四五二十",
-        "audio_key": "audio/g2s2_ma_03.mp3",
-        "payload": {
-          "kind": "multiple_choice",
-          "prompt": "把 20 个苹果平均分给 4 个小朋友，每人分几个？",
-          "hint_emoji": "🍎",
-          "options": [
-            "4",
-            "5",
-            "6",
-            "8"
-          ],
-          "correct_index": 1
-        },
-        "explanation": "把 20 个苹果平均分给 4 个小朋友，用除法 20 ÷ 4，口诀“四五二十”，每人分 5 个。记窍门：平均分用除法。",
-        "mistake_hint": "别用减法一步步减，除法和乘法口诀更简单。",
-        "audio_only": false,
-        "hint_after_answer": true,
-        "play_after_answer": false,
-        "prompt_audio_key": "audio/prompt/g2s2_ma_03.mp3"
-      },
-      {
-        "id": "g2s2_ma_04",
-        "node_id": "g2_s2_math_01",
-        "speak_text": "17 除以 5 的余数",
-        "speak_lang": "zh-CN",
-        "phonetic": "口诀提示：5 × 3 = 15，17 - 15 = 2",
-        "audio_key": "audio/g2s2_ma_04.mp3",
-        "payload": {
-          "kind": "multiple_choice",
-          "prompt": "17 ÷ 5 = 3 …… 2，这里的余数是？",
-          "hint_emoji": "🔢",
-          "options": [
-            "2",
-            "3",
-            "5",
-            "17"
+            "商 3 余 2",
+            "商 2 余 7",
+            "商 3 余 3",
+            "商 4 余 1"
           ],
           "correct_index": 0
         },
-        "explanation": "17 ÷ 5 = 3 …… 2：17 里面最多有 3 个 5，5 × 3 = 15，还剩 17 - 15 = 2，所以余数是 2。记窍门：余数就是减剩下的。",
-        "mistake_hint": "别把商 3 当余数，余数是减完后剩下的数。",
+        "explanation": "想 5 的乘法口诀：5 × 3 = 15，最接近 17 又不超过 17；17 − 15 = 2，所以商 3 余 2，余数要比除数小。",
+        "mistake_hint": "5 × 3 = 15，17 − 15 = 2，商是 3 余数是 2。",
+        "prompt_audio_key": "audio/prompt/g2_s2_math_01_q01.mp3"
+      },
+      {
+        "id": "g2_s2_math_01_q02",
+        "node_id": "g2_s2_math_01",
+        "speak_text": "23 ÷ 4 的商是几？",
+        "speak_lang": "zh-CN",
+        "phonetic": "小提示：四五二十",
+        "audio_key": "audio/g2_s2_math_01_q02.mp3",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": false,
-        "prompt_audio_key": "audio/prompt/g2s2_ma_04.mp3"
+        "payload": {
+          "kind": "math_input",
+          "prompt": "23 ÷ 4 的商是几？",
+          "hint_visual": {
+            "leftEmoji": "⭐",
+            "leftCount": 5,
+            "op": "+",
+            "rightEmoji": "⭐",
+            "rightCount": 4
+          },
+          "choices": [
+            4,
+            5,
+            6,
+            7
+          ],
+          "answer": 5
+        },
+        "explanation": "想 4 的乘法口诀：4 × 5 = 20，23 − 20 = 3，商是 5，余数是 3。积最接近总数又不能超过总数。",
+        "mistake_hint": "四五二十，23 − 20 = 3，商是 5，不是 4。",
+        "prompt_audio_key": "audio/prompt/g2_s2_math_01_q02.mp3"
       },
       {
-        "id": "g2s2_ma_05",
+        "id": "g2_s2_math_01_q03",
         "node_id": "g2_s2_math_01",
-        "speak_text": "19 朵花每 4 朵扎一束",
+        "speak_text": "在有余数的除法里，余数必须比除数怎样？",
         "speak_lang": "zh-CN",
-        "phonetic": "口诀提示：4 × 4 = 16，19 - 16 = 3",
-        "audio_key": "audio/g2s2_ma_05.mp3",
+        "phonetic": "小提示：余数小于除数",
+        "audio_key": "audio/g2_s2_math_01_q03.mp3",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": false,
         "payload": {
           "kind": "multiple_choice",
-          "prompt": "有 19 朵花，每 4 朵扎一束，最多能扎几束？还剩几朵？",
-          "hint_emoji": "💐",
+          "prompt": "在有余数的除法里，余数必须比除数怎样？",
           "options": [
-            "4 束剩 3 朵",
-            "5 束剩 0 朵",
-            "3 束剩 7 朵",
-            "4 束剩 5 朵"
+            "小",
+            "大",
+            "相等",
+            "没关系"
           ],
           "correct_index": 0
         },
-        "explanation": "19 ÷ 4：4 × 4 = 16，19 - 16 = 3，所以最多扎 4 束，还剩 3 朵。记窍门：商是束数，余数是剩下的花。",
-        "mistake_hint": "余数不能比除数 4 大，剩 5 朵还能再扎一束。",
+        "explanation": "余数一定要比除数小，如果余数比除数大或相等，说明商还可以再增加 1。记窍门：余数小于除数。",
+        "mistake_hint": "余数必须比除数小，不能比除数大或和除数相等。",
+        "prompt_audio_key": "audio/prompt/g2_s2_math_01_q03.mp3"
+      },
+      {
+        "id": "g2_s2_math_01_q04",
+        "node_id": "g2_s2_math_01",
+        "speak_text": "26 ÷ 6 余几？",
+        "speak_lang": "zh-CN",
+        "phonetic": "小提示：四六二十四",
+        "audio_key": "audio/g2_s2_math_01_q04.mp3",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": false,
-        "prompt_audio_key": "audio/prompt/g2s2_ma_05.mp3"
-      },
-      {
-        "id": "g2s2_ma_06",
-        "node_id": "g2_s2_math_01",
-        "speak_text": "23 除以 6 的除数",
-        "speak_lang": "zh-CN",
-        "phonetic": "口诀提示：除号后面的数是除数",
-        "audio_key": "audio/g2s2_ma_06.mp3",
         "payload": {
-          "kind": "multiple_choice",
-          "prompt": "在算式 23 ÷ 6 = 3 …… 5 中，除数是？",
-          "hint_emoji": "➗",
-          "options": [
-            "23",
-            "6",
-            "3",
-            "5"
+          "kind": "math_input",
+          "prompt": "26 ÷ 6 余几？",
+          "hint_visual": {
+            "leftEmoji": "⭐",
+            "leftCount": 4,
+            "op": "+",
+            "rightEmoji": "⭐",
+            "rightCount": 6
+          },
+          "choices": [
+            1,
+            2,
+            3,
+            4
           ],
-          "correct_index": 1
+          "answer": 2
         },
-        "explanation": "在除法算式里，÷ 前面的 23 是被除数，÷ 后面的 6 是除数，等号后的 3 是商，5 是余数。记窍门：除号后面的是除数。",
-        "mistake_hint": "别把被除数 23 当除数，除号后面的才是除数。",
-        "audio_only": false,
-        "hint_after_answer": true,
-        "play_after_answer": false,
-        "prompt_audio_key": "audio/prompt/g2s2_ma_06.mp3"
+        "explanation": "想 6 的乘法口诀：四六二十四，26 − 24 = 2，所以商 4 余 2。余数 2 小于除数 6。",
+        "mistake_hint": "四六二十四，26 − 24 = 2，余数是 2 不是 1。",
+        "prompt_audio_key": "audio/prompt/g2_s2_math_01_q04.mp3"
       },
       {
-        "id": "g2s2_ma_13",
+        "id": "g2_s2_math_01_q05",
         "node_id": "g2_s2_math_01",
-        "speak_text": "24 除以 6 等于多少？",
+        "speak_text": "每辆车限坐 5 人，22 人至少要租几辆车？",
         "speak_lang": "zh-CN",
-        "phonetic": "听力提示：24 ÷ 6",
-        "audio_key": "audio/g2s2_ma_13.mp3",
-        "audio_only": true,
-        "hint_after_answer": true,
-        "play_after_answer": true,
-        "payload": {
-          "kind": "listening_choice",
-          "prompt": "听一听，选出正确的答案。",
-          "hint_emoji": "🎧",
-          "options": [
-            "3",
-            "4",
-            "5",
-            "6"
-          ],
-          "correct_index": 1
-        },
-        "explanation": "听到的是 24 ÷ 6，想口诀“四六二十四”，4 × 6 = 24，所以答案是 4。记窍门：24 除以 6，想 6 乘几得 24。",
-        "mistake_hint": "别听成 24 ÷ 4 算成 6，听清除数是 6。"
-      },
-      {
-        "id": "g2s2_ma_15",
-        "node_id": "g2_s2_math_01",
-        "speak_text": "30 除以 5 等于多少？",
-        "speak_lang": "zh-CN",
-        "phonetic": "口诀提示：几个 5 相加是 30",
-        "audio_key": "audio/g2s2_ma_15.mp3",
+        "phonetic": "小提示：22 ÷ 5",
+        "audio_key": "audio/g2_s2_math_01_q05.mp3",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": false,
         "payload": {
           "kind": "multiple_choice",
-          "prompt": "计算：30 ÷ 5 = ?",
+          "prompt": "每辆车限坐 5 人，22 人至少要租几辆车？",
           "options": [
-            "5",
-            "6",
-            "7",
-            "8"
+            "4 辆",
+            "5 辆",
+            "6 辆",
+            "3 辆"
           ],
           "correct_index": 1
         },
-        "explanation": "想口诀“五六三十”，5 × 6 = 30，所以 30 ÷ 5 = 6。记窍门：30 里有几个 5，想几乘 5 得 30。",
-        "mistake_hint": "别选 5，五六三十，6 个 5 相加才是 30。",
-        "prompt_audio_key": "audio/prompt/g2s2_ma_15.mp3"
+        "explanation": "22 ÷ 5 = 4（辆）余 2（人），剩下的 2 人还要再租 1 辆，所以至少需要 5 辆。记窍门：剩下的人也要安排。",
+        "mistake_hint": "余下的 2 人不能超载，还得再租一辆，所以是 5 辆。",
+        "prompt_audio_key": "audio/prompt/g2_s2_math_01_q05.mp3"
       },
       {
-        "id": "g2s2_ma_16",
+        "id": "g2_s2_math_01_q06",
         "node_id": "g2_s2_math_01",
-        "speak_text": "28 除以 4 等于多少？",
+        "speak_text": "有 19 个气球，每 4 个扎一束，最多能扎几束？",
         "speak_lang": "zh-CN",
-        "phonetic": "口诀提示：4 个几相加是 28",
-        "audio_key": "audio/g2s2_ma_16.mp3",
+        "phonetic": "小提示：19 ÷ 4",
+        "audio_key": "audio/g2_s2_math_01_q06.mp3",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": false,
         "payload": {
           "kind": "multiple_choice",
-          "prompt": "计算：28 ÷ 4 = ?",
+          "prompt": "有 19 个气球，每 4 个扎一束，最多能扎几束？",
           "options": [
-            "6",
-            "7",
-            "8",
-            "9"
+            "4 束",
+            "5 束",
+            "3 束",
+            "8 束"
           ],
-          "correct_index": 1
+          "correct_index": 0
         },
-        "explanation": "想口诀“四七二十八”，4 × 7 = 28，所以 28 ÷ 4 = 7。记窍门：除法想乘法，4 乘几得 28。",
-        "mistake_hint": "别选 6，四七是 28，不是四六二十四。",
-        "prompt_audio_key": "audio/prompt/g2s2_ma_16.mp3"
+        "explanation": "19 ÷ 4 = 4（束）余 3（个），剩下的 3 个不够扎一束，所以最多扎 4 束。",
+        "mistake_hint": "19 ÷ 4 = 4 余 3，余数 3 不够 4 个，最多扎 4 束。",
+        "prompt_audio_key": "audio/prompt/g2_s2_math_01_q06.mp3"
       },
       {
-        "id": "g2s2_ma_17",
+        "id": "g2_s2_math_01_q07",
         "node_id": "g2_s2_math_01",
-        "speak_text": "二六十二",
+        "speak_text": "35 ÷ 8 余几？",
         "speak_lang": "zh-CN",
-        "phonetic": "提示：2 和 6 相乘得 12",
-        "audio_key": "audio/g2s2_ma_17.mp3",
+        "phonetic": "小提示：四八三十二",
+        "audio_key": "audio/g2_s2_math_01_q07.mp3",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": false,
+        "payload": {
+          "kind": "math_input",
+          "prompt": "35 ÷ 8 余几？",
+          "hint_visual": {
+            "leftEmoji": "⭐",
+            "leftCount": 4,
+            "op": "+",
+            "rightEmoji": "⭐",
+            "rightCount": 8
+          },
+          "choices": [
+            3,
+            4,
+            5,
+            7
+          ],
+          "answer": 3
+        },
+        "explanation": "想 8 的乘法口诀：四八三十二，35 − 32 = 3，余数是 3，小于除数 8。",
+        "mistake_hint": "四八三十二，35 − 32 = 3，余数是 3。",
+        "prompt_audio_key": "audio/prompt/g2_s2_math_01_q07.mp3"
+      },
+      {
+        "id": "g2_s2_math_01_q08",
+        "node_id": "g2_s2_math_01",
+        "speak_text": "下面哪道算式的余数是 2？",
+        "speak_lang": "zh-CN",
+        "phonetic": "小提示：逐个算余数",
+        "audio_key": "audio/g2_s2_math_01_q08.mp3",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": false,
         "payload": {
           "kind": "multiple_choice",
-          "prompt": "用口诀 “二六十二” 计算：12 ÷ 2 = ?",
+          "prompt": "下面哪道算式的余数是 2？",
           "options": [
-            "2",
-            "6",
-            "8",
-            "12"
+            "13 ÷ 3",
+            "14 ÷ 4",
+            "15 ÷ 5",
+            "16 ÷ 4"
           ],
           "correct_index": 1
         },
-        "explanation": "口诀“二六十二”表示 2 × 6 = 12，所以 12 ÷ 2 = 6。记窍门：12 除以 2，想 2 乘几得 12。",
-        "mistake_hint": "别选 2，12 ÷ 2 = 6，二六十二。",
-        "prompt_audio_key": "audio/prompt/g2s2_ma_17.mp3"
+        "explanation": "13 ÷ 3 = 4 余 1，14 ÷ 4 = 3 余 2，15 ÷ 5 = 3 余 0，16 ÷ 4 = 4 余 0，所以答案是 14 ÷ 4。",
+        "mistake_hint": "14 ÷ 4 = 3 余 2，其余算式的余数不是 2。",
+        "prompt_audio_key": "audio/prompt/g2_s2_math_01_q08.mp3"
+      },
+      {
+        "id": "g2_s2_math_01_q09",
+        "node_id": "g2_s2_math_01",
+        "speak_text": "49 ÷ 9 的商和余数分别是多少？",
+        "speak_lang": "zh-CN",
+        "phonetic": "小提示：五九四十五",
+        "audio_key": "audio/g2_s2_math_01_q09.mp3",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": false,
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "49 ÷ 9 的商和余数分别是多少？",
+          "options": [
+            "商 5 余 4",
+            "商 4 余 13",
+            "商 5 余 3",
+            "商 6 余 5"
+          ],
+          "correct_index": 0
+        },
+        "explanation": "9 × 5 = 45，49 − 45 = 4，余数 4 小于除数 9，所以商 5 余 4。记窍门：余数一定要小于除数。",
+        "mistake_hint": "五九四十五，49 − 45 = 4，商 5 余 4，余数不能大于 9。",
+        "prompt_audio_key": "audio/prompt/g2_s2_math_01_q09.mp3"
+      },
+      {
+        "id": "g2_s2_math_01_q10",
+        "node_id": "g2_s2_math_01",
+        "speak_text": "学校买了 28 本练习本，每 6 本装一袋，能装满几袋？还剩几本？",
+        "speak_lang": "zh-CN",
+        "phonetic": "小提示：四六二十四",
+        "audio_key": "audio/g2_s2_math_01_q10.mp3",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": false,
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "学校买了 28 本练习本，每 6 本装一袋，能装满几袋？还剩几本？",
+          "options": [
+            "4 袋余 4 本",
+            "5 袋余 2 本",
+            "4 袋余 2 本",
+            "3 袋余 10 本"
+          ],
+          "correct_index": 0
+        },
+        "explanation": "6 × 4 = 24，28 − 24 = 4，余数 4 小于 6，所以能装满 4 袋，还剩 4 本。",
+        "mistake_hint": "四六二十四，28 − 24 = 4，装 4 袋还余 4 本。",
+        "prompt_audio_key": "audio/prompt/g2_s2_math_01_q10.mp3"
       }
     ]
   },
@@ -2213,263 +2229,258 @@
     "subject": "math",
     "grade": 2,
     "semester": 2,
-    "title": "万以内数的认识",
-    "subtitle": "千以内数的读写、组成与比较大小",
+    "title": "S2-06 万以内数的认识",
+    "subtitle": "千以内数、万以内数的读写与比较",
     "xp": 25,
+    "path_order": 14,
     "questions": [
       {
-        "id": "g2s2_ma_07",
+        "id": "g2_s2_math_02_q01",
         "node_id": "g2_s2_math_02",
-        "speak_text": "345 读作什么？",
+        "speak_text": "10 个一百是多少？",
         "speak_lang": "zh-CN",
-        "phonetic": "口诀提示：三百四十五",
-        "audio_key": "audio/g2s2_ma_07.mp3",
-        "payload": {
-          "kind": "multiple_choice",
-          "prompt": "345 读作？",
-          "hint_emoji": "🔢",
-          "options": [
-            "三百四十五",
-            "三百五十四",
-            "三千四百五十",
-            "三十四十五"
-          ],
-          "correct_index": 0
-        },
-        "explanation": "345 的百位是 3，读三百；十位是 4，读四十；个位是 5，读五，合起来读作三百四十五。记窍门：从高位往低位读。",
-        "mistake_hint": "别读成三百五十四，十位是 4、个位是 5，别读反。",
+        "phonetic": "小提示：10 个百是 1 个千",
+        "audio_key": "audio/g2_s2_math_02_q01.mp3",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": false,
-        "prompt_audio_key": "audio/prompt/g2s2_ma_07.mp3"
-      },
-      {
-        "id": "g2s2_ma_08",
-        "node_id": "g2_s2_math_02",
-        "speak_text": "3 个千 5 个百 2 个一",
-        "speak_lang": "zh-CN",
-        "phonetic": "口诀提示：千位 3，百位 5，个位 2",
-        "audio_key": "audio/g2s2_ma_08.mp3",
         "payload": {
           "kind": "multiple_choice",
-          "prompt": "3 个千、5 个百和 2 个一组成的数是？",
-          "hint_emoji": "🧮",
+          "prompt": "10 个一百是多少？",
           "options": [
-            "352",
-            "3502",
-            "5302",
-            "3520"
-          ],
-          "correct_index": 1
-        },
-        "explanation": "千位是 3，百位是 5，十位没有用 0 占位，个位是 2，所以写作 3502。记窍门：哪个数位没有，就用 0 占位。",
-        "mistake_hint": "别写成 352，十位缺的要补 0，不然变成三百五十二。",
-        "audio_only": false,
-        "hint_after_answer": true,
-        "play_after_answer": false,
-        "prompt_audio_key": "audio/prompt/g2s2_ma_08.mp3"
-      },
-      {
-        "id": "g2s2_ma_09",
-        "node_id": "g2_s2_math_02",
-        "speak_text": "比 999 多 1 的数是",
-        "speak_lang": "zh-CN",
-        "phonetic": "口诀提示：满十进一",
-        "audio_key": "audio/g2s2_ma_09.mp3",
-        "payload": {
-          "kind": "multiple_choice",
-          "prompt": "比 999 多 1 的数是？",
-          "hint_emoji": "🔟",
-          "options": [
+            "100",
             "1000",
-            "998",
             "10000",
-            "990"
+            "200"
           ],
-          "correct_index": 0
+          "correct_index": 1
         },
-        "explanation": "999 再加 1，个位 9 + 1 = 10 满十进一，十位、百位也都满十，最后得到 1000。记窍门：满十进一，连续进位。",
-        "mistake_hint": "别写成 99 后面加 0 的 990 或 10000，999 + 1 = 1000。",
+        "explanation": "10 个一百就是 1 个千，写作 1000，1 后面添三个 0。记窍门：满十进一，十个一百是一千。",
+        "mistake_hint": "10 个百是 1000，不是 100 或 10000。",
+        "prompt_audio_key": "audio/prompt/g2_s2_math_02_q01.mp3"
+      },
+      {
+        "id": "g2_s2_math_02_q02",
+        "node_id": "g2_s2_math_02",
+        "speak_text": "3050 中有几个千和几个十？",
+        "speak_lang": "zh-CN",
+        "phonetic": "小提示：看千位和十位",
+        "audio_key": "audio/g2_s2_math_02_q02.mp3",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": false,
-        "prompt_audio_key": "audio/prompt/g2s2_ma_09.mp3"
-      },
-      {
-        "id": "g2s2_ma_10",
-        "node_id": "g2_s2_math_02",
-        "speak_text": "比较 586 和 685",
-        "speak_lang": "zh-CN",
-        "phonetic": "口诀提示：先比百位，5 小于 6",
-        "audio_key": "audio/g2s2_ma_10.mp3",
         "payload": {
           "kind": "multiple_choice",
-          "prompt": "比较大小：586 （  ） 685",
-          "hint_emoji": "⚖️",
+          "prompt": "3050 中有几个千和几个十？",
+          "options": [
+            "3 个千 5 个十",
+            "3 个千 5 个百",
+            "30 个千 5 个一",
+            "3 个百 5 个十"
+          ],
+          "correct_index": 0
+        },
+        "explanation": "3050 的千位是 3，表示 3 个千；十位是 5，表示 5 个十；百位和个位都是 0。所以有 3 个千和 5 个十。",
+        "mistake_hint": "千位 3、十位 5，中间的百位是 0，别看成 5 个百。",
+        "prompt_audio_key": "audio/prompt/g2_s2_math_02_q02.mp3"
+      },
+      {
+        "id": "g2_s2_math_02_q03",
+        "node_id": "g2_s2_math_02",
+        "speak_text": "由 5 个千、2 个百和 8 个一组成的数是多少？",
+        "speak_lang": "zh-CN",
+        "phonetic": "小提示：5000 + 200 + 8",
+        "audio_key": "audio/g2_s2_math_02_q03.mp3",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": false,
+        "payload": {
+          "kind": "math_input",
+          "prompt": "由 5 个千、2 个百和 8 个一组成的数是多少？",
+          "choices": [
+            528,
+            5208,
+            50028,
+            5280
+          ],
+          "answer": 5208
+        },
+        "explanation": "5 个千是 5000，2 个百是 200，8 个一是 8，合起来是 5208，十位上是 0。记窍门：没数的数位要用 0 占位。",
+        "mistake_hint": "十位没有数要写 0，别写成 528 或 5280。",
+        "prompt_audio_key": "audio/prompt/g2_s2_math_02_q03.mp3"
+      },
+      {
+        "id": "g2_s2_math_02_q04",
+        "node_id": "g2_s2_math_02",
+        "speak_text": "比较大小：3998 ○ 4000",
+        "speak_lang": "zh-CN",
+        "phonetic": "小提示：比千位 3 和 4",
+        "audio_key": "audio/g2_s2_math_02_q04.mp3",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": false,
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "比较大小：3998 ○ 4000",
           "options": [
             ">",
             "<",
-            "="
+            "=",
+            "无法比较"
           ],
           "correct_index": 1
         },
-        "explanation": "比较三位数先看百位：586 的百位是 5，685 的百位是 6，5 小于 6，所以 586 < 685。记窍门：先比最高位。",
-        "mistake_hint": "别被个位的 6 和 5 骗了，先比百位 5 和 6。",
+        "explanation": "3998 是四位数，千位是 3；4000 的千位是 4，4 比 3 大，所以 3998 < 4000。记窍门：先比最高位。",
+        "mistake_hint": "3998 只比 4000 少 2，但还是比 4000 小。",
+        "prompt_audio_key": "audio/prompt/g2_s2_math_02_q04.mp3"
+      },
+      {
+        "id": "g2_s2_math_02_q05",
+        "node_id": "g2_s2_math_02",
+        "speak_text": "一个四位数，最高位是什么位？",
+        "speak_lang": "zh-CN",
+        "phonetic": "小提示：从右往左数一数",
+        "audio_key": "audio/g2_s2_math_02_q05.mp3",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": false,
-        "prompt_audio_key": "audio/prompt/g2s2_ma_10.mp3"
-      },
-      {
-        "id": "g2s2_ma_11",
-        "node_id": "g2_s2_math_02",
-        "speak_text": "最高位是千位的数",
-        "speak_lang": "zh-CN",
-        "phonetic": "口诀提示：个、十、百、千",
-        "audio_key": "audio/g2s2_ma_11.mp3",
         "payload": {
           "kind": "multiple_choice",
-          "prompt": "一个数的最高位是千位，它是几位数？",
-          "hint_emoji": "🔢",
+          "prompt": "一个四位数，最高位是什么位？",
           "options": [
-            "三位数",
-            "四位数",
-            "五位数",
-            "两位数"
+            "个位",
+            "十位",
+            "百位",
+            "千位"
           ],
-          "correct_index": 1
+          "correct_index": 3
         },
-        "explanation": "数位从右往左是个位、十位、百位、千位，最高位是千位的数是四位数。记窍门：最高位是千位，就有四位。",
-        "mistake_hint": "别选三位数，千位是第四位，所以是四位数。",
+        "explanation": "四位数的数位从右往左依次是个位、十位、百位、千位，所以最高位是千位。记窍门：从右往左数一数数位。",
+        "mistake_hint": "四位数有四个数位，最左边的是千位。",
+        "prompt_audio_key": "audio/prompt/g2_s2_math_02_q05.mp3"
+      },
+      {
+        "id": "g2_s2_math_02_q06",
+        "node_id": "g2_s2_math_02",
+        "speak_text": "与 999 相邻的两个数中较大的一个是多少？",
+        "speak_lang": "zh-CN",
+        "phonetic": "小提示：999 + 1",
+        "audio_key": "audio/g2_s2_math_02_q06.mp3",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": false,
-        "prompt_audio_key": "audio/prompt/g2s2_ma_11.mp3"
+        "payload": {
+          "kind": "math_input",
+          "prompt": "与 999 相邻的两个数中较大的一个是多少？",
+          "choices": [
+            998,
+            1000,
+            999,
+            1001
+          ],
+          "answer": 1000
+        },
+        "explanation": "999 后面一个数是 1000，个位满了向十位进一，十位满了再向百位、千位进一。记窍门：满十进一。",
+        "mistake_hint": "999 的个位 9 再添 1 满十，要连续进位变成 1000。",
+        "prompt_audio_key": "audio/prompt/g2_s2_math_02_q06.mp3"
       },
       {
-        "id": "g2s2_ma_12",
+        "id": "g2_s2_math_02_q07",
         "node_id": "g2_s2_math_02",
-        "speak_text": "二千零八十",
+        "speak_text": "7005 读作什么？",
         "speak_lang": "zh-CN",
-        "phonetic": "口诀提示：千位 2，百位 0，十位 8，个位 0",
-        "audio_key": "audio/g2s2_ma_12.mp3",
+        "phonetic": "小提示：中间零只读一个",
+        "audio_key": "audio/g2_s2_math_02_q07.mp3",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": false,
         "payload": {
           "kind": "multiple_choice",
-          "prompt": "“二千零八十” 写成数字是？",
-          "hint_emoji": "✍️",
+          "prompt": "7005 读作什么？",
           "options": [
-            "2080",
-            "2800",
-            "2008",
-            "20800"
+            "七千零五",
+            "七千五",
+            "七百零五",
+            "七千五百"
           ],
           "correct_index": 0
         },
-        "explanation": "“二千零八十”：千位是 2，百位是 0，十位是 8，个位是 0，写作 2080。记窍门：没提到的数位写 0 占位。",
-        "mistake_hint": "别写成 2800 或 2008，十位是 8 要写在十位上。",
-        "audio_only": false,
-        "hint_after_answer": true,
-        "play_after_answer": false,
-        "prompt_audio_key": "audio/prompt/g2s2_ma_12.mp3"
+        "explanation": "7005 的千位是 7，十位是 0、个位是 5，中间连续的两个 0 只读一个零，读作七千零五。",
+        "mistake_hint": "中间有两个 0 只读一个零，个位 5 要读出来。",
+        "prompt_audio_key": "audio/prompt/g2_s2_math_02_q07.mp3"
       },
       {
-        "id": "g2s2_ma_14",
+        "id": "g2_s2_math_02_q08",
         "node_id": "g2_s2_math_02",
-        "speak_text": "3 个千、5 个百和 2 个一组成的数是多少？",
+        "speak_text": "一个数由 8 个千和 6 个十组成，这个数是多少？",
         "speak_lang": "zh-CN",
-        "phonetic": "听力提示：3 个千 5 个百 2 个一",
-        "audio_key": "audio/g2s2_ma_14.mp3",
-        "audio_only": true,
-        "hint_after_answer": true,
-        "play_after_answer": true,
-        "payload": {
-          "kind": "listening_choice",
-          "prompt": "听一听，选出正确的答案。",
-          "hint_emoji": "🎧",
-          "options": [
-            "352",
-            "3502",
-            "3520",
-            "3052"
-          ],
-          "correct_index": 1
-        },
-        "explanation": "3 个千是 3000，5 个百是 500，2 个一是 2，合起来 3000 + 500 + 2 = 3502。记窍门：哪一位没有就写 0 占位。",
-        "mistake_hint": "别漏掉十位的 0，写成 352 就少了一位。"
-      },
-      {
-        "id": "g2s2_ma_18",
-        "node_id": "g2_s2_math_02",
-        "speak_text": "506 读作什么？",
-        "speak_lang": "zh-CN",
-        "phonetic": "提示：百位是 5，十位是 0，个位是 6",
-        "audio_key": "audio/g2s2_ma_18.mp3",
+        "phonetic": "小提示：8000 + 60",
+        "audio_key": "audio/g2_s2_math_02_q08.mp3",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": false,
         "payload": {
-          "kind": "multiple_choice",
-          "prompt": "506 读作？",
-          "options": [
-            "五百零六",
-            "五百六十",
-            "五千零六",
-            "五百六"
+          "kind": "math_input",
+          "prompt": "一个数由 8 个千和 6 个十组成，这个数是多少？",
+          "choices": [
+            860,
+            8060,
+            80060,
+            806
           ],
-          "correct_index": 0
+          "answer": 8060
         },
-        "explanation": "506 的百位是 5，读“五百”；十位是 0，要读“零”；个位是 6，读“六”，合起来是五百零六。记窍门：中间有 0 要读零。",
-        "mistake_hint": "别读成“五百六”，中间的零必须读出来。",
-        "prompt_audio_key": "audio/prompt/g2s2_ma_18.mp3"
+        "explanation": "8 个千是 8000，6 个十是 60，合起来是 8060。百位和个位没有数，要用 0 占位。",
+        "mistake_hint": "百位没有数要写 0，别漏掉这个 0 写成 860。",
+        "prompt_audio_key": "audio/prompt/g2_s2_math_02_q08.mp3"
       },
       {
-        "id": "g2s2_ma_19",
+        "id": "g2_s2_math_02_q09",
         "node_id": "g2_s2_math_02",
-        "speak_text": "8 个百 4 个十 6 个一组成的数",
+        "speak_text": "数轴上每格 100，从 1000 向右跳 5 格落在哪里？",
         "speak_lang": "zh-CN",
-        "phonetic": "提示：百位 8，十位 4，个位 6",
-        "audio_key": "audio/g2s2_ma_19.mp3",
+        "phonetic": "小提示：1000 + 500",
+        "audio_key": "audio/g2_s2_math_02_q09.mp3",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": false,
+        "payload": {
+          "kind": "number_line",
+          "prompt": "数轴上每格 100，从 1000 向右跳 5 格落在哪里？",
+          "min": 1000,
+          "max": 3000,
+          "step": 100,
+          "answer": 1500,
+          "start": 1000
+        },
+        "explanation": "每格 100，从 1000 向右跳 5 格就是加 500：1000 + 500 = 1500。记窍门：跳几格就加几个 100。",
+        "mistake_hint": "5 格就是 5 个 100 等于 500，1000 + 500 = 1500。",
+        "prompt_audio_key": "audio/prompt/g2_s2_math_02_q09.mp3"
+      },
+      {
+        "id": "g2_s2_math_02_q10",
+        "node_id": "g2_s2_math_02",
+        "speak_text": "下面哪个数最接近 5000？",
+        "speak_lang": "zh-CN",
+        "phonetic": "小提示：谁离 5000 最近",
+        "audio_key": "audio/g2_s2_math_02_q10.mp3",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": false,
         "payload": {
           "kind": "multiple_choice",
-          "prompt": "8 个百、4 个十和 6 个一组成的数是？",
+          "prompt": "下面哪个数最接近 5000？",
           "options": [
-            "846",
-            "864",
-            "486",
-            "8406"
+            "4500",
+            "4900",
+            "5010",
+            "5600"
           ],
-          "correct_index": 0
+          "correct_index": 2
         },
-        "explanation": "8 个百是 800，4 个十是 40，6 个一是 6，合起来 800 + 40 + 6 = 846。记窍门：按百位、十位、个位依次写。",
-        "mistake_hint": "别写成 864 或 486，百位 8、十位 4、个位 6。",
-        "prompt_audio_key": "audio/prompt/g2s2_ma_19.mp3"
-      },
-      {
-        "id": "g2s2_ma_20",
-        "node_id": "g2_s2_math_02",
-        "speak_text": "比较 702 和 720 的大小",
-        "speak_lang": "zh-CN",
-        "phonetic": "提示：百位相同，比十位",
-        "audio_key": "audio/g2s2_ma_20.mp3",
-        "audio_only": false,
-        "hint_after_answer": true,
-        "play_after_answer": false,
-        "payload": {
-          "kind": "multiple_choice",
-          "prompt": "比较大小：702 （  ） 720",
-          "options": [
-            "<",
-            ">",
-            "="
-          ],
-          "correct_index": 0
-        },
-        "explanation": "百位都是 7，再比十位：702 的十位是 0，720 的十位是 2，0 小于 2，所以 702 < 720。记窍门：最高位相同就比下一位。",
-        "mistake_hint": "别只看个位 2 和 0，百位相同要从十位比起。",
-        "prompt_audio_key": "audio/prompt/g2s2_ma_20.mp3"
+        "explanation": "5010 与 5000 相差 10，其他数相差都更大，所以 5010 最接近 5000。记窍门：看差哪个最小。",
+        "mistake_hint": "5010 和 5000 只差 10，比 4900 离 5000 更近。",
+        "prompt_audio_key": "audio/prompt/g2_s2_math_02_q10.mp3"
       }
     ]
   }

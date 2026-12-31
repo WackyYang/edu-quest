@@ -1909,278 +1909,267 @@
     "subject": "math",
     "grade": 3,
     "semester": 1,
-    "title": "万以内加减法与乘法",
-    "subtitle": "三位数加减、倍的认识、多位数乘一位数",
+    "title": "S3-05 多位数乘一位数",
+    "subtitle": "两、三位数乘一位数",
     "xp": 25,
+    "path_order": 21,
     "questions": [
       {
-        "id": "g3s1_ma_01",
+        "id": "g3_s1_math_01_q01",
         "node_id": "g3_s1_math_01",
-        "speak_text": "345 加 278 等于多少？",
+        "speak_text": "23 × 3 = ?",
         "speak_lang": "zh-CN",
-        "phonetic": "口诀提示：个位 5 + 8 = 13，向十位进 1",
-        "audio_key": "audio/g3s1_ma_01.mp3",
-        "payload": {
-          "kind": "multiple_choice",
-          "prompt": "计算：345 + 278 = ?",
-          "options": [
-            "523",
-            "623",
-            "613",
-            "633"
-          ],
-          "correct_index": 1,
-          "hint_emoji": "🧮"
-        },
-        "explanation": "个位 5 + 8 = 13，写 3 进 1；十位 4 + 7 + 1 = 12，写 2 进 1；百位 3 + 2 + 1 = 6，所以是 623。记窍门：哪一位满十就向前一位进一。",
-        "mistake_hint": "十位和百位都别忘了加进位的 1，否则会算成 513 或 523。",
+        "phonetic": "小提示：20 × 3 + 3 × 3",
+        "audio_key": "audio/g3_s1_math_01_q01.mp3",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": false,
-        "prompt_audio_key": "audio/prompt/g3s1_ma_01.mp3"
-      },
-      {
-        "id": "g3s1_ma_02",
-        "node_id": "g3_s1_math_01",
-        "speak_text": "600 减 348 等于多少？",
-        "speak_lang": "zh-CN",
-        "phonetic": "提示：个位不够减，要向十位、百位借位",
-        "audio_key": "audio/g3s1_ma_02.mp3",
-        "payload": {
-          "kind": "multiple_choice",
-          "prompt": "计算：600 - 348 = ?",
-          "options": [
-            "252",
-            "262",
-            "352",
-            "248"
-          ],
-          "correct_index": 0,
-          "hint_emoji": "➖"
-        },
-        "explanation": "600 减 348：个位 0 借 1 当 10，10 - 8 = 2；十位 0 借后成 9，9 - 4 = 5；百位剩 5，5 - 3 = 2，所以是 252。记窍门：连续退位要细心。",
-        "mistake_hint": "百位 6 被借走 1 后是 5，别忘了 5 - 3 = 2。",
-        "audio_only": false,
-        "hint_after_answer": true,
-        "play_after_answer": false,
-        "prompt_audio_key": "audio/prompt/g3s1_ma_02.mp3"
-      },
-      {
-        "id": "g3s1_ma_03",
-        "node_id": "g3_s1_math_01",
-        "speak_text": "小明有 4 盒彩笔，每盒 12 支，一共有多少支？",
-        "speak_lang": "zh-CN",
-        "phonetic": "提示：求 4 个 12 是多少，用乘法",
-        "audio_key": "audio/g3s1_ma_03.mp3",
         "payload": {
           "kind": "math_input",
-          "prompt": "小明有 4 盒彩笔，每盒 12 支，一共有多少支？",
-          "choices": [
-            36,
-            40,
-            48,
-            52
-          ],
-          "answer": 48
-        },
-        "explanation": "4 盒彩笔，每盒 12 支，就是 4 个 12，用乘法 12 × 4 = 48 支。记窍门：求几个相同加数的和用乘法。",
-        "mistake_hint": "别用 12 + 4 = 16，4 盒是 4 个 12。",
-        "audio_only": false,
-        "hint_after_answer": true,
-        "play_after_answer": false,
-        "prompt_audio_key": "audio/prompt/g3s1_ma_03.mp3"
-      },
-      {
-        "id": "g3s1_ma_04",
-        "node_id": "g3_s1_math_01",
-        "speak_text": "213 乘 3 等于多少？",
-        "speak_lang": "zh-CN",
-        "phonetic": "提示：从个位乘起，每一位分别乘 3",
-        "audio_key": "audio/g3s1_ma_04.mp3",
-        "payload": {
-          "kind": "multiple_choice",
-          "prompt": "计算：213 × 3 = ?",
-          "options": [
-            "639",
-            "619",
-            "649",
-            "729"
-          ],
-          "correct_index": 0,
-          "hint_emoji": "✖️"
-        },
-        "explanation": "213 × 3：从个位算起，2 × 3 = 6，1 × 3 = 3，3 × 3 = 9，所以 213 × 3 = 639。记窍门：一位数乘三位数，从个位逐位乘。",
-        "mistake_hint": "别从高位乘起却忘进位，213 × 3 每位都不进位，结果是 639。",
-        "audio_only": false,
-        "hint_after_answer": true,
-        "play_after_answer": false,
-        "prompt_audio_key": "audio/prompt/g3s1_ma_04.mp3"
-      },
-      {
-        "id": "g3s1_ma_05",
-        "node_id": "g3_s1_math_01",
-        "speak_text": "一个数的 3 倍是 27，这个数是多少？",
-        "speak_lang": "zh-CN",
-        "phonetic": "提示：已知几倍是多少，求一份用除法",
-        "audio_key": "audio/g3s1_ma_05.mp3",
-        "payload": {
-          "kind": "multiple_choice",
-          "prompt": "一个数的 3 倍是 27，这个数是？",
-          "options": [
-            "9",
-            "24",
-            "30",
-            "81"
-          ],
-          "correct_index": 0,
-          "hint_emoji": "🔢"
-        },
-        "explanation": "一个数的 3 倍是 27，就是把 27 平均分成 3 份，27 ÷ 3 = 9。记窍门：已知“几倍是多少”求一份，用除法。",
-        "mistake_hint": "别用 27 × 3，求原来的数用除法。",
-        "audio_only": false,
-        "hint_after_answer": true,
-        "play_after_answer": false,
-        "prompt_audio_key": "audio/prompt/g3s1_ma_05.mp3"
-      },
-      {
-        "id": "g3s1_ma_06",
-        "node_id": "g3_s1_math_01",
-        "speak_text": "一本书有 128 页，小红已经看了 65 页，还剩多少页？",
-        "speak_lang": "zh-CN",
-        "phonetic": "提示：用总页数减去已经看的页数",
-        "audio_key": "audio/g3s1_ma_06.mp3",
-        "payload": {
-          "kind": "math_input",
-          "prompt": "一本书有 128 页，小红已经看了 65 页，还剩多少页？",
-          "choices": [
-            53,
-            63,
-            73,
-            83
-          ],
-          "answer": 63
-        },
-        "explanation": "用总页数减去已经看的页数：128 - 65。个位 8 - 5 = 3，十位 2 不够减 6，向百位借 1 后 12 - 6 = 6，百位被借走后剩 0，所以是 63 页。记窍门：求剩余用减法。",
-        "mistake_hint": "十位要向百位借 1，别忘了百位的 1 被借走了。",
-        "audio_only": false,
-        "hint_after_answer": true,
-        "play_after_answer": false,
-        "prompt_audio_key": "audio/prompt/g3s1_ma_06.mp3"
-      },
-      {
-        "id": "g3s1_ma_07",
-        "node_id": "g3_s1_math_01",
-        "speak_text": "305 加 198 等于多少？",
-        "speak_lang": "zh-CN",
-        "phonetic": "听力提示：305 + 198",
-        "audio_key": "audio/g3s1_ma_07.mp3",
-        "payload": {
-          "kind": "listening_choice",
-          "prompt": "听一听，选出正确的答案。",
-          "hint_emoji": "🎧",
-          "options": [
-            "403",
-            "503",
-            "493",
-            "513"
-          ],
-          "correct_index": 1
-        },
-        "explanation": "听到的是 305 + 198：个位 5 + 8 = 13，写 3 进 1；十位 0 + 9 + 1 = 10，写 0 进 1；百位 3 + 1 + 1 = 5，所以是 503。记窍门：连续进位要留意。",
-        "mistake_hint": "十位 0 + 9 + 1 = 10，还要向百位进 1，别漏掉。",
-        "audio_only": true,
-        "hint_after_answer": true,
-        "play_after_answer": true
-      },
-      {
-        "id": "g3s1_ma_08",
-        "node_id": "g3_s1_math_01",
-        "speak_text": "找规律：5，10，15，20，下一个数是多少？",
-        "speak_lang": "zh-CN",
-        "phonetic": "提示：观察相邻两个数的差",
-        "audio_key": "audio/g3s1_ma_08.mp3",
-        "payload": {
-          "kind": "multiple_choice",
-          "prompt": "找规律：5, 10, 15, 20, （ ）",
-          "options": [
-            "24",
-            "25",
-            "30",
-            "35"
-          ],
-          "correct_index": 1,
-          "hint_emoji": "⭐",
+          "prompt": "23 × 3 = ?",
           "hint_visual": {
             "leftEmoji": "⭐",
-            "leftCount": 0,
-            "op": "pattern",
-            "rightEmoji": "",
-            "rightCount": 0,
-            "pattern": [
-              5,
-              10,
-              15,
-              20
-            ]
-          }
+            "leftCount": 23,
+            "op": "+",
+            "rightEmoji": "⭐",
+            "rightCount": 3
+          },
+          "choices": [
+            56,
+            66,
+            69,
+            72
+          ],
+          "answer": 69
         },
-        "explanation": "5、10、15、20 每次加 5，所以 20 后面是 20 + 5 = 25。记窍门：五个五个数，找相邻两数的差。",
-        "mistake_hint": "别只加 1，这个规律是每次加 5。",
+        "explanation": "23 × 3：个位 3 × 3 = 9，十位 2 × 3 = 6，合起来是 69。也可以把 23 看成 20 + 3 分别乘再相加。",
+        "mistake_hint": "23 × 3 等于 69，别算成 6 和 9 的直接拼接错误。",
+        "prompt_audio_key": "audio/prompt/g3_s1_math_01_q01.mp3"
+      },
+      {
+        "id": "g3_s1_math_01_q02",
+        "node_id": "g3_s1_math_01",
+        "speak_text": "142 × 2 = ?",
+        "speak_lang": "zh-CN",
+        "phonetic": "小提示：100 × 2 + 40 × 2 + 2 × 2",
+        "audio_key": "audio/g3_s1_math_01_q02.mp3",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": false,
-        "prompt_audio_key": "audio/prompt/g3s1_ma_08.mp3"
-      },
-      {
-        "id": "g3s1_ma_09",
-        "node_id": "g3_s1_math_01",
-        "speak_text": "操场上有 3 排树，每排 15 棵，一共有多少棵？",
-        "speak_lang": "zh-CN",
-        "phonetic": "提示：求 3 个 15 是多少，用乘法",
-        "audio_key": "audio/g3s1_ma_09.mp3",
         "payload": {
           "kind": "math_input",
-          "prompt": "操场上有 3 排树，每排 15 棵，一共有多少棵？",
+          "prompt": "142 × 2 = ?",
           "choices": [
-            30,
-            40,
-            45,
-            48
+            264,
+            284,
+            286,
+            224
           ],
-          "answer": 45
+          "answer": 284
         },
-        "explanation": "3 排树，每排 15 棵，就是 3 个 15，用乘法 15 × 3 = 45 棵。记窍门：每排同样多，求总数用乘法。",
-        "mistake_hint": "别用 15 + 3 = 18，3 排是 3 个 15。",
-        "audio_only": false,
-        "hint_after_answer": true,
-        "play_after_answer": false,
-        "prompt_audio_key": "audio/prompt/g3s1_ma_09.mp3"
+        "explanation": "142 × 2：从个位算起，2 × 2 = 4，4 × 2 = 8，1 × 2 = 2，结果是 284。",
+        "mistake_hint": "从个位乘起，每位都乘 2，结果是 284。",
+        "prompt_audio_key": "audio/prompt/g3_s1_math_01_q02.mp3"
       },
       {
-        "id": "g3s1_ma_10",
+        "id": "g3_s1_math_01_q03",
         "node_id": "g3_s1_math_01",
-        "speak_text": "298 加 405 约等于多少？",
+        "speak_text": "306 × 4 = ?",
         "speak_lang": "zh-CN",
-        "phonetic": "提示：把 298 看作 300，405 看作 400",
-        "audio_key": "audio/g3s1_ma_10.mp3",
-        "payload": {
-          "kind": "multiple_choice",
-          "prompt": "估算：298 + 405 的结果最接近下面哪个数？",
-          "options": [
-            "600",
-            "700",
-            "800",
-            "900"
-          ],
-          "correct_index": 1,
-          "hint_emoji": "📏"
-        },
-        "explanation": "估算时把 298 看作 300，把 405 看作 400，300 + 400 = 700，所以结果最接近 700。记窍门：估算把数看成接近的整百数。",
-        "mistake_hint": "别把 298 看成 200 或 405 看成 500，要看成最接近的整百。",
+        "phonetic": "小提示：个位 4 × 6 = 24",
+        "audio_key": "audio/g3_s1_math_01_q03.mp3",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": false,
-        "prompt_audio_key": "audio/prompt/g3s1_ma_10.mp3"
+        "payload": {
+          "kind": "math_input",
+          "prompt": "306 × 4 = ?",
+          "choices": [
+            1204,
+            1224,
+            1244,
+            1124
+          ],
+          "answer": 1224
+        },
+        "explanation": "306 × 4：4 × 6 = 24，写 4 进 2；4 × 0 + 2 = 2；4 × 3 = 12，结果是 1224。",
+        "mistake_hint": "中间有 0 也要乘，别忘了进上来的 2，结果是 1224。",
+        "prompt_audio_key": "audio/prompt/g3_s1_math_01_q03.mp3"
+      },
+      {
+        "id": "g3_s1_math_01_q04",
+        "node_id": "g3_s1_math_01",
+        "speak_text": "计算 25 × 4 时，可以先算 20 × 4 = 80，再算 5 × 4 = 20，最后算 80 + 20 = 100。这种做法用了什么？",
+        "speak_lang": "zh-CN",
+        "phonetic": "小提示：25 = 20 + 5",
+        "audio_key": "audio/g3_s1_math_01_q04.mp3",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": false,
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "计算 25 × 4 时，可以先算 20 × 4 = 80，再算 5 × 4 = 20，最后算 80 + 20 = 100。这种做法用了什么？",
+          "options": [
+            "把 25 拆成 20 和 5",
+            "把 4 拆成 2 和 2",
+            "直接写答案",
+            "用减法计算"
+          ],
+          "correct_index": 0
+        },
+        "explanation": "把 25 拆成 20 和 5，分别与 4 相乘再相加，这叫利用数的组成拆分计算，结果正确。",
+        "mistake_hint": "先乘 20 再乘 5，是把 25 拆成了 20 和 5。",
+        "prompt_audio_key": "audio/prompt/g3_s1_math_01_q04.mp3"
+      },
+      {
+        "id": "g3_s1_math_01_q05",
+        "node_id": "g3_s1_math_01",
+        "speak_text": "207 × 3 = ?",
+        "speak_lang": "zh-CN",
+        "phonetic": "小提示：个位 3 × 7 = 21",
+        "audio_key": "audio/g3_s1_math_01_q05.mp3",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": false,
+        "payload": {
+          "kind": "math_input",
+          "prompt": "207 × 3 = ?",
+          "choices": [
+            601,
+            621,
+            600,
+            6210
+          ],
+          "answer": 621
+        },
+        "explanation": "207 × 3：3 × 7 = 21，写 1 进 2；3 × 0 + 2 = 2；3 × 2 = 6，所以是 621。",
+        "mistake_hint": "中间 0 乘 3 得 0 再加进位 2，结果是 621。",
+        "prompt_audio_key": "audio/prompt/g3_s1_math_01_q05.mp3"
+      },
+      {
+        "id": "g3_s1_math_01_q06",
+        "node_id": "g3_s1_math_01",
+        "speak_text": "下面哪道算式的结果最大？",
+        "speak_lang": "zh-CN",
+        "phonetic": "小提示：逐个算一算",
+        "audio_key": "audio/g3_s1_math_01_q06.mp3",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": false,
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "下面哪道算式的结果最大？",
+          "options": [
+            "120 × 3",
+            "150 × 2",
+            "99 × 4",
+            "200 × 2"
+          ],
+          "correct_index": 3
+        },
+        "explanation": "120 × 3 = 360，150 × 2 = 300，99 × 4 = 396，200 × 2 = 400，所以结果最大的是 200 × 2。",
+        "mistake_hint": "200 × 2 = 400 最大，比 99 × 4 = 396 还大。",
+        "prompt_audio_key": "audio/prompt/g3_s1_math_01_q06.mp3"
+      },
+      {
+        "id": "g3_s1_math_01_q07",
+        "node_id": "g3_s1_math_01",
+        "speak_text": "每箱牛奶 24 盒，5 箱一共有多少盒？",
+        "speak_lang": "zh-CN",
+        "phonetic": "小提示：24 × 5",
+        "audio_key": "audio/g3_s1_math_01_q07.mp3",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": false,
+        "payload": {
+          "kind": "math_input",
+          "prompt": "每箱牛奶 24 盒，5 箱一共有多少盒？",
+          "choices": [
+            100,
+            110,
+            120,
+            125
+          ],
+          "answer": 120
+        },
+        "explanation": "每箱 24 盒，5 箱就是 24 × 5 = 120（盒）。想 20 × 5 = 100，4 × 5 = 20，一共 120。",
+        "mistake_hint": "24 × 5 = 120 盒，别算成 125。",
+        "prompt_audio_key": "audio/prompt/g3_s1_math_01_q07.mp3"
+      },
+      {
+        "id": "g3_s1_math_01_q08",
+        "node_id": "g3_s1_math_01",
+        "speak_text": "6 × 80 = ?",
+        "speak_lang": "zh-CN",
+        "phonetic": "小提示：6 × 8 = 48 再添 0",
+        "audio_key": "audio/g3_s1_math_01_q08.mp3",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": false,
+        "payload": {
+          "kind": "math_input",
+          "prompt": "6 × 80 = ?",
+          "choices": [
+            420,
+            480,
+            540,
+            48
+          ],
+          "answer": 480
+        },
+        "explanation": "80 是 8 个十，6 × 8 个十 = 48 个十，也就是 480。也可以先算 6 × 8 = 48 再添 0。",
+        "mistake_hint": "先算 6 × 8 = 48，再在末尾添 1 个 0，得 480。",
+        "prompt_audio_key": "audio/prompt/g3_s1_math_01_q08.mp3"
+      },
+      {
+        "id": "g3_s1_math_01_q09",
+        "node_id": "g3_s1_math_01",
+        "speak_text": "商店运来 4 箱苹果，每箱 125 元，一共多少元？",
+        "speak_lang": "zh-CN",
+        "phonetic": "小提示：125 × 4",
+        "audio_key": "audio/g3_s1_math_01_q09.mp3",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": false,
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "商店运来 4 箱苹果，每箱 125 元，一共多少元？",
+          "options": [
+            "450 元",
+            "480 元",
+            "500 元",
+            "625 元"
+          ],
+          "correct_index": 2
+        },
+        "explanation": "求总价用乘法：125 × 4 = 500（元）。想 100 × 4 = 400，25 × 4 = 100，400 + 100 = 500。",
+        "mistake_hint": "125 × 4 = 500 元，注意 25 × 4 = 100 的进位。",
+        "prompt_audio_key": "audio/prompt/g3_s1_math_01_q09.mp3"
+      },
+      {
+        "id": "g3_s1_math_01_q10",
+        "node_id": "g3_s1_math_01",
+        "speak_text": "181 × 5 = ?",
+        "speak_lang": "zh-CN",
+        "phonetic": "小提示：个位 1 × 5 = 5",
+        "audio_key": "audio/g3_s1_math_01_q10.mp3",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": false,
+        "payload": {
+          "kind": "math_input",
+          "prompt": "181 × 5 = ?",
+          "choices": [
+            805,
+            905,
+            900,
+            950
+          ],
+          "answer": 905
+        },
+        "explanation": "181 × 5：个位 1 × 5 = 5，十位 8 × 5 = 40 写 0 进 4，百位 1 × 5 + 4 = 9，所以是 905。",
+        "mistake_hint": "十位 8 × 5 = 40 要向百位进 4，结果是 905。",
+        "prompt_audio_key": "audio/prompt/g3_s1_math_01_q10.mp3"
       }
     ]
   },
@@ -2189,267 +2178,260 @@
     "subject": "math",
     "grade": 3,
     "semester": 1,
-    "title": "测量、周长与分数",
-    "subtitle": "毫米、分米、千米、吨，周长与几分之一",
+    "title": "S4-01 分数的初步认识",
+    "subtitle": "几分之一与几分之几",
     "xp": 25,
+    "path_order": 25,
     "questions": [
       {
-        "id": "g3s1_ma_11",
+        "id": "g3_s1_math_02_q01",
         "node_id": "g3_s1_math_02",
-        "speak_text": "1 米等于多少毫米？",
+        "speak_text": "把一个蛋糕平均分成 4 份，每份是这个蛋糕的几分之几？",
         "speak_lang": "zh-CN",
-        "phonetic": "提示：1 米 = 10 分米 = 100 厘米",
-        "audio_key": "audio/g3s1_ma_11.mp3",
-        "payload": {
-          "kind": "multiple_choice",
-          "prompt": "1 米 = （ ）毫米",
-          "options": [
-            "10",
-            "100",
-            "1000",
-            "10000"
-          ],
-          "correct_index": 2,
-          "hint_emoji": "📏"
-        },
-        "explanation": "1 米 = 10 分米，1 分米 = 10 厘米，1 厘米 = 10 毫米，所以 1 米 = 1000 毫米。记窍门：每级进率都是 10，三级就是 1000。",
-        "mistake_hint": "别把 1 米直接当成 100 毫米，中间还隔着分米和厘米。",
+        "phonetic": "小提示：平均分成 4 份",
+        "audio_key": "audio/g3_s1_math_02_q01.mp3",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": false,
-        "prompt_audio_key": "audio/prompt/g3s1_ma_11.mp3"
-      },
-      {
-        "id": "g3s1_ma_12",
-        "node_id": "g3_s1_math_02",
-        "speak_text": "一支铅笔长约 18 什么单位？",
-        "speak_lang": "zh-CN",
-        "phonetic": "提示：想想 1 米、1 分米、1 厘米大约有多长",
-        "audio_key": "audio/g3s1_ma_12.mp3",
         "payload": {
           "kind": "multiple_choice",
-          "prompt": "一支铅笔长约 18（ ）",
-          "options": [
-            "毫米",
-            "厘米",
-            "分米",
-            "米"
-          ],
-          "correct_index": 1,
-          "hint_emoji": "✏️"
-        },
-        "explanation": "铅笔大约长 18 厘米；1 米大约是张开双臂的长度，1 分米是一拃左右，18 毫米太短了。记窍门：生活里的长度要先想有多大。",
-        "mistake_hint": "别选“米”，一支铅笔不可能有 18 米长。",
-        "audio_only": false,
-        "hint_after_answer": true,
-        "play_after_answer": false,
-        "prompt_audio_key": "audio/prompt/g3s1_ma_12.mp3"
-      },
-      {
-        "id": "g3s1_ma_13",
-        "node_id": "g3_s1_math_02",
-        "speak_text": "1 千米等于多少米？",
-        "speak_lang": "zh-CN",
-        "phonetic": "提示：千米是比米大的长度单位",
-        "audio_key": "audio/g3s1_ma_13.mp3",
-        "payload": {
-          "kind": "multiple_choice",
-          "prompt": "1 千米 = （ ）米",
-          "options": [
-            "100",
-            "1000",
-            "10000",
-            "10"
-          ],
-          "correct_index": 1,
-          "hint_emoji": "🚶"
-        },
-        "explanation": "1 千米 = 1000 米。千米也叫公里，用来量比较远的路程。记窍门：千米最大，1 千米就是 1000 米。",
-        "mistake_hint": "别记成 100 米，1 千米是 1000 米。",
-        "audio_only": false,
-        "hint_after_answer": true,
-        "play_after_answer": false,
-        "prompt_audio_key": "audio/prompt/g3s1_ma_13.mp3"
-      },
-      {
-        "id": "g3s1_ma_14",
-        "node_id": "g3_s1_math_02",
-        "speak_text": "1 吨等于多少千克？",
-        "speak_lang": "zh-CN",
-        "phonetic": "提示：吨是比千克大的质量单位",
-        "audio_key": "audio/g3s1_ma_14.mp3",
-        "payload": {
-          "kind": "multiple_choice",
-          "prompt": "1 吨 = （ ）千克",
-          "options": [
-            "100",
-            "1000",
-            "10000",
-            "10"
-          ],
-          "correct_index": 1,
-          "hint_emoji": "⚖️"
-        },
-        "explanation": "1 吨 = 1000 千克。吨是很大的质量单位，常用来称大卡车、大象这类很重的东西。记窍门：1 吨就是 1000 千克。",
-        "mistake_hint": "别记成 100 千克，吨和千克的进率是 1000。",
-        "audio_only": false,
-        "hint_after_answer": true,
-        "play_after_answer": false,
-        "prompt_audio_key": "audio/prompt/g3s1_ma_14.mp3"
-      },
-      {
-        "id": "g3s1_ma_15",
-        "node_id": "g3_s1_math_02",
-        "speak_text": "一个长方形长 8 厘米、宽 5 厘米，它的周长是多少厘米？",
-        "speak_lang": "zh-CN",
-        "phonetic": "提示：长方形周长 =（长 + 宽）× 2",
-        "audio_key": "audio/g3s1_ma_15.mp3",
-        "payload": {
-          "kind": "math_input",
-          "prompt": "一个长方形长 8 厘米、宽 5 厘米，它的周长是多少厘米？",
-          "choices": [
-            13,
-            26,
-            40,
-            18
-          ],
-          "answer": 26
-        },
-        "explanation": "长方形周长 =（长 + 宽）× 2，所以（8 + 5）× 2 = 13 × 2 = 26 厘米。记窍门：周长是一周的长度，别只加一次长和宽。",
-        "mistake_hint": "别选 13，那是半圈而已，周长要乘 2。",
-        "audio_only": false,
-        "hint_after_answer": true,
-        "play_after_answer": false,
-        "prompt_audio_key": "audio/prompt/g3s1_ma_15.mp3"
-      },
-      {
-        "id": "g3s1_ma_16",
-        "node_id": "g3_s1_math_02",
-        "speak_text": "边长是 6 厘米的正方形，周长是多少厘米？",
-        "speak_lang": "zh-CN",
-        "phonetic": "提示：正方形周长 = 边长 × 4",
-        "audio_key": "audio/g3s1_ma_16.mp3",
-        "payload": {
-          "kind": "multiple_choice",
-          "prompt": "边长是 6 厘米的正方形，周长是多少厘米？",
-          "options": [
-            "12",
-            "24",
-            "36",
-            "18"
-          ],
-          "correct_index": 1,
-          "hint_emoji": "🟦"
-        },
-        "explanation": "正方形四条边一样长，周长 = 边长 × 4，所以 6 × 4 = 24 厘米。记窍门：正方形周长 = 边长 × 4。",
-        "mistake_hint": "别选 12，那是两条边的长度，四条边要乘 4。",
-        "audio_only": false,
-        "hint_after_answer": true,
-        "play_after_answer": false,
-        "prompt_audio_key": "audio/prompt/g3s1_ma_16.mp3"
-      },
-      {
-        "id": "g3s1_ma_17",
-        "node_id": "g3_s1_math_02",
-        "speak_text": "把一个月饼平均分成 4 份，每份是这个月饼的几分之几？",
-        "speak_lang": "zh-CN",
-        "phonetic": "听力提示：平均分成 4 份，求每份",
-        "audio_key": "audio/g3s1_ma_17.mp3",
-        "payload": {
-          "kind": "listening_choice",
-          "prompt": "听一听，选出正确的答案。",
-          "hint_emoji": "🎧",
-          "options": [
-            "四分之一",
-            "二分之一",
-            "三分之一",
-            "四分之三"
-          ],
-          "correct_index": 0
-        },
-        "explanation": "把一个物体平均分成 4 份，每份就是它的四分之一，写作 1/4。记窍门：分母是总份数，分子是取的份数。",
-        "mistake_hint": "注意听清是“四分之一”，不是“二分之一”或“三分之一”。",
-        "audio_only": true,
-        "hint_after_answer": true,
-        "play_after_answer": true
-      },
-      {
-        "id": "g3s1_ma_18",
-        "node_id": "g3_s1_math_02",
-        "speak_text": "把一个蛋糕平均分成 2 份，每份是它的几分之几？",
-        "speak_lang": "zh-CN",
-        "phonetic": "提示：平均分成 2 份",
-        "audio_key": "audio/g3s1_ma_18.mp3",
-        "payload": {
-          "kind": "multiple_choice",
-          "prompt": "把一个蛋糕平均分成 2 份，每份是这个蛋糕的？",
+          "prompt": "把一个蛋糕平均分成 4 份，每份是这个蛋糕的几分之几？",
           "options": [
             "1/2",
             "1/3",
             "1/4",
-            "2/1"
+            "4/1"
           ],
-          "correct_index": 0,
-          "hint_emoji": "🍰"
+          "correct_index": 2
         },
-        "explanation": "把蛋糕平均分成 2 份，每份是这个蛋糕的二分之一，写作 1/2。记窍门：平均分成几份，分母就是几。",
-        "mistake_hint": "别写成 2/1，分数是分子在上、分母在下。",
+        "explanation": "平均分成 4 份，每份就是其中的 1 份，写作 1/4，读作四分之一。分母表示平均分的份数。",
+        "mistake_hint": "平均分成 4 份，分母是 4，每份是 1/4，不是 1/2。",
+        "prompt_audio_key": "audio/prompt/g3_s1_math_02_q01.mp3"
+      },
+      {
+        "id": "g3_s1_math_02_q02",
+        "node_id": "g3_s1_math_02",
+        "speak_text": "3/5 里面有 3 个几分之一？",
+        "speak_lang": "zh-CN",
+        "phonetic": "小提示：分母是 5",
+        "audio_key": "audio/g3_s1_math_02_q02.mp3",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": false,
-        "prompt_audio_key": "audio/prompt/g3s1_ma_18.mp3"
-      },
-      {
-        "id": "g3s1_ma_19",
-        "node_id": "g3_s1_math_02",
-        "speak_text": "三分之一和五分之一相比，哪个大？",
-        "speak_lang": "zh-CN",
-        "phonetic": "提示：分子都是 1 时，分母越小分数越大",
-        "audio_key": "audio/g3s1_ma_19.mp3",
         "payload": {
           "kind": "multiple_choice",
-          "prompt": "1/3 和 1/5 相比，哪个大？",
+          "prompt": "3/5 里面有 3 个几分之一？",
+          "options": [
+            "1/3",
+            "1/5",
+            "1/8",
+            "1/15"
+          ],
+          "correct_index": 1
+        },
+        "explanation": "3/5 的分母是 5，表示把整体平均分成 5 份，每份是 1/5；分子 3 表示有 3 个 1/5。",
+        "mistake_hint": "分母是 5，所以每个分数单位是 1/5，不是 1/3。",
+        "prompt_audio_key": "audio/prompt/g3_s1_math_02_q02.mp3"
+      },
+      {
+        "id": "g3_s1_math_02_q03",
+        "node_id": "g3_s1_math_02",
+        "speak_text": "分数 2/7 的分子是几？",
+        "speak_lang": "zh-CN",
+        "phonetic": "小提示：分子在横线上方",
+        "audio_key": "audio/g3_s1_math_02_q03.mp3",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": false,
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "分数 2/7 的分子是几？",
+          "options": [
+            "2",
+            "7",
+            "5",
+            "9"
+          ],
+          "correct_index": 0
+        },
+        "explanation": "分数的写法中，横线上面是分子，下面是分母。2/7 的分子是 2，分母是 7。记住分子在上、分母在下。",
+        "mistake_hint": "横线上面的数是分子，2/7 的分子是 2 不是 7。",
+        "prompt_audio_key": "audio/prompt/g3_s1_math_02_q03.mp3"
+      },
+      {
+        "id": "g3_s1_math_02_q04",
+        "node_id": "g3_s1_math_02",
+        "speak_text": "比较大小：1/3 和 1/5 哪个大？",
+        "speak_lang": "zh-CN",
+        "phonetic": "小提示：份数少每份大",
+        "audio_key": "audio/g3_s1_math_02_q04.mp3",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": false,
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "比较大小：1/3 和 1/5 哪个大？",
           "options": [
             "1/3 大",
             "1/5 大",
             "一样大",
             "无法比较"
           ],
-          "correct_index": 0,
-          "hint_emoji": "🍕"
+          "correct_index": 0
         },
-        "explanation": "分子都是 1，分母越小，每一份就越大：1/3 比 1/5 大。记窍门：分子相同，分母小的分数大。",
-        "mistake_hint": "容易以为 5 比 3 大就选 1/5，分母越大每份反而越小。",
-        "audio_only": false,
-        "hint_after_answer": true,
-        "play_after_answer": false,
-        "prompt_audio_key": "audio/prompt/g3s1_ma_19.mp3"
+        "explanation": "分子都是 1，分母越小，每一份就越大，所以 1/3 大于 1/5。可以画图把同样大的纸分份比较。",
+        "mistake_hint": "分的份数越少每份越大，所以 1/3 比 1/5 大。",
+        "prompt_audio_key": "audio/prompt/g3_s1_math_02_q04.mp3"
       },
       {
-        "id": "g3s1_ma_20",
+        "id": "g3_s1_math_02_q05",
         "node_id": "g3_s1_math_02",
-        "speak_text": "1 分米和 9 厘米相比，哪个大？",
+        "speak_text": "把一个圆平均分成 8 份，取其中 3 份，用分数表示是什么？",
         "speak_lang": "zh-CN",
-        "phonetic": "提示：先把 1 分米换算成 10 厘米",
-        "audio_key": "audio/g3s1_ma_20.mp3",
-        "payload": {
-          "kind": "multiple_choice",
-          "prompt": "比较大小：1 分米 （ ） 9 厘米",
-          "options": [
-            ">",
-            "<",
-            "=",
-            "不能比较"
-          ],
-          "correct_index": 0,
-          "hint_emoji": "📐"
-        },
-        "explanation": "先把 1 分米换算成 10 厘米，再比较：10 厘米 > 9 厘米，所以填 >。记窍门：单位不同先换算再比。",
-        "mistake_hint": "别直接比较 1 和 9，要先统一成厘米再比。",
+        "phonetic": "小提示：分母 8，分子 3",
+        "audio_key": "audio/g3_s1_math_02_q05.mp3",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": false,
-        "prompt_audio_key": "audio/prompt/g3s1_ma_20.mp3"
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "把一个圆平均分成 8 份，取其中 3 份，用分数表示是什么？",
+          "options": [
+            "3/8",
+            "8/3",
+            "1/8",
+            "3/5"
+          ],
+          "correct_index": 0
+        },
+        "explanation": "平均分成 8 份，分母是 8；取其中的 3 份，分子是 3，所以写作 3/8，读作八分之三。",
+        "mistake_hint": "分母是平均分的份数 8，分子是取的份数 3。",
+        "prompt_audio_key": "audio/prompt/g3_s1_math_02_q05.mp3"
+      },
+      {
+        "id": "g3_s1_math_02_q06",
+        "node_id": "g3_s1_math_02",
+        "speak_text": "一盒糖有 6 颗，小明吃了 1 颗，他吃了这盒糖的几分之几？",
+        "speak_lang": "zh-CN",
+        "phonetic": "小提示：6 颗平均分成 6 份",
+        "audio_key": "audio/g3_s1_math_02_q06.mp3",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": false,
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "一盒糖有 6 颗，小明吃了 1 颗，他吃了这盒糖的几分之几？",
+          "options": [
+            "1/6",
+            "1/5",
+            "5/6",
+            "6/1"
+          ],
+          "correct_index": 0
+        },
+        "explanation": "把 6 颗糖看成一个整体，平均分成 6 份，吃了 1 份就是 1/6。分母表示平均分的份数。",
+        "mistake_hint": "平均分成 6 份，吃了 1 份是 1/6，不是 1/5。",
+        "prompt_audio_key": "audio/prompt/g3_s1_math_02_q06.mp3"
+      },
+      {
+        "id": "g3_s1_math_02_q07",
+        "node_id": "g3_s1_math_02",
+        "speak_text": "1/2 和 1/4 比，哪个大？",
+        "speak_lang": "zh-CN",
+        "phonetic": "小提示：分得份数少，每份大",
+        "audio_key": "audio/g3_s1_math_02_q07.mp3",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": false,
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "1/2 和 1/4 比，哪个大？",
+          "options": [
+            "1/2 大",
+            "1/4 大",
+            "一样大",
+            "不能比较"
+          ],
+          "correct_index": 0
+        },
+        "explanation": "把整体平均分成 2 份，每份是 1/2；平均分成 4 份，每份是 1/4。分的份数越少每份越大，所以 1/2 大。",
+        "mistake_hint": "分子都是 1，分母小的分数反而大，所以 1/2 大。",
+        "prompt_audio_key": "audio/prompt/g3_s1_math_02_q07.mp3"
+      },
+      {
+        "id": "g3_s1_math_02_q08",
+        "node_id": "g3_s1_math_02",
+        "speak_text": "把一张纸平均分成 3 份，2 份是这张纸的多少？",
+        "speak_lang": "zh-CN",
+        "phonetic": "小提示：分母 3，分子 2",
+        "audio_key": "audio/g3_s1_math_02_q08.mp3",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": false,
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "把一张纸平均分成 3 份，2 份是这张纸的多少？",
+          "options": [
+            "1/3",
+            "2/3",
+            "3/2",
+            "1/2"
+          ],
+          "correct_index": 1
+        },
+        "explanation": "平均分成 3 份，分母写 3；取其中 2 份，分子写 2，所以是 2/3，读作三分之二。",
+        "mistake_hint": "取 2 份分母 3，写作 2/3，不是 1/3。",
+        "prompt_audio_key": "audio/prompt/g3_s1_math_02_q08.mp3"
+      },
+      {
+        "id": "g3_s1_math_02_q09",
+        "node_id": "g3_s1_math_02",
+        "speak_text": "分数 5/9 读作什么？",
+        "speak_lang": "zh-CN",
+        "phonetic": "小提示：先读分母",
+        "audio_key": "audio/g3_s1_math_02_q09.mp3",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": false,
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "分数 5/9 读作什么？",
+          "options": [
+            "九分之五",
+            "五分之九",
+            "五除九",
+            "五和九"
+          ],
+          "correct_index": 0
+        },
+        "explanation": "分数 5/9 中分母是 9，分子是 5，读作九分之五。读分数时先读分母再读分子。",
+        "mistake_hint": "先读分母 9 再读分子 5，读作九分之五，不是五分之九。",
+        "prompt_audio_key": "audio/prompt/g3_s1_math_02_q09.mp3"
+      },
+      {
+        "id": "g3_s1_math_02_q10",
+        "node_id": "g3_s1_math_02",
+        "speak_text": "八分之三写成数字是多少？",
+        "speak_lang": "zh-CN",
+        "phonetic": "听力提示：八分之三",
+        "audio_key": "audio/g3_s1_math_02_q10.mp3",
+        "audio_only": true,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "payload": {
+          "kind": "listening_choice",
+          "prompt": "听一听，选出答案。",
+          "hint_emoji": "🎧",
+          "options": [
+            "3/8",
+            "8/3",
+            "3/5",
+            "5/8"
+          ],
+          "correct_index": 0
+        },
+        "explanation": "听到“八分之三”，分母是 8，分子是 3，写作 3/8。记窍门：几分之几，分母在后写下面。",
+        "mistake_hint": "八分之三写成 3/8，分母 8 在下面，分子 3 在上面。"
       }
     ]
   }

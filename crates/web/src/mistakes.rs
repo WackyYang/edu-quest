@@ -236,6 +236,7 @@ pub fn build_review_lesson(
         title: title.to_string(),
         subtitle: subtitle.to_string(),
         xp,
+        path_order: None,
         questions,
     })
 }

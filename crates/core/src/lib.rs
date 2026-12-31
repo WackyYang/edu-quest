@@ -142,22 +142,36 @@ mod tests {
                     continue;
                 }
                 math_count += 1;
-                let visual = match &q.payload {
-                    QuestionPayload::MathInput { hint_visual, .. } => hint_visual.as_ref(),
-                    QuestionPayload::MultipleChoice { hint_visual, .. } => hint_visual.as_ref(),
-                    _ => None,
-                };
-                let visual = visual.unwrap_or_else(|| panic!("数学题 {} 缺少 hint_visual", q.id));
-                assert!(!visual.left_emoji.trim().is_empty());
-                if let Some(counts) = visual.pattern_counts() {
-                    assert!(!counts.is_empty());
-                } else {
-                    assert!(visual.left_count > 0 && visual.right_count > 0);
-                    assert!(matches!(visual.op.as_str(), "+" | "-" | "?"));
+                match &q.payload {
+                    QuestionPayload::MathInput { hint_visual, .. }
+                    | QuestionPayload::MultipleChoice { hint_visual, .. } => {
+                        let visual = hint_visual
+                            .as_ref()
+                            .unwrap_or_else(|| panic!("数学题 {} 缺少 hint_visual", q.id));
+                        assert!(!visual.left_emoji.trim().is_empty());
+                        if let Some(counts) = visual.pattern_counts() {
+                            assert!(!counts.is_empty());
+                        } else {
+                            assert!(visual.left_count > 0 && visual.right_count > 0);
+                            assert!(matches!(visual.op.as_str(), "+" | "-" | "?"));
+                        }
+                    }
+                    QuestionPayload::NumberLine {
+                        min, max, answer, ..
+                    } => {
+                        assert!(*min < *max && *min <= *answer && *answer <= *max);
+                    }
+                    QuestionPayload::MakeTen { left, right, .. } => {
+                        assert!((5..=9).contains(left) && (2..=9).contains(right));
+                    }
+                    QuestionPayload::ShapeChoice { svg, .. } => {
+                        assert!(svg.contains("<svg") && svg.contains("</svg>"));
+                    }
+                    other => panic!("数学题 {} 使用了未预期题型 {:?}", q.id, other),
                 }
             }
         }
-        assert_eq!(math_count, 18);
+        assert_eq!(math_count, 19);
     }
 
     #[test]
@@ -310,6 +324,177 @@ mod tests {
     }
 
     #[test]
+    fn math_path_bank_parses_with_new_interactions() {
+        let raw = include_str!("../../../assets/curriculum/math_path.json");
+        let lessons = load_lessons_from_json(raw).expect("math_path.json should parse cleanly");
+        assert_eq!(lessons.len(), 16);
+        assert_eq!(lessons.iter().map(|l| l.questions.len()).sum::<usize>(), 160);
+        assert!(lessons.iter().all(|l| l.subject == Subject::Math));
+        let mut number_line = 0;
+        let mut make_ten = 0;
+        let mut shape_choice = 0;
+        for lesson in &lessons {
+            for q in &lesson.questions {
+                let audio_key = q.audio_key.as_deref().unwrap_or("");
+                assert!(audio_key.starts_with("audio/") && audio_key.ends_with(".mp3"));
+                match &q.payload {
+                    QuestionPayload::NumberLine { answer, min, max, .. } => {
+                        number_line += 1;
+                        assert!(*min < *max && *min <= *answer && *answer <= *max);
+                    }
+                    QuestionPayload::MakeTen { left, right, .. } => {
+                        make_ten += 1;
+                        assert!(10 - left > 0 && 10 - left < *right);
+                    }
+                    QuestionPayload::ShapeChoice { svg, .. } => {
+                        shape_choice += 1;
+                        assert!(svg.contains("<svg") && svg.contains("</svg>"));
+                    }
+                    _ => {}
+                }
+            }
+        }
+        assert_eq!(number_line, 20);
+        assert_eq!(make_ten, 4);
+        assert_eq!(shape_choice, 1);
+        assert_eq!(math_path_interaction_totals(), (23, 8, 9));
+    }
+
+    fn math_path_interaction_totals() -> (usize, usize, usize) {
+        let mut number_line = 0;
+        let mut make_ten = 0;
+        let mut shape_choice = 0;
+        for raw in [
+            include_str!("../../../assets/curriculum/g1_s1.json"),
+            include_str!("../../../assets/curriculum/g1_s2.json"),
+            include_str!("../../../assets/curriculum/g2_s1.json"),
+            include_str!("../../../assets/curriculum/g2_s2.json"),
+            include_str!("../../../assets/curriculum/g3_s1.json"),
+            include_str!("../../../assets/curriculum/g3_s2.json"),
+            include_str!("../../../assets/curriculum/g4_s1.json"),
+            include_str!("../../../assets/curriculum/g4_s2.json"),
+            include_str!("../../../assets/curriculum/g5_s1.json"),
+            include_str!("../../../assets/curriculum/g5_s2.json"),
+            include_str!("../../../assets/curriculum/g6_s1.json"),
+            include_str!("../../../assets/curriculum/g6_s2.json"),
+            include_str!("../../../assets/curriculum/math_path.json"),
+        ] {
+            for lesson in load_lessons_from_json(raw).unwrap() {
+                for q in &lesson.questions {
+                    match q.payload {
+                        QuestionPayload::NumberLine { .. } => number_line += 1,
+                        QuestionPayload::MakeTen { .. } => make_ten += 1,
+                        QuestionPayload::ShapeChoice { .. } => shape_choice += 1,
+                        _ => {}
+                    }
+                }
+            }
+        }
+        (number_line, make_ten, shape_choice)
+    }
+
+    #[test]
+    fn number_line_make_ten_and_shape_choice_engine_checks() {
+        let lesson = Lesson {
+            id: "math_path_99".to_string(),
+            subject: Subject::Math,
+            grade: 1,
+            semester: 1,
+            title: "t".to_string(),
+            subtitle: "t".to_string(),
+            xp: 10,
+            path_order: Some(99),
+            questions: vec![
+                Question {
+                    id: "q_nl".to_string(),
+                    node_id: "math_path_99".to_string(),
+                    speak_text: Some("数轴".to_string()),
+                    speak_lang: "zh-CN".to_string(),
+                    phonetic: Some("提示".to_string()),
+                    audio_key: Some("audio/q_nl.mp3".to_string()),
+                    prompt_audio_key: None,
+                    audio_only: false,
+                    hint_after_answer: true,
+                    play_after_answer: false,
+                    payload: QuestionPayload::NumberLine {
+                        prompt: "点出 13".to_string(),
+                        hint_visual: None,
+                        min: 0,
+                        max: 20,
+                        step: 1,
+                        answer: 13,
+                        start: Some(6),
+                    },
+                    explanation: "从 6 向右跳 7 格落在 13，所以数轴上的答案是 13，可以一格一格数出来。"
+                        .to_string(),
+                    mistake_hint: None,
+                    hanzi: None,
+                    trace_char: None,
+                    skill: Vec::new(),
+                },
+                Question {
+                    id: "q_mt".to_string(),
+                    node_id: "math_path_99".to_string(),
+                    speak_text: Some("8 加 5".to_string()),
+                    speak_lang: "zh-CN".to_string(),
+                    phonetic: Some("提示".to_string()),
+                    audio_key: Some("audio/q_mt.mp3".to_string()),
+                    prompt_audio_key: None,
+                    audio_only: false,
+                    hint_after_answer: true,
+                    play_after_answer: false,
+                    payload: QuestionPayload::MakeTen {
+                        prompt: "移几个凑成 10".to_string(),
+                        left: 8,
+                        right: 5,
+                        emoji: Some("🍎".to_string()),
+                    },
+                    explanation: "8 缺 2 凑成 10，从 5 里移 2 个到左边，10 + 3 = 13，所以移 2 个正好。"
+                        .to_string(),
+                    mistake_hint: None,
+                    hanzi: None,
+                    trace_char: None,
+                    skill: Vec::new(),
+                },
+                Question {
+                    id: "q_sh".to_string(),
+                    node_id: "math_path_99".to_string(),
+                    speak_text: Some("数一数".to_string()),
+                    speak_lang: "zh-CN".to_string(),
+                    phonetic: Some("提示".to_string()),
+                    audio_key: Some("audio/q_sh.mp3".to_string()),
+                    prompt_audio_key: None,
+                    audio_only: false,
+                    hint_after_answer: true,
+                    play_after_answer: false,
+                    payload: QuestionPayload::ShapeChoice {
+                        prompt: "图中有几个三角形？".to_string(),
+                        svg: "<svg></svg>".to_string(),
+                        option_icons: None,
+                        options: vec!["2".into(), "3".into(), "4".into()],
+                        correct_index: 1,
+                    },
+                    explanation: "图中有 3 个三角形，分类逐个点数，不重复也不遗漏，所以正确选项是 3。"
+                        .to_string(),
+                    mistake_hint: None,
+                    hanzi: None,
+                    trace_char: None,
+                    skill: Vec::new(),
+                },
+            ],
+        };
+        let mut session = LessonSession::new(lesson);
+
+        assert_eq!(session.check_answer(&Answer::Math(13)), Some(true));
+        session.advance(true);
+        assert_eq!(session.check_answer(&Answer::Math(13)), Some(false));
+        assert_eq!(session.check_answer(&Answer::Math(2)), Some(true));
+        session.advance(true);
+        assert_eq!(session.check_answer(&Answer::Choice(1)), Some(true));
+        assert_eq!(session.check_answer(&Answer::Choice(0)), Some(false));
+    }
+
+    #[test]
     fn progress_stops_when_all_lessons_completed() {
         let raw = include_str!("../../../assets/curriculum/g1_s1.json");
         let lessons = load_lessons_from_json(raw).unwrap();
@@ -441,6 +626,7 @@ mod tests {
             title: "t".to_string(),
             subtitle: "t".to_string(),
             xp: 10,
+            path_order: None,
             questions: vec![Question {
                 id: "q1".to_string(),
                 node_id: "english_path_p2_01".to_string(),

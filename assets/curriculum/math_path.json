@@ -1,0 +1,4351 @@
+[
+  {
+    "id": "math_path_01",
+    "subject": "math",
+    "grade": 1,
+    "semester": 2,
+    "title": "S1-05 20 以内退位减",
+    "subtitle": "破十法、平十法学退位减",
+    "xp": 25,
+    "path_order": 5,
+    "questions": [
+      {
+        "id": "math_path_01_q01",
+        "node_id": "math_path_01",
+        "speak_text": "15 - 9 = ?",
+        "speak_lang": "zh-CN",
+        "phonetic": "小提示：10 - 9 = 1，1 + 5",
+        "audio_key": "audio/math_path_01_q01.mp3",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": false,
+        "payload": {
+          "kind": "math_input",
+          "prompt": "15 - 9 = ?",
+          "hint_visual": {
+            "leftEmoji": "🍎",
+            "leftCount": 15,
+            "op": "-",
+            "rightEmoji": "🍎",
+            "rightCount": 9
+          },
+          "choices": [
+            5,
+            6,
+            7,
+            8
+          ],
+          "answer": 6
+        },
+        "explanation": "破十法：把 15 拆成 10 和 5，先算 10 − 9 = 1，再算 1 + 5 = 6。记窍门：被减数拆出 10 先减。",
+        "mistake_hint": "15 减 9 等于 6，别忘记把剩下的 5 加回来。",
+        "prompt_audio_key": "audio/prompt/math_path_01_q01.mp3"
+      },
+      {
+        "id": "math_path_01_q02",
+        "node_id": "math_path_01",
+        "speak_text": "12 - 8 = ?",
+        "speak_lang": "zh-CN",
+        "phonetic": "小提示：10 - 8 = 2，2 + 2",
+        "audio_key": "audio/math_path_01_q02.mp3",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": false,
+        "payload": {
+          "kind": "math_input",
+          "prompt": "12 - 8 = ?",
+          "hint_visual": {
+            "leftEmoji": "🍎",
+            "leftCount": 12,
+            "op": "-",
+            "rightEmoji": "🍎",
+            "rightCount": 8
+          },
+          "choices": [
+            3,
+            4,
+            5,
+            6
+          ],
+          "answer": 4
+        },
+        "explanation": "破十法：12 拆成 10 和 2，10 − 8 = 2，再算 2 + 2 = 4。记窍门：先用 10 减，剩下的再加回来。",
+        "mistake_hint": "10 − 8 = 2 之后还要加个位上的 2，得 4。",
+        "prompt_audio_key": "audio/prompt/math_path_01_q02.mp3"
+      },
+      {
+        "id": "math_path_01_q03",
+        "node_id": "math_path_01",
+        "speak_text": "17 - 9 = ?",
+        "speak_lang": "zh-CN",
+        "phonetic": "小提示：10 - 9 = 1，1 + 7",
+        "audio_key": "audio/math_path_01_q03.mp3",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": false,
+        "payload": {
+          "kind": "math_input",
+          "prompt": "17 - 9 = ?",
+          "hint_visual": {
+            "leftEmoji": "🍎",
+            "leftCount": 17,
+            "op": "-",
+            "rightEmoji": "🍎",
+            "rightCount": 9
+          },
+          "choices": [
+            7,
+            8,
+            9,
+            10
+          ],
+          "answer": 8
+        },
+        "explanation": "把 17 拆成 10 和 7，先算 10 − 9 = 1，再算 1 + 7 = 8。记窍门：破十法把十几拆成十和几。",
+        "mistake_hint": "17 − 9 等于 8，不是 7，加回个位上的 7 才是答案。",
+        "prompt_audio_key": "audio/prompt/math_path_01_q03.mp3"
+      },
+      {
+        "id": "math_path_01_q04",
+        "node_id": "math_path_01",
+        "speak_text": "计算 13 - 7 时，把 13 拆成 10 和 3，先算哪一步？",
+        "speak_lang": "zh-CN",
+        "phonetic": "小提示：先用 10 减 7",
+        "audio_key": "audio/math_path_01_q04.mp3",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": false,
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "计算 13 - 7 时，把 13 拆成 10 和 3，先算哪一步？",
+          "options": [
+            "10 - 7 = 3",
+            "7 - 3 = 4",
+            "10 + 7 = 17",
+            "13 - 3 = 10"
+          ],
+          "correct_index": 0
+        },
+        "explanation": "破十法先用 10 减：10 − 7 = 3，再算 3 + 3 = 6，所以 13 − 7 = 6。记窍门：先拆十再相加。",
+        "mistake_hint": "破十法第一步是用 10 去减，不是用个位去减。",
+        "prompt_audio_key": "audio/prompt/math_path_01_q04.mp3"
+      },
+      {
+        "id": "math_path_01_q05",
+        "node_id": "math_path_01",
+        "speak_text": "16 - 8 = ?",
+        "speak_lang": "zh-CN",
+        "phonetic": "小提示：10 - 8 = 2，2 + 6",
+        "audio_key": "audio/math_path_01_q05.mp3",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": false,
+        "payload": {
+          "kind": "math_input",
+          "prompt": "16 - 8 = ?",
+          "hint_visual": {
+            "leftEmoji": "🍎",
+            "leftCount": 16,
+            "op": "-",
+            "rightEmoji": "🍎",
+            "rightCount": 8
+          },
+          "choices": [
+            6,
+            7,
+            8,
+            9
+          ],
+          "answer": 8
+        },
+        "explanation": "16 拆成 10 和 6：10 − 8 = 2，2 + 6 = 8。记窍门：十几减 8，先想 10 − 8 = 2，再加个位。",
+        "mistake_hint": "10 − 8 = 2，再加 6 得 8，别写成 6。",
+        "prompt_audio_key": "audio/prompt/math_path_01_q05.mp3"
+      },
+      {
+        "id": "math_path_01_q06",
+        "node_id": "math_path_01",
+        "speak_text": "平十法算 15 - 8：先算 15 - 5 = 10，再算 10 - 3 = 7。这把 8 分成了哪两个数？",
+        "speak_lang": "zh-CN",
+        "phonetic": "小提示：15 减到 10 要用 5",
+        "audio_key": "audio/math_path_01_q06.mp3",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": false,
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "平十法算 15 - 8：先算 15 - 5 = 10，再算 10 - 3 = 7。这把 8 分成了哪两个数？",
+          "options": [
+            "5 和 3",
+            "4 和 4",
+            "6 和 2",
+            "5 和 4"
+          ],
+          "correct_index": 0
+        },
+        "explanation": "15 的个位是 5，先从 8 里拿出 5 减成 10，剩下的 3 再减：10 − 3 = 7。所以 8 分成 5 和 3。",
+        "mistake_hint": "平十法先减到整十数 10，所以第一步拿掉 5，不是 4。",
+        "prompt_audio_key": "audio/prompt/math_path_01_q06.mp3"
+      },
+      {
+        "id": "math_path_01_q07",
+        "node_id": "math_path_01",
+        "speak_text": "14 - 6 = ?",
+        "speak_lang": "zh-CN",
+        "phonetic": "小提示：10 - 6 = 4，4 + 4",
+        "audio_key": "audio/math_path_01_q07.mp3",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": false,
+        "payload": {
+          "kind": "math_input",
+          "prompt": "14 - 6 = ?",
+          "hint_visual": {
+            "leftEmoji": "🍎",
+            "leftCount": 14,
+            "op": "-",
+            "rightEmoji": "🍎",
+            "rightCount": 6
+          },
+          "choices": [
+            6,
+            7,
+            8,
+            9
+          ],
+          "answer": 8
+        },
+        "explanation": "14 拆成 10 和 4：10 − 6 = 4，4 + 4 = 8。记窍门：破十法先减 10，再加回个位数。",
+        "mistake_hint": "14 − 6 等于 8，两个 4 合起来才是 8。",
+        "prompt_audio_key": "audio/prompt/math_path_01_q07.mp3"
+      },
+      {
+        "id": "math_path_01_q08",
+        "node_id": "math_path_01",
+        "speak_text": "在数轴上从 13 往回跳 5 格，落在哪里？",
+        "speak_lang": "zh-CN",
+        "phonetic": "小提示：13 - 5",
+        "audio_key": "audio/math_path_01_q08.mp3",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": false,
+        "payload": {
+          "kind": "number_line",
+          "prompt": "在数轴上从 13 往回跳 5 格，落在哪里？",
+          "min": 5,
+          "max": 15,
+          "step": 1,
+          "answer": 8,
+          "start": 13
+        },
+        "explanation": "从 13 往左一格一格数 5 下：12、11、10、9、8，所以落在 8。记窍门：向左跳几格就减几。",
+        "mistake_hint": "向左跳是变小，从 13 往左数 5 格才到 8。",
+        "prompt_audio_key": "audio/prompt/math_path_01_q08.mp3"
+      },
+      {
+        "id": "math_path_01_q09",
+        "node_id": "math_path_01",
+        "speak_text": "下面哪道算式的结果是 7？",
+        "speak_lang": "zh-CN",
+        "phonetic": "小提示：逐个算一算",
+        "audio_key": "audio/math_path_01_q09.mp3",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": false,
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "下面哪道算式的结果是 7？",
+          "options": [
+            "15 - 7",
+            "16 - 9",
+            "13 - 5",
+            "12 - 4"
+          ],
+          "correct_index": 1
+        },
+        "explanation": "15 − 7 = 8，16 − 9 = 7，13 − 5 = 8，12 − 4 = 8，所以答案是 16 − 9。记窍门：逐个算，别凭感觉。",
+        "mistake_hint": "15 − 7 和 16 − 9 很像，要仔细算：16 − 9 = 7。",
+        "prompt_audio_key": "audio/prompt/math_path_01_q09.mp3"
+      },
+      {
+        "id": "math_path_01_q10",
+        "node_id": "math_path_01",
+        "speak_text": "18 - 9 = ?",
+        "speak_lang": "zh-CN",
+        "phonetic": "小提示：10 - 9 = 1，1 + 8",
+        "audio_key": "audio/math_path_01_q10.mp3",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": false,
+        "payload": {
+          "kind": "math_input",
+          "prompt": "18 - 9 = ?",
+          "hint_visual": {
+            "leftEmoji": "🍎",
+            "leftCount": 18,
+            "op": "-",
+            "rightEmoji": "🍎",
+            "rightCount": 9
+          },
+          "choices": [
+            7,
+            8,
+            9,
+            10
+          ],
+          "answer": 9
+        },
+        "explanation": "18 拆成 10 和 8：10 − 9 = 1，1 + 8 = 9。记窍门：十几减 9，得数正好比被减数的个位多 1。",
+        "mistake_hint": "18 − 9 等于 9，别写成 8 或 10。",
+        "prompt_audio_key": "audio/prompt/math_path_01_q10.mp3"
+      }
+    ]
+  },
+  {
+    "id": "math_path_02",
+    "subject": "math",
+    "grade": 1,
+    "semester": 2,
+    "title": "S1-06 20 以内加减混合与应用",
+    "subtitle": "连加连减与解决问题",
+    "xp": 25,
+    "path_order": 6,
+    "questions": [
+      {
+        "id": "math_path_02_q01",
+        "node_id": "math_path_02",
+        "speak_text": "8 + 5 - 3 = ?",
+        "speak_lang": "zh-CN",
+        "phonetic": "小提示：先 8 + 5 = 13",
+        "audio_key": "audio/math_path_02_q01.mp3",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": false,
+        "payload": {
+          "kind": "math_input",
+          "prompt": "8 + 5 - 3 = ?",
+          "hint_visual": {
+            "leftEmoji": "⭐",
+            "leftCount": 8,
+            "op": "+",
+            "rightEmoji": "⭐",
+            "rightCount": 5
+          },
+          "choices": [
+            9,
+            10,
+            11,
+            12
+          ],
+          "answer": 10
+        },
+        "explanation": "先算 8 + 5 = 13，再算 13 − 3 = 10。加减混合算式中，从左往右依次计算。记窍门：一步一步来。",
+        "mistake_hint": "不能先算 5 − 3，要从左往右按顺序算。",
+        "prompt_audio_key": "audio/prompt/math_path_02_q01.mp3"
+      },
+      {
+        "id": "math_path_02_q02",
+        "node_id": "math_path_02",
+        "speak_text": "13 - 6 + 4 = ?",
+        "speak_lang": "zh-CN",
+        "phonetic": "小提示：先 13 - 6 = 7",
+        "audio_key": "audio/math_path_02_q02.mp3",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": false,
+        "payload": {
+          "kind": "math_input",
+          "prompt": "13 - 6 + 4 = ?",
+          "hint_visual": {
+            "leftEmoji": "⭐",
+            "leftCount": 13,
+            "op": "-",
+            "rightEmoji": "⭐",
+            "rightCount": 6
+          },
+          "choices": [
+            9,
+            10,
+            11,
+            12
+          ],
+          "answer": 11
+        },
+        "explanation": "先算 13 − 6 = 7，再算 7 + 4 = 11。记窍门：加减混合从左往右一步步算，不用怕。",
+        "mistake_hint": "要先减再算加，顺序反了结果就错了。",
+        "prompt_audio_key": "audio/prompt/math_path_02_q02.mp3"
+      },
+      {
+        "id": "math_path_02_q03",
+        "node_id": "math_path_02",
+        "speak_text": "小明有 9 支铅笔，又买了 4 支，送给同学 2 支，现在有几支？",
+        "speak_lang": "zh-CN",
+        "phonetic": "小提示：9 + 4 - 2",
+        "audio_key": "audio/math_path_02_q03.mp3",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": false,
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "小明有 9 支铅笔，又买了 4 支，送给同学 2 支，现在有几支？",
+          "options": [
+            "9 支",
+            "10 支",
+            "11 支",
+            "12 支"
+          ],
+          "correct_index": 2
+        },
+        "explanation": "先加后减：9 + 4 = 13，13 − 2 = 11，所以现在有 11 支铅笔。记窍门：先找一共有多少再减。",
+        "mistake_hint": "要先算又买来的 4 支，再减去送走的 2 支。",
+        "prompt_audio_key": "audio/prompt/math_path_02_q03.mp3"
+      },
+      {
+        "id": "math_path_02_q04",
+        "node_id": "math_path_02",
+        "speak_text": "停车场原来有 12 辆车，开走 5 辆，又开来 4 辆，现在有几辆？",
+        "speak_lang": "zh-CN",
+        "phonetic": "小提示：12 - 5 + 4",
+        "audio_key": "audio/math_path_02_q04.mp3",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": false,
+        "payload": {
+          "kind": "math_input",
+          "prompt": "停车场原来有 12 辆车，开走 5 辆，又开来 4 辆，现在有几辆？",
+          "hint_visual": {
+            "leftEmoji": "🚗",
+            "leftCount": 12,
+            "op": "-",
+            "rightEmoji": "🚗",
+            "rightCount": 5
+          },
+          "choices": [
+            9,
+            10,
+            11,
+            12
+          ],
+          "answer": 11
+        },
+        "explanation": "12 − 5 = 7，7 + 4 = 11，所以现在有 11 辆车。记窍门：按事情发生的顺序列式。",
+        "mistake_hint": "开走要用减，开来要用加，别把加减弄混。",
+        "prompt_audio_key": "audio/prompt/math_path_02_q04.mp3"
+      },
+      {
+        "id": "math_path_02_q05",
+        "node_id": "math_path_02",
+        "speak_text": "妈妈买了 15 个鸡蛋，早上用了 6 个，中午用了 4 个，还剩几个？",
+        "speak_lang": "zh-CN",
+        "phonetic": "小提示：15 - 6 - 4",
+        "audio_key": "audio/math_path_02_q05.mp3",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": false,
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "妈妈买了 15 个鸡蛋，早上用了 6 个，中午用了 4 个，还剩几个？",
+          "options": [
+            "4 个",
+            "5 个",
+            "6 个",
+            "7 个"
+          ],
+          "correct_index": 1
+        },
+        "explanation": "15 − 6 = 9，9 − 4 = 5，所以还剩 5 个鸡蛋。也可以先算一共用了 6 + 4 = 10 个，15 − 10 = 5 个。",
+        "mistake_hint": "两次都要用减，也可以先算一共用掉 10 个。",
+        "prompt_audio_key": "audio/prompt/math_path_02_q05.mp3"
+      },
+      {
+        "id": "math_path_02_q06",
+        "node_id": "math_path_02",
+        "speak_text": "8 + 6：从右边移几个到左边，能凑成 10？",
+        "speak_lang": "zh-CN",
+        "phonetic": "小提示：8 缺几凑十",
+        "audio_key": "audio/math_path_02_q06.mp3",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": false,
+        "payload": {
+          "kind": "make_ten",
+          "prompt": "8 + 6：从右边移几个到左边，能凑成 10？",
+          "left": 8,
+          "right": 6,
+          "emoji": "🍎"
+        },
+        "explanation": "8 缺 2 凑成 10，从 6 里移 2 个到左边，右边剩 4 个，10 + 4 = 14。记窍门：见 8 想 2。",
+        "mistake_hint": "8 要添 2 才凑成 10，只需移 2 个。",
+        "prompt_audio_key": "audio/prompt/math_path_02_q06.mp3"
+      },
+      {
+        "id": "math_path_02_q07",
+        "node_id": "math_path_02",
+        "speak_text": "9 + 8：从右边移几个到左边，能凑成 10？",
+        "speak_lang": "zh-CN",
+        "phonetic": "小提示：9 缺几凑十",
+        "audio_key": "audio/math_path_02_q07.mp3",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": false,
+        "payload": {
+          "kind": "make_ten",
+          "prompt": "9 + 8：从右边移几个到左边，能凑成 10？",
+          "left": 9,
+          "right": 8,
+          "emoji": "🍊"
+        },
+        "explanation": "9 缺 1 凑成 10，从 8 里移 1 个到左边，右边剩 7 个，10 + 7 = 17。记窍门：见 9 想 1。",
+        "mistake_hint": "9 只差 1 就是 10，移 1 个就够啦。",
+        "prompt_audio_key": "audio/prompt/math_path_02_q07.mp3"
+      },
+      {
+        "id": "math_path_02_q08",
+        "node_id": "math_path_02",
+        "speak_text": "一（1）班有 8 个男生和 9 个女生，一共有多少人？",
+        "speak_lang": "zh-CN",
+        "phonetic": "小提示：8 + 9",
+        "audio_key": "audio/math_path_02_q08.mp3",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": false,
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "一（1）班有 8 个男生和 9 个女生，一共有多少人？",
+          "options": [
+            "15 人",
+            "16 人",
+            "17 人",
+            "18 人"
+          ],
+          "correct_index": 2
+        },
+        "explanation": "男生 8 人，女生 9 人，求一共用加法：8 + 9 = 17（人）。记窍门：求总数把两部分合起来。",
+        "mistake_hint": "8 + 9 可以把 9 拆成 2 和 7 凑十：10 + 7 = 17。",
+        "prompt_audio_key": "audio/prompt/math_path_02_q08.mp3"
+      },
+      {
+        "id": "math_path_02_q09",
+        "node_id": "math_path_02",
+        "speak_text": "数轴上从 7 向右跳 6 格，落在哪里？",
+        "speak_lang": "zh-CN",
+        "phonetic": "小提示：7 + 6",
+        "audio_key": "audio/math_path_02_q09.mp3",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": false,
+        "payload": {
+          "kind": "number_line",
+          "prompt": "数轴上从 7 向右跳 6 格，落在哪里？",
+          "min": 0,
+          "max": 20,
+          "step": 1,
+          "answer": 13,
+          "start": 7
+        },
+        "explanation": "从 7 向右跳 6 格：8、9、10、11、12、13，所以落在 13。记窍门：向右跳几格就加几。",
+        "mistake_hint": "向右跳是变大，数满 6 格落在 13。",
+        "prompt_audio_key": "audio/prompt/math_path_02_q09.mp3"
+      },
+      {
+        "id": "math_path_02_q10",
+        "node_id": "math_path_02",
+        "speak_text": "14 - 8 - 2 = ?",
+        "speak_lang": "zh-CN",
+        "phonetic": "小提示：14 - 8 = 6，6 - 2",
+        "audio_key": "audio/math_path_02_q10.mp3",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": false,
+        "payload": {
+          "kind": "math_input",
+          "prompt": "14 - 8 - 2 = ?",
+          "hint_visual": {
+            "leftEmoji": "⭐",
+            "leftCount": 14,
+            "op": "-",
+            "rightEmoji": "⭐",
+            "rightCount": 8
+          },
+          "choices": [
+            3,
+            4,
+            5,
+            6
+          ],
+          "answer": 4
+        },
+        "explanation": "从左往右算：14 − 8 = 6，再算 6 − 2 = 4。记窍门：连减可以一步一步减，也可以先算一共减了多少。",
+        "mistake_hint": "先减 8 得 6，再减 2 得 4，别只减了一次。",
+        "prompt_audio_key": "audio/prompt/math_path_02_q10.mp3"
+      }
+    ]
+  },
+  {
+    "id": "math_path_03",
+    "subject": "math",
+    "grade": 1,
+    "semester": 2,
+    "title": "S1-07 数轴跳一跳（20 以内）",
+    "subtitle": "在数轴上点出落点",
+    "xp": 25,
+    "path_order": 7,
+    "questions": [
+      {
+        "id": "math_path_03_q01",
+        "node_id": "math_path_03",
+        "speak_text": "在数轴上从 3 向右跳 4 格，点出落点。",
+        "speak_lang": "zh-CN",
+        "phonetic": "小提示：3 + 4",
+        "audio_key": "audio/math_path_03_q01.mp3",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": false,
+        "payload": {
+          "kind": "number_line",
+          "prompt": "在数轴上从 3 向右跳 4 格，点出落点。",
+          "min": 0,
+          "max": 10,
+          "step": 1,
+          "answer": 7,
+          "start": 3
+        },
+        "explanation": "从 3 开始向右跳 4 格：4、5、6、7，所以落在 7。记窍门：向右跳几格就加几。",
+        "mistake_hint": "向右跳 4 格，落在 3 + 4 = 7，不是 6。",
+        "prompt_audio_key": "audio/prompt/math_path_03_q01.mp3"
+      },
+      {
+        "id": "math_path_03_q02",
+        "node_id": "math_path_03",
+        "speak_text": "在数轴上，10 左边 3 格是几？点出来。",
+        "speak_lang": "zh-CN",
+        "phonetic": "小提示：10 - 3",
+        "audio_key": "audio/math_path_03_q02.mp3",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": false,
+        "payload": {
+          "kind": "number_line",
+          "prompt": "在数轴上，10 左边 3 格是几？点出来。",
+          "min": 0,
+          "max": 10,
+          "step": 1,
+          "answer": 7,
+          "start": 10
+        },
+        "explanation": "从 10 往左数 3 格：9、8、7，所以是 7。记窍门：向左跳几格就减几，也可以想 10 − 3 = 7。",
+        "mistake_hint": "向左是变小，数满 3 格落在 7。",
+        "prompt_audio_key": "audio/prompt/math_path_03_q02.mp3"
+      },
+      {
+        "id": "math_path_03_q03",
+        "node_id": "math_path_03",
+        "speak_text": "数轴上 12 和 15 之间，14 在哪里？点出来。",
+        "speak_lang": "zh-CN",
+        "phonetic": "小提示：12 右边两格",
+        "audio_key": "audio/math_path_03_q03.mp3",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": false,
+        "payload": {
+          "kind": "number_line",
+          "prompt": "数轴上 12 和 15 之间，14 在哪里？点出来。",
+          "min": 10,
+          "max": 20,
+          "step": 1,
+          "answer": 14
+        },
+        "explanation": "12 和 15 中间有 13 和 14：从 12 往右数两格是 14。记窍门：在数轴上找数，按顺序数一数。",
+        "mistake_hint": "13 和 14 都在中间，14 在 13 右边一格。",
+        "prompt_audio_key": "audio/prompt/math_path_03_q03.mp3"
+      },
+      {
+        "id": "math_path_03_q04",
+        "node_id": "math_path_03",
+        "speak_text": "从 0 出发，每次跳 2，跳 4 次后落在哪里？",
+        "speak_lang": "zh-CN",
+        "phonetic": "小提示：2 + 2 + 2 + 2",
+        "audio_key": "audio/math_path_03_q04.mp3",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": false,
+        "payload": {
+          "kind": "number_line",
+          "prompt": "从 0 出发，每次跳 2，跳 4 次后落在哪里？",
+          "min": 0,
+          "max": 10,
+          "step": 1,
+          "answer": 8,
+          "start": 0
+        },
+        "explanation": "每次跳 2，跳 4 次就是跳了 4 个 2：2、4、6、8，所以落在 8。记窍门：每次跳 2 就加 2。",
+        "mistake_hint": "跳 4 次是 4 × 2 = 8，不是 4 × 4。",
+        "prompt_audio_key": "audio/prompt/math_path_03_q04.mp3"
+      },
+      {
+        "id": "math_path_03_q05",
+        "node_id": "math_path_03",
+        "speak_text": "从 16 往左跳 5 格，落在哪里？",
+        "speak_lang": "zh-CN",
+        "phonetic": "小提示：16 - 5",
+        "audio_key": "audio/math_path_03_q05.mp3",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": false,
+        "payload": {
+          "kind": "number_line",
+          "prompt": "从 16 往左跳 5 格，落在哪里？",
+          "min": 10,
+          "max": 20,
+          "step": 1,
+          "answer": 11,
+          "start": 16
+        },
+        "explanation": "从 16 往左数 5 格：15、14、13、12、11，所以落在 11。记窍门：往左跳就是减。",
+        "mistake_hint": "往左跳 5 格是 16 − 5 = 11，别数成 12。",
+        "prompt_audio_key": "audio/prompt/math_path_03_q05.mp3"
+      },
+      {
+        "id": "math_path_03_q06",
+        "node_id": "math_path_03",
+        "speak_text": "6 + 7 等于几？在数轴上从 6 向右数 7 格点出来。",
+        "speak_lang": "zh-CN",
+        "phonetic": "小提示：6 + 7",
+        "audio_key": "audio/math_path_03_q06.mp3",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": false,
+        "payload": {
+          "kind": "number_line",
+          "prompt": "6 + 7 等于几？在数轴上从 6 向右数 7 格点出来。",
+          "min": 0,
+          "max": 20,
+          "step": 1,
+          "answer": 13,
+          "start": 6
+        },
+        "explanation": "从 6 向右数 7 格：7、8、9、10、11、12、13，所以 6 + 7 = 13。记窍门：加法可以在数轴上向右跳。",
+        "mistake_hint": "从 6 向右数 7 格落在 13，别数成 12。",
+        "prompt_audio_key": "audio/prompt/math_path_03_q06.mp3"
+      },
+      {
+        "id": "math_path_03_q07",
+        "node_id": "math_path_03",
+        "speak_text": "15 - 8 等于几？在数轴上从 15 往左数 8 格点出来。",
+        "speak_lang": "zh-CN",
+        "phonetic": "小提示：15 - 8",
+        "audio_key": "audio/math_path_03_q07.mp3",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": false,
+        "payload": {
+          "kind": "number_line",
+          "prompt": "15 - 8 等于几？在数轴上从 15 往左数 8 格点出来。",
+          "min": 0,
+          "max": 20,
+          "step": 1,
+          "answer": 7,
+          "start": 15
+        },
+        "explanation": "从 15 往左数 8 格：14、13、12、11、10、9、8、7，所以 15 − 8 = 7。记窍门：减法可以在数轴上向左跳。",
+        "mistake_hint": "往左数 8 格落在 7，要数满 8 下。",
+        "prompt_audio_key": "audio/prompt/math_path_03_q07.mp3"
+      },
+      {
+        "id": "math_path_03_q08",
+        "node_id": "math_path_03",
+        "speak_text": "下面哪道算式可以用数轴上“从 9 往右跳 4 格”表示？",
+        "speak_lang": "zh-CN",
+        "phonetic": "小提示：向右跳是加",
+        "audio_key": "audio/math_path_03_q08.mp3",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": false,
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "下面哪道算式可以用数轴上“从 9 往右跳 4 格”表示？",
+          "options": [
+            "9 + 4",
+            "9 - 4",
+            "4 - 9",
+            "9 + 9"
+          ],
+          "correct_index": 0
+        },
+        "explanation": "在数轴上往右跳表示加法，从 9 往右跳 4 格就是 9 + 4 = 13。记窍门：右跳加，左跳减。",
+        "mistake_hint": "往右跳是变大，用加法，不是减法。",
+        "prompt_audio_key": "audio/prompt/math_path_03_q08.mp3"
+      },
+      {
+        "id": "math_path_03_q09",
+        "node_id": "math_path_03",
+        "speak_text": "一辆车从第 5 格向右开 3 格，又向右开 2 格，停在哪里？",
+        "speak_lang": "zh-CN",
+        "phonetic": "小提示：5 + 3 + 2",
+        "audio_key": "audio/math_path_03_q09.mp3",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": false,
+        "payload": {
+          "kind": "number_line",
+          "prompt": "一辆车从第 5 格向右开 3 格，又向右开 2 格，停在哪里？",
+          "min": 0,
+          "max": 15,
+          "step": 1,
+          "answer": 10,
+          "start": 5
+        },
+        "explanation": "先向右 3 格到 8，再向右 2 格到 10，所以停在 10。记窍门：向右开两次，就把两次都加起来。",
+        "mistake_hint": "走了两段要加起来：5 + 3 + 2 = 10。",
+        "prompt_audio_key": "audio/prompt/math_path_03_q09.mp3"
+      },
+      {
+        "id": "math_path_03_q10",
+        "node_id": "math_path_03",
+        "speak_text": "在数轴上，比 18 少 6 的数是几？点出来。",
+        "speak_lang": "zh-CN",
+        "phonetic": "小提示：18 - 6",
+        "audio_key": "audio/math_path_03_q10.mp3",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": false,
+        "payload": {
+          "kind": "number_line",
+          "prompt": "在数轴上，比 18 少 6 的数是几？点出来。",
+          "min": 5,
+          "max": 20,
+          "step": 1,
+          "answer": 12
+        },
+        "explanation": "比 18 少 6，从 18 往左数 6 格：17、16、15、14、13、12，所以是 12。记窍门：少 6 就减 6。",
+        "mistake_hint": "从 18 往左数 6 格落在 12，不是 13。",
+        "prompt_audio_key": "audio/prompt/math_path_03_q10.mp3"
+      }
+    ]
+  },
+  {
+    "id": "math_path_04",
+    "subject": "math",
+    "grade": 1,
+    "semester": 2,
+    "title": "S1-08 S1 小挑战",
+    "subtitle": "20 以内加减综合闯关",
+    "xp": 25,
+    "path_order": 8,
+    "questions": [
+      {
+        "id": "math_path_04_q01",
+        "node_id": "math_path_04",
+        "speak_text": "7 + 8 = ?",
+        "speak_lang": "zh-CN",
+        "phonetic": "小提示：7 + 3 = 10，10 + 5",
+        "audio_key": "audio/math_path_04_q01.mp3",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": false,
+        "payload": {
+          "kind": "math_input",
+          "prompt": "7 + 8 = ?",
+          "hint_visual": {
+            "leftEmoji": "🍊",
+            "leftCount": 7,
+            "op": "+",
+            "rightEmoji": "🍊",
+            "rightCount": 8
+          },
+          "choices": [
+            13,
+            14,
+            15,
+            16
+          ],
+          "answer": 15
+        },
+        "explanation": "把 8 拆成 3 和 5：7 + 3 = 10，10 + 5 = 15，所以 7 + 8 = 15。记窍门：凑十法先凑整十。",
+        "mistake_hint": "7 缺 3 凑十，别把 8 拆错。",
+        "prompt_audio_key": "audio/prompt/math_path_04_q01.mp3"
+      },
+      {
+        "id": "math_path_04_q02",
+        "node_id": "math_path_04",
+        "speak_text": "16 - 9 = ?",
+        "speak_lang": "zh-CN",
+        "phonetic": "小提示：10 - 9 = 1，1 + 6",
+        "audio_key": "audio/math_path_04_q02.mp3",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": false,
+        "payload": {
+          "kind": "math_input",
+          "prompt": "16 - 9 = ?",
+          "hint_visual": {
+            "leftEmoji": "🍎",
+            "leftCount": 16,
+            "op": "-",
+            "rightEmoji": "🍎",
+            "rightCount": 9
+          },
+          "choices": [
+            6,
+            7,
+            8,
+            9
+          ],
+          "answer": 7
+        },
+        "explanation": "16 拆成 10 和 6：10 − 9 = 1，1 + 6 = 7，所以 16 − 9 = 7。记窍门：破十法先减十再相加。",
+        "mistake_hint": "10 − 9 = 1，加上个位的 6 得 7。",
+        "prompt_audio_key": "audio/prompt/math_path_04_q02.mp3"
+      },
+      {
+        "id": "math_path_04_q03",
+        "node_id": "math_path_04",
+        "speak_text": "9 + 5：从右边移几个到左边，能凑成 10？",
+        "speak_lang": "zh-CN",
+        "phonetic": "小提示：9 缺几凑十",
+        "audio_key": "audio/math_path_04_q03.mp3",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": false,
+        "payload": {
+          "kind": "make_ten",
+          "prompt": "9 + 5：从右边移几个到左边，能凑成 10？",
+          "left": 9,
+          "right": 5,
+          "emoji": "🍎"
+        },
+        "explanation": "9 缺 1 凑成 10，从 5 里移 1 个到左边，右边剩 4 个，10 + 4 = 14。",
+        "mistake_hint": "9 只差 1 就凑成 10，移 1 个就够。",
+        "prompt_audio_key": "audio/prompt/math_path_04_q03.mp3"
+      },
+      {
+        "id": "math_path_04_q04",
+        "node_id": "math_path_04",
+        "speak_text": "8 + 9：从右边移几个到左边，能凑成 10？",
+        "speak_lang": "zh-CN",
+        "phonetic": "小提示：8 缺几凑十",
+        "audio_key": "audio/math_path_04_q04.mp3",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": false,
+        "payload": {
+          "kind": "make_ten",
+          "prompt": "8 + 9：从右边移几个到左边，能凑成 10？",
+          "left": 8,
+          "right": 9,
+          "emoji": "🍊"
+        },
+        "explanation": "8 缺 2 凑成 10，从 9 里移 2 个到左边，右边剩 7 个，10 + 7 = 17。",
+        "mistake_hint": "8 要添 2 凑成 10，移 2 个就够。",
+        "prompt_audio_key": "audio/prompt/math_path_04_q04.mp3"
+      },
+      {
+        "id": "math_path_04_q05",
+        "node_id": "math_path_04",
+        "speak_text": "下面算式中得数最大的是哪个？",
+        "speak_lang": "zh-CN",
+        "phonetic": "小提示：逐个算一算",
+        "audio_key": "audio/math_path_04_q05.mp3",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": false,
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "下面算式中得数最大的是哪个？",
+          "options": [
+            "7 + 5",
+            "8 + 4",
+            "9 + 6",
+            "6 + 7"
+          ],
+          "correct_index": 2
+        },
+        "explanation": "7 + 5 = 12，8 + 4 = 12，9 + 6 = 15，6 + 7 = 13，所以得数最大的是 9 + 6。记窍门：逐个算出结果再比较。",
+        "mistake_hint": "要每个都算一遍，9 + 6 = 15 才是最大的。",
+        "prompt_audio_key": "audio/prompt/math_path_04_q05.mp3"
+      },
+      {
+        "id": "math_path_04_q06",
+        "node_id": "math_path_04",
+        "speak_text": "小红有 13 颗糖，吃了 5 颗，又得到 4 颗，现在有几颗？",
+        "speak_lang": "zh-CN",
+        "phonetic": "小提示：13 - 5 + 4",
+        "audio_key": "audio/math_path_04_q06.mp3",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": false,
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "小红有 13 颗糖，吃了 5 颗，又得到 4 颗，现在有几颗？",
+          "options": [
+            "10 颗",
+            "11 颗",
+            "12 颗",
+            "13 颗"
+          ],
+          "correct_index": 2
+        },
+        "explanation": "13 − 5 = 8，8 + 4 = 12，所以现在有 12 颗糖。记窍门：先减后加，按顺序算。",
+        "mistake_hint": "先去掉吃掉的 5 颗，再加新得到的 4 颗。",
+        "prompt_audio_key": "audio/prompt/math_path_04_q06.mp3"
+      },
+      {
+        "id": "math_path_04_q07",
+        "node_id": "math_path_04",
+        "speak_text": "从 0 出发，每次跳 5，跳 3 次后落在哪里？",
+        "speak_lang": "zh-CN",
+        "phonetic": "小提示：5 + 5 + 5",
+        "audio_key": "audio/math_path_04_q07.mp3",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": false,
+        "payload": {
+          "kind": "number_line",
+          "prompt": "从 0 出发，每次跳 5，跳 3 次后落在哪里？",
+          "min": 0,
+          "max": 20,
+          "step": 1,
+          "answer": 15,
+          "start": 0
+        },
+        "explanation": "每次跳 5，跳 3 次就是 5 + 5 + 5 = 15，所以落在 15。记窍门：每次跳 5，3 次跳 15。",
+        "mistake_hint": "跳 3 次是 3 个 5 相加，不是 5 × 3 的倍数看错了。",
+        "prompt_audio_key": "audio/prompt/math_path_04_q07.mp3"
+      },
+      {
+        "id": "math_path_04_q08",
+        "node_id": "math_path_04",
+        "speak_text": "12 - 4 - 3 = ?",
+        "speak_lang": "zh-CN",
+        "phonetic": "小提示：12 - 4 = 8，8 - 3",
+        "audio_key": "audio/math_path_04_q08.mp3",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": false,
+        "payload": {
+          "kind": "math_input",
+          "prompt": "12 - 4 - 3 = ?",
+          "hint_visual": {
+            "leftEmoji": "⭐",
+            "leftCount": 12,
+            "op": "-",
+            "rightEmoji": "⭐",
+            "rightCount": 4
+          },
+          "choices": [
+            3,
+            4,
+            5,
+            6
+          ],
+          "answer": 5
+        },
+        "explanation": "从左往右算：12 − 4 = 8，8 − 3 = 5。记窍门：连减可以一步步算，也可以先算 4 + 3 = 7，12 − 7 = 5。",
+        "mistake_hint": "减两次要把两段都减掉，结果是 5。",
+        "prompt_audio_key": "audio/prompt/math_path_04_q08.mp3"
+      },
+      {
+        "id": "math_path_04_q09",
+        "node_id": "math_path_04",
+        "speak_text": "小猴摘了 8 个桃，小兔摘了 9 个，一共摘了几个？",
+        "speak_lang": "zh-CN",
+        "phonetic": "小提示：8 + 9",
+        "audio_key": "audio/math_path_04_q09.mp3",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": false,
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "小猴摘了 8 个桃，小兔摘了 9 个，一共摘了几个？",
+          "options": [
+            "16 个",
+            "17 个",
+            "18 个",
+            "19 个"
+          ],
+          "correct_index": 1
+        },
+        "explanation": "求一共用加法：8 + 9 = 17（个）。记窍门：把 9 拆成 2 和 7，8 + 2 = 10，10 + 7 = 17。",
+        "mistake_hint": "8 + 9 凑十后是 17，不是 16。",
+        "prompt_audio_key": "audio/prompt/math_path_04_q09.mp3"
+      },
+      {
+        "id": "math_path_04_q10",
+        "node_id": "math_path_04",
+        "speak_text": "8 加 7 等于几？",
+        "speak_lang": "zh-CN",
+        "phonetic": "听力提示：8 + 7",
+        "audio_key": "audio/math_path_04_q10.mp3",
+        "audio_only": true,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "payload": {
+          "kind": "listening_choice",
+          "prompt": "听一听，选出答案。",
+          "hint_emoji": "🎧",
+          "options": [
+            "14",
+            "15",
+            "16",
+            "17"
+          ],
+          "correct_index": 1
+        },
+        "explanation": "听到 8 加 7：把 7 拆成 2 和 5，8 + 2 = 10，10 + 5 = 15。记窍门：听清加数，再用凑十法。",
+        "mistake_hint": "8 + 7 = 15，别和 8 + 8 = 16 弄混。"
+      }
+    ]
+  },
+  {
+    "id": "math_path_05",
+    "subject": "math",
+    "grade": 2,
+    "semester": 1,
+    "title": "S2-02 整十数与两位数加减口算",
+    "subtitle": "整十数相加减、两位数加减整十数",
+    "xp": 25,
+    "path_order": 10,
+    "questions": [
+      {
+        "id": "math_path_05_q01",
+        "node_id": "math_path_05",
+        "speak_text": "30 + 40 = ?",
+        "speak_lang": "zh-CN",
+        "phonetic": "小提示：3 个十 + 4 个十",
+        "audio_key": "audio/math_path_05_q01.mp3",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": false,
+        "payload": {
+          "kind": "math_input",
+          "prompt": "30 + 40 = ?",
+          "choices": [
+            60,
+            70,
+            80,
+            90
+          ],
+          "answer": 70
+        },
+        "explanation": "3 个十加 4 个十是 7 个十，也就是 70。记窍门：整十数相加减，先把十位上的数相加减，再添 0。",
+        "mistake_hint": "30 + 40 是 7 个十，不是 7，别忘了添 0。",
+        "prompt_audio_key": "audio/prompt/math_path_05_q01.mp3"
+      },
+      {
+        "id": "math_path_05_q02",
+        "node_id": "math_path_05",
+        "speak_text": "80 - 50 = ?",
+        "speak_lang": "zh-CN",
+        "phonetic": "小提示：8 个十 - 5 个十",
+        "audio_key": "audio/math_path_05_q02.mp3",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": false,
+        "payload": {
+          "kind": "math_input",
+          "prompt": "80 - 50 = ?",
+          "choices": [
+            20,
+            30,
+            40,
+            50
+          ],
+          "answer": 30
+        },
+        "explanation": "8 个十减 5 个十是 3 个十，也就是 30。记窍门：十位相减的结果后面添 0。",
+        "mistake_hint": "8 个十减 5 个十剩 3 个十，即 30。",
+        "prompt_audio_key": "audio/prompt/math_path_05_q02.mp3"
+      },
+      {
+        "id": "math_path_05_q03",
+        "node_id": "math_path_05",
+        "speak_text": "23 + 30 = ?",
+        "speak_lang": "zh-CN",
+        "phonetic": "小提示：二十几加三个十",
+        "audio_key": "audio/math_path_05_q03.mp3",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": false,
+        "payload": {
+          "kind": "math_input",
+          "prompt": "23 + 30 = ?",
+          "hint_visual": {
+            "leftEmoji": "⭐",
+            "leftCount": 23,
+            "op": "+",
+            "rightEmoji": "⭐",
+            "rightCount": 30
+          },
+          "choices": [
+            43,
+            53,
+            26,
+            33
+          ],
+          "answer": 53
+        },
+        "explanation": "23 是 2 个十和 3 个一，再加 3 个十得 5 个十和 3 个一，也就是 53。记窍门：加整十数只改十位。",
+        "mistake_hint": "加整十数只变十位，个位上的 3 不变，答案是 53。",
+        "prompt_audio_key": "audio/prompt/math_path_05_q03.mp3"
+      },
+      {
+        "id": "math_path_05_q04",
+        "node_id": "math_path_05",
+        "speak_text": "56 - 20 = ?",
+        "speak_lang": "zh-CN",
+        "phonetic": "小提示：56 减 2 个十",
+        "audio_key": "audio/math_path_05_q04.mp3",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": false,
+        "payload": {
+          "kind": "math_input",
+          "prompt": "56 - 20 = ?",
+          "choices": [
+            26,
+            36,
+            46,
+            54
+          ],
+          "answer": 36
+        },
+        "explanation": "56 减 2 个十，十位 5 减 2 得 3，个位 6 不变，所以是 36。记窍门：减整十数只改十位。",
+        "mistake_hint": "减 20 只变十位，个位 6 不变，答案是 36。",
+        "prompt_audio_key": "audio/prompt/math_path_05_q04.mp3"
+      },
+      {
+        "id": "math_path_05_q05",
+        "node_id": "math_path_05",
+        "speak_text": "45 + 30 与下面哪个算式结果相同？",
+        "speak_lang": "zh-CN",
+        "phonetic": "小提示：45 + 30 = 75",
+        "audio_key": "audio/math_path_05_q05.mp3",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": false,
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "45 + 30 与下面哪个算式结果相同？",
+          "options": [
+            "40 + 35",
+            "45 + 3",
+            "40 + 30",
+            "5 + 30"
+          ],
+          "correct_index": 0
+        },
+        "explanation": "45 + 30 = 75，40 + 35 = 75，45 + 3 = 48，40 + 30 = 70，5 + 30 = 35，所以 40 + 35 和它相同。记窍门：交换两个数的位置和不变。",
+        "mistake_hint": "45 + 30 等于 75，要看哪个算式也等于 75。",
+        "prompt_audio_key": "audio/prompt/math_path_05_q05.mp3"
+      },
+      {
+        "id": "math_path_05_q06",
+        "node_id": "math_path_05",
+        "speak_text": "数轴上每格 10，点出 40 的位置。",
+        "speak_lang": "zh-CN",
+        "phonetic": "小提示：每格 10，数 4 格",
+        "audio_key": "audio/math_path_05_q06.mp3",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": false,
+        "payload": {
+          "kind": "number_line",
+          "prompt": "数轴上每格 10，点出 40 的位置。",
+          "min": 0,
+          "max": 100,
+          "step": 10,
+          "answer": 40
+        },
+        "explanation": "从 0 开始每格 10：10、20、30、40，40 在第 4 格。记窍门：整十数在数轴上跳着数。",
+        "mistake_hint": "每格 10，40 在第 4 格，不是第 3 格或第 5 格。",
+        "prompt_audio_key": "audio/prompt/math_path_05_q06.mp3"
+      },
+      {
+        "id": "math_path_05_q07",
+        "node_id": "math_path_05",
+        "speak_text": "40 + 50 = ?",
+        "speak_lang": "zh-CN",
+        "phonetic": "小提示：4 个十 + 5 个十",
+        "audio_key": "audio/math_path_05_q07.mp3",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": false,
+        "payload": {
+          "kind": "math_input",
+          "prompt": "40 + 50 = ?",
+          "choices": [
+            80,
+            90,
+            100,
+            110
+          ],
+          "answer": 90
+        },
+        "explanation": "4 个十加 5 个十是 9 个十，也就是 90。记窍门：整十数相加，十位 4 + 5 = 9，后面添 0。",
+        "mistake_hint": "40 + 50 是 90，别写成 9 或 100。",
+        "prompt_audio_key": "audio/prompt/math_path_05_q07.mp3"
+      },
+      {
+        "id": "math_path_05_q08",
+        "node_id": "math_path_05",
+        "speak_text": "小华有 28 元，妈妈又给了他 40 元，现在一共有多少元？",
+        "speak_lang": "zh-CN",
+        "phonetic": "小提示：28 + 40",
+        "audio_key": "audio/math_path_05_q08.mp3",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": false,
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "小华有 28 元，妈妈又给了他 40 元，现在一共有多少元？",
+          "options": [
+            "58 元",
+            "62 元",
+            "68 元",
+            "78 元"
+          ],
+          "correct_index": 2
+        },
+        "explanation": "求一共有多少元用加法：28 + 40 = 68（元）。记窍门：加整十数，十位 2 + 4 = 6，个位 8 不变。",
+        "mistake_hint": "28 + 40 只改十位，个位仍是 8，结果是 68。",
+        "prompt_audio_key": "audio/prompt/math_path_05_q08.mp3"
+      },
+      {
+        "id": "math_path_05_q09",
+        "node_id": "math_path_05",
+        "speak_text": "90 - 40 = ?",
+        "speak_lang": "zh-CN",
+        "phonetic": "小提示：9 个十 - 4 个十",
+        "audio_key": "audio/math_path_05_q09.mp3",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": false,
+        "payload": {
+          "kind": "math_input",
+          "prompt": "90 - 40 = ?",
+          "choices": [
+            40,
+            50,
+            60,
+            70
+          ],
+          "answer": 50
+        },
+        "explanation": "9 个十减 4 个十是 5 个十，也就是 50。记窍门：十位 9 − 4 = 5，后面添 0。",
+        "mistake_hint": "90 − 40 = 50，不是 5。",
+        "prompt_audio_key": "audio/prompt/math_path_05_q09.mp3"
+      },
+      {
+        "id": "math_path_05_q10",
+        "node_id": "math_path_05",
+        "speak_text": "下面哪个算式的结果等于 70？",
+        "speak_lang": "zh-CN",
+        "phonetic": "小提示：哪个算式等于 70",
+        "audio_key": "audio/math_path_05_q10.mp3",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": false,
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "下面哪个算式的结果等于 70？",
+          "options": [
+            "30 + 30",
+            "40 + 40",
+            "50 + 30",
+            "50 + 20"
+          ],
+          "correct_index": 3
+        },
+        "explanation": "30 + 30 = 60，40 + 40 = 80，50 + 30 = 80，50 + 20 = 70，所以答案是 50 + 20。记窍门：逐个口算再选。",
+        "mistake_hint": "50 + 30 等于 80 不是 70，要把每个算式都算一算。",
+        "prompt_audio_key": "audio/prompt/math_path_05_q10.mp3"
+      }
+    ]
+  },
+  {
+    "id": "math_path_06",
+    "subject": "math",
+    "grade": 2,
+    "semester": 1,
+    "title": "S2-03 两位数加两位数（进位）",
+    "subtitle": "个位满十向十位进一",
+    "xp": 25,
+    "path_order": 11,
+    "questions": [
+      {
+        "id": "math_path_06_q01",
+        "node_id": "math_path_06",
+        "speak_text": "36 + 28 = ?",
+        "speak_lang": "zh-CN",
+        "phonetic": "小提示：个位 6 + 8 = 14",
+        "audio_key": "audio/math_path_06_q01.mp3",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": false,
+        "payload": {
+          "kind": "math_input",
+          "prompt": "36 + 28 = ?",
+          "choices": [
+            54,
+            62,
+            64,
+            66
+          ],
+          "answer": 64
+        },
+        "explanation": "个位 6 + 8 = 14，写 4 向十位进 1；十位 3 + 2 + 1 = 6，所以结果是 64。记窍门：个位满十进一。",
+        "mistake_hint": "个位进上来的 1 别忘记加到十位上，结果才是 64。",
+        "prompt_audio_key": "audio/prompt/math_path_06_q01.mp3"
+      },
+      {
+        "id": "math_path_06_q02",
+        "node_id": "math_path_06",
+        "speak_text": "47 + 35 = ?",
+        "speak_lang": "zh-CN",
+        "phonetic": "小提示：个位 7 + 5 = 12",
+        "audio_key": "audio/math_path_06_q02.mp3",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": false,
+        "payload": {
+          "kind": "math_input",
+          "prompt": "47 + 35 = ?",
+          "choices": [
+            72,
+            80,
+            82,
+            92
+          ],
+          "answer": 82
+        },
+        "explanation": "个位 7 + 5 = 12，写 2 向十位进 1；十位 4 + 3 + 1 = 8，所以 47 + 35 = 82。记窍门：先算个位再算十位。",
+        "mistake_hint": "个位满十进 1，十位 4 + 3 + 1 = 8，结果是 82。",
+        "prompt_audio_key": "audio/prompt/math_path_06_q02.mp3"
+      },
+      {
+        "id": "math_path_06_q03",
+        "node_id": "math_path_06",
+        "speak_text": "计算 29 + 38 时，个位 9 + 8 = 17 应该怎么写？",
+        "speak_lang": "zh-CN",
+        "phonetic": "小提示：个位满十进一",
+        "audio_key": "audio/math_path_06_q03.mp3",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": false,
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "计算 29 + 38 时，个位 9 + 8 = 17 应该怎么写？",
+          "options": [
+            "个位写 7，向十位进 1",
+            "个位写 17",
+            "个位写 7，不进位",
+            "个位写 1，向十位进 7"
+          ],
+          "correct_index": 0
+        },
+        "explanation": "个位满十要向十位进 1：个位写 7，向十位进 1，十位再算 2 + 3 + 1 = 6，结果是 67。记窍门：一位一位写清楚。",
+        "mistake_hint": "个位只能写一个数字，满十要向十位进 1。",
+        "prompt_audio_key": "audio/prompt/math_path_06_q03.mp3"
+      },
+      {
+        "id": "math_path_06_q04",
+        "node_id": "math_path_06",
+        "speak_text": "58 + 27 = ?",
+        "speak_lang": "zh-CN",
+        "phonetic": "小提示：个位 8 + 7 = 15",
+        "audio_key": "audio/math_path_06_q04.mp3",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": false,
+        "payload": {
+          "kind": "math_input",
+          "prompt": "58 + 27 = ?",
+          "choices": [
+            75,
+            83,
+            85,
+            95
+          ],
+          "answer": 85
+        },
+        "explanation": "个位 8 + 7 = 15，写 5 进 1；十位 5 + 2 + 1 = 8，所以 58 + 27 = 85。",
+        "mistake_hint": "个位进 1 后十位是 5 + 2 + 1 = 8，结果是 85。",
+        "prompt_audio_key": "audio/prompt/math_path_06_q04.mp3"
+      },
+      {
+        "id": "math_path_06_q05",
+        "node_id": "math_path_06",
+        "speak_text": "从 45 开始每次跳 5，向右跳 5 次落在哪里？",
+        "speak_lang": "zh-CN",
+        "phonetic": "小提示：45 + 25",
+        "audio_key": "audio/math_path_06_q05.mp3",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": false,
+        "payload": {
+          "kind": "number_line",
+          "prompt": "从 45 开始每次跳 5，向右跳 5 次落在哪里？",
+          "min": 40,
+          "max": 80,
+          "step": 5,
+          "answer": 70,
+          "start": 45
+        },
+        "explanation": "每次跳 5，跳 5 次就是加 25：45 + 25 = 70，所以落在 70。记窍门：5 个 5 是 25。",
+        "mistake_hint": "跳 5 次是加上 5 × 5 = 25，45 + 25 = 70。",
+        "prompt_audio_key": "audio/prompt/math_path_06_q05.mp3"
+      },
+      {
+        "id": "math_path_06_q06",
+        "node_id": "math_path_06",
+        "speak_text": "下面哪道算式的得数比 80 大？",
+        "speak_lang": "zh-CN",
+        "phonetic": "小提示：逐个算一算",
+        "audio_key": "audio/math_path_06_q06.mp3",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": false,
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "下面哪道算式的得数比 80 大？",
+          "options": [
+            "36 + 38",
+            "46 + 28",
+            "47 + 35",
+            "28 + 49"
+          ],
+          "correct_index": 2
+        },
+        "explanation": "36 + 38 = 74，46 + 28 = 74，47 + 35 = 82，28 + 49 = 77，只有 47 + 35 的得数比 80 大。记窍门：逐个算出结果再比。",
+        "mistake_hint": "要算出每个算式的得数，47 + 35 = 82 大于 80。",
+        "prompt_audio_key": "audio/prompt/math_path_06_q06.mp3"
+      },
+      {
+        "id": "math_path_06_q07",
+        "node_id": "math_path_06",
+        "speak_text": "一个书包 38 元，一本字典 45 元，一共多少元？",
+        "speak_lang": "zh-CN",
+        "phonetic": "小提示：38 + 45",
+        "audio_key": "audio/math_path_06_q07.mp3",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": false,
+        "payload": {
+          "kind": "math_input",
+          "prompt": "一个书包 38 元，一本字典 45 元，一共多少元？",
+          "choices": [
+            73,
+            83,
+            75,
+            93
+          ],
+          "answer": 83
+        },
+        "explanation": "求一共用加法：38 + 45，个位 8 + 5 = 13 写 3 进 1，十位 3 + 4 + 1 = 8，所以是 83 元。",
+        "mistake_hint": "个位 8 + 5 = 13 要进 1，十位 3 + 4 + 1 = 8，结果是 83 元。",
+        "prompt_audio_key": "audio/prompt/math_path_06_q07.mp3"
+      },
+      {
+        "id": "math_path_06_q08",
+        "node_id": "math_path_06",
+        "speak_text": "26 + 19 = ?",
+        "speak_lang": "zh-CN",
+        "phonetic": "小提示：个位 6 + 9 = 15",
+        "audio_key": "audio/math_path_06_q08.mp3",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": false,
+        "payload": {
+          "kind": "math_input",
+          "prompt": "26 + 19 = ?",
+          "hint_visual": {
+            "leftEmoji": "⭐",
+            "leftCount": 26,
+            "op": "+",
+            "rightEmoji": "⭐",
+            "rightCount": 19
+          },
+          "choices": [
+            35,
+            45,
+            44,
+            46
+          ],
+          "answer": 45
+        },
+        "explanation": "个位 6 + 9 = 15，写 5 进 1；十位 2 + 1 + 1 = 4，所以 26 + 19 = 45。",
+        "mistake_hint": "个位 6 + 9 = 15 要写 5 进 1，十位是 4，得 45。",
+        "prompt_audio_key": "audio/prompt/math_path_06_q08.mp3"
+      },
+      {
+        "id": "math_path_06_q09",
+        "node_id": "math_path_06",
+        "speak_text": "35 + 47 与下面哪个算式得数相同？",
+        "speak_lang": "zh-CN",
+        "phonetic": "小提示：35 + 47 = 82",
+        "audio_key": "audio/math_path_06_q09.mp3",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": false,
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "35 + 47 与下面哪个算式得数相同？",
+          "options": [
+            "35 + 40",
+            "47 + 37",
+            "30 + 47",
+            "45 + 37"
+          ],
+          "correct_index": 3
+        },
+        "explanation": "35 + 47 = 82，而且 45 + 37 = 82，所以它们得数相同。记窍门：两个加数同时增加或减少同样的数，和不变。",
+        "mistake_hint": "35 + 47 = 82，45 + 37 也等于 82。",
+        "prompt_audio_key": "audio/prompt/math_path_06_q09.mp3"
+      },
+      {
+        "id": "math_path_06_q10",
+        "node_id": "math_path_06",
+        "speak_text": "54 + 38 = ?",
+        "speak_lang": "zh-CN",
+        "phonetic": "小提示：个位 4 + 8 = 12",
+        "audio_key": "audio/math_path_06_q10.mp3",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": false,
+        "payload": {
+          "kind": "math_input",
+          "prompt": "54 + 38 = ?",
+          "choices": [
+            82,
+            92,
+            91,
+            93
+          ],
+          "answer": 92
+        },
+        "explanation": "个位 4 + 8 = 12，写 2 进 1；十位 5 + 3 + 1 = 9，所以 54 + 38 = 92。",
+        "mistake_hint": "个位满十进 1，十位 5 + 3 + 1 = 9，结果是 92。",
+        "prompt_audio_key": "audio/prompt/math_path_06_q10.mp3"
+      }
+    ]
+  },
+  {
+    "id": "math_path_07",
+    "subject": "math",
+    "grade": 2,
+    "semester": 1,
+    "title": "S2-04 两位数减两位数（退位）",
+    "subtitle": "个位不够减，向十位借一",
+    "xp": 25,
+    "path_order": 12,
+    "questions": [
+      {
+        "id": "math_path_07_q01",
+        "node_id": "math_path_07",
+        "speak_text": "52 - 27 = ?",
+        "speak_lang": "zh-CN",
+        "phonetic": "小提示：个位 12 - 7 = 5",
+        "audio_key": "audio/math_path_07_q01.mp3",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": false,
+        "payload": {
+          "kind": "math_input",
+          "prompt": "52 - 27 = ?",
+          "choices": [
+            24,
+            25,
+            35,
+            26
+          ],
+          "answer": 25
+        },
+        "explanation": "个位 2 不够减 7，从十位借 1 当 10，12 − 7 = 5；十位剩 4，4 − 2 = 2，结果是 25。记窍门：借一当十。",
+        "mistake_hint": "十位 5 被借走 1 剩 4，4 − 2 = 2，结果是 25。",
+        "prompt_audio_key": "audio/prompt/math_path_07_q01.mp3"
+      },
+      {
+        "id": "math_path_07_q02",
+        "node_id": "math_path_07",
+        "speak_text": "81 - 46 = ?",
+        "speak_lang": "zh-CN",
+        "phonetic": "小提示：个位 11 - 6 = 5",
+        "audio_key": "audio/math_path_07_q02.mp3",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": false,
+        "payload": {
+          "kind": "math_input",
+          "prompt": "81 - 46 = ?",
+          "choices": [
+            35,
+            45,
+            34,
+            36
+          ],
+          "answer": 35
+        },
+        "explanation": "个位 1 不够减 6，借 1 当 10，11 − 6 = 5；十位 7 − 4 = 3，所以 81 − 46 = 35。",
+        "mistake_hint": "十位 8 被借走 1 剩 7，7 − 4 = 3，答案是 35。",
+        "prompt_audio_key": "audio/prompt/math_path_07_q02.mp3"
+      },
+      {
+        "id": "math_path_07_q03",
+        "node_id": "math_path_07",
+        "speak_text": "计算 63 - 28 时，个位 3 减 8 不够减，应该怎么办？",
+        "speak_lang": "zh-CN",
+        "phonetic": "小提示：借一当十",
+        "audio_key": "audio/math_path_07_q03.mp3",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": false,
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "计算 63 - 28 时，个位 3 减 8 不够减，应该怎么办？",
+          "options": [
+            "从十位借 1 当 10",
+            "把 3 变成 8",
+            "个位用 8 - 3",
+            "直接写 0"
+          ],
+          "correct_index": 0
+        },
+        "explanation": "个位不够减时，要从十位借 1 当 10，把 3 看成 13，13 − 8 = 5，十位 5 − 2 = 3，得 35。",
+        "mistake_hint": "个位不够减不能倒过来减，要向十位借 1。",
+        "prompt_audio_key": "audio/prompt/math_path_07_q03.mp3"
+      },
+      {
+        "id": "math_path_07_q04",
+        "node_id": "math_path_07",
+        "speak_text": "70 - 36 = ?",
+        "speak_lang": "zh-CN",
+        "phonetic": "小提示：个位 10 - 6 = 4",
+        "audio_key": "audio/math_path_07_q04.mp3",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": false,
+        "payload": {
+          "kind": "math_input",
+          "prompt": "70 - 36 = ?",
+          "choices": [
+            34,
+            44,
+            33,
+            46
+          ],
+          "answer": 34
+        },
+        "explanation": "个位 0 不够减 6，从十位借 1，10 − 6 = 4；十位 7 被借走 1 剩 6，6 − 3 = 3，答案是 34。",
+        "mistake_hint": "十位 7 被借走 1 剩 6，6 − 3 = 3，结果是 34。",
+        "prompt_audio_key": "audio/prompt/math_path_07_q04.mp3"
+      },
+      {
+        "id": "math_path_07_q05",
+        "node_id": "math_path_07",
+        "speak_text": "从 60 向左每次跳 4，跳 7 次落在哪里？",
+        "speak_lang": "zh-CN",
+        "phonetic": "小提示：60 - 28",
+        "audio_key": "audio/math_path_07_q05.mp3",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": false,
+        "payload": {
+          "kind": "number_line",
+          "prompt": "从 60 向左每次跳 4，跳 7 次落在哪里？",
+          "min": 20,
+          "max": 60,
+          "step": 4,
+          "answer": 32,
+          "start": 60
+        },
+        "explanation": "每次向左跳 4，跳 7 次就是减去 4 × 7 = 28：60 − 28 = 32，所以落在 32。记窍门：7 个 4 是 28。",
+        "mistake_hint": "跳 7 次要减 28，60 − 28 = 32。",
+        "prompt_audio_key": "audio/prompt/math_path_07_q05.mp3"
+      },
+      {
+        "id": "math_path_07_q06",
+        "node_id": "math_path_07",
+        "speak_text": "下面哪道算式的得数小于 40？",
+        "speak_lang": "zh-CN",
+        "phonetic": "小提示：逐个算一算",
+        "audio_key": "audio/math_path_07_q06.mp3",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": false,
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "下面哪道算式的得数小于 40？",
+          "options": [
+            "85 - 42",
+            "72 - 35",
+            "64 - 26",
+            "90 - 46"
+          ],
+          "correct_index": 1
+        },
+        "explanation": "85 − 42 = 43，72 − 35 = 37，64 − 26 = 38，90 − 46 = 44，只有 72 − 35 的得数 37 小于 40。",
+        "mistake_hint": "64 − 26 = 38 小于 40？再算一算，72 − 35 = 37 也小于 40。",
+        "prompt_audio_key": "audio/prompt/math_path_07_q06.mp3"
+      },
+      {
+        "id": "math_path_07_q07",
+        "node_id": "math_path_07",
+        "speak_text": "小明有 92 张卡片，送给同学 48 张，还剩多少张？",
+        "speak_lang": "zh-CN",
+        "phonetic": "小提示：92 - 48",
+        "audio_key": "audio/math_path_07_q07.mp3",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": false,
+        "payload": {
+          "kind": "math_input",
+          "prompt": "小明有 92 张卡片，送给同学 48 张，还剩多少张？",
+          "choices": [
+            34,
+            44,
+            45,
+            54
+          ],
+          "answer": 44
+        },
+        "explanation": "求还剩用减法：92 − 48，个位 2 不够减 8 向十位借 1，12 − 8 = 4；十位 8 − 4 = 4，所以还剩 44 张。",
+        "mistake_hint": "十位 9 借走 1 剩 8，8 − 4 = 4，答案是 44 张。",
+        "prompt_audio_key": "audio/prompt/math_path_07_q07.mp3"
+      },
+      {
+        "id": "math_path_07_q08",
+        "node_id": "math_path_07",
+        "speak_text": "45 - 18 = ?",
+        "speak_lang": "zh-CN",
+        "phonetic": "小提示：个位 15 - 8 = 7",
+        "audio_key": "audio/math_path_07_q08.mp3",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": false,
+        "payload": {
+          "kind": "math_input",
+          "prompt": "45 - 18 = ?",
+          "choices": [
+            27,
+            37,
+            26,
+            28
+          ],
+          "answer": 27
+        },
+        "explanation": "个位 5 不够减 8，借 1 当 10，15 − 8 = 7；十位 3 − 1 = 2，所以 45 − 18 = 27。",
+        "mistake_hint": "十位 4 被借走 1 剩 3，3 − 1 = 2，结果是 27。",
+        "prompt_audio_key": "audio/prompt/math_path_07_q08.mp3"
+      },
+      {
+        "id": "math_path_07_q09",
+        "node_id": "math_path_07",
+        "speak_text": "51 - 24 与下面哪个算式得数相同？",
+        "speak_lang": "zh-CN",
+        "phonetic": "小提示：51 - 24 = 27",
+        "audio_key": "audio/math_path_07_q09.mp3",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": false,
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "51 - 24 与下面哪个算式得数相同？",
+          "options": [
+            "50 - 24",
+            "40 - 13",
+            "31 - 5",
+            "60 - 34"
+          ],
+          "correct_index": 1
+        },
+        "explanation": "51 − 24 = 27，40 − 13 = 27，所以 40 − 13 与它得数相同。记窍门：先算出 51 − 24 再逐个比较。",
+        "mistake_hint": "51 − 24 = 27，只有 40 − 13 也等于 27。",
+        "prompt_audio_key": "audio/prompt/math_path_07_q09.mp3"
+      },
+      {
+        "id": "math_path_07_q10",
+        "node_id": "math_path_07",
+        "speak_text": "100 - 47 = ?",
+        "speak_lang": "zh-CN",
+        "phonetic": "小提示：个位 10 - 7 = 3",
+        "audio_key": "audio/math_path_07_q10.mp3",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": false,
+        "payload": {
+          "kind": "math_input",
+          "prompt": "100 - 47 = ?",
+          "choices": [
+            43,
+            53,
+            52,
+            63
+          ],
+          "answer": 53
+        },
+        "explanation": "100 减 47：个位 0 不够减 7，借 1 得 10 − 7 = 3；十位 0 再向百位借 1，9 − 4 = 5，所以是 53。记窍门：连续退位别慌。",
+        "mistake_hint": "100 减两位数要连续退位，十位 9 − 4 = 5，结果是 53。",
+        "prompt_audio_key": "audio/prompt/math_path_07_q10.mp3"
+      }
+    ]
+  },
+  {
+    "id": "math_path_08",
+    "subject": "math",
+    "grade": 2,
+    "semester": 1,
+    "title": "S2-05 100 以内连加连减、加减混合",
+    "subtitle": "从左往右按顺序计算",
+    "xp": 25,
+    "path_order": 13,
+    "questions": [
+      {
+        "id": "math_path_08_q01",
+        "node_id": "math_path_08",
+        "speak_text": "25 + 18 + 27 = ?",
+        "speak_lang": "zh-CN",
+        "phonetic": "小提示：25 + 18 = 43",
+        "audio_key": "audio/math_path_08_q01.mp3",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": false,
+        "payload": {
+          "kind": "math_input",
+          "prompt": "25 + 18 + 27 = ?",
+          "hint_visual": {
+            "leftEmoji": "⭐",
+            "leftCount": 25,
+            "op": "+",
+            "rightEmoji": "⭐",
+            "rightCount": 18
+          },
+          "choices": [
+            60,
+            70,
+            68,
+            72
+          ],
+          "answer": 70
+        },
+        "explanation": "从左往右算：25 + 18 = 43，再算 43 + 27 = 70。记窍门：连加按顺序一步步算。",
+        "mistake_hint": "连加不能跳步，25 + 18 = 43，再加 27 得 70。",
+        "prompt_audio_key": "audio/prompt/math_path_08_q01.mp3"
+      },
+      {
+        "id": "math_path_08_q02",
+        "node_id": "math_path_08",
+        "speak_text": "82 - 26 - 18 = ?",
+        "speak_lang": "zh-CN",
+        "phonetic": "小提示：82 - 26 = 56",
+        "audio_key": "audio/math_path_08_q02.mp3",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": false,
+        "payload": {
+          "kind": "math_input",
+          "prompt": "82 - 26 - 18 = ?",
+          "choices": [
+            28,
+            38,
+            36,
+            48
+          ],
+          "answer": 38
+        },
+        "explanation": "82 − 26 = 56，56 − 18 = 38。也可以先算 26 + 18 = 44，再算 82 − 44 = 38。",
+        "mistake_hint": "连减可以依次减，也可以先加两个减数再一起减。",
+        "prompt_audio_key": "audio/prompt/math_path_08_q02.mp3"
+      },
+      {
+        "id": "math_path_08_q03",
+        "node_id": "math_path_08",
+        "speak_text": "一本书 36 页，第一天看了 12 页，第二天看了 15 页，还剩多少页？",
+        "speak_lang": "zh-CN",
+        "phonetic": "小提示：36 - 12 - 15",
+        "audio_key": "audio/math_path_08_q03.mp3",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": false,
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "一本书 36 页，第一天看了 12 页，第二天看了 15 页，还剩多少页？",
+          "options": [
+            "7 页",
+            "8 页",
+            "9 页",
+            "10 页"
+          ],
+          "correct_index": 2
+        },
+        "explanation": "36 − 12 = 24，24 − 15 = 9，所以还剩 9 页。也可以先算 12 + 15 = 27，36 − 27 = 9 页。",
+        "mistake_hint": "两天一共看了 12 + 15 = 27 页，36 − 27 = 9 页。",
+        "prompt_audio_key": "audio/prompt/math_path_08_q03.mp3"
+      },
+      {
+        "id": "math_path_08_q04",
+        "node_id": "math_path_08",
+        "speak_text": "48 + 25 - 30 = ?",
+        "speak_lang": "zh-CN",
+        "phonetic": "小提示：48 + 25 = 73",
+        "audio_key": "audio/math_path_08_q04.mp3",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": false,
+        "payload": {
+          "kind": "math_input",
+          "prompt": "48 + 25 - 30 = ?",
+          "choices": [
+            43,
+            42,
+            53,
+            33
+          ],
+          "answer": 43
+        },
+        "explanation": "先算 48 + 25 = 73，再算 73 − 30 = 43。记窍门：加减混合从左往右依次计算。",
+        "mistake_hint": "加减混合按顺序算，先加得 73，再减 30 得 43。",
+        "prompt_audio_key": "audio/prompt/math_path_08_q04.mp3"
+      },
+      {
+        "id": "math_path_08_q05",
+        "node_id": "math_path_08",
+        "speak_text": "商店有 60 个苹果，上午卖出 18 个，下午卖出 22 个，还剩多少个？",
+        "speak_lang": "zh-CN",
+        "phonetic": "小提示：60 - 18 - 22",
+        "audio_key": "audio/math_path_08_q05.mp3",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": false,
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "商店有 60 个苹果，上午卖出 18 个，下午卖出 22 个，还剩多少个？",
+          "options": [
+            "20 个",
+            "22 个",
+            "30 个",
+            "40 个"
+          ],
+          "correct_index": 0
+        },
+        "explanation": "60 − 18 = 42，42 − 22 = 20，所以还剩 20 个。也可以先算 18 + 22 = 40，60 − 40 = 20。",
+        "mistake_hint": "两次卖出一共 18 + 22 = 40 个，60 − 40 = 20 个。",
+        "prompt_audio_key": "audio/prompt/math_path_08_q05.mp3"
+      },
+      {
+        "id": "math_path_08_q06",
+        "node_id": "math_path_08",
+        "speak_text": "在数轴上从 20 出发，先向右跳 30，再向左跳 15，落在哪里？",
+        "speak_lang": "zh-CN",
+        "phonetic": "小提示：20 + 30 - 15",
+        "audio_key": "audio/math_path_08_q06.mp3",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": false,
+        "payload": {
+          "kind": "number_line",
+          "prompt": "在数轴上从 20 出发，先向右跳 30，再向左跳 15，落在哪里？",
+          "min": 20,
+          "max": 60,
+          "step": 5,
+          "answer": 35,
+          "start": 20
+        },
+        "explanation": "先加 30 得 50，再减 15 得 35，所以落在 35。记窍门：向右加、向左减，按顺序算。",
+        "mistake_hint": "先向右到 50，再向左 15 格落在 35。",
+        "prompt_audio_key": "audio/prompt/math_path_08_q06.mp3"
+      },
+      {
+        "id": "math_path_08_q07",
+        "node_id": "math_path_08",
+        "speak_text": "15 + 37 + 25 = ?",
+        "speak_lang": "zh-CN",
+        "phonetic": "小提示：15 + 37 = 52",
+        "audio_key": "audio/math_path_08_q07.mp3",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": false,
+        "payload": {
+          "kind": "math_input",
+          "prompt": "15 + 37 + 25 = ?",
+          "choices": [
+            67,
+            77,
+            75,
+            87
+          ],
+          "answer": 77
+        },
+        "explanation": "15 + 37 = 52，52 + 25 = 77。凑整也可以先算 15 + 25 = 40，再加 37 得 77。",
+        "mistake_hint": "用凑整先算 15 + 25 = 40，再加 37 得 77。",
+        "prompt_audio_key": "audio/prompt/math_path_08_q07.mp3"
+      },
+      {
+        "id": "math_path_08_q08",
+        "node_id": "math_path_08",
+        "speak_text": "下面哪道算式的结果是 50？",
+        "speak_lang": "zh-CN",
+        "phonetic": "小提示：80 - 20 等于多少",
+        "audio_key": "audio/math_path_08_q08.mp3",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": false,
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "下面哪道算式的结果是 50？",
+          "options": [
+            "72 - 22",
+            "38 + 22",
+            "80 - 20",
+            "35 + 25"
+          ],
+          "correct_index": 0
+        },
+        "explanation": "72 − 22 = 50，38 + 22 = 60，80 − 20 = 60，35 + 25 = 60，所以答案是 72 − 22。",
+        "mistake_hint": "38 + 22、80 − 20、35 + 25 都等于 60，只有 72 − 22 等于 50。",
+        "prompt_audio_key": "audio/prompt/math_path_08_q08.mp3"
+      },
+      {
+        "id": "math_path_08_q09",
+        "node_id": "math_path_08",
+        "speak_text": "100 - 35 - 28 = ?",
+        "speak_lang": "zh-CN",
+        "phonetic": "小提示：100 - 35 = 65",
+        "audio_key": "audio/math_path_08_q09.mp3",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": false,
+        "payload": {
+          "kind": "math_input",
+          "prompt": "100 - 35 - 28 = ?",
+          "choices": [
+            37,
+            47,
+            27,
+            63
+          ],
+          "answer": 37
+        },
+        "explanation": "100 − 35 = 65，65 − 28 = 37。也可以先算 35 + 28 = 63，100 − 63 = 37。",
+        "mistake_hint": "先减 35 得 65，再减 28 得 37，别算成 63。",
+        "prompt_audio_key": "audio/prompt/math_path_08_q09.mp3"
+      },
+      {
+        "id": "math_path_08_q10",
+        "node_id": "math_path_08",
+        "speak_text": "小猴摘了 26 个桃子，又摘了 17 个，送给小兔 8 个，还剩多少个？",
+        "speak_lang": "zh-CN",
+        "phonetic": "小提示：26 + 17 - 8",
+        "audio_key": "audio/math_path_08_q10.mp3",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": false,
+        "payload": {
+          "kind": "math_input",
+          "prompt": "小猴摘了 26 个桃子，又摘了 17 个，送给小兔 8 个，还剩多少个？",
+          "hint_visual": {
+            "leftEmoji": "⭐",
+            "leftCount": 26,
+            "op": "+",
+            "rightEmoji": "⭐",
+            "rightCount": 17
+          },
+          "choices": [
+            35,
+            45,
+            25,
+            15
+          ],
+          "answer": 35
+        },
+        "explanation": "26 + 17 = 43，43 − 8 = 35，所以还剩 35 个。记窍门：先算一共摘了多少，再减去送走的。",
+        "mistake_hint": "先加得 43，再减 8 得 35，别忘了第一步的加法。",
+        "prompt_audio_key": "audio/prompt/math_path_08_q10.mp3"
+      }
+    ]
+  },
+  {
+    "id": "math_path_09",
+    "subject": "math",
+    "grade": 2,
+    "semester": 2,
+    "title": "S2-07 找规律与数轴（100 以内）",
+    "subtitle": "数列规律与 100 以内数轴",
+    "xp": 25,
+    "path_order": 15,
+    "questions": [
+      {
+        "id": "math_path_09_q01",
+        "node_id": "math_path_09",
+        "speak_text": "找规律：5、10、15、20、（ ）",
+        "speak_lang": "zh-CN",
+        "phonetic": "小提示：每次多 5",
+        "audio_key": "audio/math_path_09_q01.mp3",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": false,
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "找规律：5、10、15、20、（ ）",
+          "hint_visual": {
+            "leftEmoji": "⭐",
+            "leftCount": 0,
+            "op": "pattern",
+            "rightEmoji": "",
+            "rightCount": 0,
+            "pattern": [
+              5,
+              10,
+              15,
+              20
+            ]
+          },
+          "options": [
+            "22",
+            "24",
+            "25",
+            "30"
+          ],
+          "correct_index": 2
+        },
+        "explanation": "5、10、15、20 每次都比前一个多 5，所以 20 后面是 20 + 5 = 25。记窍门：先看相邻两个数相差多少。",
+        "mistake_hint": "这里每次加 5，不是加 2 或加 10。",
+        "prompt_audio_key": "audio/prompt/math_path_09_q01.mp3"
+      },
+      {
+        "id": "math_path_09_q02",
+        "node_id": "math_path_09",
+        "speak_text": "找规律：90、81、72、63、（ ）",
+        "speak_lang": "zh-CN",
+        "phonetic": "小提示：每次少 9",
+        "audio_key": "audio/math_path_09_q02.mp3",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": false,
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "找规律：90、81、72、63、（ ）",
+          "options": [
+            "45",
+            "54",
+            "56",
+            "60"
+          ],
+          "correct_index": 1
+        },
+        "explanation": "90、81、72、63 每次都比前一个少 9，所以 63 后面是 63 − 9 = 54。记窍门：递减规律看每次减几。",
+        "mistake_hint": "每次减 9：63 − 9 = 54，不是减 18。",
+        "prompt_audio_key": "audio/prompt/math_path_09_q02.mp3"
+      },
+      {
+        "id": "math_path_09_q03",
+        "node_id": "math_path_09",
+        "speak_text": "在数轴上点出 24 后面的 3 的倍数。",
+        "speak_lang": "zh-CN",
+        "phonetic": "小提示：24 + 3",
+        "audio_key": "audio/math_path_09_q03.mp3",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": false,
+        "payload": {
+          "kind": "number_line",
+          "prompt": "在数轴上点出 24 后面的 3 的倍数。",
+          "min": 0,
+          "max": 39,
+          "step": 3,
+          "answer": 27
+        },
+        "explanation": "3 的倍数依次是 3、6、9、12、15、18、21、24、27，24 后面的一个是 27。记窍门：3 的倍数每次加 3。",
+        "mistake_hint": "24 后面再加 3 是 27，不是 26。",
+        "prompt_audio_key": "audio/prompt/math_path_09_q03.mp3"
+      },
+      {
+        "id": "math_path_09_q04",
+        "node_id": "math_path_09",
+        "speak_text": "找规律：2、4、8、16、（ ）",
+        "speak_lang": "zh-CN",
+        "phonetic": "小提示：每次乘 2",
+        "audio_key": "audio/math_path_09_q04.mp3",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": false,
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "找规律：2、4、8、16、（ ）",
+          "options": [
+            "20",
+            "24",
+            "30",
+            "32"
+          ],
+          "correct_index": 3
+        },
+        "explanation": "后一个数是前一个数的 2 倍：2 × 2 = 4，4 × 2 = 8，8 × 2 = 16，16 × 2 = 32。所以括号里填 32。",
+        "mistake_hint": "规律是每次乘 2，不是每次加 2，16 × 2 = 32。",
+        "prompt_audio_key": "audio/prompt/math_path_09_q04.mp3"
+      },
+      {
+        "id": "math_path_09_q05",
+        "node_id": "math_path_09",
+        "speak_text": "找规律填数：100、90、80、70、（ ）",
+        "speak_lang": "zh-CN",
+        "phonetic": "小提示：每次少 10",
+        "audio_key": "audio/math_path_09_q05.mp3",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": false,
+        "payload": {
+          "kind": "math_input",
+          "prompt": "找规律填数：100、90、80、70、（ ）",
+          "choices": [
+            50,
+            60,
+            65,
+            75
+          ],
+          "answer": 60
+        },
+        "explanation": "100、90、80、70 每次少 10，所以下一个数是 70 − 10 = 60。记窍门：递减规律看每次减几。",
+        "mistake_hint": "每次减 10，70 后面是 60，不是 50。",
+        "prompt_audio_key": "audio/prompt/math_path_09_q05.mp3"
+      },
+      {
+        "id": "math_path_09_q06",
+        "node_id": "math_path_09",
+        "speak_text": "数轴上每格 10，从 30 向右跳 4 格落在哪里？",
+        "speak_lang": "zh-CN",
+        "phonetic": "小提示：30 + 40",
+        "audio_key": "audio/math_path_09_q06.mp3",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": false,
+        "payload": {
+          "kind": "number_line",
+          "prompt": "数轴上每格 10，从 30 向右跳 4 格落在哪里？",
+          "min": 0,
+          "max": 100,
+          "step": 10,
+          "answer": 70,
+          "start": 30
+        },
+        "explanation": "每格 10，从 30 向右跳 4 格就是加 40：30 + 40 = 70，所以落在 70。记窍门：跳几格加几个 10。",
+        "mistake_hint": "4 格是 4 个 10，30 + 40 = 70。",
+        "prompt_audio_key": "audio/prompt/math_path_09_q06.mp3"
+      },
+      {
+        "id": "math_path_09_q07",
+        "node_id": "math_path_09",
+        "speak_text": "找规律：1、3、6、10、（ ）",
+        "speak_lang": "zh-CN",
+        "phonetic": "小提示：差是 2、3、4、5",
+        "audio_key": "audio/math_path_09_q07.mp3",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": false,
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "找规律：1、3、6、10、（ ）",
+          "options": [
+            "13",
+            "14",
+            "15",
+            "16"
+          ],
+          "correct_index": 2
+        },
+        "explanation": "相邻两数的差依次是 2、3、4，下一个差应该是 5，10 + 5 = 15。记窍门：差值在变化时，把差值找出来。",
+        "mistake_hint": "不要只加 3，前几次的差是 2、3、4，这次加 5。",
+        "prompt_audio_key": "audio/prompt/math_path_09_q07.mp3"
+      },
+      {
+        "id": "math_path_09_q08",
+        "node_id": "math_path_09",
+        "speak_text": "找规律：1、2、4、7、11、（ ）",
+        "speak_lang": "zh-CN",
+        "phonetic": "小提示：差是 1、2、3、4、5",
+        "audio_key": "audio/math_path_09_q08.mp3",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": false,
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "找规律：1、2、4、7、11、（ ）",
+          "options": [
+            "14",
+            "15",
+            "16",
+            "17"
+          ],
+          "correct_index": 2
+        },
+        "explanation": "相邻两数的差依次是 1、2、3、4，下次应加 5：11 + 5 = 16。记窍门：把每次增加的数写出来找规律。",
+        "mistake_hint": "规律是加的数为 1、2、3、4、5，所以 11 + 5 = 16。",
+        "prompt_audio_key": "audio/prompt/math_path_09_q08.mp3"
+      },
+      {
+        "id": "math_path_09_q09",
+        "node_id": "math_path_09",
+        "speak_text": "在数轴上点出 65 向左 15 格的位置。",
+        "speak_lang": "zh-CN",
+        "phonetic": "小提示：65 - 15",
+        "audio_key": "audio/math_path_09_q09.mp3",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": false,
+        "payload": {
+          "kind": "number_line",
+          "prompt": "在数轴上点出 65 向左 15 格的位置。",
+          "min": 40,
+          "max": 100,
+          "step": 5,
+          "answer": 50,
+          "start": 65
+        },
+        "explanation": "从 65 向左数 15 格就是 65 − 15 = 50，所以落在 50。记窍门：向左跳就是减。",
+        "mistake_hint": "向左跳 15 格等于减 15，结果是 50。",
+        "prompt_audio_key": "audio/prompt/math_path_09_q09.mp3"
+      },
+      {
+        "id": "math_path_09_q10",
+        "node_id": "math_path_09",
+        "speak_text": "一串彩灯按红、黄、蓝、红、黄、蓝……排列，第 10 盏是什么颜色？",
+        "speak_lang": "zh-CN",
+        "phonetic": "小提示：10 ÷ 3 余 1",
+        "audio_key": "audio/math_path_09_q10.mp3",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": false,
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "一串彩灯按红、黄、蓝、红、黄、蓝……排列，第 10 盏是什么颜色？",
+          "options": [
+            "红",
+            "黄",
+            "蓝",
+            "无法确定"
+          ],
+          "correct_index": 0
+        },
+        "explanation": "规律是红、黄、蓝三个一组：10 ÷ 3 = 3 余 1，第 10 盏是下一组的第 1 个，也就是红色。",
+        "mistake_hint": "每 3 个一循环，10 除以 3 余 1，对应每组的第 1 种颜色红色。",
+        "prompt_audio_key": "audio/prompt/math_path_09_q10.mp3"
+      }
+    ]
+  },
+  {
+    "id": "math_path_10",
+    "subject": "math",
+    "grade": 2,
+    "semester": 2,
+    "title": "S2-08 S2 小挑战",
+    "subtitle": "100 以内加减综合闯关",
+    "xp": 25,
+    "path_order": 16,
+    "questions": [
+      {
+        "id": "math_path_10_q01",
+        "node_id": "math_path_10",
+        "speak_text": "47 + 36 = ?",
+        "speak_lang": "zh-CN",
+        "phonetic": "小提示：个位 7 + 6 = 13",
+        "audio_key": "audio/math_path_10_q01.mp3",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": false,
+        "payload": {
+          "kind": "math_input",
+          "prompt": "47 + 36 = ?",
+          "choices": [
+            73,
+            83,
+            82,
+            93
+          ],
+          "answer": 83
+        },
+        "explanation": "个位 7 + 6 = 13，写 3 进 1；十位 4 + 3 + 1 = 8，所以 47 + 36 = 83。",
+        "mistake_hint": "个位满十进 1，十位 4 + 3 + 1 = 8，结果是 83。",
+        "prompt_audio_key": "audio/prompt/math_path_10_q01.mp3"
+      },
+      {
+        "id": "math_path_10_q02",
+        "node_id": "math_path_10",
+        "speak_text": "73 - 28 = ?",
+        "speak_lang": "zh-CN",
+        "phonetic": "小提示：个位 13 - 8 = 5",
+        "audio_key": "audio/math_path_10_q02.mp3",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": false,
+        "payload": {
+          "kind": "math_input",
+          "prompt": "73 - 28 = ?",
+          "choices": [
+            35,
+            45,
+            44,
+            55
+          ],
+          "answer": 45
+        },
+        "explanation": "个位 3 不够减 8，借 1 当 10，13 − 8 = 5；十位 6 − 2 = 4，所以 73 − 28 = 45。",
+        "mistake_hint": "十位 7 被借走 1 剩 6，6 − 2 = 4，结果是 45。",
+        "prompt_audio_key": "audio/prompt/math_path_10_q02.mp3"
+      },
+      {
+        "id": "math_path_10_q03",
+        "node_id": "math_path_10",
+        "speak_text": "在数轴上从 25 向右跳 40 格，落在哪里？",
+        "speak_lang": "zh-CN",
+        "phonetic": "小提示：25 + 40",
+        "audio_key": "audio/math_path_10_q03.mp3",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": false,
+        "payload": {
+          "kind": "number_line",
+          "prompt": "在数轴上从 25 向右跳 40 格，落在哪里？",
+          "min": 0,
+          "max": 100,
+          "step": 5,
+          "answer": 65,
+          "start": 25
+        },
+        "explanation": "从 25 向右跳 40 格就是加 40：25 + 40 = 65，所以落在 65。记窍门：向右跳就是加。",
+        "mistake_hint": "25 + 40 = 65，别跳过头或跳少了。",
+        "prompt_audio_key": "audio/prompt/math_path_10_q03.mp3"
+      },
+      {
+        "id": "math_path_10_q04",
+        "node_id": "math_path_10",
+        "speak_text": "下面哪道算式的得数大于 60？",
+        "speak_lang": "zh-CN",
+        "phonetic": "小提示：逐个算一算",
+        "audio_key": "audio/math_path_10_q04.mp3",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": false,
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "下面哪道算式的得数大于 60？",
+          "options": [
+            "38 + 19",
+            "72 - 5",
+            "53 - 8",
+            "27 + 29"
+          ],
+          "correct_index": 1
+        },
+        "explanation": "38 + 19 = 57，72 − 5 = 67，53 − 8 = 45，27 + 29 = 56，只有 72 − 5 的得数大于 60。",
+        "mistake_hint": "逐个算清楚：72 − 5 = 67 大于 60。",
+        "prompt_audio_key": "audio/prompt/math_path_10_q04.mp3"
+      },
+      {
+        "id": "math_path_10_q05",
+        "node_id": "math_path_10",
+        "speak_text": "82 - 27 - 16 = ?",
+        "speak_lang": "zh-CN",
+        "phonetic": "小提示：82 - 27 = 55",
+        "audio_key": "audio/math_path_10_q05.mp3",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": false,
+        "payload": {
+          "kind": "math_input",
+          "prompt": "82 - 27 - 16 = ?",
+          "choices": [
+            29,
+            39,
+            49,
+            41
+          ],
+          "answer": 39
+        },
+        "explanation": "82 − 27 = 55，55 − 16 = 39。也可以先算 27 + 16 = 43，82 − 43 = 39。",
+        "mistake_hint": "先减 27 得 55，再减 16 得 39，别算错顺序。",
+        "prompt_audio_key": "audio/prompt/math_path_10_q05.mp3"
+      },
+      {
+        "id": "math_path_10_q06",
+        "node_id": "math_path_10",
+        "speak_text": "一根绳子长 80 米，第一次用去 25 米，第二次用去 30 米，还剩多少米？",
+        "speak_lang": "zh-CN",
+        "phonetic": "小提示：80 - 25 - 30",
+        "audio_key": "audio/math_path_10_q06.mp3",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": false,
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "一根绳子长 80 米，第一次用去 25 米，第二次用去 30 米，还剩多少米？",
+          "options": [
+            "25 米",
+            "35 米",
+            "45 米",
+            "55 米"
+          ],
+          "correct_index": 0
+        },
+        "explanation": "80 − 25 − 30 = 25（米），也可以先算 25 + 30 = 55，80 − 55 = 25 米。",
+        "mistake_hint": "两次共用去 55 米，80 − 55 = 25 米。",
+        "prompt_audio_key": "audio/prompt/math_path_10_q06.mp3"
+      },
+      {
+        "id": "math_path_10_q07",
+        "node_id": "math_path_10",
+        "speak_text": "一个数加上 28 等于 63，这个数是多少？",
+        "speak_lang": "zh-CN",
+        "phonetic": "小提示：63 - 28",
+        "audio_key": "audio/math_path_10_q07.mp3",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": false,
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "一个数加上 28 等于 63，这个数是多少？",
+          "options": [
+            "35",
+            "45",
+            "91",
+            "25"
+          ],
+          "correct_index": 0
+        },
+        "explanation": "求加数用减法：63 − 28 = 35，所以这个数是 35。可以验算 35 + 28 = 63。",
+        "mistake_hint": "求另一个加数要用减法，63 − 28 = 35。",
+        "prompt_audio_key": "audio/prompt/math_path_10_q07.mp3"
+      },
+      {
+        "id": "math_path_10_q08",
+        "node_id": "math_path_10",
+        "speak_text": "56 + 18 - 27 = ?",
+        "speak_lang": "zh-CN",
+        "phonetic": "小提示：56 + 18 = 74",
+        "audio_key": "audio/math_path_10_q08.mp3",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": false,
+        "payload": {
+          "kind": "math_input",
+          "prompt": "56 + 18 - 27 = ?",
+          "choices": [
+            46,
+            47,
+            48,
+            57
+          ],
+          "answer": 47
+        },
+        "explanation": "先算 56 + 18 = 74，再算 74 − 27 = 47。记窍门：加减混合从左往右依次计算。",
+        "mistake_hint": "56 + 18 = 74，再减 27 得 47，别先算减。",
+        "prompt_audio_key": "audio/prompt/math_path_10_q08.mp3"
+      },
+      {
+        "id": "math_path_10_q09",
+        "node_id": "math_path_10",
+        "speak_text": "按规律 15、25、35、45、（ ），括号里应填什么？",
+        "speak_lang": "zh-CN",
+        "phonetic": "小提示：每次多 10",
+        "audio_key": "audio/math_path_10_q09.mp3",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": false,
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "按规律 15、25、35、45、（ ），括号里应填什么？",
+          "options": [
+            "50",
+            "55",
+            "65",
+            "75"
+          ],
+          "correct_index": 1
+        },
+        "explanation": "15、25、35、45 每次多 10，所以下一个数是 45 + 10 = 55。记窍门：个位相同的数列看十位。",
+        "mistake_hint": "每次加 10，45 后面是 55，不是 50。",
+        "prompt_audio_key": "audio/prompt/math_path_10_q09.mp3"
+      },
+      {
+        "id": "math_path_10_q10",
+        "node_id": "math_path_10",
+        "speak_text": "59 加 26 等于几？",
+        "speak_lang": "zh-CN",
+        "phonetic": "听力提示：59 + 26",
+        "audio_key": "audio/math_path_10_q10.mp3",
+        "audio_only": true,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "payload": {
+          "kind": "listening_choice",
+          "prompt": "听一听，选出答案。",
+          "hint_emoji": "🎧",
+          "options": [
+            "75",
+            "83",
+            "85",
+            "95"
+          ],
+          "correct_index": 2
+        },
+        "explanation": "听到 59 加 26：个位 9 + 6 = 15 写 5 进 1，十位 5 + 2 + 1 = 8，所以结果是 85。",
+        "mistake_hint": "个位满十进 1，十位 5 + 2 + 1 = 8，得 85。"
+      }
+    ]
+  },
+  {
+    "id": "math_path_11",
+    "subject": "math",
+    "grade": 2,
+    "semester": 1,
+    "title": "S3-02 6–9 的乘法口诀",
+    "subtitle": "6、7、8、9 的乘法口诀",
+    "xp": 25,
+    "path_order": 18,
+    "questions": [
+      {
+        "id": "math_path_11_q01",
+        "node_id": "math_path_11",
+        "speak_text": "6 × 7 = ?",
+        "speak_lang": "zh-CN",
+        "phonetic": "小提示：六七四十二",
+        "audio_key": "audio/math_path_11_q01.mp3",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": false,
+        "payload": {
+          "kind": "math_input",
+          "prompt": "6 × 7 = ?",
+          "hint_visual": {
+            "leftEmoji": "⭐",
+            "leftCount": 6,
+            "op": "+",
+            "rightEmoji": "⭐",
+            "rightCount": 7
+          },
+          "choices": [
+            36,
+            40,
+            42,
+            48
+          ],
+          "answer": 42
+        },
+        "explanation": "想口诀“六七四十二”，所以积是 42。记窍门：每句口诀可以写出两道乘法算式，比如 6 × 7 = 42。",
+        "mistake_hint": "六七四十二，积是 42，不是 48。",
+        "prompt_audio_key": "audio/prompt/math_path_11_q01.mp3"
+      },
+      {
+        "id": "math_path_11_q02",
+        "node_id": "math_path_11",
+        "speak_text": "8 × 9 = ?",
+        "speak_lang": "zh-CN",
+        "phonetic": "小提示：八九七十二",
+        "audio_key": "audio/math_path_11_q02.mp3",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": false,
+        "payload": {
+          "kind": "math_input",
+          "prompt": "8 × 9 = ?",
+          "hint_visual": {
+            "leftEmoji": "⭐",
+            "leftCount": 8,
+            "op": "+",
+            "rightEmoji": "⭐",
+            "rightCount": 9
+          },
+          "choices": [
+            63,
+            72,
+            81,
+            79
+          ],
+          "answer": 72
+        },
+        "explanation": "想口诀“八九七十二”，所以 8 × 9 = 72。记窍门：9 的口诀每次多 9。",
+        "mistake_hint": "八九七十二，积是 72，别和 9 × 9 = 81 弄混。",
+        "prompt_audio_key": "audio/prompt/math_path_11_q02.mp3"
+      },
+      {
+        "id": "math_path_11_q03",
+        "node_id": "math_path_11",
+        "speak_text": "下面哪句口诀可以计算 7 × 8？",
+        "speak_lang": "zh-CN",
+        "phonetic": "小提示：七八五十六",
+        "audio_key": "audio/math_path_11_q03.mp3",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": false,
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "下面哪句口诀可以计算 7 × 8？",
+          "options": [
+            "七八五十六",
+            "七八五十四",
+            "六八四十八",
+            "七九六十三"
+          ],
+          "correct_index": 0
+        },
+        "explanation": "7 × 8 对应的口诀是“七八五十六”，所以 7 × 8 = 56。记窍门：口诀要和算式对得上。",
+        "mistake_hint": "七八五十六，不是五十四，别记混了。",
+        "prompt_audio_key": "audio/prompt/math_path_11_q03.mp3"
+      },
+      {
+        "id": "math_path_11_q04",
+        "node_id": "math_path_11",
+        "speak_text": "6 × 9 = ?",
+        "speak_lang": "zh-CN",
+        "phonetic": "小提示：六九五十四",
+        "audio_key": "audio/math_path_11_q04.mp3",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": false,
+        "payload": {
+          "kind": "math_input",
+          "prompt": "6 × 9 = ?",
+          "hint_visual": {
+            "leftEmoji": "⭐",
+            "leftCount": 6,
+            "op": "+",
+            "rightEmoji": "⭐",
+            "rightCount": 9
+          },
+          "choices": [
+            45,
+            54,
+            56,
+            63
+          ],
+          "answer": 54
+        },
+        "explanation": "想口诀“六九五十四”，所以 6 × 9 = 54。也可以看成 6 × 10 − 6 = 54。",
+        "mistake_hint": "六九五十四，积是 54，不是 45。",
+        "prompt_audio_key": "audio/prompt/math_path_11_q04.mp3"
+      },
+      {
+        "id": "math_path_11_q05",
+        "node_id": "math_path_11",
+        "speak_text": "7 × 7 = ?",
+        "speak_lang": "zh-CN",
+        "phonetic": "小提示：七七四十九",
+        "audio_key": "audio/math_path_11_q05.mp3",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": false,
+        "payload": {
+          "kind": "math_input",
+          "prompt": "7 × 7 = ?",
+          "hint_visual": {
+            "leftEmoji": "⭐",
+            "leftCount": 7,
+            "op": "+",
+            "rightEmoji": "⭐",
+            "rightCount": 7
+          },
+          "choices": [
+            42,
+            49,
+            56,
+            47
+          ],
+          "answer": 49
+        },
+        "explanation": "想口诀“七七四十九”，所以 7 × 7 = 49。记窍门：两个相同因数相乘，口诀只写一句。",
+        "mistake_hint": "七七四十九，积是 49，不是 42。",
+        "prompt_audio_key": "audio/prompt/math_path_11_q05.mp3"
+      },
+      {
+        "id": "math_path_11_q06",
+        "node_id": "math_path_11",
+        "speak_text": "8 × 8 的积是多少？",
+        "speak_lang": "zh-CN",
+        "phonetic": "小提示：八八六十四",
+        "audio_key": "audio/math_path_11_q06.mp3",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": false,
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "8 × 8 的积是多少？",
+          "options": [
+            "56",
+            "64",
+            "72",
+            "82"
+          ],
+          "correct_index": 1
+        },
+        "explanation": "想口诀“八八六十四”，所以 8 × 8 = 64。记窍门：8 的口诀每次多 8。",
+        "mistake_hint": "八八六十四，积是 64，不是 56 或 72。",
+        "prompt_audio_key": "audio/prompt/math_path_11_q06.mp3"
+      },
+      {
+        "id": "math_path_11_q07",
+        "node_id": "math_path_11",
+        "speak_text": "9 × 6 + 6 = ?",
+        "speak_lang": "zh-CN",
+        "phonetic": "小提示：10 个 6 是 60",
+        "audio_key": "audio/math_path_11_q07.mp3",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": false,
+        "payload": {
+          "kind": "math_input",
+          "prompt": "9 × 6 + 6 = ?",
+          "choices": [
+            54,
+            60,
+            66,
+            48
+          ],
+          "answer": 60
+        },
+        "explanation": "9 × 6 = 54，再加 6 就是 10 个 6，等于 60。也可以直接想 10 × 6 = 60。",
+        "mistake_hint": "9 个 6 再加 1 个 6 是 10 个 6，等于 60，不是 54。",
+        "prompt_audio_key": "audio/prompt/math_path_11_q07.mp3"
+      },
+      {
+        "id": "math_path_11_q08",
+        "node_id": "math_path_11",
+        "speak_text": "下面哪道算式得数最大？",
+        "speak_lang": "zh-CN",
+        "phonetic": "小提示：逐个算一算",
+        "audio_key": "audio/math_path_11_q08.mp3",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": false,
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "下面哪道算式得数最大？",
+          "options": [
+            "7 × 7",
+            "8 × 6",
+            "9 × 5",
+            "6 × 8"
+          ],
+          "correct_index": 0
+        },
+        "explanation": "7 × 7 = 49，8 × 6 = 48，9 × 5 = 45，6 × 8 = 48，得数最大的是 7 × 7。记窍门：先算每道算式的结果。",
+        "mistake_hint": "7 × 7 = 49 比 48、45 都大，是最大的。",
+        "prompt_audio_key": "audio/prompt/math_path_11_q08.mp3"
+      },
+      {
+        "id": "math_path_11_q09",
+        "node_id": "math_path_11",
+        "speak_text": "每盒有 8 块巧克力，7 盒一共有多少块？",
+        "speak_lang": "zh-CN",
+        "phonetic": "小提示：8 × 7",
+        "audio_key": "audio/math_path_11_q09.mp3",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": false,
+        "payload": {
+          "kind": "math_input",
+          "prompt": "每盒有 8 块巧克力，7 盒一共有多少块？",
+          "hint_visual": {
+            "leftEmoji": "🍫",
+            "leftCount": 8,
+            "op": "+",
+            "rightEmoji": "🍫",
+            "rightCount": 7
+          },
+          "choices": [
+            48,
+            54,
+            56,
+            64
+          ],
+          "answer": 56
+        },
+        "explanation": "每盒 8 块，7 盒是 7 个 8 相加：8 × 7 = 56（块）。想口诀“七八五十六”。",
+        "mistake_hint": "七八五十六，结果是 56 块，不是 54。",
+        "prompt_audio_key": "audio/prompt/math_path_11_q09.mp3"
+      },
+      {
+        "id": "math_path_11_q10",
+        "node_id": "math_path_11",
+        "speak_text": "9 × 7 = ?",
+        "speak_lang": "zh-CN",
+        "phonetic": "小提示：七九六十三",
+        "audio_key": "audio/math_path_11_q10.mp3",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": false,
+        "payload": {
+          "kind": "math_input",
+          "prompt": "9 × 7 = ?",
+          "hint_visual": {
+            "leftEmoji": "⭐",
+            "leftCount": 9,
+            "op": "+",
+            "rightEmoji": "⭐",
+            "rightCount": 7
+          },
+          "choices": [
+            56,
+            63,
+            72,
+            64
+          ],
+          "answer": 63
+        },
+        "explanation": "想口诀“七九六十三”，所以 9 × 7 = 63。记窍门：9 × 7 可以想 10 × 7 − 7 = 63。",
+        "mistake_hint": "七九六十三，积是 63，不是 56。",
+        "prompt_audio_key": "audio/prompt/math_path_11_q10.mp3"
+      }
+    ]
+  },
+  {
+    "id": "math_path_12",
+    "subject": "math",
+    "grade": 2,
+    "semester": 2,
+    "title": "S3-03 表内除法（用口诀求商）",
+    "subtitle": "用乘法口诀求商",
+    "xp": 25,
+    "path_order": 19,
+    "questions": [
+      {
+        "id": "math_path_12_q01",
+        "node_id": "math_path_12",
+        "speak_text": "18 ÷ 6 = ?",
+        "speak_lang": "zh-CN",
+        "phonetic": "小提示：三六十八",
+        "audio_key": "audio/math_path_12_q01.mp3",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": false,
+        "payload": {
+          "kind": "math_input",
+          "prompt": "18 ÷ 6 = ?",
+          "hint_visual": {
+            "leftEmoji": "⭐",
+            "leftCount": 3,
+            "op": "+",
+            "rightEmoji": "⭐",
+            "rightCount": 6
+          },
+          "choices": [
+            2,
+            3,
+            4,
+            6
+          ],
+          "answer": 3
+        },
+        "explanation": "想乘法口诀：三六十八，所以 18 ÷ 6 = 3。记窍门：除法想乘法口诀，可以验算 3 × 6 = 18。",
+        "mistake_hint": "几乘 6 得 18？三六十八，商是 3 不是 6。",
+        "prompt_audio_key": "audio/prompt/math_path_12_q01.mp3"
+      },
+      {
+        "id": "math_path_12_q02",
+        "node_id": "math_path_12",
+        "speak_text": "42 ÷ 7 = ?",
+        "speak_lang": "zh-CN",
+        "phonetic": "小提示：六七四十二",
+        "audio_key": "audio/math_path_12_q02.mp3",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": false,
+        "payload": {
+          "kind": "math_input",
+          "prompt": "42 ÷ 7 = ?",
+          "hint_visual": {
+            "leftEmoji": "⭐",
+            "leftCount": 6,
+            "op": "+",
+            "rightEmoji": "⭐",
+            "rightCount": 7
+          },
+          "choices": [
+            5,
+            6,
+            7,
+            8
+          ],
+          "answer": 6
+        },
+        "explanation": "想乘法口诀：六七四十二，所以 42 ÷ 7 = 6。记窍门：被除数除以几，就想几乘几得被除数。",
+        "mistake_hint": "六七四十二，商是 6，不是 7。",
+        "prompt_audio_key": "audio/prompt/math_path_12_q02.mp3"
+      },
+      {
+        "id": "math_path_12_q03",
+        "node_id": "math_path_12",
+        "speak_text": "用口诀“四八三十二”可以计算下面哪道除法？",
+        "speak_lang": "zh-CN",
+        "phonetic": "小提示：四八三十二",
+        "audio_key": "audio/math_path_12_q03.mp3",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": false,
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "用口诀“四八三十二”可以计算下面哪道除法？",
+          "options": [
+            "32 ÷ 4",
+            "32 ÷ 2",
+            "24 ÷ 8",
+            "32 ÷ 16"
+          ],
+          "correct_index": 0
+        },
+        "explanation": "四八三十二表示 4 × 8 = 32，可以计算 32 ÷ 4 = 8 或 32 ÷ 8 = 4。所以选 32 ÷ 4。",
+        "mistake_hint": "口诀里的两个因数是 4 和 8，要用 32 除以 4 或 8。",
+        "prompt_audio_key": "audio/prompt/math_path_12_q03.mp3"
+      },
+      {
+        "id": "math_path_12_q04",
+        "node_id": "math_path_12",
+        "speak_text": "用口诀求商：56 ÷ 8 = ?",
+        "speak_lang": "zh-CN",
+        "phonetic": "小提示：七八五十六",
+        "audio_key": "audio/math_path_12_q04.mp3",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": false,
+        "payload": {
+          "kind": "math_input",
+          "prompt": "用口诀求商：56 ÷ 8 = ?",
+          "hint_visual": {
+            "leftEmoji": "⭐",
+            "leftCount": 7,
+            "op": "+",
+            "rightEmoji": "⭐",
+            "rightCount": 8
+          },
+          "choices": [
+            6,
+            7,
+            8,
+            9
+          ],
+          "answer": 7
+        },
+        "explanation": "想口诀：七八五十六，所以 56 ÷ 8 = 7。记窍门：除数乘商等于被除数，可以验算 7 × 8 = 56。",
+        "mistake_hint": "七八五十六，商是 7，不是 8。",
+        "prompt_audio_key": "audio/prompt/math_path_12_q04.mp3"
+      },
+      {
+        "id": "math_path_12_q05",
+        "node_id": "math_path_12",
+        "speak_text": "把 24 个苹果平均分给 6 个小朋友，每人分几个？",
+        "speak_lang": "zh-CN",
+        "phonetic": "小提示：四六二十四",
+        "audio_key": "audio/math_path_12_q05.mp3",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": false,
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "把 24 个苹果平均分给 6 个小朋友，每人分几个？",
+          "options": [
+            "3 个",
+            "4 个",
+            "6 个",
+            "8 个"
+          ],
+          "correct_index": 1
+        },
+        "explanation": "平均分用除法：24 ÷ 6 = 4（个），想口诀“四六二十四”。每个小朋友分到 4 个苹果。",
+        "mistake_hint": "四六二十四，每人分 4 个，不是 6 个。",
+        "prompt_audio_key": "audio/prompt/math_path_12_q05.mp3"
+      },
+      {
+        "id": "math_path_12_q06",
+        "node_id": "math_path_12",
+        "speak_text": "27 ÷ 9 = ?",
+        "speak_lang": "zh-CN",
+        "phonetic": "小提示：三九二十七",
+        "audio_key": "audio/math_path_12_q06.mp3",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": false,
+        "payload": {
+          "kind": "math_input",
+          "prompt": "27 ÷ 9 = ?",
+          "hint_visual": {
+            "leftEmoji": "⭐",
+            "leftCount": 3,
+            "op": "+",
+            "rightEmoji": "⭐",
+            "rightCount": 9
+          },
+          "choices": [
+            2,
+            3,
+            4,
+            5
+          ],
+          "answer": 3
+        },
+        "explanation": "想口诀：三九二十七，所以 27 ÷ 9 = 3。记窍门：用乘法口诀想除法最快，可以验算 3 × 9 = 27。",
+        "mistake_hint": "三九二十七，商是 3，不是 9。",
+        "prompt_audio_key": "audio/prompt/math_path_12_q06.mp3"
+      },
+      {
+        "id": "math_path_12_q07",
+        "node_id": "math_path_12",
+        "speak_text": "下面哪个算式表示 35 ÷ 5 的意思？",
+        "speak_lang": "zh-CN",
+        "phonetic": "小提示：平均分成 5 份",
+        "audio_key": "audio/math_path_12_q07.mp3",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": false,
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "下面哪个算式表示 35 ÷ 5 的意思？",
+          "options": [
+            "把 35 平均分成 5 份，每份是多少",
+            "把 5 平均分成 35 份",
+            "35 和 5 相加",
+            "35 比 5 多多少"
+          ],
+          "correct_index": 0
+        },
+        "explanation": "35 ÷ 5 可以表示把 35 平均分成 5 份，求每份是多少；也可以表示 35 里面有几个 5。",
+        "mistake_hint": "除法是平均分，35 是被分的总数，5 是份数。",
+        "prompt_audio_key": "audio/prompt/math_path_12_q07.mp3"
+      },
+      {
+        "id": "math_path_12_q08",
+        "node_id": "math_path_12",
+        "speak_text": "63 ÷ 9 = ?",
+        "speak_lang": "zh-CN",
+        "phonetic": "小提示：七九六十三",
+        "audio_key": "audio/math_path_12_q08.mp3",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": false,
+        "payload": {
+          "kind": "math_input",
+          "prompt": "63 ÷ 9 = ?",
+          "hint_visual": {
+            "leftEmoji": "⭐",
+            "leftCount": 7,
+            "op": "+",
+            "rightEmoji": "⭐",
+            "rightCount": 9
+          },
+          "choices": [
+            6,
+            7,
+            8,
+            9
+          ],
+          "answer": 7
+        },
+        "explanation": "想口诀：七九六十三，所以 63 ÷ 9 = 7。记窍门：9 的乘法口诀要记牢，可以验算 7 × 9 = 63。",
+        "mistake_hint": "七九六十三，商是 7，不是 9。",
+        "prompt_audio_key": "audio/prompt/math_path_12_q08.mp3"
+      },
+      {
+        "id": "math_path_12_q09",
+        "node_id": "math_path_12",
+        "speak_text": "30 块糖，每 5 块放一袋，可以放几袋？",
+        "speak_lang": "zh-CN",
+        "phonetic": "小提示：30 ÷ 5",
+        "audio_key": "audio/math_path_12_q09.mp3",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": false,
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "30 块糖，每 5 块放一袋，可以放几袋？",
+          "options": [
+            "5 袋",
+            "6 袋",
+            "7 袋",
+            "25 袋"
+          ],
+          "correct_index": 1
+        },
+        "explanation": "每 5 块一份，求 30 里有几个 5，用除法：30 ÷ 5 = 6（袋），想口诀“五六三十”。",
+        "mistake_hint": "五六三十，30 ÷ 5 = 6 袋，不是 5 袋。",
+        "prompt_audio_key": "audio/prompt/math_path_12_q09.mp3"
+      },
+      {
+        "id": "math_path_12_q10",
+        "node_id": "math_path_12",
+        "speak_text": "36 除以 4 等于几？",
+        "speak_lang": "zh-CN",
+        "phonetic": "听力提示：36 ÷ 4",
+        "audio_key": "audio/math_path_12_q10.mp3",
+        "audio_only": true,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "payload": {
+          "kind": "listening_choice",
+          "prompt": "听一听，选出答案。",
+          "hint_emoji": "🎧",
+          "options": [
+            "8",
+            "9",
+            "6",
+            "7"
+          ],
+          "correct_index": 1
+        },
+        "explanation": "听到 36 除以 4，想口诀“四九三十六”，所以 36 ÷ 4 = 9。记窍门：除法想乘法口诀。",
+        "mistake_hint": "四九三十六，商是 9，不是 6。"
+      }
+    ]
+  },
+  {
+    "id": "math_path_13",
+    "subject": "math",
+    "grade": 3,
+    "semester": 1,
+    "title": "S3-06 倍的认识",
+    "subtitle": "求一个数是另一个数的几倍",
+    "xp": 25,
+    "path_order": 22,
+    "questions": [
+      {
+        "id": "math_path_13_q01",
+        "node_id": "math_path_13",
+        "speak_text": "6 是 2 的几倍？",
+        "speak_lang": "zh-CN",
+        "phonetic": "小提示：6 ÷ 2",
+        "audio_key": "audio/math_path_13_q01.mp3",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": false,
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "6 是 2 的几倍？",
+          "options": [
+            "2 倍",
+            "3 倍",
+            "4 倍",
+            "12 倍"
+          ],
+          "correct_index": 1
+        },
+        "explanation": "求 6 是 2 的几倍，就是求 6 里面有几个 2：6 ÷ 2 = 3，所以 6 是 2 的 3 倍。记窍门：求几倍用除法。",
+        "mistake_hint": "6 里面有 3 个 2，所以是 3 倍，不是 2 倍。",
+        "prompt_audio_key": "audio/prompt/math_path_13_q01.mp3"
+      },
+      {
+        "id": "math_path_13_q02",
+        "node_id": "math_path_13",
+        "speak_text": "8 的 4 倍是多少？",
+        "speak_lang": "zh-CN",
+        "phonetic": "小提示：8 × 4",
+        "audio_key": "audio/math_path_13_q02.mp3",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": false,
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "8 的 4 倍是多少？",
+          "options": [
+            "12",
+            "24",
+            "32",
+            "2"
+          ],
+          "correct_index": 2
+        },
+        "explanation": "求一个数的几倍用乘法：8 × 4 = 32，所以 8 的 4 倍是 32。记窍门：求几倍是多少用乘法。",
+        "mistake_hint": "求 8 的 4 倍用乘法 8 × 4 = 32，不是加法。",
+        "prompt_audio_key": "audio/prompt/math_path_13_q02.mp3"
+      },
+      {
+        "id": "math_path_13_q03",
+        "node_id": "math_path_13",
+        "speak_text": "35 是 7 的几倍？",
+        "speak_lang": "zh-CN",
+        "phonetic": "小提示：35 ÷ 7",
+        "audio_key": "audio/math_path_13_q03.mp3",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": false,
+        "payload": {
+          "kind": "math_input",
+          "prompt": "35 是 7 的几倍？",
+          "hint_visual": {
+            "leftEmoji": "⭐",
+            "leftCount": 5,
+            "op": "+",
+            "rightEmoji": "⭐",
+            "rightCount": 7
+          },
+          "choices": [
+            5,
+            6,
+            7,
+            28
+          ],
+          "answer": 5
+        },
+        "explanation": "求 35 是 7 的几倍，用除法：35 ÷ 7 = 5，想口诀“五七三十五”。可以验算 5 × 7 = 35。",
+        "mistake_hint": "五七三十五，商是 5，不是 7。",
+        "prompt_audio_key": "audio/prompt/math_path_13_q03.mp3"
+      },
+      {
+        "id": "math_path_13_q04",
+        "node_id": "math_path_13",
+        "speak_text": "红花有 5 朵，黄花的朵数是红花的 3 倍，黄花有多少朵？",
+        "speak_lang": "zh-CN",
+        "phonetic": "小提示：5 × 3",
+        "audio_key": "audio/math_path_13_q04.mp3",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": false,
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "红花有 5 朵，黄花的朵数是红花的 3 倍，黄花有多少朵？",
+          "options": [
+            "8 朵",
+            "10 朵",
+            "15 朵",
+            "2 朵"
+          ],
+          "correct_index": 2
+        },
+        "explanation": "红花 5 朵，黄花是它的 3 倍，求 5 的 3 倍是多少：5 × 3 = 15（朵）。",
+        "mistake_hint": "求 5 的 3 倍用乘法：5 × 3 = 15 朵。",
+        "prompt_audio_key": "audio/prompt/math_path_13_q04.mp3"
+      },
+      {
+        "id": "math_path_13_q05",
+        "node_id": "math_path_13",
+        "speak_text": "9 的 6 倍是多少？",
+        "speak_lang": "zh-CN",
+        "phonetic": "小提示：9 × 6",
+        "audio_key": "audio/math_path_13_q05.mp3",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": false,
+        "payload": {
+          "kind": "math_input",
+          "prompt": "9 的 6 倍是多少？",
+          "choices": [
+            15,
+            45,
+            54,
+            56
+          ],
+          "answer": 54
+        },
+        "explanation": "求 9 的 6 倍用乘法：9 × 6 = 54。想口诀“六九五十四”，记住这句口诀很有用。",
+        "mistake_hint": "9 × 6 = 54，不是 9 + 6 = 15。",
+        "prompt_audio_key": "audio/prompt/math_path_13_q05.mp3"
+      },
+      {
+        "id": "math_path_13_q06",
+        "node_id": "math_path_13",
+        "speak_text": "小鸡有 6 只，小鸭有 12 只，小鸭的只数是小鸡的几倍？",
+        "speak_lang": "zh-CN",
+        "phonetic": "小提示：12 ÷ 6",
+        "audio_key": "audio/math_path_13_q06.mp3",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": false,
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "小鸡有 6 只，小鸭有 12 只，小鸭的只数是小鸡的几倍？",
+          "options": [
+            "2 倍",
+            "6 倍",
+            "18 倍",
+            "3 倍"
+          ],
+          "correct_index": 0
+        },
+        "explanation": "求小鸭是小鸡的几倍，用除法：12 ÷ 6 = 2，所以是 2 倍。记窍门：求几倍用除法。",
+        "mistake_hint": "12 ÷ 6 = 2，小鸭是小鸡的 2 倍，不是 6 倍。",
+        "prompt_audio_key": "audio/prompt/math_path_13_q06.mp3"
+      },
+      {
+        "id": "math_path_13_q07",
+        "node_id": "math_path_13",
+        "speak_text": "下面说法正确的是哪一个？",
+        "speak_lang": "zh-CN",
+        "phonetic": "小提示：倍和乘除有关",
+        "audio_key": "audio/math_path_13_q07.mp3",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": false,
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "下面说法正确的是哪一个？",
+          "options": [
+            "求一个数的几倍用乘法",
+            "求一个数是另一个数的几倍用加法",
+            "求一个数的几倍用减法",
+            "倍就是多几"
+          ],
+          "correct_index": 0
+        },
+        "explanation": "求一个数的几倍是多少用乘法；求一个数是另一个数的几倍用除法。倍表示两个数量之间的倍数关系。",
+        "mistake_hint": "求一个数的几倍用乘法，求几倍是多少不是加法。",
+        "prompt_audio_key": "audio/prompt/math_path_13_q07.mp3"
+      },
+      {
+        "id": "math_path_13_q08",
+        "node_id": "math_path_13",
+        "speak_text": "小丽有 4 支铅笔，小明的铅笔数是小丽的 5 倍，小明有几支？",
+        "speak_lang": "zh-CN",
+        "phonetic": "小提示：4 × 5",
+        "audio_key": "audio/math_path_13_q08.mp3",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": false,
+        "payload": {
+          "kind": "math_input",
+          "prompt": "小丽有 4 支铅笔，小明的铅笔数是小丽的 5 倍，小明有几支？",
+          "choices": [
+            9,
+            16,
+            20,
+            24
+          ],
+          "answer": 20
+        },
+        "explanation": "求 4 的 5 倍是多少，用乘法：4 × 5 = 20（支）。想口诀“四五二十”。",
+        "mistake_hint": "求 4 的 5 倍用乘法 4 × 5 = 20，不是 4 + 5。",
+        "prompt_audio_key": "audio/prompt/math_path_13_q08.mp3"
+      },
+      {
+        "id": "math_path_13_q09",
+        "node_id": "math_path_13",
+        "speak_text": "24 是 4 的几倍？",
+        "speak_lang": "zh-CN",
+        "phonetic": "小提示：24 ÷ 4",
+        "audio_key": "audio/math_path_13_q09.mp3",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": false,
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "24 是 4 的几倍？",
+          "options": [
+            "4 倍",
+            "6 倍",
+            "8 倍",
+            "20 倍"
+          ],
+          "correct_index": 1
+        },
+        "explanation": "求 24 是 4 的几倍，用除法：24 ÷ 4 = 6，所以是 6 倍。想口诀“四六二十四”。",
+        "mistake_hint": "四六二十四，24 ÷ 4 = 6，是 6 倍。",
+        "prompt_audio_key": "audio/prompt/math_path_13_q09.mp3"
+      },
+      {
+        "id": "math_path_13_q10",
+        "node_id": "math_path_13",
+        "speak_text": "把 18 个梨平均分成 3 份，每份是几个？",
+        "speak_lang": "zh-CN",
+        "phonetic": "小提示：18 ÷ 3",
+        "audio_key": "audio/math_path_13_q10.mp3",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": false,
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "把 18 个梨平均分成 3 份，每份是几个？",
+          "options": [
+            "5 个",
+            "6 个",
+            "8 个",
+            "15 个"
+          ],
+          "correct_index": 1
+        },
+        "explanation": "把 18 平均分成 3 份，用除法：18 ÷ 3 = 6（个），想口诀“三六十八”。",
+        "mistake_hint": "三六十八，18 ÷ 3 = 6 个，不是 15 个。",
+        "prompt_audio_key": "audio/prompt/math_path_13_q10.mp3"
+      }
+    ]
+  },
+  {
+    "id": "math_path_14",
+    "subject": "math",
+    "grade": 3,
+    "semester": 1,
+    "title": "S3-07 两位数乘两位数与三位数乘两位数",
+    "subtitle": "拆成整十数和个位数分别乘",
+    "xp": 25,
+    "path_order": 23,
+    "questions": [
+      {
+        "id": "math_path_14_q01",
+        "node_id": "math_path_14",
+        "speak_text": "23 × 12 = ?",
+        "speak_lang": "zh-CN",
+        "phonetic": "小提示：230 + 46",
+        "audio_key": "audio/math_path_14_q01.mp3",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": false,
+        "payload": {
+          "kind": "math_input",
+          "prompt": "23 × 12 = ?",
+          "choices": [
+            256,
+            266,
+            276,
+            286
+          ],
+          "answer": 276
+        },
+        "explanation": "23 × 12 = 23 × 10 + 23 × 2 = 230 + 46 = 276。记窍门：把两位数拆成整十数和个位数分别乘。",
+        "mistake_hint": "23 × 12 等于 276，别漏算 23 × 2 = 46。",
+        "prompt_audio_key": "audio/prompt/math_path_14_q01.mp3"
+      },
+      {
+        "id": "math_path_14_q02",
+        "node_id": "math_path_14",
+        "speak_text": "14 × 22 = ?",
+        "speak_lang": "zh-CN",
+        "phonetic": "小提示：280 + 28",
+        "audio_key": "audio/math_path_14_q02.mp3",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": false,
+        "payload": {
+          "kind": "math_input",
+          "prompt": "14 × 22 = ?",
+          "choices": [
+            288,
+            308,
+            318,
+            298
+          ],
+          "answer": 308
+        },
+        "explanation": "14 × 22 = 14 × 20 + 14 × 2 = 280 + 28 = 308。记窍门：先拆后乘再相加。",
+        "mistake_hint": "14 × 20 = 280，14 × 2 = 28，相加得 308。",
+        "prompt_audio_key": "audio/prompt/math_path_14_q02.mp3"
+      },
+      {
+        "id": "math_path_14_q03",
+        "node_id": "math_path_14",
+        "speak_text": "计算 25 × 14 时，先算 25 × 4 = 100，再算 25 × 10 = 250，最后 100 + 250 = 350。其中“25 × 10”表示什么？",
+        "speak_lang": "zh-CN",
+        "phonetic": "小提示：十位上的 1 表示 10",
+        "audio_key": "audio/math_path_14_q03.mp3",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": false,
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "计算 25 × 14 时，先算 25 × 4 = 100，再算 25 × 10 = 250，最后 100 + 250 = 350。其中“25 × 10”表示什么？",
+          "options": [
+            "25 个十",
+            "25 个一",
+            "10 个一",
+            "25 和 10 相加"
+          ],
+          "correct_index": 0
+        },
+        "explanation": "用十位上的 1 去乘 25，得到的是 250，也就是 25 个十，所以积要对着十位书写。",
+        "mistake_hint": "25 × 10 = 250，表示 25 个十，不是 25 个一。",
+        "prompt_audio_key": "audio/prompt/math_path_14_q03.mp3"
+      },
+      {
+        "id": "math_path_14_q04",
+        "node_id": "math_path_14",
+        "speak_text": "32 × 13 = ?",
+        "speak_lang": "zh-CN",
+        "phonetic": "小提示：320 + 96",
+        "audio_key": "audio/math_path_14_q04.mp3",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": false,
+        "payload": {
+          "kind": "math_input",
+          "prompt": "32 × 13 = ?",
+          "choices": [
+            406,
+            416,
+            426,
+            436
+          ],
+          "answer": 416
+        },
+        "explanation": "32 × 13 = 32 × 10 + 32 × 3 = 320 + 96 = 416。记窍门：拆成十位和个位分别乘。",
+        "mistake_hint": "32 × 10 = 320，32 × 3 = 96，相加得 416。",
+        "prompt_audio_key": "audio/prompt/math_path_14_q04.mp3"
+      },
+      {
+        "id": "math_path_14_q05",
+        "node_id": "math_path_14",
+        "speak_text": "125 × 24 = ?",
+        "speak_lang": "zh-CN",
+        "phonetic": "小提示：2500 + 500",
+        "audio_key": "audio/math_path_14_q05.mp3",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": false,
+        "payload": {
+          "kind": "math_input",
+          "prompt": "125 × 24 = ?",
+          "choices": [
+            2000,
+            3000,
+            3100,
+            300
+          ],
+          "answer": 3000
+        },
+        "explanation": "125 × 24 = 125 × 20 + 125 × 4 = 2500 + 500 = 3000。发现 125 × 8 = 1000，用起来更快。",
+        "mistake_hint": "125 × 20 = 2500，125 × 4 = 500，相加得 3000。",
+        "prompt_audio_key": "audio/prompt/math_path_14_q05.mp3"
+      },
+      {
+        "id": "math_path_14_q06",
+        "node_id": "math_path_14",
+        "speak_text": "下面哪道算式的结果是 2400？",
+        "speak_lang": "zh-CN",
+        "phonetic": "小提示：24 后面添两个 0",
+        "audio_key": "audio/math_path_14_q06.mp3",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": false,
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "下面哪道算式的结果是 2400？",
+          "options": [
+            "24 × 100",
+            "24 × 10",
+            "240 × 100",
+            "120 × 2"
+          ],
+          "correct_index": 0
+        },
+        "explanation": "24 × 100 = 2400，24 × 10 = 240，240 × 100 = 24000，120 × 2 = 240，所以答案是 24 × 100。",
+        "mistake_hint": "24 × 10 = 240 少了一个 0，24 × 100 才是 2400。",
+        "prompt_audio_key": "audio/prompt/math_path_14_q06.mp3"
+      },
+      {
+        "id": "math_path_14_q07",
+        "node_id": "math_path_14",
+        "speak_text": "每套桌椅 48 元，15 套一共多少元？",
+        "speak_lang": "zh-CN",
+        "phonetic": "小提示：480 + 240",
+        "audio_key": "audio/math_path_14_q07.mp3",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": false,
+        "payload": {
+          "kind": "math_input",
+          "prompt": "每套桌椅 48 元，15 套一共多少元？",
+          "choices": [
+            620,
+            720,
+            700,
+            660
+          ],
+          "answer": 720
+        },
+        "explanation": "求总价用乘法：48 × 15 = 48 × 10 + 48 × 5 = 480 + 240 = 720（元）。",
+        "mistake_hint": "48 × 5 = 240，480 + 240 = 720 元。",
+        "prompt_audio_key": "audio/prompt/math_path_14_q07.mp3"
+      },
+      {
+        "id": "math_path_14_q08",
+        "node_id": "math_path_14",
+        "speak_text": "216 × 15 = ?",
+        "speak_lang": "zh-CN",
+        "phonetic": "小提示：2160 + 1080",
+        "audio_key": "audio/math_path_14_q08.mp3",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": false,
+        "payload": {
+          "kind": "math_input",
+          "prompt": "216 × 15 = ?",
+          "choices": [
+            3000,
+            3240,
+            3204,
+            3230
+          ],
+          "answer": 3240
+        },
+        "explanation": "216 × 15 = 216 × 10 + 216 × 5 = 2160 + 1080 = 3240。记窍门：拆成 10 和 5 分别乘。",
+        "mistake_hint": "216 × 10 = 2160，216 × 5 = 1080，相加得 3240。",
+        "prompt_audio_key": "audio/prompt/math_path_14_q08.mp3"
+      },
+      {
+        "id": "math_path_14_q09",
+        "node_id": "math_path_14",
+        "speak_text": "400 × 20 的积的末尾有几个 0？",
+        "speak_lang": "zh-CN",
+        "phonetic": "小提示：先算 4 × 2，再数 0",
+        "audio_key": "audio/math_path_14_q09.mp3",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": false,
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "400 × 20 的积的末尾有几个 0？",
+          "options": [
+            "2 个",
+            "3 个",
+            "4 个",
+            "1 个"
+          ],
+          "correct_index": 1
+        },
+        "explanation": "400 末尾有 2 个 0，20 末尾有 1 个 0，4 × 2 = 8，所以积是 8000，末尾有 3 个 0。",
+        "mistake_hint": "4 × 2 = 8，再加 2 + 1 = 3 个 0，积是 8000。",
+        "prompt_audio_key": "audio/prompt/math_path_14_q09.mp3"
+      },
+      {
+        "id": "math_path_14_q10",
+        "node_id": "math_path_14",
+        "speak_text": "25 乘 16 等于几？",
+        "speak_lang": "zh-CN",
+        "phonetic": "听力提示：25 × 16",
+        "audio_key": "audio/math_path_14_q10.mp3",
+        "audio_only": true,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "payload": {
+          "kind": "listening_choice",
+          "prompt": "听一听，选出答案。",
+          "hint_emoji": "🎧",
+          "options": [
+            "400",
+            "300",
+            "360",
+            "410"
+          ],
+          "correct_index": 0
+        },
+        "explanation": "听到 25 乘 16：25 × 16 = 25 × 10 + 25 × 6 = 250 + 150 = 400。也可以想 25 × 4 = 100，16 = 4 × 4，结果是 400。",
+        "mistake_hint": "25 × 4 = 100，25 × 16 就是 4 个 100，等于 400。"
+      }
+    ]
+  },
+  {
+    "id": "math_path_15",
+    "subject": "math",
+    "grade": 3,
+    "semester": 1,
+    "title": "S3-08 S3 小挑战",
+    "subtitle": "乘除法综合闯关",
+    "xp": 25,
+    "path_order": 24,
+    "questions": [
+      {
+        "id": "math_path_15_q01",
+        "node_id": "math_path_15",
+        "speak_text": "36 × 4 = ?",
+        "speak_lang": "zh-CN",
+        "phonetic": "小提示：30 × 4 + 6 × 4",
+        "audio_key": "audio/math_path_15_q01.mp3",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": false,
+        "payload": {
+          "kind": "math_input",
+          "prompt": "36 × 4 = ?",
+          "choices": [
+            124,
+            144,
+            146,
+            154
+          ],
+          "answer": 144
+        },
+        "explanation": "36 × 4：个位 6 × 4 = 24，写 4 进 2；十位 3 × 4 + 2 = 14，所以结果是 144。",
+        "mistake_hint": "个位 6 × 4 = 24 向十位进 2，结果是 144。",
+        "prompt_audio_key": "audio/prompt/math_path_15_q01.mp3"
+      },
+      {
+        "id": "math_path_15_q02",
+        "node_id": "math_path_15",
+        "speak_text": "35 × 14 = ?",
+        "speak_lang": "zh-CN",
+        "phonetic": "小提示：350 + 140",
+        "audio_key": "audio/math_path_15_q02.mp3",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": false,
+        "payload": {
+          "kind": "math_input",
+          "prompt": "35 × 14 = ?",
+          "choices": [
+            470,
+            480,
+            490,
+            500
+          ],
+          "answer": 490
+        },
+        "explanation": "35 × 14 = 35 × 10 + 35 × 4 = 350 + 140 = 490。记窍门：拆成 10 和 4 分别乘。",
+        "mistake_hint": "35 × 10 = 350，35 × 4 = 140，相加得 490。",
+        "prompt_audio_key": "audio/prompt/math_path_15_q02.mp3"
+      },
+      {
+        "id": "math_path_15_q03",
+        "node_id": "math_path_15",
+        "speak_text": "48 ÷ 6 的商是几？",
+        "speak_lang": "zh-CN",
+        "phonetic": "小提示：六八四十八",
+        "audio_key": "audio/math_path_15_q03.mp3",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": false,
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "48 ÷ 6 的商是几？",
+          "options": [
+            "6",
+            "7",
+            "8",
+            "9"
+          ],
+          "correct_index": 2
+        },
+        "explanation": "想口诀“六八四十八”，所以 48 ÷ 6 = 8。记窍门：除法想乘法口诀，可以验算 8 × 6 = 48。",
+        "mistake_hint": "六八四十八，商是 8，不是 6。",
+        "prompt_audio_key": "audio/prompt/math_path_15_q03.mp3"
+      },
+      {
+        "id": "math_path_15_q04",
+        "node_id": "math_path_15",
+        "speak_text": "800 ÷ 4 = ?",
+        "speak_lang": "zh-CN",
+        "phonetic": "小提示：8 ÷ 4 = 2 再添两个 0",
+        "audio_key": "audio/math_path_15_q04.mp3",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": false,
+        "payload": {
+          "kind": "math_input",
+          "prompt": "800 ÷ 4 = ?",
+          "choices": [
+            20,
+            200,
+            2000,
+            40
+          ],
+          "answer": 200
+        },
+        "explanation": "8 个百除以 4 得 2 个百，也就是 200。也可以先算 8 ÷ 4 = 2，再添两个 0。",
+        "mistake_hint": "8 ÷ 4 = 2，再添两个 0，得 200，不是 20。",
+        "prompt_audio_key": "audio/prompt/math_path_15_q04.mp3"
+      },
+      {
+        "id": "math_path_15_q05",
+        "node_id": "math_path_15",
+        "speak_text": "一个数除以 7，商是 6，余数是 4，这个数是多少？",
+        "speak_lang": "zh-CN",
+        "phonetic": "小提示：7 × 6 + 4",
+        "audio_key": "audio/math_path_15_q05.mp3",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": false,
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "一个数除以 7，商是 6，余数是 4，这个数是多少？",
+          "options": [
+            "42",
+            "46",
+            "44",
+            "38"
+          ],
+          "correct_index": 1
+        },
+        "explanation": "被除数 = 除数 × 商 + 余数 = 7 × 6 + 4 = 42 + 4 = 46。验算：46 ÷ 7 = 6 余 4。",
+        "mistake_hint": "被除数 = 7 × 6 + 4 = 46，别忘了加上余数 4。",
+        "prompt_audio_key": "audio/prompt/math_path_15_q05.mp3"
+      },
+      {
+        "id": "math_path_15_q06",
+        "node_id": "math_path_15",
+        "speak_text": "25 × 4 × 2 = ?",
+        "speak_lang": "zh-CN",
+        "phonetic": "小提示：25 × 4 = 100",
+        "audio_key": "audio/math_path_15_q06.mp3",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": false,
+        "payload": {
+          "kind": "math_input",
+          "prompt": "25 × 4 × 2 = ?",
+          "choices": [
+            100,
+            200,
+            150,
+            80
+          ],
+          "answer": 200
+        },
+        "explanation": "从左往右算：25 × 4 = 100，100 × 2 = 200。也可以先算 4 × 2 = 8，25 × 8 = 200。",
+        "mistake_hint": "25 × 4 = 100，再乘 2 得 200，不是 100。",
+        "prompt_audio_key": "audio/prompt/math_path_15_q06.mp3"
+      },
+      {
+        "id": "math_path_15_q07",
+        "node_id": "math_path_15",
+        "speak_text": "每箱装 6 瓶饮料，50 瓶最多能装满几箱？还剩几瓶？",
+        "speak_lang": "zh-CN",
+        "phonetic": "小提示：六八四十八",
+        "audio_key": "audio/math_path_15_q07.mp3",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": false,
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "每箱装 6 瓶饮料，50 瓶最多能装满几箱？还剩几瓶？",
+          "options": [
+            "8 箱余 2 瓶",
+            "7 箱余 8 瓶",
+            "8 箱余 4 瓶",
+            "9 箱余 2 瓶"
+          ],
+          "correct_index": 0
+        },
+        "explanation": "6 × 8 = 48，50 − 48 = 2，余数 2 小于 6，所以能装满 8 箱，还剩 2 瓶。",
+        "mistake_hint": "六八四十八，50 − 48 = 2，装 8 箱余 2 瓶。",
+        "prompt_audio_key": "audio/prompt/math_path_15_q07.mp3"
+      },
+      {
+        "id": "math_path_15_q08",
+        "node_id": "math_path_15",
+        "speak_text": "下面哪道算式的结果最接近 600？",
+        "speak_lang": "zh-CN",
+        "phonetic": "小提示：逐个估算再比较",
+        "audio_key": "audio/math_path_15_q08.mp3",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": false,
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "下面哪道算式的结果最接近 600？",
+          "options": [
+            "29 × 20",
+            "31 × 21",
+            "24 × 24",
+            "19 × 30"
+          ],
+          "correct_index": 0
+        },
+        "explanation": "29 × 20 = 580，31 × 21 = 651，24 × 24 = 576，19 × 30 = 570，580 与 600 相差 20，是最接近的。",
+        "mistake_hint": "580 与 600 相差 20，比 576 的差 24 和 651 的差 51 更小。",
+        "prompt_audio_key": "audio/prompt/math_path_15_q08.mp3"
+      },
+      {
+        "id": "math_path_15_q09",
+        "node_id": "math_path_15",
+        "speak_text": "125 × 8 = ?",
+        "speak_lang": "zh-CN",
+        "phonetic": "小提示：125 × 8 是好朋友",
+        "audio_key": "audio/math_path_15_q09.mp3",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": false,
+        "payload": {
+          "kind": "math_input",
+          "prompt": "125 × 8 = ?",
+          "choices": [
+            800,
+            900,
+            1000,
+            1008
+          ],
+          "answer": 1000
+        },
+        "explanation": "125 × 8 = 1000，这是常用的乘法好朋友：125 × 8 = 1000，25 × 4 = 100。",
+        "mistake_hint": "125 × 8 等于 1000，要记住这对好朋友。",
+        "prompt_audio_key": "audio/prompt/math_path_15_q09.mp3"
+      },
+      {
+        "id": "math_path_15_q10",
+        "node_id": "math_path_15",
+        "speak_text": "一支钢笔 12 元，买 15 支需要多少元？",
+        "speak_lang": "zh-CN",
+        "phonetic": "小提示：12 × 15",
+        "audio_key": "audio/math_path_15_q10.mp3",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": false,
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "一支钢笔 12 元，买 15 支需要多少元？",
+          "options": [
+            "162 元",
+            "170 元",
+            "180 元",
+            "190 元"
+          ],
+          "correct_index": 2
+        },
+        "explanation": "总价 = 单价 × 数量：12 × 15 = 12 × 10 + 12 × 5 = 120 + 60 = 180（元）。",
+        "mistake_hint": "12 × 10 = 120，12 × 5 = 60，一共 180 元。",
+        "prompt_audio_key": "audio/prompt/math_path_15_q10.mp3"
+      }
+    ]
+  },
+  {
+    "id": "math_path_16",
+    "subject": "math",
+    "grade": 3,
+    "semester": 2,
+    "title": "S5-02 面积（长方形、正方形）",
+    "subtitle": "面积的意义与长方形、正方形面积计算",
+    "xp": 25,
+    "path_order": 34,
+    "questions": [
+      {
+        "id": "math_path_16_q01",
+        "node_id": "math_path_16",
+        "speak_text": "一个长方形的长是 6 米，宽是 4 米，面积是多少平方米？",
+        "speak_lang": "zh-CN",
+        "phonetic": "小提示：长 × 宽",
+        "audio_key": "audio/math_path_16_q01.mp3",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": false,
+        "payload": {
+          "kind": "math_input",
+          "prompt": "一个长方形的长是 6 米，宽是 4 米，面积是多少平方米？",
+          "choices": [
+            10,
+            20,
+            24,
+            28
+          ],
+          "answer": 24
+        },
+        "explanation": "长方形面积 = 长 × 宽 = 6 × 4 = 24（平方米）。注意面积单位是平方米。",
+        "mistake_hint": "面积用长乘宽，6 × 4 = 24 平方米，不是 (6 + 4) × 2。",
+        "prompt_audio_key": "audio/prompt/math_path_16_q01.mp3"
+      },
+      {
+        "id": "math_path_16_q02",
+        "node_id": "math_path_16",
+        "speak_text": "一个正方形的边长是 5 分米，面积是多少平方分米？",
+        "speak_lang": "zh-CN",
+        "phonetic": "小提示：5 × 5",
+        "audio_key": "audio/math_path_16_q02.mp3",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": false,
+        "payload": {
+          "kind": "math_input",
+          "prompt": "一个正方形的边长是 5 分米，面积是多少平方分米？",
+          "choices": [
+            20,
+            25,
+            10,
+            15
+          ],
+          "answer": 25
+        },
+        "explanation": "正方形面积 = 边长 × 边长 = 5 × 5 = 25（平方分米）。记窍门：正方形面积是边长的平方。",
+        "mistake_hint": "面积是 5 × 5 = 25 平方分米，不是周长 20 分米。",
+        "prompt_audio_key": "audio/prompt/math_path_16_q02.mp3"
+      },
+      {
+        "id": "math_path_16_q03",
+        "node_id": "math_path_16",
+        "speak_text": "1 平方米等于多少平方分米？",
+        "speak_lang": "zh-CN",
+        "phonetic": "小提示：10 × 10",
+        "audio_key": "audio/math_path_16_q03.mp3",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": false,
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "1 平方米等于多少平方分米？",
+          "options": [
+            "10",
+            "100",
+            "1000",
+            "10000"
+          ],
+          "correct_index": 1
+        },
+        "explanation": "1 米 = 10 分米，所以 1 平方米 = 10 × 10 = 100 平方分米。记窍门：长度单位的进率要平方。",
+        "mistake_hint": "面积单位进率是长度单位进率的平方：10 × 10 = 100。",
+        "prompt_audio_key": "audio/prompt/math_path_16_q03.mp3"
+      },
+      {
+        "id": "math_path_16_q04",
+        "node_id": "math_path_16",
+        "speak_text": "一个长方形的面积是 36 平方厘米，长是 9 厘米，宽是多少厘米？",
+        "speak_lang": "zh-CN",
+        "phonetic": "小提示：36 ÷ 9",
+        "audio_key": "audio/math_path_16_q04.mp3",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": false,
+        "payload": {
+          "kind": "math_input",
+          "prompt": "一个长方形的面积是 36 平方厘米，长是 9 厘米，宽是多少厘米？",
+          "choices": [
+            3,
+            4,
+            5,
+            6
+          ],
+          "answer": 4
+        },
+        "explanation": "宽 = 面积 ÷ 长 = 36 ÷ 9 = 4（厘米）。可以验算 9 × 4 = 36。",
+        "mistake_hint": "求宽用面积除以长：36 ÷ 9 = 4 厘米，不是用周长公式。",
+        "prompt_audio_key": "audio/prompt/math_path_16_q04.mp3"
+      },
+      {
+        "id": "math_path_16_q05",
+        "node_id": "math_path_16",
+        "speak_text": "下面是由 1 平方厘米的小正方形拼成的长方形，它的面积是多少平方厘米？",
+        "speak_lang": "zh-CN",
+        "phonetic": "小提示：4 × 3",
+        "audio_key": "audio/math_path_16_q05.mp3",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": false,
+        "payload": {
+          "kind": "shape_choice",
+          "prompt": "下面是由 1 平方厘米的小正方形拼成的长方形，它的面积是多少平方厘米？",
+          "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 180\" width=\"100%\" height=\"100%\" style=\"max-height:200px\"><rect x=\"40\" y=\"30\" width=\"50\" height=\"50\" fill=\"#fef3c7\" stroke=\"#b45309\" stroke-width=\"2\"/><rect x=\"90\" y=\"30\" width=\"50\" height=\"50\" fill=\"#fef3c7\" stroke=\"#b45309\" stroke-width=\"2\"/><rect x=\"140\" y=\"30\" width=\"50\" height=\"50\" fill=\"#fef3c7\" stroke=\"#b45309\" stroke-width=\"2\"/><rect x=\"190\" y=\"30\" width=\"50\" height=\"50\" fill=\"#fef3c7\" stroke=\"#b45309\" stroke-width=\"2\"/><rect x=\"40\" y=\"80\" width=\"50\" height=\"50\" fill=\"#fef3c7\" stroke=\"#b45309\" stroke-width=\"2\"/><rect x=\"90\" y=\"80\" width=\"50\" height=\"50\" fill=\"#fef3c7\" stroke=\"#b45309\" stroke-width=\"2\"/><rect x=\"140\" y=\"80\" width=\"50\" height=\"50\" fill=\"#fef3c7\" stroke=\"#b45309\" stroke-width=\"2\"/><rect x=\"190\" y=\"80\" width=\"50\" height=\"50\" fill=\"#fef3c7\" stroke=\"#b45309\" stroke-width=\"2\"/><rect x=\"40\" y=\"130\" width=\"50\" height=\"50\" fill=\"#fef3c7\" stroke=\"#b45309\" stroke-width=\"2\"/><rect x=\"90\" y=\"130\" width=\"50\" height=\"50\" fill=\"#fef3c7\" stroke=\"#b45309\" stroke-width=\"2\"/><rect x=\"140\" y=\"130\" width=\"50\" height=\"50\" fill=\"#fef3c7\" stroke=\"#b45309\" stroke-width=\"2\"/><rect x=\"190\" y=\"130\" width=\"50\" height=\"50\" fill=\"#fef3c7\" stroke=\"#b45309\" stroke-width=\"2\"/></svg>",
+          "options": [
+            "7",
+            "10",
+            "12",
+            "14"
+          ],
+          "correct_index": 2
+        },
+        "explanation": "每行有 4 个小正方形，一共有 3 行，4 × 3 = 12 个，所以面积是 12 平方厘米。记窍门：面积 = 每行个数 × 行数。",
+        "mistake_hint": "每行 4 个、一共 3 行，4 × 3 = 12 平方厘米。",
+        "prompt_audio_key": "audio/prompt/math_path_16_q05.mp3"
+      },
+      {
+        "id": "math_path_16_q06",
+        "node_id": "math_path_16",
+        "speak_text": "面积相等的两个长方形，它们的周长一定相等吗？",
+        "speak_lang": "zh-CN",
+        "phonetic": "小提示：举例试一试",
+        "audio_key": "audio/math_path_16_q06.mp3",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": false,
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "面积相等的两个长方形，它们的周长一定相等吗？",
+          "options": [
+            "一定相等",
+            "不一定相等",
+            "一定不相等",
+            "无法判断"
+          ],
+          "correct_index": 1
+        },
+        "explanation": "面积相等周长不一定相等。例如长 6 宽 2 的长方形面积 12、周长 16；长 4 宽 3 的长方形面积 12、周长 14。",
+        "mistake_hint": "面积相同，长和宽的组合可能不同，周长就不一定相同。",
+        "prompt_audio_key": "audio/prompt/math_path_16_q06.mp3"
+      },
+      {
+        "id": "math_path_16_q07",
+        "node_id": "math_path_16",
+        "speak_text": "一个正方形的周长是 20 厘米，它的面积是多少平方厘米？",
+        "speak_lang": "zh-CN",
+        "phonetic": "小提示：先求边长 20 ÷ 4",
+        "audio_key": "audio/math_path_16_q07.mp3",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": false,
+        "payload": {
+          "kind": "math_input",
+          "prompt": "一个正方形的周长是 20 厘米，它的面积是多少平方厘米？",
+          "choices": [
+            20,
+            25,
+            16,
+            100
+          ],
+          "answer": 25
+        },
+        "explanation": "正方形边长 = 周长 ÷ 4 = 20 ÷ 4 = 5（厘米），面积 = 5 × 5 = 25（平方厘米）。",
+        "mistake_hint": "先求边长 20 ÷ 4 = 5 厘米，再算面积 5 × 5 = 25 平方厘米。",
+        "prompt_audio_key": "audio/prompt/math_path_16_q07.mp3"
+      },
+      {
+        "id": "math_path_16_q08",
+        "node_id": "math_path_16",
+        "speak_text": "下面哪个单位适合表示教室地面的面积？",
+        "speak_lang": "zh-CN",
+        "phonetic": "小提示：大面积用平方米",
+        "audio_key": "audio/math_path_16_q08.mp3",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": false,
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "下面哪个单位适合表示教室地面的面积？",
+          "options": [
+            "平方厘米",
+            "平方分米",
+            "平方米",
+            "米"
+          ],
+          "correct_index": 2
+        },
+        "explanation": "教室地面比较大，用平方米作单位比较合适。平方厘米太小，平方分米也偏小，米是长度单位。",
+        "mistake_hint": "教室地面用平方米作单位最合适，米是长度单位不能表示面积。",
+        "prompt_audio_key": "audio/prompt/math_path_16_q08.mp3"
+      },
+      {
+        "id": "math_path_16_q09",
+        "node_id": "math_path_16",
+        "speak_text": "教室长 9 米，宽 6 米，地面面积是多少平方米？",
+        "speak_lang": "zh-CN",
+        "phonetic": "小提示：9 × 6",
+        "audio_key": "audio/math_path_16_q09.mp3",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": false,
+        "payload": {
+          "kind": "math_input",
+          "prompt": "教室长 9 米，宽 6 米，地面面积是多少平方米？",
+          "choices": [
+            30,
+            45,
+            54,
+            15
+          ],
+          "answer": 54
+        },
+        "explanation": "长方形面积 = 长 × 宽 = 9 × 6 = 54（平方米）。记窍门：面积单位是平方米。",
+        "mistake_hint": "面积 = 9 × 6 = 54 平方米，不是求周长。",
+        "prompt_audio_key": "audio/prompt/math_path_16_q09.mp3"
+      },
+      {
+        "id": "math_path_16_q10",
+        "node_id": "math_path_16",
+        "speak_text": "用 2 个边长 3 厘米的正方形拼成一个长方形，长方形的周长是多少厘米？",
+        "speak_lang": "zh-CN",
+        "phonetic": "小提示：拼后长 6 宽 3",
+        "audio_key": "audio/math_path_16_q10.mp3",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": false,
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "用 2 个边长 3 厘米的正方形拼成一个长方形，长方形的周长是多少厘米？",
+          "options": [
+            "12 厘米",
+            "18 厘米",
+            "24 厘米",
+            "36 厘米"
+          ],
+          "correct_index": 1
+        },
+        "explanation": "拼成的长方形长 3 + 3 = 6 厘米、宽 3 厘米，周长 = (6 + 3) × 2 = 18（厘米）。",
+        "mistake_hint": "拼起来长是 6 厘米、宽是 3 厘米，周长 (6 + 3) × 2 = 18 厘米。",
+        "prompt_audio_key": "audio/prompt/math_path_16_q10.mp3"
+      }
+    ]
+  }
+]

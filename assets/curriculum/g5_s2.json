@@ -1830,259 +1830,260 @@
     "subject": "math",
     "grade": 5,
     "semester": 2,
-    "title": "因数与倍数、长方体",
-    "subtitle": "因数与倍数、质数与合数、长方体和正方体",
+    "title": "S4-06 因数、倍数、质数与合数",
+    "subtitle": "倍数特征、公因数与公倍数",
     "xp": 25,
+    "path_order": 30,
     "questions": [
       {
-        "id": "g5s2_ma_01",
-        "node_id": "g5_s2_math_01",
-        "speak_text": "24 的因数一共有多少个？",
-        "speak_lang": "zh-CN",
-        "phonetic": "提示：按顺序一对一对地找：1 和 24、2 和 12……",
-        "audio_key": "audio/g5s2_ma_01.mp3",
-        "payload": {
-          "kind": "multiple_choice",
-          "prompt": "24 的因数一共有（ ）个。",
-          "options": [
-            "8",
-            "10",
-            "6",
-            "12"
-          ],
-          "correct_index": 0
-        },
-        "explanation": "24 的因数一对一对找：1 和 24、2 和 12、3 和 8、4 和 6，共 8 个。记窍门：按顺序一对一对地找，不重不漏。",
-        "mistake_hint": "别漏掉 1 和 24，因数要成对地找。",
-        "audio_only": false,
-        "hint_after_answer": true,
-        "play_after_answer": false,
-        "prompt_audio_key": "audio/prompt/g5s2_ma_01.mp3"
-      },
-      {
-        "id": "g5s2_ma_02",
+        "id": "g5_s2_math_01_q01",
         "node_id": "g5_s2_math_01",
         "speak_text": "下面哪个数是质数？",
         "speak_lang": "zh-CN",
-        "phonetic": "提示：质数只有 1 和它本身两个因数",
-        "audio_key": "audio/g5s2_ma_02.mp3",
+        "phonetic": "小提示：只有两个因数的数是质数",
+        "audio_key": "audio/g5_s2_math_01_q01.mp3",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": false,
         "payload": {
           "kind": "multiple_choice",
           "prompt": "下面哪个数是质数？",
           "options": [
+            "7",
             "9",
             "15",
-            "11",
             "21"
-          ],
-          "correct_index": 2
-        },
-        "explanation": "质数只有 1 和它本身两个因数。11 的因数只有 1 和 11，是质数；9、15、21 都有别的因数。记窍门：质数只有两个因数。",
-        "mistake_hint": "9 = 3 × 3，15 = 3 × 5，21 = 3 × 7，它们都是合数。",
-        "audio_only": false,
-        "hint_after_answer": true,
-        "play_after_answer": false,
-        "prompt_audio_key": "audio/prompt/g5s2_ma_02.mp3"
-      },
-      {
-        "id": "g5s2_ma_03",
-        "node_id": "g5_s2_math_01",
-        "speak_text": "下面哪个数是合数？",
-        "speak_lang": "zh-CN",
-        "phonetic": "提示：合数除了 1 和它本身还有别的因数",
-        "audio_key": "audio/g5s2_ma_03.mp3",
-        "payload": {
-          "kind": "multiple_choice",
-          "prompt": "下面哪个数是合数？",
-          "options": [
-            "17",
-            "13",
-            "7",
-            "12"
-          ],
-          "correct_index": 3
-        },
-        "explanation": "合数除了 1 和它本身还有别的因数。12 = 2 × 6 = 3 × 4，是合数；7、13、17 只有两个因数，是质数。记窍门：合数因数多于两个。",
-        "mistake_hint": "12 是偶数且因数多，7、13、17 都是质数。",
-        "audio_only": false,
-        "hint_after_answer": true,
-        "play_after_answer": false,
-        "prompt_audio_key": "audio/prompt/g5s2_ma_03.mp3"
-      },
-      {
-        "id": "g5s2_ma_04",
-        "node_id": "g5_s2_math_01",
-        "speak_text": "24 和 36 的最大公因数是多少？",
-        "speak_lang": "zh-CN",
-        "phonetic": "提示：先分别找出两个数的因数，再看公有的最大一个",
-        "audio_key": "audio/g5s2_ma_04.mp3",
-        "payload": {
-          "kind": "multiple_choice",
-          "prompt": "24 和 36 的最大公因数是？",
-          "options": [
-            "36",
-            "12",
-            "6",
-            "24"
-          ],
-          "correct_index": 1
-        },
-        "explanation": "24 和 36 的公因数有 1、2、3、4、6、12，最大的是 12。记窍门：最大公因数 = 公有的因数中最大的一个。",
-        "mistake_hint": "别选 24 或 36，那不是两者共同的因数。",
-        "audio_only": false,
-        "hint_after_answer": true,
-        "play_after_answer": false,
-        "prompt_audio_key": "audio/prompt/g5s2_ma_04.mp3"
-      },
-      {
-        "id": "g5s2_ma_05",
-        "node_id": "g5_s2_math_01",
-        "speak_text": "4 和 6 的最小公倍数是多少？",
-        "speak_lang": "zh-CN",
-        "phonetic": "提示：4 的倍数和 6 的倍数中最小公有的一个",
-        "audio_key": "audio/g5s2_ma_05.mp3",
-        "payload": {
-          "kind": "multiple_choice",
-          "prompt": "4 和 6 的最小公倍数是？",
-          "options": [
-            "24",
-            "2",
-            "6",
-            "12"
-          ],
-          "correct_index": 3
-        },
-        "explanation": "4 的倍数有 4、8、12、16…，6 的倍数有 6、12、18…，最小的公有倍数是 12。记窍门：最小公倍数是公有的倍数中最小的。",
-        "mistake_hint": "别选 24，24 也是公倍数但不是最小的。",
-        "audio_only": false,
-        "hint_after_answer": true,
-        "play_after_answer": false,
-        "prompt_audio_key": "audio/prompt/g5s2_ma_05.mp3"
-      },
-      {
-        "id": "g5s2_ma_06",
-        "node_id": "g5_s2_math_01",
-        "speak_text": "一个正方体的棱长是 3 厘米，它的表面积是多少？",
-        "speak_lang": "zh-CN",
-        "phonetic": "提示：正方体有 6 个相同的正方形面",
-        "audio_key": "audio/g5s2_ma_06.mp3",
-        "payload": {
-          "kind": "multiple_choice",
-          "prompt": "一个正方体的棱长是 3 厘米，它的表面积是？",
-          "options": [
-            "54 平方厘米",
-            "36 平方厘米",
-            "9 平方厘米",
-            "27 平方厘米"
           ],
           "correct_index": 0
         },
-        "explanation": "正方体有 6 个相同的正方形面，每个面面积 3 × 3 = 9，所以表面积是 9 × 6 = 54 平方厘米。记窍门：正方体表面积 = 棱长 × 棱长 × 6。",
-        "mistake_hint": "别选 27，27 是体积 3 × 3 × 3，表面积要乘 6。",
+        "explanation": "质数只有 1 和它本身两个因数。7 的因数只有 1 和 7；9、15、21 都有别的因数，是合数。",
+        "mistake_hint": "7 只有 1 和 7 两个因数，9、15、21 都还能被别的数整除。",
+        "prompt_audio_key": "audio/prompt/g5_s2_math_01_q01.mp3"
+      },
+      {
+        "id": "g5_s2_math_01_q02",
+        "node_id": "g5_s2_math_01",
+        "speak_text": "12 的因数一共有几个？",
+        "speak_lang": "zh-CN",
+        "phonetic": "小提示：一对一对地找",
+        "audio_key": "audio/g5_s2_math_01_q02.mp3",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": false,
-        "prompt_audio_key": "audio/prompt/g5s2_ma_06.mp3"
-      },
-      {
-        "id": "g5s2_ma_07",
-        "node_id": "g5_s2_math_01",
-        "speak_text": "一个长方体长 5 厘米、宽 4 厘米、高 2 厘米，体积是多少立方厘米？",
-        "speak_lang": "zh-CN",
-        "phonetic": "提示：长方体体积 = 长 × 宽 × 高",
-        "audio_key": "audio/g5s2_ma_07.mp3",
-        "payload": {
-          "kind": "math_input",
-          "prompt": "一个长方体长 5 厘米、宽 4 厘米、高 2 厘米，体积是多少立方厘米？",
-          "choices": [
-            80,
-            11,
-            40,
-            20
-          ],
-          "answer": 40
-        },
-        "explanation": "长方体体积 = 长 × 宽 × 高，所以 5 × 4 × 2 = 40 立方厘米。记窍门：长宽高连乘就是体积。",
-        "mistake_hint": "别选 11，长宽高要相乘不是相加。",
-        "audio_only": false,
-        "hint_after_answer": true,
-        "play_after_answer": false,
-        "prompt_audio_key": "audio/prompt/g5s2_ma_07.mp3"
-      },
-      {
-        "id": "g5s2_ma_08",
-        "node_id": "g5_s2_math_01",
-        "speak_text": "正方体的体积公式是什么？",
-        "speak_lang": "zh-CN",
-        "phonetic": "提示：正方体是特殊的长方体",
-        "audio_key": "audio/g5s2_ma_08.mp3",
         "payload": {
           "kind": "multiple_choice",
-          "prompt": "正方体的体积 =",
+          "prompt": "12 的因数一共有几个？",
           "options": [
-            "棱长 × 6",
-            "棱长 × 棱长 × 棱长",
-            "棱长 + 棱长 + 棱长",
-            "棱长 × 3"
+            "4 个",
+            "5 个",
+            "6 个",
+            "3 个"
+          ],
+          "correct_index": 2
+        },
+        "explanation": "12 的因数有 1、2、3、4、6、12，一共 6 个。记窍门：一对一对地找因数不容易漏。",
+        "mistake_hint": "1 和 12、2 和 6、3 和 4，一共 3 对 6 个因数。",
+        "prompt_audio_key": "audio/prompt/g5_s2_math_01_q02.mp3"
+      },
+      {
+        "id": "g5_s2_math_01_q03",
+        "node_id": "g5_s2_math_01",
+        "speak_text": "既是 2 的倍数又是 5 的倍数的数，个位上是几？",
+        "speak_lang": "zh-CN",
+        "phonetic": "小提示：2 和 5 的倍数看个位",
+        "audio_key": "audio/g5_s2_math_01_q03.mp3",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": false,
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "既是 2 的倍数又是 5 的倍数的数，个位上是几？",
+          "options": [
+            "0",
+            "2",
+            "5",
+            "1"
+          ],
+          "correct_index": 0
+        },
+        "explanation": "2 的倍数个位是 0、2、4、6、8，5 的倍数个位是 0 或 5，同时满足的个位只能是 0。",
+        "mistake_hint": "既要是 2 的倍数又要是 5 的倍数，个位只能是 0。",
+        "prompt_audio_key": "audio/prompt/g5_s2_math_01_q03.mp3"
+      },
+      {
+        "id": "g5_s2_math_01_q04",
+        "node_id": "g5_s2_math_01",
+        "speak_text": "下面哪个数是 3 的倍数？",
+        "speak_lang": "zh-CN",
+        "phonetic": "小提示：各位数字之和",
+        "audio_key": "audio/g5_s2_math_01_q04.mp3",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": false,
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "下面哪个数是 3 的倍数？",
+          "options": [
+            "14",
+            "17",
+            "21",
+            "23"
+          ],
+          "correct_index": 2
+        },
+        "explanation": "3 的倍数各位数字之和是 3 的倍数。21 的各位数字之和 2 + 1 = 3，所以 21 是 3 的倍数。",
+        "mistake_hint": "21 各位数字之和 2 + 1 = 3，是 3 的倍数，所以 21 是。",
+        "prompt_audio_key": "audio/prompt/g5_s2_math_01_q04.mp3"
+      },
+      {
+        "id": "g5_s2_math_01_q05",
+        "node_id": "g5_s2_math_01",
+        "speak_text": "最小的质数是几？",
+        "speak_lang": "zh-CN",
+        "phonetic": "小提示：1 不是质数",
+        "audio_key": "audio/g5_s2_math_01_q05.mp3",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": false,
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "最小的质数是几？",
+          "options": [
+            "0",
+            "1",
+            "2",
+            "3"
+          ],
+          "correct_index": 2
+        },
+        "explanation": "质数是只有 1 和它本身两个因数的数，1 既不是质数也不是合数，最小的质数是 2。",
+        "mistake_hint": "0 和 1 都不是质数，2 才是最小的质数。",
+        "prompt_audio_key": "audio/prompt/g5_s2_math_01_q05.mp3"
+      },
+      {
+        "id": "g5_s2_math_01_q06",
+        "node_id": "g5_s2_math_01",
+        "speak_text": "18 和 24 的最大公因数是几？",
+        "speak_lang": "zh-CN",
+        "phonetic": "小提示：找公有的最大因数",
+        "audio_key": "audio/g5_s2_math_01_q06.mp3",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": false,
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "18 和 24 的最大公因数是几？",
+          "options": [
+            "3",
+            "6",
+            "8",
+            "12"
           ],
           "correct_index": 1
         },
-        "explanation": "正方体体积 = 棱长 × 棱长 × 棱长，也就是棱长的立方。记窍门：长、宽、高都相等的长方体就是正方体。",
-        "mistake_hint": "棱长 × 6 是表面积，棱长 × 3 不是体积，体积要三个棱长相乘。",
+        "explanation": "18 的因数有 1、2、3、6、9、18，24 的因数有 1、2、3、4、6、8、12、24，公有的最大因数是 6。",
+        "mistake_hint": "18 和 24 都能被 6 整除，再大的公因数没有，最大公因数是 6。",
+        "prompt_audio_key": "audio/prompt/g5_s2_math_01_q06.mp3"
+      },
+      {
+        "id": "g5_s2_math_01_q07",
+        "node_id": "g5_s2_math_01",
+        "speak_text": "4 和 6 的最小公倍数是几？",
+        "speak_lang": "zh-CN",
+        "phonetic": "小提示：列举倍数找最小",
+        "audio_key": "audio/g5_s2_math_01_q07.mp3",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": false,
-        "prompt_audio_key": "audio/prompt/g5s2_ma_08.mp3"
-      },
-      {
-        "id": "g5s2_ma_09",
-        "node_id": "g5_s2_math_01",
-        "speak_text": "8 和 12 的最小公倍数是多少？",
-        "speak_lang": "zh-CN",
-        "phonetic": "听力提示：8 和 12 的最小公倍数",
-        "audio_key": "audio/g5s2_ma_09.mp3",
-        "payload": {
-          "kind": "listening_choice",
-          "prompt": "听一听，选出正确的答案。",
-          "hint_emoji": "🎧",
-          "options": [
-            "4",
-            "48",
-            "12",
-            "24"
-          ],
-          "correct_index": 3
-        },
-        "explanation": "8 的倍数有 8、16、24…，12 的倍数有 12、24…，最小公倍数是 24。记窍门：找最小的公有倍数。",
-        "mistake_hint": "别选 48 或 12，12 不是 8 的倍数，48 不是最小的。",
-        "audio_only": true,
-        "hint_after_answer": true,
-        "play_after_answer": true
-      },
-      {
-        "id": "g5s2_ma_10",
-        "node_id": "g5_s2_math_01",
-        "speak_text": "一个数最小的因数是多少？",
-        "speak_lang": "zh-CN",
-        "phonetic": "提示：任何数都能被 1 整除",
-        "audio_key": "audio/g5s2_ma_10.mp3",
         "payload": {
           "kind": "multiple_choice",
-          "prompt": "一个数最小的因数是？",
+          "prompt": "4 和 6 的最小公倍数是几？",
           "options": [
-            "它本身",
-            "2",
-            "0",
-            "1"
+            "10",
+            "12",
+            "24",
+            "2"
           ],
-          "correct_index": 3
+          "correct_index": 1
         },
-        "explanation": "任何自然数都能被 1 整除，所以最小的因数是 1；最大的因数是它本身。记窍门：最小因数是 1。",
-        "mistake_hint": "别选它本身，它本身是最大的因数，最小的是 1。",
+        "explanation": "4 的倍数：4、8、12、16……6 的倍数：6、12、18……它们最小的公倍数是 12。",
+        "mistake_hint": "4 和 6 都有的最小倍数是 12，不是相加的 10。",
+        "prompt_audio_key": "audio/prompt/g5_s2_math_01_q07.mp3"
+      },
+      {
+        "id": "g5_s2_math_01_q08",
+        "node_id": "g5_s2_math_01",
+        "speak_text": "下面哪组数都是偶数？",
+        "speak_lang": "zh-CN",
+        "phonetic": "小提示：看个位上的数",
+        "audio_key": "audio/g5_s2_math_01_q08.mp3",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": false,
-        "prompt_audio_key": "audio/prompt/g5s2_ma_10.mp3"
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "下面哪组数都是偶数？",
+          "options": [
+            "12 和 15",
+            "18 和 24",
+            "7 和 9",
+            "11 和 20"
+          ],
+          "correct_index": 1
+        },
+        "explanation": "个位是 0、2、4、6、8 的数是偶数，18 和 24 的个位分别是 8 和 4，都是偶数。",
+        "mistake_hint": "个位是 2、4、6、8、0 的数是偶数，18 和 24 都是偶数。",
+        "prompt_audio_key": "audio/prompt/g5_s2_math_01_q08.mp3"
+      },
+      {
+        "id": "g5_s2_math_01_q09",
+        "node_id": "g5_s2_math_01",
+        "speak_text": "一个数的最小因数是 1，最大因数是 8，这个数是几？",
+        "speak_lang": "zh-CN",
+        "phonetic": "小提示：最大因数是本身",
+        "audio_key": "audio/g5_s2_math_01_q09.mp3",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": false,
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "一个数的最小因数是 1，最大因数是 8，这个数是几？",
+          "options": [
+            "4",
+            "8",
+            "16",
+            "2"
+          ],
+          "correct_index": 1
+        },
+        "explanation": "一个数最大的因数是它本身，所以这个数是 8。它的因数有 1、2、4、8。最小因数是 1。",
+        "mistake_hint": "最大的因数就是它本身，所以这个数是 8。",
+        "prompt_audio_key": "audio/prompt/g5_s2_math_01_q09.mp3"
+      },
+      {
+        "id": "g5_s2_math_01_q10",
+        "node_id": "g5_s2_math_01",
+        "speak_text": "把 24 分解质因数，正确的是哪一项？",
+        "speak_lang": "zh-CN",
+        "phonetic": "小提示：全写成质数相乘",
+        "audio_key": "audio/g5_s2_math_01_q10.mp3",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": false,
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "把 24 分解质因数，正确的是哪一项？",
+          "options": [
+            "24 = 2 × 2 × 2 × 3",
+            "24 = 4 × 6",
+            "24 = 2 × 12",
+            "24 = 3 × 8"
+          ],
+          "correct_index": 0
+        },
+        "explanation": "分解质因数要把 24 写成几个质数相乘的形式：24 = 2 × 2 × 2 × 3，其中 2 和 3 都是质数。",
+        "mistake_hint": "4、6、12、8 都不是质数，要一直分解到全是质数。",
+        "prompt_audio_key": "audio/prompt/g5_s2_math_01_q10.mp3"
       }
     ]
   },
@@ -2091,259 +2092,261 @@
     "subject": "math",
     "grade": 5,
     "semester": 2,
-    "title": "分数的意义与加减",
-    "subtitle": "分数的意义和性质、分数加减法、折线统计图",
+    "title": "S5-06 长方体、正方体与圆柱圆锥",
+    "subtitle": "表面积、体积与容积",
     "xp": 25,
+    "path_order": 38,
     "questions": [
       {
-        "id": "g5s2_ma_11",
+        "id": "g5_s2_math_02_q01",
         "node_id": "g5_s2_math_02",
-        "speak_text": "把一根 5 米长的绳子平均分成 6 段，每段是全长的几分之几？",
+        "speak_text": "长方体有几个面？",
         "speak_lang": "zh-CN",
-        "phonetic": "提示：把全长看作单位“1”",
-        "audio_key": "audio/g5s2_ma_11.mp3",
-        "payload": {
-          "kind": "multiple_choice",
-          "prompt": "把一根 5 米长的绳子平均分成 6 段，每段是全长的？",
-          "options": [
-            "1/5",
-            "6/5",
-            "5/6",
-            "1/6"
-          ],
-          "correct_index": 3
-        },
-        "explanation": "把全长看作单位“1”，平均分成 6 段，每段就是全长的 1/6。记窍门：平均分成几段，每段就是几分之一。",
-        "mistake_hint": "别选 5/6，5/6 米是每段的实际长度，题目问的是占全长的几分之几。",
+        "phonetic": "小提示：上、下、前、后、左、右",
+        "audio_key": "audio/g5_s2_math_02_q01.mp3",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": false,
-        "prompt_audio_key": "audio/prompt/g5s2_ma_11.mp3"
-      },
-      {
-        "id": "g5s2_ma_12",
-        "node_id": "g5_s2_math_02",
-        "speak_text": "四分之三的分子和分母同时乘 2，分数值会怎样？",
-        "speak_lang": "zh-CN",
-        "phonetic": "提示：分数的基本性质",
-        "audio_key": "audio/g5s2_ma_12.mp3",
         "payload": {
           "kind": "multiple_choice",
-          "prompt": "3/4 的分子和分母同时乘 2，分数值？",
+          "prompt": "长方体有几个面？",
           "options": [
-            "不变",
-            "无法确定",
-            "缩小到原来的一半",
-            "扩大到原来的 2 倍"
+            "4 个",
+            "5 个",
+            "6 个",
+            "8 个"
           ],
-          "correct_index": 0
+          "correct_index": 2
         },
-        "explanation": "分数的分子和分母同时乘或除以相同的数（0 除外），分数的大小不变，这叫分数的基本性质。记窍门：分子分母同乘同除，大小不变。",
-        "mistake_hint": "别选扩大 2 倍，分子分母同时乘 2，分数值不变。",
+        "explanation": "长方体有 6 个面、12 条棱、8 个顶点，相对的面完全相同。记窍门：上、下、前、后、左、右共 6 个面。",
+        "mistake_hint": "长方体有 6 个面，8 个是顶点的个数，别弄混。",
+        "prompt_audio_key": "audio/prompt/g5_s2_math_02_q01.mp3"
+      },
+      {
+        "id": "g5_s2_math_02_q02",
+        "node_id": "g5_s2_math_02",
+        "speak_text": "一个正方体的棱长是 3 厘米，表面积是多少平方厘米？",
+        "speak_lang": "zh-CN",
+        "phonetic": "小提示：3 × 3 × 6",
+        "audio_key": "audio/g5_s2_math_02_q02.mp3",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": false,
-        "prompt_audio_key": "audio/prompt/g5s2_ma_12.mp3"
-      },
-      {
-        "id": "g5s2_ma_13",
-        "node_id": "g5_s2_math_02",
-        "speak_text": "五分之二和十分之三哪个大？",
-        "speak_lang": "zh-CN",
-        "phonetic": "提示：先通分化成同分母分数",
-        "audio_key": "audio/g5s2_ma_13.mp3",
         "payload": {
           "kind": "multiple_choice",
-          "prompt": "比较大小：2/5 ○ 3/10",
+          "prompt": "一个正方体的棱长是 3 厘米，表面积是多少平方厘米？",
           "options": [
-            "<",
-            "无法比较",
-            "=",
-            ">"
+            "27",
+            "36",
+            "54",
+            "9"
           ],
-          "correct_index": 3
+          "correct_index": 2
         },
-        "explanation": "把 2/5 化成分母是 10 的分数：2/5 = 4/10；4/10 > 3/10，所以 2/5 > 3/10。记窍门：异分母比大小先通分。",
-        "mistake_hint": "别直接比分子 2 和 3，分母不同要先通分。",
+        "explanation": "正方体 6 个面都是正方形，表面积 = 棱长 × 棱长 × 6 = 3 × 3 × 6 = 54（平方厘米）。",
+        "mistake_hint": "先算一个面 3 × 3 = 9，再乘 6 个面得 54。",
+        "prompt_audio_key": "audio/prompt/g5_s2_math_02_q02.mp3"
+      },
+      {
+        "id": "g5_s2_math_02_q03",
+        "node_id": "g5_s2_math_02",
+        "speak_text": "一个正方体的棱长是 2 厘米，体积是多少立方厘米？",
+        "speak_lang": "zh-CN",
+        "phonetic": "小提示：2 × 2 × 2",
+        "audio_key": "audio/g5_s2_math_02_q03.mp3",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": false,
-        "prompt_audio_key": "audio/prompt/g5s2_ma_13.mp3"
-      },
-      {
-        "id": "g5s2_ma_14",
-        "node_id": "g5_s2_math_02",
-        "speak_text": "四分之一加四分之二等于多少？",
-        "speak_lang": "zh-CN",
-        "phonetic": "提示：同分母分数相加，分母不变，分子相加",
-        "audio_key": "audio/g5s2_ma_14.mp3",
         "payload": {
           "kind": "multiple_choice",
-          "prompt": "计算：1/4 + 2/4 = ?",
+          "prompt": "一个正方体的棱长是 2 厘米，体积是多少立方厘米？",
           "options": [
-            "1/2",
-            "3/4",
-            "2/4",
-            "3/8"
+            "6",
+            "8",
+            "4",
+            "12"
           ],
           "correct_index": 1
         },
-        "explanation": "同分母分数相加，分母不变，分子相加：1/4 + 2/4 = (1 + 2)/4 = 3/4。记窍门：同分母相加，只把分子相加。",
-        "mistake_hint": "别把分母也相加成 8，分母保持不变。",
+        "explanation": "正方体体积 = 棱长 × 棱长 × 棱长 = 2 × 2 × 2 = 8（立方厘米）。",
+        "mistake_hint": "体积是三个棱长相乘 2 × 2 × 2 = 8，不是棱长总和 24。",
+        "prompt_audio_key": "audio/prompt/g5_s2_math_02_q03.mp3"
+      },
+      {
+        "id": "g5_s2_math_02_q04",
+        "node_id": "g5_s2_math_02",
+        "speak_text": "一个长方体的长 5 厘米、宽 4 厘米、高 3 厘米，体积是多少立方厘米？",
+        "speak_lang": "zh-CN",
+        "phonetic": "小提示：5 × 4 × 3",
+        "audio_key": "audio/g5_s2_math_02_q04.mp3",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": false,
-        "prompt_audio_key": "audio/prompt/g5s2_ma_14.mp3"
-      },
-      {
-        "id": "g5s2_ma_15",
-        "node_id": "g5_s2_math_02",
-        "speak_text": "六分之五减三分之一等于多少？",
-        "speak_lang": "zh-CN",
-        "phonetic": "提示：先通分，把 1/3 化成 2/6",
-        "audio_key": "audio/g5s2_ma_15.mp3",
         "payload": {
           "kind": "multiple_choice",
-          "prompt": "计算：5/6 - 1/3 = ?",
+          "prompt": "一个长方体的长 5 厘米、宽 4 厘米、高 3 厘米，体积是多少立方厘米？",
           "options": [
-            "2/3",
-            "4/3",
-            "1/2",
-            "1/6"
+            "12",
+            "20",
+            "60",
+            "47"
           ],
           "correct_index": 2
         },
-        "explanation": "先通分：1/3 = 2/6，5/6 - 2/6 = 3/6，再约分得 1/2。记窍门：异分母分数相减先通分。",
-        "mistake_hint": "别直接 5/6 - 1/3 = 4/3，分母不同要先通分。",
+        "explanation": "长方体体积 = 长 × 宽 × 高 = 5 × 4 × 3 = 60（立方厘米）。",
+        "mistake_hint": "长乘宽得 20，再乘高 3 得 60 立方厘米。",
+        "prompt_audio_key": "audio/prompt/g5_s2_math_02_q04.mp3"
+      },
+      {
+        "id": "g5_s2_math_02_q05",
+        "node_id": "g5_s2_math_02",
+        "speak_text": "下面是什么立体图形？",
+        "speak_lang": "zh-CN",
+        "phonetic": "小提示：上下是相等的圆",
+        "audio_key": "audio/g5_s2_math_02_q05.mp3",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": false,
-        "prompt_audio_key": "audio/prompt/g5s2_ma_15.mp3"
-      },
-      {
-        "id": "g5s2_ma_16",
-        "node_id": "g5_s2_math_02",
-        "speak_text": "把四分之七化成带分数是多少？",
-        "speak_lang": "zh-CN",
-        "phonetic": "提示：7 ÷ 4 = 1……3",
-        "audio_key": "audio/g5s2_ma_16.mp3",
         "payload": {
-          "kind": "multiple_choice",
-          "prompt": "把 7/4 化成带分数是？",
+          "kind": "shape_choice",
+          "prompt": "下面是什么立体图形？",
+          "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 180\" width=\"100%\" height=\"100%\" style=\"max-height:200px\"><ellipse cx=\"160\" cy=\"45\" rx=\"60\" ry=\"20\" fill=\"#bae6fd\" stroke=\"#b45309\" stroke-width=\"3\"/><rect x=\"100\" y=\"45\" width=\"120\" height=\"90\" fill=\"#e0f2fe\" stroke=\"#b45309\" stroke-width=\"3\"/><ellipse cx=\"160\" cy=\"135\" rx=\"60\" ry=\"20\" fill=\"#bae6fd\" stroke=\"#b45309\" stroke-width=\"3\"/></svg>",
           "options": [
-            "1又1/4",
-            "3又1/4",
-            "1又3/4",
-            "7又1/4"
-          ],
-          "correct_index": 2
-        },
-        "explanation": "7/4 化成带分数：7 ÷ 4 = 1 余 3，商 1 是整数部分，余数 3 是分子，分母还是 4，所以是 1 又 3/4。记窍门：分母不变，商做整数，余数做分子。",
-        "mistake_hint": "别写成 1 又 1/4，7 ÷ 4 余 3，分子是 3。",
-        "audio_only": false,
-        "hint_after_answer": true,
-        "play_after_answer": false,
-        "prompt_audio_key": "audio/prompt/g5s2_ma_16.mp3"
-      },
-      {
-        "id": "g5s2_ma_17",
-        "node_id": "g5_s2_math_02",
-        "speak_text": "把十八分之十二化为最简分数是多少？",
-        "speak_lang": "zh-CN",
-        "phonetic": "提示：分子分母同时除以它们的最大公因数 6",
-        "audio_key": "audio/g5s2_ma_17.mp3",
-        "payload": {
-          "kind": "multiple_choice",
-          "prompt": "把 12/18 化为最简分数是？",
-          "options": [
-            "3/4",
-            "1/2",
-            "4/6",
-            "2/3"
-          ],
-          "correct_index": 3
-        },
-        "explanation": "12 和 18 的最大公因数是 6，分子分母同时除以 6：12 ÷ 6 = 2，18 ÷ 6 = 3，得 2/3。记窍门：约分除以最大公因数。",
-        "mistake_hint": "别选 4/6，它还可以继续约分成 2/3。",
-        "audio_only": false,
-        "hint_after_answer": true,
-        "play_after_answer": false,
-        "prompt_audio_key": "audio/prompt/g5s2_ma_17.mp3"
-      },
-      {
-        "id": "g5s2_ma_18",
-        "node_id": "g5_s2_math_02",
-        "speak_text": "下面哪个分数是最简分数？",
-        "speak_lang": "zh-CN",
-        "phonetic": "提示：最简分数的分子和分母只有公因数 1",
-        "audio_key": "audio/g5s2_ma_18.mp3",
-        "payload": {
-          "kind": "multiple_choice",
-          "prompt": "下面哪个分数是最简分数？",
-          "options": [
-            "9/12",
-            "6/8",
-            "10/15",
-            "3/4"
-          ],
-          "correct_index": 3
-        },
-        "explanation": "最简分数的分子和分母只有公因数 1。3/4 只有公因数 1；9/12、6/8、10/15 都能再约分。记窍门：不能再约分就是最简。",
-        "mistake_hint": "9/12、6/8、10/15 分子分母还有公因数 3 或 2，不是最简。",
-        "audio_only": false,
-        "hint_after_answer": true,
-        "play_after_answer": false,
-        "prompt_audio_key": "audio/prompt/g5s2_ma_18.mp3"
-      },
-      {
-        "id": "g5s2_ma_19",
-        "node_id": "g5_s2_math_02",
-        "speak_text": "四分之三加四分之一等于多少？",
-        "speak_lang": "zh-CN",
-        "phonetic": "听力提示：四分之三加四分之一",
-        "audio_key": "audio/g5s2_ma_19.mp3",
-        "payload": {
-          "kind": "listening_choice",
-          "prompt": "听一听，选出正确的答案。",
-          "hint_emoji": "🎧",
-          "options": [
-            "4/8",
-            "1/2",
-            "3/4",
-            "1"
-          ],
-          "correct_index": 3
-        },
-        "explanation": "听到的是 3/4 + 1/4：同分母相加，分子 3 + 1 = 4，得 4/4，也就是 1。记窍门：分子分母相同的分数等于 1。",
-        "mistake_hint": "别选 4/8，同分母相加分母不变，4/4 = 1。",
-        "audio_only": true,
-        "hint_after_answer": true,
-        "play_after_answer": true
-      },
-      {
-        "id": "g5s2_ma_20",
-        "node_id": "g5_s2_math_02",
-        "speak_text": "要表示一周气温的变化情况，最好选用什么统计图？",
-        "speak_lang": "zh-CN",
-        "phonetic": "提示：折线统计图能反映数量的增减变化",
-        "audio_key": "audio/g5s2_ma_20.mp3",
-        "payload": {
-          "kind": "multiple_choice",
-          "prompt": "要清楚表示一周气温的变化情况，最好选用？",
-          "options": [
-            "折线统计图",
-            "扇形统计图",
-            "条形统计图",
-            "统计表"
+            "圆柱",
+            "圆锥",
+            "长方体",
+            "球"
           ],
           "correct_index": 0
         },
-        "explanation": "要表示一周气温的变化情况，用折线统计图最能看出数量的增减变化。记窍门：看变化用折线，看多少用条形。",
-        "mistake_hint": "扇形统计图看部分占整体，条形统计图看数量多少，气温变化用折线。",
+        "explanation": "这个立体图形上下两个面是相等的圆，侧面是曲面，是圆柱。圆柱有无数条高，上下底面相等。",
+        "mistake_hint": "上下两个面都是相等的圆，是圆柱不是圆锥。",
+        "prompt_audio_key": "audio/prompt/g5_s2_math_02_q05.mp3"
+      },
+      {
+        "id": "g5_s2_math_02_q06",
+        "node_id": "g5_s2_math_02",
+        "speak_text": "1 升等于多少毫升？",
+        "speak_lang": "zh-CN",
+        "phonetic": "小提示：进率 1000",
+        "audio_key": "audio/g5_s2_math_02_q06.mp3",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": false,
-        "prompt_audio_key": "audio/prompt/g5s2_ma_20.mp3"
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "1 升等于多少毫升？",
+          "options": [
+            "10",
+            "100",
+            "1000",
+            "10000"
+          ],
+          "correct_index": 2
+        },
+        "explanation": "容积单位中 1 升 = 1000 毫升，1 升也等于 1 立方分米。记窍门：升和毫升的进率是 1000。",
+        "mistake_hint": "1 升 = 1000 毫升，不要和长度进率 10 弄混。",
+        "prompt_audio_key": "audio/prompt/g5_s2_math_02_q06.mp3"
+      },
+      {
+        "id": "g5_s2_math_02_q07",
+        "node_id": "g5_s2_math_02",
+        "speak_text": "一个圆柱的底面半径是 2 厘米，高是 5 厘米，体积是多少立方厘米？",
+        "speak_lang": "zh-CN",
+        "phonetic": "小提示：πr²h",
+        "audio_key": "audio/g5_s2_math_02_q07.mp3",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": false,
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "一个圆柱的底面半径是 2 厘米，高是 5 厘米，体积是多少立方厘米？",
+          "options": [
+            "20π",
+            "10π",
+            "4π",
+            "40π"
+          ],
+          "correct_index": 0
+        },
+        "explanation": "圆柱体积 = 底面积 × 高 = π × 2² × 5 = 4π × 5 = 20π（立方厘米）。",
+        "mistake_hint": "底面积是 π × 2 × 2 = 4π，再乘高 5 得 20π。",
+        "prompt_audio_key": "audio/prompt/g5_s2_math_02_q07.mp3"
+      },
+      {
+        "id": "g5_s2_math_02_q08",
+        "node_id": "g5_s2_math_02",
+        "speak_text": "等底等高的圆锥体积是圆柱体积的几分之几？",
+        "speak_lang": "zh-CN",
+        "phonetic": "小提示：圆锥要乘 1/3",
+        "audio_key": "audio/g5_s2_math_02_q08.mp3",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": false,
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "等底等高的圆锥体积是圆柱体积的几分之几？",
+          "options": [
+            "1/2",
+            "1/3",
+            "1/4",
+            "1/6"
+          ],
+          "correct_index": 1
+        },
+        "explanation": "等底等高时，圆锥的体积是圆柱体积的 1/3，所以圆柱体积是圆锥的 3 倍。做实验倒了 3 次正好装满。",
+        "mistake_hint": "圆锥体积是等底等高圆柱的 1/3，不是 1/2。",
+        "prompt_audio_key": "audio/prompt/g5_s2_math_02_q08.mp3"
+      },
+      {
+        "id": "g5_s2_math_02_q09",
+        "node_id": "g5_s2_math_02",
+        "speak_text": "一个长方体的长是 6 分米，宽是 5 分米，高是 4 分米，表面积是多少平方分米？",
+        "speak_lang": "zh-CN",
+        "phonetic": "小提示：(30 + 24 + 20) × 2",
+        "audio_key": "audio/g5_s2_math_02_q09.mp3",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": false,
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "一个长方体的长是 6 分米，宽是 5 分米，高是 4 分米，表面积是多少平方分米？",
+          "options": [
+            "120",
+            "148",
+            "74",
+            "108"
+          ],
+          "correct_index": 1
+        },
+        "explanation": "表面积 = (长 × 宽 + 长 × 高 + 宽 × 高) × 2 = (30 + 24 + 20) × 2 = 148（平方分米）。",
+        "mistake_hint": "三个面的面积和 30 + 24 + 20 = 74，再乘 2 得 148。",
+        "prompt_audio_key": "audio/prompt/g5_s2_math_02_q09.mp3"
+      },
+      {
+        "id": "g5_s2_math_02_q10",
+        "node_id": "g5_s2_math_02",
+        "speak_text": "下面哪个物体的形状最接近圆柱？",
+        "speak_lang": "zh-CN",
+        "phonetic": "小提示：上下两个圆面",
+        "audio_key": "audio/g5_s2_math_02_q10.mp3",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": false,
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "下面哪个物体的形状最接近圆柱？",
+          "options": [
+            "易拉罐",
+            "魔方",
+            "篮球",
+            "铅笔尖"
+          ],
+          "correct_index": 0
+        },
+        "explanation": "易拉罐上下是圆面、中间是圆柱形侧面，最接近圆柱。魔方是正方体，篮球是球，它们都不是圆柱。",
+        "mistake_hint": "易拉罐上下是圆、侧面是直柱面，最接近圆柱。",
+        "prompt_audio_key": "audio/prompt/g5_s2_math_02_q10.mp3"
       }
     ]
   }
