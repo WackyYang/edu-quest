@@ -1684,264 +1684,321 @@
     "subject": "math",
     "grade": 1,
     "semester": 2,
-    "title": "20 以内的退位减法",
-    "subtitle": "十几减 9、8、7、6 的口算",
+    "title": "S1-03 11–20 各数的认识",
+    "subtitle": "数位、数的组成与顺序",
     "xp": 25,
+    "path_order": 3,
     "questions": [
       {
-        "id": "g1s2_ma_01",
+        "id": "g1_s2_math_01_q01",
         "node_id": "g1_s2_math_01",
-        "speak_text": "13 减 9 等于多少？",
+        "speak_text": "1 个十和 3 个一合起来是多少？",
         "speak_lang": "zh-CN",
-        "phonetic": "口诀提示：破十法 10 - 9 = 1，1 + 3 = 4",
-        "audio_key": "audio/g1s2_ma_01.mp3",
+        "phonetic": "小提示：10 + 3",
+        "audio_key": "audio/g1_s2_math_01_q01.mp3",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": false,
         "payload": {
           "kind": "multiple_choice",
-          "prompt": "计算：13 - 9 = ?",
-          "hint_emoji": "🧮",
+          "prompt": "1 个十和 3 个一合起来是多少？",
+          "hint_visual": {
+            "leftEmoji": "⭐",
+            "leftCount": 10,
+            "op": "+",
+            "rightEmoji": "⭐",
+            "rightCount": 3
+          },
           "options": [
-            "3",
             "4",
-            "5",
-            "6"
+            "13",
+            "31",
+            "103"
           ],
           "correct_index": 1
         },
-        "explanation": "把 13 分成 10 和 3，先算 10 - 9 = 1，再算 1 + 3 = 4，所以答案是 4。记窍门：破十法先拆出 10，用它去减更简单。",
-        "mistake_hint": "别直接算成 13 - 10，拆出 10 后剩下的 3 还要加上。",
+        "explanation": "1 个十是 10，3 个一是 3，合起来就是 10 + 3 = 13。记窍门：十位写 1，个位写 3。",
+        "mistake_hint": "13 和 31 别弄反，十位上的数写在左边。",
+        "prompt_audio_key": "audio/prompt/g1_s2_math_01_q01.mp3"
+      },
+      {
+        "id": "g1_s2_math_01_q02",
+        "node_id": "g1_s2_math_01",
+        "speak_text": "15 里面有几个十和几个一？",
+        "speak_lang": "zh-CN",
+        "phonetic": "小提示：看十位和个位",
+        "audio_key": "audio/g1_s2_math_01_q02.mp3",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": false,
-        "prompt_audio_key": "audio/prompt/g1s2_ma_01.mp3"
-      },
-      {
-        "id": "g1s2_ma_02",
-        "node_id": "g1_s2_math_01",
-        "speak_text": "树上有 12 只小鸟，飞走了 5 只，还剩几只？",
-        "speak_lang": "zh-CN",
-        "phonetic": "口诀提示：10 - 5 = 5，5 + 2 = 7",
-        "audio_key": "audio/g1s2_ma_02.mp3",
-        "payload": {
-          "kind": "math_input",
-          "prompt": "树上有 12 只小鸟，飞走了 5 只，还剩几只？",
-          "choices": [
-            6,
-            7,
-            8,
-            9
-          ],
-          "answer": 7
-        },
-        "explanation": "把 12 分成 10 和 2，先算 10 - 5 = 5，再算 5 + 2 = 7，还剩 7 只。记窍门：个位不够减，就借十位上的 10 来减。",
-        "mistake_hint": "算完 10 - 5 = 5 后，别忘了把个位的 2 加回来。",
-        "audio_only": false,
-        "hint_after_answer": true,
-        "play_after_answer": false,
-        "prompt_audio_key": "audio/prompt/g1s2_ma_02.mp3"
-      },
-      {
-        "id": "g1s2_ma_03",
-        "node_id": "g1_s2_math_01",
-        "speak_text": "16 减 8 等于多少？",
-        "speak_lang": "zh-CN",
-        "phonetic": "口诀提示：10 - 8 = 2，2 + 6 = 8",
-        "audio_key": "audio/g1s2_ma_03.mp3",
         "payload": {
           "kind": "multiple_choice",
-          "prompt": "用破十法算 16 - 8：先算 10 - 8 = 2，再算 2 + 6 = ?",
-          "hint_emoji": "🔢",
+          "prompt": "15 里面有几个十和几个一？",
+          "hint_visual": {
+            "leftEmoji": "⭐",
+            "leftCount": 10,
+            "op": "+",
+            "rightEmoji": "⭐",
+            "rightCount": 5
+          },
           "options": [
-            "7",
-            "8",
-            "9",
-            "10"
-          ],
-          "correct_index": 1
-        },
-        "explanation": "破十法把 16 分成 10 和 6：10 - 8 = 2，再把剩下的 6 加上，2 + 6 = 8，所以 16 - 8 = 8。记窍门：先减 10，再加个位。",
-        "mistake_hint": "别把 2 和 6 相减，破十法的第二步是相加。",
-        "audio_only": false,
-        "hint_after_answer": true,
-        "play_after_answer": false,
-        "prompt_audio_key": "audio/prompt/g1s2_ma_03.mp3"
-      },
-      {
-        "id": "g1s2_ma_04",
-        "node_id": "g1_s2_math_01",
-        "speak_text": "14 减 6 等于多少？",
-        "speak_lang": "zh-CN",
-        "phonetic": "口诀提示：10 - 6 = 4，4 + 4 = 8",
-        "audio_key": "audio/g1s2_ma_04.mp3",
-        "payload": {
-          "kind": "multiple_choice",
-          "prompt": "计算：14 - 6 = ?",
-          "hint_emoji": "🍪",
-          "options": [
-            "7",
-            "8",
-            "9",
-            "6"
-          ],
-          "correct_index": 1
-        },
-        "explanation": "把 14 分成 10 和 4：10 - 6 = 4，4 + 4 = 8，所以 14 - 6 = 8。也可以想 6 + 8 = 14。记窍门：减法可以倒过来用加法检查。",
-        "mistake_hint": "别把两个 4 算成 8 后忘了，10 - 6 = 4，再加 4 得 8。",
-        "audio_only": false,
-        "hint_after_answer": true,
-        "play_after_answer": false,
-        "prompt_audio_key": "audio/prompt/g1s2_ma_04.mp3"
-      },
-      {
-        "id": "g1s2_ma_05",
-        "node_id": "g1_s2_math_01",
-        "speak_text": "有 11 个气球，送走 7 个，还剩几个？",
-        "speak_lang": "zh-CN",
-        "phonetic": "口诀提示：10 - 7 = 3，3 + 1 = 4",
-        "audio_key": "audio/g1s2_ma_05.mp3",
-        "payload": {
-          "kind": "multiple_choice",
-          "prompt": "有 11 个气球，送走 7 个，还剩几个？",
-          "hint_emoji": "🎈",
-          "options": [
-            "3",
-            "4",
-            "5",
-            "6"
-          ],
-          "correct_index": 1
-        },
-        "explanation": "把 11 分成 10 和 1：10 - 7 = 3，3 + 1 = 4，所以还剩 4 个气球。记窍门：11 减 7，破十得 3 再添 1。",
-        "mistake_hint": "算完 10 - 7 = 3 别漏加个位的 1。",
-        "audio_only": false,
-        "hint_after_answer": true,
-        "play_after_answer": false,
-        "prompt_audio_key": "audio/prompt/g1s2_ma_05.mp3"
-      },
-      {
-        "id": "g1s2_ma_06",
-        "node_id": "g1_s2_math_01",
-        "speak_text": "哪道算式的结果是 9？",
-        "speak_lang": "zh-CN",
-        "phonetic": "口诀提示：逐题算一算再比较",
-        "audio_key": "audio/g1s2_ma_06.mp3",
-        "payload": {
-          "kind": "multiple_choice",
-          "prompt": "下面哪道算式的结果是 9？",
-          "hint_emoji": "🔍",
-          "options": [
-            "17 - 8",
-            "16 - 8",
-            "15 - 7",
-            "14 - 6"
+            "1 个十 5 个一",
+            "5 个十 1 个一",
+            "1 个十 3 个一",
+            "15 个一"
           ],
           "correct_index": 0
         },
-        "explanation": "逐题计算：17 - 8 = 9，16 - 8 = 8，15 - 7 = 8，14 - 6 = 8。只有 17 - 8 的结果是 9。记窍门：逐个算清楚再比较，别凭感觉选。",
-        "mistake_hint": "16 - 8 和 15 - 7 都得 8，别看成 9。",
-        "audio_only": false,
-        "hint_after_answer": true,
-        "play_after_answer": false,
-        "prompt_audio_key": "audio/prompt/g1s2_ma_06.mp3"
+        "explanation": "15 的十位上是 1，表示 1 个十；个位上是 5，表示 5 个一。所以 15 里有 1 个十和 5 个一。",
+        "mistake_hint": "十位在左边，个位在右边，别把 1 和 5 说反。",
+        "prompt_audio_key": "audio/prompt/g1_s2_math_01_q02.mp3"
       },
       {
-        "id": "g1s2_ma_13",
+        "id": "g1_s2_math_01_q03",
         "node_id": "g1_s2_math_01",
-        "speak_text": "13 减 9 等于几？",
+        "speak_text": "11 后面一个数是多少？",
         "speak_lang": "zh-CN",
-        "phonetic": "听力提示：13 - 9",
-        "audio_key": "audio/g1s2_ma_13.mp3",
-        "audio_only": true,
-        "hint_after_answer": true,
-        "play_after_answer": true,
-        "payload": {
-          "kind": "listening_choice",
-          "prompt": "听一听，选出正确的答案。",
-          "hint_emoji": "🎧",
-          "options": [
-            "2",
-            "3",
-            "4",
-            "5"
-          ],
-          "correct_index": 2
-        },
-        "explanation": "听到的是 13 - 9。把 13 分成 10 和 3，10 - 9 = 1，1 + 3 = 4，所以答案是 4。记窍门：破十法，先拆出 10。",
-        "mistake_hint": "听清是 13 减 9，别听成 13 减 8 算成 5。"
-      },
-      {
-        "id": "g1s2_ma_15",
-        "node_id": "g1_s2_math_01",
-        "speak_text": "15 减 9 等于多少？",
-        "speak_lang": "zh-CN",
-        "phonetic": "破十法：10 - 9 = 1，再加 5",
-        "audio_key": "audio/g1s2_ma_15.mp3",
-        "audio_only": false,
-        "hint_after_answer": true,
-        "play_after_answer": false,
-        "payload": {
-          "kind": "multiple_choice",
-          "prompt": "计算：15 - 9 = ?",
-          "options": [
-            "5",
-            "6",
-            "7",
-            "8"
-          ],
-          "correct_index": 1
-        },
-        "explanation": "把 15 分成 10 和 5：10 - 9 = 1，1 + 5 = 6，所以 15 - 9 = 6。记窍门：15 减 9，破十得 1 再添 5。",
-        "mistake_hint": "算完 10 - 9 = 1 后，别忘了加上个位的 5。",
-        "prompt_audio_key": "audio/prompt/g1s2_ma_15.mp3"
-      },
-      {
-        "id": "g1s2_ma_16",
-        "node_id": "g1_s2_math_01",
-        "speak_text": "停车场有 13 辆车，开走了 7 辆，还剩几辆？",
-        "speak_lang": "zh-CN",
-        "phonetic": "口诀提示：13 分成 10 和 3，10 - 7 = 3",
-        "audio_key": "audio/g1s2_ma_16.mp3",
+        "phonetic": "小提示：11 + 1",
+        "audio_key": "audio/g1_s2_math_01_q03.mp3",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": false,
         "payload": {
           "kind": "math_input",
-          "prompt": "停车场有 13 辆车，开走了 7 辆，还剩几辆？",
+          "prompt": "11 后面一个数是多少？",
+          "hint_visual": {
+            "leftEmoji": "⭐",
+            "leftCount": 11,
+            "op": "+",
+            "rightEmoji": "⭐",
+            "rightCount": 1
+          },
           "choices": [
-            5,
-            6,
-            7,
-            8
+            10,
+            12,
+            13,
+            21
           ],
-          "answer": 6
+          "answer": 12
         },
-        "explanation": "把 13 分成 10 和 3：10 - 7 = 3，3 + 3 = 6，所以还剩 6 辆车。记窍门：13 减 7，先减十位再添个位。",
-        "mistake_hint": "算完 10 - 7 = 3 别漏加个位的 3。",
-        "prompt_audio_key": "audio/prompt/g1s2_ma_16.mp3"
+        "explanation": "11 后面一个数就是比 11 多 1：11 + 1 = 12。记窍门：相邻的两个数相差 1。",
+        "mistake_hint": "后面一个数是加 1，不要写成 21。",
+        "prompt_audio_key": "audio/prompt/g1_s2_math_01_q03.mp3"
       },
       {
-        "id": "g1s2_ma_17",
+        "id": "g1_s2_math_01_q04",
         "node_id": "g1_s2_math_01",
-        "speak_text": "12 减 8 等于多少？",
+        "speak_text": "和 18 相邻的两个数是哪两个？",
         "speak_lang": "zh-CN",
-        "phonetic": "破十法：10 - 8 = 2，再加 2",
-        "audio_key": "audio/g1s2_ma_17.mp3",
+        "phonetic": "小提示：18 的前后",
+        "audio_key": "audio/g1_s2_math_01_q04.mp3",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": false,
         "payload": {
           "kind": "multiple_choice",
-          "prompt": "计算：12 - 8 = ?",
+          "prompt": "和 18 相邻的两个数是哪两个？",
+          "hint_visual": {
+            "leftEmoji": "⭐",
+            "leftCount": 17,
+            "op": "?",
+            "rightEmoji": "⭐",
+            "rightCount": 19
+          },
           "options": [
-            "3",
-            "4",
-            "5",
-            "6"
+            "16 和 17",
+            "17 和 18",
+            "17 和 19",
+            "18 和 19"
+          ],
+          "correct_index": 2
+        },
+        "explanation": "和 18 相邻的数是它前面一个和后面一个：17 和 19。记窍门：相邻就是左右挨着的两个数。",
+        "mistake_hint": "相邻的两个数不包含 18 自己，是 17 和 19。",
+        "prompt_audio_key": "audio/prompt/g1_s2_math_01_q04.mp3"
+      },
+      {
+        "id": "g1_s2_math_01_q05",
+        "node_id": "g1_s2_math_01",
+        "speak_text": "10 + 7 = ?",
+        "speak_lang": "zh-CN",
+        "phonetic": "小提示：10 加 7",
+        "audio_key": "audio/g1_s2_math_01_q05.mp3",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": false,
+        "payload": {
+          "kind": "math_input",
+          "prompt": "10 + 7 = ?",
+          "hint_visual": {
+            "leftEmoji": "⭐",
+            "leftCount": 10,
+            "op": "+",
+            "rightEmoji": "⭐",
+            "rightCount": 7
+          },
+          "choices": [
+            16,
+            17,
+            18,
+            15
+          ],
+          "answer": 17
+        },
+        "explanation": "10 加 7，就是 1 个十和 7 个一合起来，写作 17。记窍门：十几就是 10 加几。",
+        "mistake_hint": "10 + 7 等于 17，别丢十位上的 1。",
+        "prompt_audio_key": "audio/prompt/g1_s2_math_01_q05.mp3"
+      },
+      {
+        "id": "g1_s2_math_01_q06",
+        "node_id": "g1_s2_math_01",
+        "speak_text": "16 - 6 = ?",
+        "speak_lang": "zh-CN",
+        "phonetic": "小提示：16 去掉 6",
+        "audio_key": "audio/g1_s2_math_01_q06.mp3",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": false,
+        "payload": {
+          "kind": "math_input",
+          "prompt": "16 - 6 = ?",
+          "hint_visual": {
+            "leftEmoji": "⭐",
+            "leftCount": 16,
+            "op": "-",
+            "rightEmoji": "⭐",
+            "rightCount": 6
+          },
+          "choices": [
+            9,
+            10,
+            11,
+            16
+          ],
+          "answer": 10
+        },
+        "explanation": "16 是 1 个十和 6 个一，去掉 6 个一，还剩 1 个十，也就是 10。记窍门：几减几把个位去掉。",
+        "mistake_hint": "16 去掉 6 个一还剩 10，别写成 0。",
+        "prompt_audio_key": "audio/prompt/g1_s2_math_01_q06.mp3"
+      },
+      {
+        "id": "g1_s2_math_01_q07",
+        "node_id": "g1_s2_math_01",
+        "speak_text": "13 和 16 比，哪个大？",
+        "speak_lang": "zh-CN",
+        "phonetic": "小提示：比个位 6 和 3",
+        "audio_key": "audio/g1_s2_math_01_q07.mp3",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": false,
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "13 和 16 比，哪个大？",
+          "hint_visual": {
+            "leftEmoji": "⭐",
+            "leftCount": 13,
+            "op": "?",
+            "rightEmoji": "⭐",
+            "rightCount": 16
+          },
+          "options": [
+            "13",
+            "16",
+            "一样大",
+            "不能比"
           ],
           "correct_index": 1
         },
-        "explanation": "把 12 分成 10 和 2：10 - 8 = 2，2 + 2 = 4，所以 12 - 8 = 4。记窍门：12 减 8，破十得 2 再添 2。",
-        "mistake_hint": "别忘了第二步是 2 + 2，不是 2 - 2。",
-        "prompt_audio_key": "audio/prompt/g1s2_ma_17.mp3"
+        "explanation": "13 和 16 的十位都是 1，比较个位：6 比 3 大，所以 16 比 13 大。记窍门：先比十位再比个位。",
+        "mistake_hint": "十位相同时比个位，6 比 3 大，所以 16 大。",
+        "prompt_audio_key": "audio/prompt/g1_s2_math_01_q07.mp3"
+      },
+      {
+        "id": "g1_s2_math_01_q08",
+        "node_id": "g1_s2_math_01",
+        "speak_text": "17 前面第 2 个数是多少？",
+        "speak_lang": "zh-CN",
+        "phonetic": "小提示：17 倒着数两下",
+        "audio_key": "audio/g1_s2_math_01_q08.mp3",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": false,
+        "payload": {
+          "kind": "math_input",
+          "prompt": "17 前面第 2 个数是多少？",
+          "hint_visual": {
+            "leftEmoji": "⭐",
+            "leftCount": 17,
+            "op": "-",
+            "rightEmoji": "⭐",
+            "rightCount": 2
+          },
+          "choices": [
+            14,
+            15,
+            16,
+            18
+          ],
+          "answer": 15
+        },
+        "explanation": "从 17 往前数：第一下是 16，第二下是 15，所以 17 前面第 2 个数是 15。记窍门：往前数就倒着数。",
+        "mistake_hint": "往前第 1 个数是 16，第 2 个才是 15，要数满两下。",
+        "prompt_audio_key": "audio/prompt/g1_s2_math_01_q08.mp3"
+      },
+      {
+        "id": "g1_s2_math_01_q09",
+        "node_id": "g1_s2_math_01",
+        "speak_text": "下面哪个数最接近 20？",
+        "speak_lang": "zh-CN",
+        "phonetic": "小提示：谁离 20 最近",
+        "audio_key": "audio/g1_s2_math_01_q09.mp3",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": false,
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "下面哪个数最接近 20？",
+          "hint_visual": {
+            "leftEmoji": "⭐",
+            "leftCount": 20,
+            "op": "-",
+            "rightEmoji": "⭐",
+            "rightCount": 1
+          },
+          "options": [
+            "12",
+            "15",
+            "18",
+            "19"
+          ],
+          "correct_index": 3
+        },
+        "explanation": "19 只比 20 少 1，是这四个数里离 20 最近的。记窍门：离得越近，差得越少。",
+        "mistake_hint": "最接近 20 要选离 20 最近的，19 比 18 更近。",
+        "prompt_audio_key": "audio/prompt/g1_s2_math_01_q09.mp3"
+      },
+      {
+        "id": "g1_s2_math_01_q10",
+        "node_id": "g1_s2_math_01",
+        "speak_text": "从 10 出发，向右跳 4 格，落在哪里？在数轴上点出来。",
+        "speak_lang": "zh-CN",
+        "phonetic": "小提示：10 + 4",
+        "audio_key": "audio/g1_s2_math_01_q10.mp3",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": false,
+        "payload": {
+          "kind": "number_line",
+          "prompt": "从 10 出发，向右跳 4 格，落在哪里？在数轴上点出来。",
+          "min": 10,
+          "max": 20,
+          "step": 1,
+          "answer": 14,
+          "start": 10
+        },
+        "explanation": "从 10 开始向右跳 4 格：11、12、13、14，所以落在 14。记窍门：向右跳几格就加几。",
+        "mistake_hint": "向右跳是变大，从 10 往右数 4 下才是答案。",
+        "prompt_audio_key": "audio/prompt/g1_s2_math_01_q10.mp3"
       }
     ]
   },
@@ -1950,264 +2007,272 @@
     "subject": "math",
     "grade": 1,
     "semester": 2,
-    "title": "100 以内数的认识",
-    "subtitle": "数位、数的组成、比较大小与找规律",
+    "title": "S1-04 凑十法与 20 以内进位加",
+    "subtitle": "9 加几、8 加几，先凑成 10",
     "xp": 25,
+    "path_order": 4,
     "questions": [
       {
-        "id": "g1s2_ma_07",
+        "id": "g1_s2_math_02_q01",
         "node_id": "g1_s2_math_02",
-        "speak_text": "56 里面有几个十和几个一？",
+        "speak_text": "9 + 3：从右边移几个到左边，能凑成 10？",
         "speak_lang": "zh-CN",
-        "phonetic": "口诀提示：十位是 5，个位是 6",
-        "audio_key": "audio/g1s2_ma_07.mp3",
+        "phonetic": "小提示：9 缺几凑十",
+        "audio_key": "audio/g1_s2_math_02_q01.mp3",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": false,
+        "payload": {
+          "kind": "make_ten",
+          "prompt": "9 + 3：从右边移几个到左边，能凑成 10？",
+          "left": 9,
+          "right": 3,
+          "emoji": "🍎"
+        },
+        "explanation": "9 再添 1 就是 10，所以从 3 里移 1 个到左边凑十，右边还剩 2 个，10 + 2 = 12。记窍门：见 9 想 1。",
+        "mistake_hint": "9 只差 1 就凑成 10，只需要移 1 个，不是 3 个。",
+        "prompt_audio_key": "audio/prompt/g1_s2_math_02_q01.mp3"
+      },
+      {
+        "id": "g1_s2_math_02_q02",
+        "node_id": "g1_s2_math_02",
+        "speak_text": "8 + 5：从右边移几个到左边，能凑成 10？",
+        "speak_lang": "zh-CN",
+        "phonetic": "小提示：8 缺几凑十",
+        "audio_key": "audio/g1_s2_math_02_q02.mp3",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": false,
+        "payload": {
+          "kind": "make_ten",
+          "prompt": "8 + 5：从右边移几个到左边，能凑成 10？",
+          "left": 8,
+          "right": 5,
+          "emoji": "🍊"
+        },
+        "explanation": "8 缺 2 凑成 10，从 5 里移 2 个到左边，右边还剩 3 个，10 + 3 = 13。记窍门：见 8 想 2。",
+        "mistake_hint": "8 要添 2 才是 10，移 2 个就够啦。",
+        "prompt_audio_key": "audio/prompt/g1_s2_math_02_q02.mp3"
+      },
+      {
+        "id": "g1_s2_math_02_q03",
+        "node_id": "g1_s2_math_02",
+        "speak_text": "7 + 6：从右边移几个到左边，能凑成 10？",
+        "speak_lang": "zh-CN",
+        "phonetic": "小提示：7 缺几凑十",
+        "audio_key": "audio/g1_s2_math_02_q03.mp3",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": false,
+        "payload": {
+          "kind": "make_ten",
+          "prompt": "7 + 6：从右边移几个到左边，能凑成 10？",
+          "left": 7,
+          "right": 6,
+          "emoji": "🔵"
+        },
+        "explanation": "7 缺 3 凑成 10，从 6 里移 3 个到左边，右边还剩 3 个，10 + 3 = 13。记窍门：见 7 想 3。",
+        "mistake_hint": "7 要添 3 才凑成 10，数一数差几个。",
+        "prompt_audio_key": "audio/prompt/g1_s2_math_02_q03.mp3"
+      },
+      {
+        "id": "g1_s2_math_02_q04",
+        "node_id": "g1_s2_math_02",
+        "speak_text": "9 + 5 = ?",
+        "speak_lang": "zh-CN",
+        "phonetic": "小提示：9 + 1 = 10，10 + 4",
+        "audio_key": "audio/g1_s2_math_02_q04.mp3",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": false,
+        "payload": {
+          "kind": "math_input",
+          "prompt": "9 + 5 = ?",
+          "hint_visual": {
+            "leftEmoji": "🍊",
+            "leftCount": 9,
+            "op": "+",
+            "rightEmoji": "🍊",
+            "rightCount": 5
+          },
+          "choices": [
+            13,
+            14,
+            15,
+            16
+          ],
+          "answer": 14
+        },
+        "explanation": "把 5 拆成 1 和 4：9 + 1 = 10，10 + 4 = 14。记窍门：9 缺 1 就从另一个数里拆出 1。",
+        "mistake_hint": "9 + 5 不是 13，凑十后还要加上剩下的 4。",
+        "prompt_audio_key": "audio/prompt/g1_s2_math_02_q04.mp3"
+      },
+      {
+        "id": "g1_s2_math_02_q05",
+        "node_id": "g1_s2_math_02",
+        "speak_text": "8 + 7 = ?",
+        "speak_lang": "zh-CN",
+        "phonetic": "小提示：8 + 2 = 10，10 + 5",
+        "audio_key": "audio/g1_s2_math_02_q05.mp3",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": false,
+        "payload": {
+          "kind": "math_input",
+          "prompt": "8 + 7 = ?",
+          "hint_visual": {
+            "leftEmoji": "🍊",
+            "leftCount": 8,
+            "op": "+",
+            "rightEmoji": "🍊",
+            "rightCount": 7
+          },
+          "choices": [
+            14,
+            15,
+            16,
+            17
+          ],
+          "answer": 15
+        },
+        "explanation": "把 7 拆成 2 和 5：8 + 2 = 10，10 + 5 = 15。记窍门：8 缺 2 就从 7 里拿 2 凑成 10。",
+        "mistake_hint": "8 + 7 等于 15，别忘记加上拆剩下的 5。",
+        "prompt_audio_key": "audio/prompt/g1_s2_math_02_q05.mp3"
+      },
+      {
+        "id": "g1_s2_math_02_q06",
+        "node_id": "g1_s2_math_02",
+        "speak_text": "计算 6 + 8 时，先算 8 + 2 = 10，再算 10 + 4 = 14。把 6 拆成了哪两个数？",
+        "speak_lang": "zh-CN",
+        "phonetic": "小提示：8 缺 2",
+        "audio_key": "audio/g1_s2_math_02_q06.mp3",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": false,
         "payload": {
           "kind": "multiple_choice",
-          "prompt": "56 里面有（  ）个十和（  ）个一。",
-          "hint_emoji": "🔟",
+          "prompt": "计算 6 + 8 时，先算 8 + 2 = 10，再算 10 + 4 = 14。把 6 拆成了哪两个数？",
           "options": [
-            "5 个十和 6 个一",
-            "6 个十和 5 个一",
-            "5 个十和 5 个一",
-            "56 个十"
+            "2 和 4",
+            "3 和 3",
+            "1 和 5",
+            "4 和 2"
           ],
           "correct_index": 0
         },
-        "explanation": "56 的十位是 5，表示 5 个十；个位是 6，表示 6 个一，合起来是 5 个十和 6 个一。记窍门：十位看十，个位看一。",
-        "mistake_hint": "别把 5 和 6 说反，十位在左、个位在右。",
+        "explanation": "把 6 拆成 2 和 4：先拿 2 和 8 凑成 10，剩下的 4 再加到 10 上，得 14。记窍门：看大数缺几，就拆小数凑几。",
+        "mistake_hint": "凑十用的是 2，所以 6 要拆出 2，不能拆成 3 和 3。",
+        "prompt_audio_key": "audio/prompt/g1_s2_math_02_q06.mp3"
+      },
+      {
+        "id": "g1_s2_math_02_q07",
+        "node_id": "g1_s2_math_02",
+        "speak_text": "9 + 7：从右边移几个到左边，能凑成 10？",
+        "speak_lang": "zh-CN",
+        "phonetic": "小提示：9 缺几凑十",
+        "audio_key": "audio/g1_s2_math_02_q07.mp3",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": false,
-        "prompt_audio_key": "audio/prompt/g1s2_ma_07.mp3"
-      },
-      {
-        "id": "g1s2_ma_08",
-        "node_id": "g1_s2_math_02",
-        "speak_text": "和 39 相邻的两个数",
-        "speak_lang": "zh-CN",
-        "phonetic": "口诀提示：相邻就是前面一个、后面一个",
-        "audio_key": "audio/g1s2_ma_08.mp3",
         "payload": {
-          "kind": "multiple_choice",
-          "prompt": "和 39 相邻的两个数是？",
-          "hint_emoji": "🔢",
-          "options": [
-            "37 和 38",
-            "38 和 40",
-            "40 和 41",
-            "39 和 40"
-          ],
-          "correct_index": 1
+          "kind": "make_ten",
+          "prompt": "9 + 7：从右边移几个到左边，能凑成 10？",
+          "left": 9,
+          "right": 7,
+          "emoji": "❤️"
         },
-        "explanation": "相邻就是前面一个数和后面一个数：39 前面是 38，后面是 40，所以是 38 和 40。记窍门：相邻两数相差 1。",
-        "mistake_hint": "别把 39 自己算进去，相邻不包括它本身。",
+        "explanation": "9 缺 1 凑成 10，从 7 里移 1 个到左边，右边剩 6 个，10 + 6 = 16。记窍门：见 9 想 1，凑十更简单。",
+        "mistake_hint": "9 差 1 就是 10，只需移 1 个到左边。",
+        "prompt_audio_key": "audio/prompt/g1_s2_math_02_q07.mp3"
+      },
+      {
+        "id": "g1_s2_math_02_q08",
+        "node_id": "g1_s2_math_02",
+        "speak_text": "7 + 8 = ?",
+        "speak_lang": "zh-CN",
+        "phonetic": "小提示：7 + 3 = 10，10 + 5",
+        "audio_key": "audio/g1_s2_math_02_q08.mp3",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": false,
-        "prompt_audio_key": "audio/prompt/g1s2_ma_08.mp3"
-      },
-      {
-        "id": "g1s2_ma_09",
-        "node_id": "g1_s2_math_02",
-        "speak_text": "比 48 大、比 51 小的数",
-        "speak_lang": "zh-CN",
-        "phonetic": "口诀提示：在 48 和 51 中间找",
-        "audio_key": "audio/g1s2_ma_09.mp3",
         "payload": {
-          "kind": "multiple_choice",
-          "prompt": "比 48 大、比 51 小的数是？",
-          "hint_emoji": "📏",
-          "options": [
-            "47",
-            "49",
-            "52",
-            "45"
+          "kind": "math_input",
+          "prompt": "7 + 8 = ?",
+          "hint_visual": {
+            "leftEmoji": "🍊",
+            "leftCount": 7,
+            "op": "+",
+            "rightEmoji": "🍊",
+            "rightCount": 8
+          },
+          "choices": [
+            13,
+            14,
+            15,
+            16
           ],
-          "correct_index": 1
+          "answer": 15
         },
-        "explanation": "比 48 大又比 51 小的数有 49 和 50，选项里只有 49。记窍门：在 48 和 51 之间数一数：49、50。",
-        "mistake_hint": "47 比 48 小，52 比 51 大，都不在中间。",
+        "explanation": "把 8 拆成 3 和 5：7 + 3 = 10，10 + 5 = 15。记窍门：7 缺 3，从 8 里拿 3 凑十。",
+        "mistake_hint": "7 凑十要找 3，8 拆成 3 和 5，别算成 14。",
+        "prompt_audio_key": "audio/prompt/g1_s2_math_02_q08.mp3"
+      },
+      {
+        "id": "g1_s2_math_02_q09",
+        "node_id": "g1_s2_math_02",
+        "speak_text": "下面哪道算式的结果与 9 + 4 相同？",
+        "speak_lang": "zh-CN",
+        "phonetic": "小提示：9 + 4 = 13",
+        "audio_key": "audio/g1_s2_math_02_q09.mp3",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": false,
-        "prompt_audio_key": "audio/prompt/g1s2_ma_09.mp3"
-      },
-      {
-        "id": "g1s2_ma_10",
-        "node_id": "g1_s2_math_02",
-        "speak_text": "从右边起第一位是什么位",
-        "speak_lang": "zh-CN",
-        "phonetic": "口诀提示：从右边数：个、十、百",
-        "audio_key": "audio/g1s2_ma_10.mp3",
         "payload": {
           "kind": "multiple_choice",
-          "prompt": "一个数从右边起第一位是什么位？",
-          "hint_emoji": "➡️",
+          "prompt": "下面哪道算式的结果与 9 + 4 相同？",
+          "hint_visual": {
+            "leftEmoji": "⭐",
+            "leftCount": 9,
+            "op": "+",
+            "rightEmoji": "⭐",
+            "rightCount": 4
+          },
           "options": [
-            "十位",
-            "个位",
-            "百位",
-            "千位"
-          ],
-          "correct_index": 1
-        },
-        "explanation": "数位从右边起：第一位是个位，第二位是十位，第三位是百位。记窍门：从右往左数，个、十、百。",
-        "mistake_hint": "别把十位当成第一位，最右边才是个位。",
-        "audio_only": false,
-        "hint_after_answer": true,
-        "play_after_answer": false,
-        "prompt_audio_key": "audio/prompt/g1s2_ma_10.mp3"
-      },
-      {
-        "id": "g1s2_ma_11",
-        "node_id": "g1_s2_math_02",
-        "speak_text": "7 个十和 8 个一合起来是多少",
-        "speak_lang": "zh-CN",
-        "phonetic": "口诀提示：7 个十是 70，再加 8",
-        "audio_key": "audio/g1s2_ma_11.mp3",
-        "payload": {
-          "kind": "multiple_choice",
-          "prompt": "7 个十和 8 个一合起来是？",
-          "hint_emoji": "🧮",
-          "options": [
-            "78",
-            "87",
-            "70",
-            "8"
+            "8 + 5",
+            "7 + 5",
+            "9 + 3",
+            "6 + 8"
           ],
           "correct_index": 0
         },
-        "explanation": "7 个十是 70，8 个一是 8，合起来 70 + 8 = 78。记窍门：几个十就写几十，几个一写在个位。",
-        "mistake_hint": "别写成 87，那是 8 个十和 7 个一。",
-        "audio_only": false,
-        "hint_after_answer": true,
-        "play_after_answer": false,
-        "prompt_audio_key": "audio/prompt/g1s2_ma_11.mp3"
+        "explanation": "9 + 4 = 13，8 + 5 = 13，7 + 5 = 12，9 + 3 = 12，6 + 8 = 14，所以结果是 8 + 5。记窍门：先算原式再逐个比。",
+        "mistake_hint": "9 + 4 等于 13，只有 8 + 5 也等于 13。",
+        "prompt_audio_key": "audio/prompt/g1_s2_math_02_q09.mp3"
       },
       {
-        "id": "g1s2_ma_12",
+        "id": "g1_s2_math_02_q10",
         "node_id": "g1_s2_math_02",
-        "speak_text": "找规律：25, 30, 35",
+        "speak_text": "9 加 6 等于几？",
         "speak_lang": "zh-CN",
-        "phonetic": "口诀提示：每次多 5",
-        "audio_key": "audio/g1s2_ma_12.mp3",
-        "payload": {
-          "kind": "multiple_choice",
-          "prompt": "找规律：25, 30, 35, （  ）",
-          "hint_emoji": "🔍",
-          "options": [
-            "36",
-            "40",
-            "45",
-            "38"
-          ],
-          "correct_index": 1
-        },
-        "explanation": "25、30、35 每次多 5，所以 35 后面是 35 + 5 = 40。记窍门：五个五个数：25、30、35、40。",
-        "mistake_hint": "别只加 1，这个规律是每次加 5。",
-        "audio_only": false,
-        "hint_after_answer": true,
-        "play_after_answer": false,
-        "prompt_audio_key": "audio/prompt/g1s2_ma_12.mp3"
-      },
-      {
-        "id": "g1s2_ma_14",
-        "node_id": "g1_s2_math_02",
-        "speak_text": "7 个十和 8 个一合起来是多少？",
-        "speak_lang": "zh-CN",
-        "phonetic": "听力提示：7 个十 8 个一",
-        "audio_key": "audio/g1s2_ma_14.mp3",
+        "phonetic": "听力提示：9 + 6",
+        "audio_key": "audio/g1_s2_math_02_q10.mp3",
         "audio_only": true,
         "hint_after_answer": true,
         "play_after_answer": true,
         "payload": {
           "kind": "listening_choice",
-          "prompt": "听一听，选出正确的答案。",
+          "prompt": "听一听，选出算式的结果。",
           "hint_emoji": "🎧",
           "options": [
-            "70",
-            "78",
-            "87",
-            "15"
+            "14",
+            "15",
+            "16",
+            "17"
           ],
           "correct_index": 1
         },
-        "explanation": "7 个十是 70，8 个一是 8，合起来就是 78。记窍门：听见“几个十”先写十位，再写个位。",
-        "mistake_hint": "别把 7 和 8 写反成 87，十位在左、个位在右。"
-      },
-      {
-        "id": "g1s2_ma_18",
-        "node_id": "g1_s2_math_02",
-        "speak_text": "比 89 多 1 的数是多少？",
-        "speak_lang": "zh-CN",
-        "phonetic": "提示：个位满十要向十位进一",
-        "audio_key": "audio/g1s2_ma_18.mp3",
-        "audio_only": false,
-        "hint_after_answer": true,
-        "play_after_answer": false,
-        "payload": {
-          "kind": "multiple_choice",
-          "prompt": "比 89 多 1 的数是？",
-          "options": [
-            "88",
-            "90",
-            "99",
-            "100"
-          ],
-          "correct_index": 1
-        },
-        "explanation": "89 再加 1，个位 9 + 1 满十，向十位进一，变成 90。记窍门：个位满十就进位，8 变 9，9 变 0。",
-        "mistake_hint": "别写成 810，满十要进位，十位加 1、个位写 0。",
-        "prompt_audio_key": "audio/prompt/g1s2_ma_18.mp3"
-      },
-      {
-        "id": "g1s2_ma_19",
-        "node_id": "g1_s2_math_02",
-        "speak_text": "比较 36 和 63 的大小",
-        "speak_lang": "zh-CN",
-        "phonetic": "提示：先比十位",
-        "audio_key": "audio/g1s2_ma_19.mp3",
-        "audio_only": false,
-        "hint_after_answer": true,
-        "play_after_answer": false,
-        "payload": {
-          "kind": "multiple_choice",
-          "prompt": "比较大小：36 （  ） 63",
-          "options": [
-            "<",
-            ">",
-            "="
-          ],
-          "correct_index": 0
-        },
-        "explanation": "比较两位数先看十位：36 的十位是 3，63 的十位是 6，3 比 6 小，所以 36 < 63。记窍门：先比十位，十位相同再比个位。",
-        "mistake_hint": "别被个位的 6 骗了，先比十位，3 比 6 小。",
-        "prompt_audio_key": "audio/prompt/g1s2_ma_19.mp3"
-      },
-      {
-        "id": "g1s2_ma_20",
-        "node_id": "g1_s2_math_02",
-        "speak_text": "十位是 4，个位是 7，这个数是多少？",
-        "speak_lang": "zh-CN",
-        "phonetic": "提示：4 个十和 7 个一合起来",
-        "audio_key": "audio/g1s2_ma_20.mp3",
-        "audio_only": false,
-        "hint_after_answer": true,
-        "play_after_answer": false,
-        "payload": {
-          "kind": "multiple_choice",
-          "prompt": "一个两位数的十位是 4，个位是 7，这个数是？",
-          "options": [
-            "47",
-            "74",
-            "44",
-            "77"
-          ],
-          "correct_index": 0
-        },
-        "explanation": "十位是 4，表示 4 个十是 40；个位是 7，表示 7 个一；合起来 40 + 7 = 47。记窍门：十位写左边，个位写右边。",
-        "mistake_hint": "别写成 74，那是十位是 7、个位是 4。",
-        "prompt_audio_key": "audio/prompt/g1s2_ma_20.mp3"
+        "explanation": "听到 9 加 6，把 6 拆成 1 和 5：9 + 1 = 10，10 + 5 = 15。记窍门：凑十法先凑成 10 再加剩下的。",
+        "mistake_hint": "9 只缺 1，10 + 5 = 15，注意别听错数字。"
       }
     ]
   }

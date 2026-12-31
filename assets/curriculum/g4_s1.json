@@ -1708,259 +1708,260 @@
     "subject": "math",
     "grade": 4,
     "semester": 1,
-    "title": "大数的认识",
-    "subtitle": "亿以内数的读写、改写与近似数，公顷和平方千米",
+    "title": "S5-03 大数与土地面积单位",
+    "subtitle": "万以上的数、公顷与平方千米",
     "xp": 25,
+    "path_order": 35,
     "questions": [
       {
-        "id": "g4s1_ma_01",
+        "id": "g4_s1_math_01_q01",
         "node_id": "g4_s1_math_01",
-        "speak_text": "十个一万是多少？",
+        "speak_text": "10 个亿是多少？",
         "speak_lang": "zh-CN",
-        "phonetic": "提示：相邻两个计数单位之间的进率是 10",
-        "audio_key": "audio/g4s1_ma_01.mp3",
+        "phonetic": "小提示：10 × 1 亿",
+        "audio_key": "audio/g4_s1_math_01_q01.mp3",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": false,
         "payload": {
           "kind": "multiple_choice",
-          "prompt": "10 个一万是（ ）",
+          "prompt": "10 个亿是多少？",
           "options": [
+            "一千万",
             "一亿",
-            "一百万",
-            "十万",
-            "一千万"
+            "十亿",
+            "一百亿"
           ],
           "correct_index": 2
         },
-        "explanation": "十个一万就是十万，相邻两个计数单位之间的进率是 10：10 个一万 = 10 万 = 十万。记窍门：满十进一，十个万就是十万。",
-        "mistake_hint": "别跳级写成一百万，10 个一万只是十万。",
+        "explanation": "1 亿是 10 个千万，10 个亿就是 10 × 1 亿 = 10 亿，写作 1000000000。",
+        "mistake_hint": "10 个亿是十亿，不是一亿或一百亿。",
+        "prompt_audio_key": "audio/prompt/g4_s1_math_01_q01.mp3"
+      },
+      {
+        "id": "g4_s1_math_01_q02",
+        "node_id": "g4_s1_math_01",
+        "speak_text": "90700000 读作什么？",
+        "speak_lang": "zh-CN",
+        "phonetic": "小提示：先分级再读",
+        "audio_key": "audio/g4_s1_math_01_q02.mp3",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": false,
-        "prompt_audio_key": "audio/prompt/g4s1_ma_01.mp3"
-      },
-      {
-        "id": "g4s1_ma_02",
-        "node_id": "g4_s1_math_01",
-        "speak_text": "3040000 读作什么？",
-        "speak_lang": "zh-CN",
-        "phonetic": "提示：先分级，万级是 304",
-        "audio_key": "audio/g4s1_ma_02.mp3",
         "payload": {
           "kind": "multiple_choice",
-          "prompt": "3040000 读作？",
+          "prompt": "90700000 读作什么？",
           "options": [
-            "三百零四十万",
-            "三百四十万",
-            "三千零四十万",
-            "三百零四万"
-          ],
-          "correct_index": 3
-        },
-        "explanation": "先分级：304 在万级，后面 4 个 0 是个级，读作三百零四万。记窍门：先读万级，再读个级。",
-        "mistake_hint": "别读成三百四十万，万级是 304，中间有 0 要读零。",
-        "audio_only": false,
-        "hint_after_answer": true,
-        "play_after_answer": false,
-        "prompt_audio_key": "audio/prompt/g4s1_ma_02.mp3"
-      },
-      {
-        "id": "g4s1_ma_03",
-        "node_id": "g4_s1_math_01",
-        "speak_text": "八万零五十写作多少？",
-        "speak_lang": "zh-CN",
-        "phonetic": "提示：万级是 8，十位是 5，百位和千位都是 0",
-        "audio_key": "audio/g4s1_ma_03.mp3",
-        "payload": {
-          "kind": "math_input",
-          "prompt": "八万零五十写作多少？",
-          "choices": [
-            80050,
-            85000,
-            800050,
-            80500
-          ],
-          "answer": 80050
-        },
-        "explanation": "八万零五十：万位是 8，千位和百位都是 0，十位是 5，个位是 0，所以写作 80050。记窍门：缺哪一位就用 0 占位。",
-        "mistake_hint": "别写成 80500，十位是 5、百位是 0，位置别放错。",
-        "audio_only": false,
-        "hint_after_answer": true,
-        "play_after_answer": false,
-        "prompt_audio_key": "audio/prompt/g4s1_ma_03.mp3"
-      },
-      {
-        "id": "g4s1_ma_04",
-        "node_id": "g4_s1_math_01",
-        "speak_text": "98760000 中的八在哪一位上？",
-        "speak_lang": "zh-CN",
-        "phonetic": "提示：从右往左数，每四位一级",
-        "audio_key": "audio/g4s1_ma_04.mp3",
-        "payload": {
-          "kind": "multiple_choice",
-          "prompt": "98760000 中，“8”在（ ）位上？",
-          "options": [
-            "十万",
-            "百万",
-            "千万",
-            "万"
-          ],
-          "correct_index": 1
-        },
-        "explanation": "从右往左数：个、十、百、千、万、十万、百万、千万，98760000 中的 8 在百万位上。记窍门：四位分级，先分出万级再数。",
-        "mistake_hint": "别数成十万位，8 后面有 6 位，是百万位。",
-        "audio_only": false,
-        "hint_after_answer": true,
-        "play_after_answer": false,
-        "prompt_audio_key": "audio/prompt/g4s1_ma_04.mp3"
-      },
-      {
-        "id": "g4s1_ma_05",
-        "node_id": "g4_s1_math_01",
-        "speak_text": "999999 和 1000000 哪个大？",
-        "speak_lang": "zh-CN",
-        "phonetic": "提示：六位数一定小于七位数",
-        "audio_key": "audio/g4s1_ma_05.mp3",
-        "payload": {
-          "kind": "multiple_choice",
-          "prompt": "比较大小：999999 ○ 1000000",
-          "options": [
-            "<",
-            ">",
-            "=",
-            "无法比较"
+            "九千零七十万",
+            "九千万零七十",
+            "九百零七万",
+            "九千零七万"
           ],
           "correct_index": 0
         },
-        "explanation": "999999 是六位数，1000000 是七位数，位数多的数更大，所以 999999 < 1000000。记窍门：位数多的一定比位数少的大。",
-        "mistake_hint": "容易看数字长度一样就以为大，999999 只有六位。",
+        "explanation": "把 90700000 分级，万级是 9070，读作九千零七十万，个级全是 0 不读。",
+        "mistake_hint": "万级是 9070，读作九千零七十万，注意零的读法。",
+        "prompt_audio_key": "audio/prompt/g4_s1_math_01_q02.mp3"
+      },
+      {
+        "id": "g4_s1_math_01_q03",
+        "node_id": "g4_s1_math_01",
+        "speak_text": "把 384000 改写成用“万”作单位的数是多少？",
+        "speak_lang": "zh-CN",
+        "phonetic": "小提示：除以 10000",
+        "audio_key": "audio/g4_s1_math_01_q03.mp3",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": false,
-        "prompt_audio_key": "audio/prompt/g4s1_ma_05.mp3"
-      },
-      {
-        "id": "g4s1_ma_06",
-        "node_id": "g4_s1_math_01",
-        "speak_text": "384500 省略万位后面的尾数约是多少万？",
-        "speak_lang": "zh-CN",
-        "phonetic": "提示：看千位上的数字，4 小于 5，直接舍去",
-        "audio_key": "audio/g4s1_ma_06.mp3",
-        "payload": {
-          "kind": "math_input",
-          "prompt": "384500 省略万位后面的尾数约是多少万？",
-          "choices": [
-            39,
-            40,
-            384,
-            38
-          ],
-          "answer": 38
-        },
-        "explanation": "把 384500 四舍五入到万位：看千位数字 4，小于 5 直接舍去，约是 38 万。记窍门：看尾数最高位，小于 5 就舍。",
-        "mistake_hint": "千位是 4 不是 5，不要进位成 39 万。",
-        "audio_only": false,
-        "hint_after_answer": true,
-        "play_after_answer": false,
-        "prompt_audio_key": "audio/prompt/g4s1_ma_06.mp3"
-      },
-      {
-        "id": "g4s1_ma_07",
-        "node_id": "g4_s1_math_01",
-        "speak_text": "最小的六位数是多少？",
-        "speak_lang": "zh-CN",
-        "phonetic": "提示：最高位最小是 1，后面都是 0",
-        "audio_key": "audio/g4s1_ma_07.mp3",
         "payload": {
           "kind": "multiple_choice",
-          "prompt": "最小的六位数是？",
+          "prompt": "把 384000 改写成用“万”作单位的数是多少？",
           "options": [
-            "999999",
-            "100000",
+            "38.4 万",
+            "384 万",
+            "3.84 万",
+            "38.4 亿"
+          ],
+          "correct_index": 0
+        },
+        "explanation": "改写用“万”作单位，去掉末尾 4 个 0，点上小数点：384000 = 38.4 万。",
+        "mistake_hint": "去掉末尾 4 个 0 点小数点：384000 = 38.4 万。",
+        "prompt_audio_key": "audio/prompt/g4_s1_math_01_q03.mp3"
+      },
+      {
+        "id": "g4_s1_math_01_q04",
+        "node_id": "g4_s1_math_01",
+        "speak_text": "1 公顷等于多少平方米？",
+        "speak_lang": "zh-CN",
+        "phonetic": "小提示：100 × 100",
+        "audio_key": "audio/g4_s1_math_01_q04.mp3",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": false,
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "1 公顷等于多少平方米？",
+          "options": [
+            "100",
+            "1000",
             "10000",
-            "1000000"
-          ],
-          "correct_index": 1
-        },
-        "explanation": "最小的六位数最高位是 1，后面五个数位全是 0，就是 100000。记窍门：最高位最小是 1，其他位最小是 0。",
-        "mistake_hint": "别写成 10000，那是五位数，六位数要多一个 0。",
-        "audio_only": false,
-        "hint_after_answer": true,
-        "play_after_answer": false,
-        "prompt_audio_key": "audio/prompt/g4s1_ma_07.mp3"
-      },
-      {
-        "id": "g4s1_ma_08",
-        "node_id": "g4_s1_math_01",
-        "speak_text": "一个数由五个百万、三个万和六个十组成，这个数是多少？",
-        "speak_lang": "zh-CN",
-        "phonetic": "提示：按数位把各部分加起来",
-        "audio_key": "audio/g4s1_ma_08.mp3",
-        "payload": {
-          "kind": "math_input",
-          "prompt": "一个数由 5 个百万、3 个万和 6 个十组成，这个数是多少？",
-          "choices": [
-            5030600,
-            5003060,
-            5030060,
-            5300060
-          ],
-          "answer": 5030060
-        },
-        "explanation": "5 个百万是 5000000，3 个万是 30000，6 个十是 60，合起来是 5030060。记窍门：没提到的数位要写 0 占位。",
-        "mistake_hint": "别漏掉百位和千位的 0，写成 5300060 或 503060 都不对。",
-        "audio_only": false,
-        "hint_after_answer": true,
-        "play_after_answer": false,
-        "prompt_audio_key": "audio/prompt/g4s1_ma_08.mp3"
-      },
-      {
-        "id": "g4s1_ma_09",
-        "node_id": "g4_s1_math_01",
-        "speak_text": "一百零三万五千",
-        "speak_lang": "zh-CN",
-        "phonetic": "听力提示：一百零三万五千",
-        "audio_key": "audio/g4s1_ma_09.mp3",
-        "payload": {
-          "kind": "listening_choice",
-          "prompt": "听一听，选出正确的答案。",
-          "hint_emoji": "🎧",
-          "options": [
-            "1030500",
-            "1305000",
-            "1035000",
-            "135000"
+            "100000"
           ],
           "correct_index": 2
         },
-        "explanation": "听到的是“一百零三万五千”：万级是 103，个级是 5000，写作 1035000。记窍门：万级写 103，个级写 5000。",
-        "mistake_hint": "别写成 1305000，三在万级中间，写作 103。",
-        "audio_only": true,
-        "hint_after_answer": true,
-        "play_after_answer": true
+        "explanation": "边长是 100 米的正方形土地面积是 1 公顷：100 × 100 = 10000 平方米。",
+        "mistake_hint": "1 公顷 = 100 × 100 = 10000 平方米，不是 1000。",
+        "prompt_audio_key": "audio/prompt/g4_s1_math_01_q04.mp3"
       },
       {
-        "id": "g4s1_ma_10",
+        "id": "g4_s1_math_01_q05",
         "node_id": "g4_s1_math_01",
-        "speak_text": "和十万相邻的两个数是多少？",
+        "speak_text": "1 平方千米等于多少公顷？",
         "speak_lang": "zh-CN",
-        "phonetic": "提示：相邻的两个数相差 1",
-        "audio_key": "audio/g4s1_ma_10.mp3",
-        "payload": {
-          "kind": "multiple_choice",
-          "prompt": "与 100000 相邻的两个数是？",
-          "options": [
-            "99990 和 100010",
-            "100001 和 100002",
-            "99999 和 100000",
-            "99999 和 100001"
-          ],
-          "correct_index": 3
-        },
-        "explanation": "100000 减 1 是 99999，加 1 是 100001，和它相邻的两个数是 99999 和 100001。记窍门：相邻两数相差 1。",
-        "mistake_hint": "别把 100000 自己算进去，相邻数不包括它本身。",
+        "phonetic": "小提示：1000000 ÷ 10000",
+        "audio_key": "audio/g4_s1_math_01_q05.mp3",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": false,
-        "prompt_audio_key": "audio/prompt/g4s1_ma_10.mp3"
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "1 平方千米等于多少公顷？",
+          "options": [
+            "10",
+            "100",
+            "1000",
+            "10000"
+          ],
+          "correct_index": 1
+        },
+        "explanation": "1 平方千米 = 1000000 平方米，1 公顷 = 10000 平方米，所以 1 平方千米 = 100 公顷。",
+        "mistake_hint": "1000000 ÷ 10000 = 100，所以 1 平方千米 = 100 公顷。",
+        "prompt_audio_key": "audio/prompt/g4_s1_math_01_q05.mp3"
+      },
+      {
+        "id": "g4_s1_math_01_q06",
+        "node_id": "g4_s1_math_01",
+        "speak_text": "一个近似数是 8 万，下面哪个数最接近它？",
+        "speak_lang": "zh-CN",
+        "phonetic": "小提示：比一比相差多少",
+        "audio_key": "audio/g4_s1_math_01_q06.mp3",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": false,
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "一个近似数是 8 万，下面哪个数最接近它？",
+          "options": [
+            "79999",
+            "80100",
+            "81000",
+            "78000"
+          ],
+          "correct_index": 0
+        },
+        "explanation": "79999 与 80000 相差 1，最接近 8 万；其他数与 80000 的差都更大。",
+        "mistake_hint": "79999 只比 80000 少 1，差最小所以最接近。",
+        "prompt_audio_key": "audio/prompt/g4_s1_math_01_q06.mp3"
+      },
+      {
+        "id": "g4_s1_math_01_q07",
+        "node_id": "g4_s1_math_01",
+        "speak_text": "把 123456789 四舍五入到万位约是多少？",
+        "speak_lang": "zh-CN",
+        "phonetic": "小提示：看千位四舍五入",
+        "audio_key": "audio/g4_s1_math_01_q07.mp3",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": false,
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "把 123456789 四舍五入到万位约是多少？",
+          "options": [
+            "1234 万",
+            "1235 万",
+            "12346 万",
+            "123 万"
+          ],
+          "correct_index": 1
+        },
+        "explanation": "123456789 的万位是 5，千位是 6，要向万位进 1，约是 1235 万。",
+        "mistake_hint": "看万位后面一位千位是 6，满 5 进 1，所以约是 1235 万。",
+        "prompt_audio_key": "audio/prompt/g4_s1_math_01_q07.mp3"
+      },
+      {
+        "id": "g4_s1_math_01_q08",
+        "node_id": "g4_s1_math_01",
+        "speak_text": "一个果园占地 3 公顷，合多少平方米？",
+        "speak_lang": "zh-CN",
+        "phonetic": "小提示：3 × 10000",
+        "audio_key": "audio/g4_s1_math_01_q08.mp3",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": false,
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "一个果园占地 3 公顷，合多少平方米？",
+          "options": [
+            "300 平方米",
+            "3000 平方米",
+            "30000 平方米",
+            "300000 平方米"
+          ],
+          "correct_index": 2
+        },
+        "explanation": "1 公顷 = 10000 平方米，3 公顷 = 3 × 10000 = 30000 平方米。",
+        "mistake_hint": "3 × 10000 = 30000 平方米，别少写一个 0。",
+        "prompt_audio_key": "audio/prompt/g4_s1_math_01_q08.mp3"
+      },
+      {
+        "id": "g4_s1_math_01_q09",
+        "node_id": "g4_s1_math_01",
+        "speak_text": "下面哪个数读作“五千零三万”？",
+        "speak_lang": "zh-CN",
+        "phonetic": "小提示：5003 万",
+        "audio_key": "audio/g4_s1_math_01_q09.mp3",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": false,
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "下面哪个数读作“五千零三万”？",
+          "options": [
+            "5030000",
+            "50300000",
+            "50030000",
+            "53000000"
+          ],
+          "correct_index": 2
+        },
+        "explanation": "“五千零三万”是 5003 万，写作 50030000，万级是 5003，个级是 0000。",
+        "mistake_hint": "五千零三万 = 5003 万 = 50030000，要注意中间 0 的个数。",
+        "prompt_audio_key": "audio/prompt/g4_s1_math_01_q09.mp3"
+      },
+      {
+        "id": "g4_s1_math_01_q10",
+        "node_id": "g4_s1_math_01",
+        "speak_text": "最小的六位数是多少？",
+        "speak_lang": "zh-CN",
+        "phonetic": "小提示：十万位写 1，其余写 0",
+        "audio_key": "audio/g4_s1_math_01_q10.mp3",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": false,
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "最小的六位数是多少？",
+          "options": [
+            "100000",
+            "99999",
+            "10000",
+            "111111"
+          ],
+          "correct_index": 0
+        },
+        "explanation": "最小的六位数最高位是十万位，写 1，后面五个数位都写 0，就是 100000。最高位不能写 0。",
+        "mistake_hint": "99999 是最大的五位数，最小的六位数是 100000。",
+        "prompt_audio_key": "audio/prompt/g4_s1_math_01_q10.mp3"
       }
     ]
   },
@@ -1969,259 +1970,262 @@
     "subject": "math",
     "grade": 4,
     "semester": 1,
-    "title": "乘法、除法与几何",
-    "subtitle": "三位数乘两位数、除数是两位数的除法、角与四边形",
+    "title": "S5-04 角、三角形与四边形",
+    "subtitle": "角的度量、三角形内角和与四边形",
     "xp": 25,
+    "path_order": 36,
     "questions": [
       {
-        "id": "g4s1_ma_11",
-        "node_id": "g4_s1_math_02",
-        "speak_text": "125 乘 24 等于多少？",
-        "speak_lang": "zh-CN",
-        "phonetic": "提示：先算 125 × 4 = 500，再算 125 × 20 = 2500",
-        "audio_key": "audio/g4s1_ma_11.mp3",
-        "payload": {
-          "kind": "multiple_choice",
-          "prompt": "计算：125 × 24 = ?",
-          "options": [
-            "2500",
-            "3000",
-            "2900",
-            "3100"
-          ],
-          "correct_index": 1
-        },
-        "explanation": "把 24 拆成 4 和 20：125 × 4 = 500，125 × 20 = 2500，500 + 2500 = 3000。记窍门：125 × 8 = 1000，125 × 4 = 500 要记牢。",
-        "mistake_hint": "别只算了 125 × 20 忘了加 125 × 4。",
-        "audio_only": false,
-        "hint_after_answer": true,
-        "play_after_answer": false,
-        "prompt_audio_key": "audio/prompt/g4s1_ma_11.mp3"
-      },
-      {
-        "id": "g4s1_ma_12",
-        "node_id": "g4_s1_math_02",
-        "speak_text": "780 除以 26 等于多少？",
-        "speak_lang": "zh-CN",
-        "phonetic": "提示：把 26 看作 30 来试商，再乘回去检验",
-        "audio_key": "audio/g4s1_ma_12.mp3",
-        "payload": {
-          "kind": "multiple_choice",
-          "prompt": "计算：780 ÷ 26 = ?",
-          "options": [
-            "30",
-            "3",
-            "39",
-            "20"
-          ],
-          "correct_index": 0
-        },
-        "explanation": "想 26 × 30 = 780，所以 780 ÷ 26 = 30。记窍门：除法想乘法，26 乘几得 780。",
-        "mistake_hint": "别少写一个 0 写成 3，780 ÷ 26 = 30。",
-        "audio_only": false,
-        "hint_after_answer": true,
-        "play_after_answer": false,
-        "prompt_audio_key": "audio/prompt/g4s1_ma_12.mp3"
-      },
-      {
-        "id": "g4s1_ma_13",
-        "node_id": "g4_s1_math_02",
-        "speak_text": "图书馆有 24 个书架，每个书架放 135 本书，一共可以放多少本书？",
-        "speak_lang": "zh-CN",
-        "phonetic": "提示：求 24 个 135 是多少，用乘法",
-        "audio_key": "audio/g4s1_ma_13.mp3",
-        "payload": {
-          "kind": "math_input",
-          "prompt": "图书馆有 24 个书架，每个书架放 135 本书，一共可以放多少本书？",
-          "choices": [
-            324,
-            3240,
-            3140,
-            3340
-          ],
-          "answer": 3240
-        },
-        "explanation": "24 个书架，每个 135 本，用乘法：135 × 24 = 135 × 20 + 135 × 4 = 2700 + 540 = 3240 本。记窍门：求几个相同加数的和用乘法。",
-        "mistake_hint": "别少写一个 0 算成 324，24 个书架不止那么点书。",
-        "audio_only": false,
-        "hint_after_answer": true,
-        "play_after_answer": false,
-        "prompt_audio_key": "audio/prompt/g4s1_ma_13.mp3"
-      },
-      {
-        "id": "g4s1_ma_14",
-        "node_id": "g4_s1_math_02",
-        "speak_text": "学校买来 540 本图书，平均分给 18 个班，每个班分到多少本？",
-        "speak_lang": "zh-CN",
-        "phonetic": "提示：平均分用除法",
-        "audio_key": "audio/g4s1_ma_14.mp3",
-        "payload": {
-          "kind": "math_input",
-          "prompt": "学校买来 540 本图书，平均分给 18 个班，每个班分到多少本？",
-          "choices": [
-            30,
-            40,
-            20,
-            32
-          ],
-          "answer": 30
-        },
-        "explanation": "把 540 平均分给 18 个班，用除法：540 ÷ 18 = 30 本。记窍门：想 18 × 30 = 540。",
-        "mistake_hint": "别选 20，18 × 30 才是 540。",
-        "audio_only": false,
-        "hint_after_answer": true,
-        "play_after_answer": false,
-        "prompt_audio_key": "audio/prompt/g4s1_ma_14.mp3"
-      },
-      {
-        "id": "g4s1_ma_15",
-        "node_id": "g4_s1_math_02",
-        "speak_text": "两位数乘三位数，积可能是几位数？",
-        "speak_lang": "zh-CN",
-        "phonetic": "提示：100 × 10 = 1000，999 × 99 接近十万",
-        "audio_key": "audio/g4s1_ma_15.mp3",
-        "payload": {
-          "kind": "multiple_choice",
-          "prompt": "两位数乘三位数，积可能是（ ）位数。",
-          "options": [
-            "一定是四位数",
-            "三位数或四位数",
-            "四位数或五位数",
-            "一定是五位数"
-          ],
-          "correct_index": 2
-        },
-        "explanation": "两位数乘三位数，最小 10 × 100 = 1000（四位数），最大 99 × 999 = 98901（五位数），所以可能是四位数或五位数。记窍门：举最小和最大的例子来判断。",
-        "mistake_hint": "别选“一定是四位数”，99 × 999 已经超过一万了。",
-        "audio_only": false,
-        "hint_after_answer": true,
-        "play_after_answer": false,
-        "prompt_audio_key": "audio/prompt/g4s1_ma_15.mp3"
-      },
-      {
-        "id": "g4s1_ma_16",
-        "node_id": "g4_s1_math_02",
-        "speak_text": "角的两条边张开得越大，角会怎样？",
-        "speak_lang": "zh-CN",
-        "phonetic": "提示：角的大小与两边张开的程度有关",
-        "audio_key": "audio/g4s1_ma_16.mp3",
-        "payload": {
-          "kind": "multiple_choice",
-          "prompt": "一个角的两条边张开得越大，这个角就（ ）",
-          "options": [
-            "越大",
-            "无法确定",
-            "越小",
-            "不变"
-          ],
-          "correct_index": 0
-        },
-        "explanation": "角的大小和两条边张开的大小有关：张开得越大，角就越大；和边的长短无关。记窍门：角的大小看张口。",
-        "mistake_hint": "角的大小和边画得长短没关系，只看张开程度。",
-        "audio_only": false,
-        "hint_after_answer": true,
-        "play_after_answer": false,
-        "prompt_audio_key": "audio/prompt/g4s1_ma_16.mp3"
-      },
-      {
-        "id": "g4s1_ma_17",
-        "node_id": "g4_s1_math_02",
-        "speak_text": "平角是多少度？",
-        "speak_lang": "zh-CN",
-        "phonetic": "提示：平角的两条边在同一条直线上",
-        "audio_key": "audio/g4s1_ma_17.mp3",
-        "payload": {
-          "kind": "multiple_choice",
-          "prompt": "平角是多少度？",
-          "options": [
-            "45°",
-            "360°",
-            "90°",
-            "180°"
-          ],
-          "correct_index": 3
-        },
-        "explanation": "平角的两条边在同一条直线上，是 180°，相当于两个直角。记窍门：平角 = 180°，周角 = 360°。",
-        "mistake_hint": "别把平角当成 360°，那是周角；平角是 180°。",
-        "audio_only": false,
-        "hint_after_answer": true,
-        "play_after_answer": false,
-        "prompt_audio_key": "audio/prompt/g4s1_ma_17.mp3"
-      },
-      {
-        "id": "g4s1_ma_18",
+        "id": "g4_s1_math_02_q01",
         "node_id": "g4_s1_math_02",
         "speak_text": "一个直角是多少度？",
         "speak_lang": "zh-CN",
-        "phonetic": "提示：直角的两条边互相垂直",
-        "audio_key": "audio/g4s1_ma_18.mp3",
-        "payload": {
-          "kind": "multiple_choice",
-          "prompt": "一个直角是（ ）度",
-          "options": [
-            "45",
-            "360",
-            "180",
-            "90"
-          ],
-          "correct_index": 3
-        },
-        "explanation": "直角的两条边互相垂直，夹角正好是 90°，像正方形的角。记窍门：直角 90°，方方正正。",
-        "mistake_hint": "平角是 180°，周角是 360°，直角是 90°。",
+        "phonetic": "小提示：直角 90°",
+        "audio_key": "audio/g4_s1_math_02_q01.mp3",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": false,
-        "prompt_audio_key": "audio/prompt/g4s1_ma_18.mp3"
-      },
-      {
-        "id": "g4s1_ma_19",
-        "node_id": "g4_s1_math_02",
-        "speak_text": "360 除以 40 等于多少？",
-        "speak_lang": "zh-CN",
-        "phonetic": "听力提示：360 ÷ 40",
-        "audio_key": "audio/g4s1_ma_19.mp3",
         "payload": {
-          "kind": "listening_choice",
-          "prompt": "听一听，选出正确的答案。",
-          "hint_emoji": "🎧",
+          "kind": "multiple_choice",
+          "prompt": "一个直角是多少度？",
           "options": [
-            "8",
-            "9",
-            "90",
-            "36"
+            "45°",
+            "90°",
+            "180°",
+            "360°"
           ],
           "correct_index": 1
         },
-        "explanation": "听到的是 360 ÷ 40，想 40 × 9 = 360，所以答案是 9。记窍门：除法想乘法，40 乘几得 360。",
-        "mistake_hint": "别选 90，40 × 9 才等于 360。",
-        "audio_only": true,
-        "hint_after_answer": true,
-        "play_after_answer": true
+        "explanation": "直角是 90° 的角，平角是 180°，周角是 360°。记窍门：直角、平角、周角依次翻倍。",
+        "mistake_hint": "直角是 90°，180° 是平角，360° 是周角。",
+        "prompt_audio_key": "audio/prompt/g4_s1_math_02_q01.mp3"
       },
       {
-        "id": "g4s1_ma_20",
+        "id": "g4_s1_math_02_q02",
         "node_id": "g4_s1_math_02",
-        "speak_text": "只有一组对边平行的四边形叫什么？",
+        "speak_text": "三角形的内角和是多少度？",
         "speak_lang": "zh-CN",
-        "phonetic": "提示：抓住“只有一组对边平行”这个特点",
-        "audio_key": "audio/g4s1_ma_20.mp3",
-        "payload": {
-          "kind": "multiple_choice",
-          "prompt": "只有一组对边平行的四边形叫做？",
-          "options": [
-            "长方形",
-            "平行四边形",
-            "梯形",
-            "正方形"
-          ],
-          "correct_index": 2
-        },
-        "explanation": "只有一组对边平行的四边形叫梯形；两组对边分别平行的是平行四边形。记窍门：梯形只有一组对边平行。",
-        "mistake_hint": "长方形、正方形、平行四边形都有两组对边平行，不是梯形。",
+        "phonetic": "小提示：拼成平角",
+        "audio_key": "audio/g4_s1_math_02_q02.mp3",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": false,
-        "prompt_audio_key": "audio/prompt/g4s1_ma_20.mp3"
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "三角形的内角和是多少度？",
+          "options": [
+            "90°",
+            "180°",
+            "270°",
+            "360°"
+          ],
+          "correct_index": 1
+        },
+        "explanation": "把三角形的三个角拼在一起可以拼成一个平角，所以三角形内角和是 180°。可以剪下来拼一拼验证。",
+        "mistake_hint": "三角形三个角拼起来是平角 180°，不是 360°。",
+        "prompt_audio_key": "audio/prompt/g4_s1_math_02_q02.mp3"
+      },
+      {
+        "id": "g4_s1_math_02_q03",
+        "node_id": "g4_s1_math_02",
+        "speak_text": "图中有几个三角形？",
+        "speak_lang": "zh-CN",
+        "phonetic": "小提示：先数方里的，再数外面的",
+        "audio_key": "audio/g4_s1_math_02_q03.mp3",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": false,
+        "payload": {
+          "kind": "shape_choice",
+          "prompt": "图中有几个三角形？",
+          "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 180\" width=\"100%\" height=\"100%\" style=\"max-height:200px\"><rect x=\"20\" y=\"30\" width=\"90\" height=\"90\" fill=\"#bae6fd\" stroke=\"#b45309\" stroke-width=\"3\"/><line x1=\"20\" y1=\"30\" x2=\"110\" y2=\"120\" stroke=\"#b45309\" stroke-width=\"3\"/><polygon points=\"170,120 230,120 200,40\" fill=\"#fde68a\" stroke=\"#b45309\" stroke-width=\"3\"/></svg>",
+          "options": [
+            "2",
+            "3",
+            "4",
+            "5"
+          ],
+          "correct_index": 1
+        },
+        "explanation": "正方形被对角线分成 2 个三角形，再加上右边 1 个三角形，一共 3 个三角形。记窍门：分开数再合起来。",
+        "mistake_hint": "正方形里的对角线分出 2 个，右边还有 1 个，一共 3 个。",
+        "prompt_audio_key": "audio/prompt/g4_s1_math_02_q03.mp3"
+      },
+      {
+        "id": "g4_s1_math_02_q04",
+        "node_id": "g4_s1_math_02",
+        "speak_text": "按角分类，三个角都是锐角的三角形叫什么？",
+        "speak_lang": "zh-CN",
+        "phonetic": "小提示：看三个角的大小",
+        "audio_key": "audio/g4_s1_math_02_q04.mp3",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": false,
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "按角分类，三个角都是锐角的三角形叫什么？",
+          "options": [
+            "锐角三角形",
+            "直角三角形",
+            "钝角三角形",
+            "等边三角形"
+          ],
+          "correct_index": 0
+        },
+        "explanation": "三个角都是锐角的三角形是锐角三角形；有一个直角的是直角三角形，有一个钝角的是钝角三角形。",
+        "mistake_hint": "三个角都是锐角就是锐角三角形，等边三角形是按边分类的名称。",
+        "prompt_audio_key": "audio/prompt/g4_s1_math_02_q04.mp3"
+      },
+      {
+        "id": "g4_s1_math_02_q05",
+        "node_id": "g4_s1_math_02",
+        "speak_text": "平行四边形有什么特点？",
+        "speak_lang": "zh-CN",
+        "phonetic": "小提示：观察两组对边",
+        "audio_key": "audio/g4_s1_math_02_q05.mp3",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": false,
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "平行四边形有什么特点？",
+          "options": [
+            "对边平行且相等",
+            "四条边一定相等",
+            "只有一个角",
+            "没有对边"
+          ],
+          "correct_index": 0
+        },
+        "explanation": "平行四边形两组对边分别平行且相等，对角也相等。长方形是特殊的平行四边形，两组对边都平行且相等。",
+        "mistake_hint": "平行四边形对边平行且相等，但四条边不一定都相等。",
+        "prompt_audio_key": "audio/prompt/g4_s1_math_02_q05.mp3"
+      },
+      {
+        "id": "g4_s1_math_02_q06",
+        "node_id": "g4_s1_math_02",
+        "speak_text": "一个三角形的两个角分别是 50° 和 60°，第三个角是多少度？",
+        "speak_lang": "zh-CN",
+        "phonetic": "小提示：180° 减去两个角",
+        "audio_key": "audio/g4_s1_math_02_q06.mp3",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": false,
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "一个三角形的两个角分别是 50° 和 60°，第三个角是多少度？",
+          "options": [
+            "60°",
+            "70°",
+            "80°",
+            "90°"
+          ],
+          "correct_index": 1
+        },
+        "explanation": "三角形内角和是 180°：180° − 50° − 60° = 70°，所以第三个角是 70°。",
+        "mistake_hint": "180° − 50° − 60° = 70°，不是 80°。",
+        "prompt_audio_key": "audio/prompt/g4_s1_math_02_q06.mp3"
+      },
+      {
+        "id": "g4_s1_math_02_q07",
+        "node_id": "g4_s1_math_02",
+        "speak_text": "下面哪个图形是轴对称图形？",
+        "speak_lang": "zh-CN",
+        "phonetic": "小提示：试着对折看看",
+        "audio_key": "audio/g4_s1_math_02_q07.mp3",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": false,
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "下面哪个图形是轴对称图形？",
+          "options": [
+            "等腰三角形",
+            "一般平行四边形",
+            "一般三角形",
+            "不规则四边形"
+          ],
+          "correct_index": 0
+        },
+        "explanation": "等腰三角形沿底边上的高对折，两边能完全重合，是轴对称图形；一般平行四边形不是。对折重合才叫轴对称。",
+        "mistake_hint": "沿一条直线对折两边重合才是轴对称，等腰三角形满足。",
+        "prompt_audio_key": "audio/prompt/g4_s1_math_02_q07.mp3"
+      },
+      {
+        "id": "g4_s1_math_02_q08",
+        "node_id": "g4_s1_math_02",
+        "speak_text": "下面是什么图形？",
+        "speak_lang": "zh-CN",
+        "phonetic": "小提示：两组对边都平行",
+        "audio_key": "audio/g4_s1_math_02_q08.mp3",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": false,
+        "payload": {
+          "kind": "shape_choice",
+          "prompt": "下面是什么图形？",
+          "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 180\" width=\"100%\" height=\"100%\" style=\"max-height:200px\"><polygon points=\"90,40 250,40 220,130 60,130\" fill=\"#bae6fd\" stroke=\"#b45309\" stroke-width=\"3\"/></svg>",
+          "options": [
+            "平行四边形",
+            "梯形",
+            "三角形",
+            "圆"
+          ],
+          "correct_index": 0
+        },
+        "explanation": "这个图形有两组对边分别平行且相等，是平行四边形。记窍门：两组对边分别平行的四边形是平行四边形。",
+        "mistake_hint": "它的两组对边分别平行，是平行四边形，不是梯形。",
+        "prompt_audio_key": "audio/prompt/g4_s1_math_02_q08.mp3"
+      },
+      {
+        "id": "g4_s1_math_02_q09",
+        "node_id": "g4_s1_math_02",
+        "speak_text": "把两张完全相同的三角形纸片拼在一起，可能拼成下面哪种图形？",
+        "speak_lang": "zh-CN",
+        "phonetic": "小提示：重合一条边再拼",
+        "audio_key": "audio/g4_s1_math_02_q09.mp3",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": false,
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "把两张完全相同的三角形纸片拼在一起，可能拼成下面哪种图形？",
+          "options": [
+            "平行四边形",
+            "圆",
+            "扇形",
+            "圆柱"
+          ],
+          "correct_index": 0
+        },
+        "explanation": "把两个完全相同的三角形沿一条边拼起来，可以拼成一个平行四边形。记窍门：拼图形要让边完全重合。",
+        "mistake_hint": "两个完全一样的三角形可以拼成平行四边形，圆和圆柱不能这样拼。",
+        "prompt_audio_key": "audio/prompt/g4_s1_math_02_q09.mp3"
+      },
+      {
+        "id": "g4_s1_math_02_q10",
+        "node_id": "g4_s1_math_02",
+        "speak_text": "钟面上 3 点整时，时针和分针成的角是什么角？",
+        "speak_lang": "zh-CN",
+        "phonetic": "小提示：每大格 30°",
+        "audio_key": "audio/g4_s1_math_02_q10.mp3",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": false,
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "钟面上 3 点整时，时针和分针成的角是什么角？",
+          "options": [
+            "锐角",
+            "直角",
+            "钝角",
+            "平角"
+          ],
+          "correct_index": 1
+        },
+        "explanation": "钟面一圈 360°，每个大格 30°。3 点整时针指 3、分针指 12，相差 3 个大格，30° × 3 = 90°，是直角。",
+        "mistake_hint": "3 点整相差 3 个大格，每个大格 30°，3 × 30° = 90°，是直角。",
+        "prompt_audio_key": "audio/prompt/g4_s1_math_02_q10.mp3"
       }
     ]
   }

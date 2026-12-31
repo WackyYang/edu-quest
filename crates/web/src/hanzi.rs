@@ -439,6 +439,7 @@ fn build_recognition_lessons(stage1: &[HanziEntry]) -> Vec<Lesson> {
                 title: format!("认字单元 {} · {theme} · 第 {} 关", unit + 1, level + 1),
                 subtitle: format!("{theme_sub} · 10 字 20 题"),
                 xp: 20,
+                path_order: None,
                 questions,
             });
         }
@@ -487,6 +488,7 @@ fn build_writing_lessons(stage1: &[HanziEntry]) -> Vec<Lesson> {
                 title: format!("写字单元 {} · {theme} · 第 {} 关", unit + 1, level + 1),
                 subtitle: format!("{theme_sub} · 10 字描红 11 题"),
                 xp: 20,
+                path_order: None,
                 questions,
             });
         }

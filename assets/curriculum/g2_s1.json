@@ -2025,264 +2025,271 @@
     "subject": "math",
     "grade": 2,
     "semester": 1,
-    "title": "100 以内加减法（二）",
-    "subtitle": "两位数加减两位数的进位与退位",
+    "title": "S2-01 100 以内数的认识",
+    "subtitle": "数位、组成与比较大小",
     "xp": 25,
+    "path_order": 9,
     "questions": [
       {
-        "id": "g2s1_ma_01",
+        "id": "g2_s1_math_01_q01",
         "node_id": "g2_s1_math_01",
-        "speak_text": "36 加 28 等于多少？",
+        "speak_text": "10 个十是多少？",
         "speak_lang": "zh-CN",
-        "phonetic": "口诀提示：个位 6 + 8 = 14，向十位进 1",
-        "audio_key": "audio/g2s1_ma_01.mp3",
-        "payload": {
-          "kind": "multiple_choice",
-          "prompt": "计算：36 + 28 = ?",
-          "hint_emoji": "🧮",
-          "options": [
-            "54",
-            "62",
-            "64",
-            "74"
-          ],
-          "correct_index": 2
-        },
-        "explanation": "个位 6 + 8 = 14，写 4 向十位进 1；十位 3 + 2 + 1 = 6，所以 36 + 28 = 64。记窍门：个位满十就向十位进一。",
-        "mistake_hint": "别忘把进位的 1 加到十位，否则会算成 54 或 62。",
+        "phonetic": "小提示：10 个十是 1 个百",
+        "audio_key": "audio/g2_s1_math_01_q01.mp3",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": false,
-        "prompt_audio_key": "audio/prompt/g2s1_ma_01.mp3"
-      },
-      {
-        "id": "g2s1_ma_02",
-        "node_id": "g2_s1_math_01",
-        "speak_text": "72 减 38 等于多少？",
-        "speak_lang": "zh-CN",
-        "phonetic": "口诀提示：个位 2 不够减 8，向十位借 1",
-        "audio_key": "audio/g2s1_ma_02.mp3",
         "payload": {
           "kind": "multiple_choice",
-          "prompt": "计算：72 - 38 = ?",
-          "hint_emoji": "➖",
+          "prompt": "10 个十是多少？",
+          "hint_visual": {
+            "leftEmoji": "⭐",
+            "leftCount": 10,
+            "op": "+",
+            "rightEmoji": "⭐",
+            "rightCount": 10
+          },
           "options": [
-            "34",
-            "44",
-            "42",
-            "36"
-          ],
-          "correct_index": 0
-        },
-        "explanation": "个位 2 不够减 8，向十位借 1，12 - 8 = 4；十位借走 1 后剩 6，6 - 3 = 3，所以是 34。记窍门：个位不够减，先借一当十。",
-        "mistake_hint": "借位后十位要少 1，别用 7 - 3 算出 44。",
-        "audio_only": false,
-        "hint_after_answer": true,
-        "play_after_answer": false,
-        "prompt_audio_key": "audio/prompt/g2s1_ma_02.mp3"
-      },
-      {
-        "id": "g2s1_ma_03",
-        "node_id": "g2_s1_math_01",
-        "speak_text": "图书角有 45 本书，借出 18 本，还剩多少本？",
-        "speak_lang": "zh-CN",
-        "phonetic": "口诀提示：个位 5 不够减 8，向十位借 1",
-        "audio_key": "audio/g2s1_ma_03.mp3",
-        "payload": {
-          "kind": "math_input",
-          "prompt": "图书角有 45 本书，借出 18 本，还剩多少本？",
-          "choices": [
-            26,
-            27,
-            28,
-            29
-          ],
-          "answer": 27
-        },
-        "explanation": "个位 5 不够减 8，向十位借 1 变成 15，15 - 8 = 7；十位 4 借走 1 剩 3，3 - 1 = 2，所以是 27。记窍门：退位减法，个位借十来减。",
-        "mistake_hint": "十位借走 1 后要用 3 减 1，别忘退位而算出 37。",
-        "audio_only": false,
-        "hint_after_answer": true,
-        "play_after_answer": false,
-        "prompt_audio_key": "audio/prompt/g2s1_ma_03.mp3"
-      },
-      {
-        "id": "g2s1_ma_04",
-        "node_id": "g2_s1_math_01",
-        "speak_text": "46 加 27 的竖式计算",
-        "speak_lang": "zh-CN",
-        "phonetic": "口诀提示：个位相加满十要向十位进 1",
-        "audio_key": "audio/g2s1_ma_04.mp3",
-        "payload": {
-          "kind": "multiple_choice",
-          "prompt": "竖式计算 46 + 27 时，个位 6 + 7 = 13，应该怎么写？",
-          "hint_emoji": "✍️",
-          "options": [
-            "个位写 3，向十位进 1",
-            "个位写 1，向十位进 3",
-            "个位写 3，不进位",
-            "个位写 0，向十位进 1"
-          ],
-          "correct_index": 0
-        },
-        "explanation": "个位 6 + 7 = 13，满十要向十位进 1，个位写 3；十位 4 + 2 + 1 = 7，结果是 73。记窍门：满十进一，写个位进十位。",
-        "mistake_hint": "别写成“个位写 1，进 3”，满十是进 1，个位写 3。",
-        "audio_only": false,
-        "hint_after_answer": true,
-        "play_after_answer": false,
-        "prompt_audio_key": "audio/prompt/g2s1_ma_04.mp3"
-      },
-      {
-        "id": "g2s1_ma_05",
-        "node_id": "g2_s1_math_01",
-        "speak_text": "哪道算式的结果是 50？",
-        "speak_lang": "zh-CN",
-        "phonetic": "口诀提示：逐题算一算",
-        "audio_key": "audio/g2s1_ma_05.mp3",
-        "payload": {
-          "kind": "multiple_choice",
-          "prompt": "下面哪道算式的结果是 50？",
-          "hint_emoji": "🔍",
-          "options": [
-            "25 + 26",
-            "26 + 24",
-            "30 + 15",
-            "24 + 25"
+            "10",
+            "100",
+            "1000",
+            "20"
           ],
           "correct_index": 1
         },
-        "explanation": "逐题算：25 + 26 = 51，26 + 24 = 50，30 + 15 = 45，24 + 25 = 49。只有 26 + 24 等于 50。记窍门：个位凑十，2 + 8 之类的要看清楚。",
-        "mistake_hint": "26 + 24 个位 6 + 4 = 10，满十进一，别漏掉进位。",
+        "explanation": "10 个十就是 1 个百，写作 100，数字 1 后面添两个 0。记窍门：满十进一，十个十是一百。",
+        "mistake_hint": "10 个十不是 10，而是 1 个百，等于 100。",
+        "prompt_audio_key": "audio/prompt/g2_s1_math_01_q01.mp3"
+      },
+      {
+        "id": "g2_s1_math_01_q02",
+        "node_id": "g2_s1_math_01",
+        "speak_text": "65 里面有 6 个十和几个一？",
+        "speak_lang": "zh-CN",
+        "phonetic": "小提示：看个位上的数",
+        "audio_key": "audio/g2_s1_math_01_q02.mp3",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": false,
-        "prompt_audio_key": "audio/prompt/g2s1_ma_05.mp3"
-      },
-      {
-        "id": "g2s1_ma_06",
-        "node_id": "g2_s1_math_01",
-        "speak_text": "54 减 26 等于多少？",
-        "speak_lang": "zh-CN",
-        "phonetic": "口诀提示：个位 4 不够减 6，向十位借 1",
-        "audio_key": "audio/g2s1_ma_06.mp3",
         "payload": {
           "kind": "multiple_choice",
-          "prompt": "计算：54 - 26 = ?",
-          "hint_emoji": "🔢",
+          "prompt": "65 里面有 6 个十和几个一？",
           "options": [
-            "28",
-            "38",
-            "27",
-            "18"
+            "5",
+            "6",
+            "60",
+            "65"
           ],
           "correct_index": 0
         },
-        "explanation": "个位 4 不够减 6，向十位借 1 变成 14，14 - 6 = 8；十位 5 借走 1 剩 4，4 - 2 = 2，所以是 28。记窍门：个位不够减，借十再减。",
-        "mistake_hint": "十位借走 1 要减掉，别算出 38。",
-        "audio_only": false,
-        "hint_after_answer": true,
-        "play_after_answer": false,
-        "prompt_audio_key": "audio/prompt/g2s1_ma_06.mp3"
+        "explanation": "65 的十位上是 6，表示 6 个十；个位上是 5，表示 5 个一。所以 65 里有 6 个十和 5 个一。",
+        "mistake_hint": "十位是 6，个位是 5，问的是几个一，答案是 5。",
+        "prompt_audio_key": "audio/prompt/g2_s1_math_01_q02.mp3"
       },
       {
-        "id": "g2s1_ma_13",
+        "id": "g2_s1_math_01_q03",
         "node_id": "g2_s1_math_01",
-        "speak_text": "36 加 28 等于多少？",
+        "speak_text": "4 个十和 7 个一组成的数是多少？",
         "speak_lang": "zh-CN",
-        "phonetic": "听力提示：36 + 28",
-        "audio_key": "audio/g2s1_ma_13.mp3",
-        "audio_only": true,
-        "hint_after_answer": true,
-        "play_after_answer": true,
-        "payload": {
-          "kind": "listening_choice",
-          "prompt": "听一听，选出正确的答案。",
-          "hint_emoji": "🎧",
-          "options": [
-            "54",
-            "62",
-            "64",
-            "74"
-          ],
-          "correct_index": 2
-        },
-        "explanation": "听到的是 36 + 28：个位 6 + 8 = 14，写 4 进 1；十位 3 + 2 + 1 = 6，所以答案是 64。记窍门：满十进一，别忘加进位。",
-        "mistake_hint": "别把进位的 1 漏掉，漏掉会得到 54。"
-      },
-      {
-        "id": "g2s1_ma_15",
-        "node_id": "g2_s1_math_01",
-        "speak_text": "47 加 35 等于多少？",
-        "speak_lang": "zh-CN",
-        "phonetic": "口诀提示：个位 7 + 5 = 12，向十位进 1",
-        "audio_key": "audio/g2s1_ma_15.mp3",
-        "audio_only": false,
-        "hint_after_answer": true,
-        "play_after_answer": false,
-        "payload": {
-          "kind": "multiple_choice",
-          "prompt": "计算：47 + 35 = ?",
-          "options": [
-            "72",
-            "81",
-            "82",
-            "92"
-          ],
-          "correct_index": 2
-        },
-        "explanation": "个位 7 + 5 = 12，写 2 进 1；十位 4 + 3 + 1 = 8，所以 47 + 35 = 82。记窍门：个位满十进一，十位加上进位。",
-        "mistake_hint": "进位的 1 要加到十位，否则会算成 72。",
-        "prompt_audio_key": "audio/prompt/g2s1_ma_15.mp3"
-      },
-      {
-        "id": "g2s1_ma_16",
-        "node_id": "g2_s1_math_01",
-        "speak_text": "果园里有 63 棵苹果树，又种了 19 棵，一共有多少棵？",
-        "speak_lang": "zh-CN",
-        "phonetic": "口诀提示：个位 3 + 9 = 12，满十进一",
-        "audio_key": "audio/g2s1_ma_16.mp3",
+        "phonetic": "小提示：40 + 7",
+        "audio_key": "audio/g2_s1_math_01_q03.mp3",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": false,
         "payload": {
           "kind": "math_input",
-          "prompt": "果园里有 63 棵苹果树，又种了 19 棵，一共有多少棵？",
+          "prompt": "4 个十和 7 个一组成的数是多少？",
           "choices": [
-            81,
-            82,
-            83,
-            84
+            47,
+            74,
+            407,
+            11
           ],
-          "answer": 82
+          "answer": 47
         },
-        "explanation": "个位 3 + 9 = 12，写 2 进 1；十位 6 + 1 + 1 = 8，所以 63 + 19 = 82。记窍门：个位满十，向十位进一。",
-        "mistake_hint": "十位是 6 + 1 + 1，别只算 6 + 1 得到 72。",
-        "prompt_audio_key": "audio/prompt/g2s1_ma_16.mp3"
+        "explanation": "4 个十是 40，7 个一是 7，合起来是 40 + 7 = 47。记窍门：十位写 4，个位写 7。",
+        "mistake_hint": "47 和 74 别写反，十位上的 4 要在左边。",
+        "prompt_audio_key": "audio/prompt/g2_s1_math_01_q03.mp3"
       },
       {
-        "id": "g2s1_ma_17",
+        "id": "g2_s1_math_01_q04",
         "node_id": "g2_s1_math_01",
-        "speak_text": "81 减 46 等于多少？",
+        "speak_text": "89 后面的一个数是？",
         "speak_lang": "zh-CN",
-        "phonetic": "口诀提示：个位 1 不够减 6，从十位借 1",
-        "audio_key": "audio/g2s1_ma_17.mp3",
+        "phonetic": "小提示：89 + 1",
+        "audio_key": "audio/g2_s1_math_01_q04.mp3",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": false,
         "payload": {
           "kind": "multiple_choice",
-          "prompt": "计算：81 - 46 = ?",
+          "prompt": "89 后面的一个数是？",
           "options": [
-            "35",
-            "45",
-            "34",
-            "36"
+            "88",
+            "90",
+            "91",
+            "80"
           ],
-          "correct_index": 0
+          "correct_index": 1
         },
-        "explanation": "个位 1 不够减 6，向十位借 1 变成 11，11 - 6 = 5；十位 8 借走 1 剩 7，7 - 4 = 3，所以 81 - 46 = 35。记窍门：退位减法先借十。",
-        "mistake_hint": "借位后十位剩 7，别用 8 - 4 算成 45。",
-        "prompt_audio_key": "audio/prompt/g2s1_ma_17.mp3"
+        "explanation": "89 再添 1 就是 90：个位 9 满十向十位进 1，十位变成 9，个位写 0。记窍门：相邻两个数相差 1。",
+        "mistake_hint": "89 后面是 90，个位满十要进位。",
+        "prompt_audio_key": "audio/prompt/g2_s1_math_01_q04.mp3"
+      },
+      {
+        "id": "g2_s1_math_01_q05",
+        "node_id": "g2_s1_math_01",
+        "speak_text": "和 70 最接近的数是哪个？",
+        "speak_lang": "zh-CN",
+        "phonetic": "小提示：谁离 70 最近",
+        "audio_key": "audio/g2_s1_math_01_q05.mp3",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": false,
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "和 70 最接近的数是哪个？",
+          "options": [
+            "60",
+            "65",
+            "73",
+            "80"
+          ],
+          "correct_index": 2
+        },
+        "explanation": "60 与 70 差 10，65 差 5，73 差 3，80 差 10，所以 73 最接近 70。记窍门：比较离得最近，看差最小。",
+        "mistake_hint": "73 只比 70 多 3，比 65 只少 5 更接近。",
+        "prompt_audio_key": "audio/prompt/g2_s1_math_01_q05.mp3"
+      },
+      {
+        "id": "g2_s1_math_01_q06",
+        "node_id": "g2_s1_math_01",
+        "speak_text": "10 + 30 = ?",
+        "speak_lang": "zh-CN",
+        "phonetic": "小提示：1 个十 + 3 个十",
+        "audio_key": "audio/g2_s1_math_01_q06.mp3",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": false,
+        "payload": {
+          "kind": "math_input",
+          "prompt": "10 + 30 = ?",
+          "hint_visual": {
+            "leftEmoji": "⭐",
+            "leftCount": 10,
+            "op": "+",
+            "rightEmoji": "⭐",
+            "rightCount": 30
+          },
+          "choices": [
+            20,
+            30,
+            40,
+            50
+          ],
+          "answer": 40
+        },
+        "explanation": "1 个十加 3 个十是 4 个十，也就是 40。记窍门：整十数相加，先加十位上的数再添 0。",
+        "mistake_hint": "10 + 30 是 4 个十，等于 40。",
+        "prompt_audio_key": "audio/prompt/g2_s1_math_01_q06.mp3"
+      },
+      {
+        "id": "g2_s1_math_01_q07",
+        "node_id": "g2_s1_math_01",
+        "speak_text": "比较大小：46 ○ 64，○里应填什么？",
+        "speak_lang": "zh-CN",
+        "phonetic": "小提示：比十位 4 和 6",
+        "audio_key": "audio/g2_s1_math_01_q07.mp3",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": false,
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "比较大小：46 ○ 64，○里应填什么？",
+          "options": [
+            ">",
+            "<",
+            "=",
+            "无法比较"
+          ],
+          "correct_index": 1
+        },
+        "explanation": "46 和 64 都是两位数，先比十位：4 比 6 小，所以 46 < 64。记窍门：先比十位再比个位。",
+        "mistake_hint": "十位上 4 小于 6，所以 46 小于 64。",
+        "prompt_audio_key": "audio/prompt/g2_s1_math_01_q07.mp3"
+      },
+      {
+        "id": "g2_s1_math_01_q08",
+        "node_id": "g2_s1_math_01",
+        "speak_text": "在数轴上点出 80 的位置。",
+        "speak_lang": "zh-CN",
+        "phonetic": "小提示：每格 10，数 8 格",
+        "audio_key": "audio/g2_s1_math_01_q08.mp3",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": false,
+        "payload": {
+          "kind": "number_line",
+          "prompt": "在数轴上点出 80 的位置。",
+          "min": 0,
+          "max": 100,
+          "step": 10,
+          "answer": 80
+        },
+        "explanation": "数轴上每格是 10：10、20、30、40、50、60、70、80，80 在第 8 格。记窍门：整十数跳着数。",
+        "mistake_hint": "每格 10，80 在第 8 格，别点在 70 或 90。",
+        "prompt_audio_key": "audio/prompt/g2_s1_math_01_q08.mp3"
+      },
+      {
+        "id": "g2_s1_math_01_q09",
+        "node_id": "g2_s1_math_01",
+        "speak_text": "最大的两位数是多少？",
+        "speak_lang": "zh-CN",
+        "phonetic": "小提示：十位个位都取 9",
+        "audio_key": "audio/g2_s1_math_01_q09.mp3",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": false,
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "最大的两位数是多少？",
+          "options": [
+            "90",
+            "98",
+            "99",
+            "100"
+          ],
+          "correct_index": 2
+        },
+        "explanation": "两位数里十位最大是 9，个位最大也是 9，所以最大的两位数是 99。100 是三位数了。",
+        "mistake_hint": "99 是最大的两位数，100 已经是三位数。",
+        "prompt_audio_key": "audio/prompt/g2_s1_math_01_q09.mp3"
+      },
+      {
+        "id": "g2_s1_math_01_q10",
+        "node_id": "g2_s1_math_01",
+        "speak_text": "比 78 多 1 的数是多少？",
+        "speak_lang": "zh-CN",
+        "phonetic": "小提示：78 + 1",
+        "audio_key": "audio/g2_s1_math_01_q10.mp3",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": false,
+        "payload": {
+          "kind": "math_input",
+          "prompt": "比 78 多 1 的数是多少？",
+          "choices": [
+            76,
+            77,
+            79,
+            80
+          ],
+          "answer": 79
+        },
+        "explanation": "比 78 多 1，就是 78 + 1 = 79。记窍门：多 1 就是往后数 1 个。",
+        "mistake_hint": "比 78 多 1 是 79，别写成少 1 的 77。",
+        "prompt_audio_key": "audio/prompt/g2_s1_math_01_q10.mp3"
       }
     ]
   },
@@ -2291,98 +2298,312 @@
     "subject": "math",
     "grade": 2,
     "semester": 1,
-    "title": "表内乘法与口诀",
-    "subtitle": "2～5 的乘法口诀与简单应用",
+    "title": "S3-01 乘法的意义与 2–5 的口诀",
+    "subtitle": "相同加数相加就是乘法",
     "xp": 25,
+    "path_order": 17,
     "questions": [
       {
-        "id": "g2s1_ma_07",
+        "id": "g2_s1_math_02_q01",
         "node_id": "g2_s1_math_02",
-        "speak_text": "3 乘 4 等于多少？",
+        "speak_text": "3 + 3 + 3 + 3 可以写成哪道乘法算式？",
         "speak_lang": "zh-CN",
-        "phonetic": "口诀提示：三四十二",
-        "audio_key": "audio/g2s1_ma_07.mp3",
-        "payload": {
-          "kind": "multiple_choice",
-          "prompt": "3 × 4 = ?",
-          "hint_emoji": "✖️",
-          "options": [
-            "7",
-            "9",
-            "12",
-            "16"
-          ],
-          "correct_index": 2
-        },
-        "explanation": "乘法口诀“三四十二”，意思是 3 个 4 相加：4 + 4 + 4 = 12，所以 3 × 4 = 12。记窍门：三四十二，乘法口诀要背熟。",
-        "mistake_hint": "别把 3 × 4 当成 3 + 4 = 7，乘法是几个数相加。",
+        "phonetic": "小提示：4 个 3 相加",
+        "audio_key": "audio/g2_s1_math_02_q01.mp3",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": false,
-        "prompt_audio_key": "audio/prompt/g2s1_ma_07.mp3"
-      },
-      {
-        "id": "g2s1_ma_08",
-        "node_id": "g2_s1_math_02",
-        "speak_text": "二五一十",
-        "speak_lang": "zh-CN",
-        "phonetic": "口诀提示：二五一十表示 2 × 5 = 10",
-        "audio_key": "audio/g2s1_ma_08.mp3",
         "payload": {
           "kind": "multiple_choice",
-          "prompt": "口诀 “二五一十” 对应的乘法算式是？",
-          "hint_emoji": "📖",
+          "prompt": "3 + 3 + 3 + 3 可以写成哪道乘法算式？",
+          "hint_visual": {
+            "leftEmoji": "⭐",
+            "leftCount": 0,
+            "op": "pattern",
+            "rightEmoji": "",
+            "rightCount": 0,
+            "pattern": [
+              3,
+              3,
+              3,
+              3
+            ]
+          },
           "options": [
-            "2 + 5 = 7",
-            "2 × 5 = 10",
-            "5 - 2 = 3",
-            "2 × 10 = 20"
+            "3 × 3",
+            "3 × 4",
+            "4 × 4",
+            "3 + 4"
           ],
           "correct_index": 1
         },
-        "explanation": "口诀“二五一十”表示 2 个 5 相加等于 10，写成乘法算式就是 2 × 5 = 10。记窍门：口诀里两个数相乘，结果是后面的数。",
-        "mistake_hint": "别选加法 2 + 5 = 7，口诀“二五一十”说的是乘法。",
+        "explanation": "3 + 3 + 3 + 3 有 4 个 3 相加，写成乘法算式是 3 × 4。记窍门：几个相同加数的和可以用乘法表示。",
+        "mistake_hint": "数清楚有几个 3：一共有 4 个 3 相加，所以是 3 × 4。",
+        "prompt_audio_key": "audio/prompt/g2_s1_math_02_q01.mp3"
+      },
+      {
+        "id": "g2_s1_math_02_q02",
+        "node_id": "g2_s1_math_02",
+        "speak_text": "2 × 4 = ?",
+        "speak_lang": "zh-CN",
+        "phonetic": "小提示：二四得八",
+        "audio_key": "audio/g2_s1_math_02_q02.mp3",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": false,
-        "prompt_audio_key": "audio/prompt/g2s1_ma_08.mp3"
-      },
-      {
-        "id": "g2s1_ma_09",
-        "node_id": "g2_s1_math_02",
-        "speak_text": "每个篮子装 4 个苹果，3 个篮子一共装几个苹果？",
-        "speak_lang": "zh-CN",
-        "phonetic": "口诀提示：三四十二",
-        "audio_key": "audio/g2s1_ma_09.mp3",
         "payload": {
           "kind": "math_input",
-          "prompt": "每个篮子装 4 个苹果，3 个篮子一共装几个苹果？",
+          "prompt": "2 × 4 = ?",
+          "hint_visual": {
+            "leftEmoji": "⭐",
+            "leftCount": 2,
+            "op": "+",
+            "rightEmoji": "⭐",
+            "rightCount": 2
+          },
           "choices": [
+            6,
             8,
             10,
+            12
+          ],
+          "answer": 8
+        },
+        "explanation": "2 × 4 表示 4 个 2 相加：2 + 2 + 2 + 2 = 8，也可以想口诀“二四得八”。",
+        "mistake_hint": "2 × 4 是 4 个 2 相加，等于 8，不是 6。",
+        "prompt_audio_key": "audio/prompt/g2_s1_math_02_q02.mp3"
+      },
+      {
+        "id": "g2_s1_math_02_q03",
+        "node_id": "g2_s1_math_02",
+        "speak_text": "口诀“三五十五”对应的算式 3 × 5 = ?",
+        "speak_lang": "zh-CN",
+        "phonetic": "小提示：三五十五",
+        "audio_key": "audio/g2_s1_math_02_q03.mp3",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": false,
+        "payload": {
+          "kind": "math_input",
+          "prompt": "口诀“三五十五”对应的算式 3 × 5 = ?",
+          "hint_visual": {
+            "leftEmoji": "⭐",
+            "leftCount": 3,
+            "op": "+",
+            "rightEmoji": "⭐",
+            "rightCount": 5
+          },
+          "choices": [
             12,
-            14
+            15,
+            18,
+            25
+          ],
+          "answer": 15
+        },
+        "explanation": "口诀“三五十五”表示 3 × 5 = 15，也就是 3 个 5 相加得 15。记窍门：背口诀能又快又准。",
+        "mistake_hint": "三五十五，积是 15，不是 12 或 18。",
+        "prompt_audio_key": "audio/prompt/g2_s1_math_02_q03.mp3"
+      },
+      {
+        "id": "g2_s1_math_02_q04",
+        "node_id": "g2_s1_math_02",
+        "speak_text": "4 × 5 可以表示下面哪种意思？",
+        "speak_lang": "zh-CN",
+        "phonetic": "小提示：乘法是几个几相加",
+        "audio_key": "audio/g2_s1_math_02_q04.mp3",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": false,
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "4 × 5 可以表示下面哪种意思？",
+          "hint_visual": {
+            "leftEmoji": "⭐",
+            "leftCount": 4,
+            "op": "+",
+            "rightEmoji": "⭐",
+            "rightCount": 5
+          },
+          "options": [
+            "5 个 4 相加",
+            "4 个 4 相加",
+            "5 个 5 相加",
+            "4 和 5 相加"
+          ],
+          "correct_index": 0
+        },
+        "explanation": "4 × 5 可以表示 5 个 4 相加，也可以表示 4 个 5 相加，结果都是 20。这里选项中正确的是 5 个 4 相加。",
+        "mistake_hint": "4 × 5 是 4 和 5 相乘，不是 4 个 4 相加，也不是相加。",
+        "prompt_audio_key": "audio/prompt/g2_s1_math_02_q04.mp3"
+      },
+      {
+        "id": "g2_s1_math_02_q05",
+        "node_id": "g2_s1_math_02",
+        "speak_text": "4 × 5 = ?",
+        "speak_lang": "zh-CN",
+        "phonetic": "小提示：四五二十",
+        "audio_key": "audio/g2_s1_math_02_q05.mp3",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": false,
+        "payload": {
+          "kind": "math_input",
+          "prompt": "4 × 5 = ?",
+          "hint_visual": {
+            "leftEmoji": "⭐",
+            "leftCount": 4,
+            "op": "+",
+            "rightEmoji": "⭐",
+            "rightCount": 5
+          },
+          "choices": [
+            9,
+            16,
+            20,
+            25
+          ],
+          "answer": 20
+        },
+        "explanation": "想口诀“四五二十”，所以 4 × 5 = 20。记窍门：一句口诀可以写出两道乘法算式。",
+        "mistake_hint": "四五二十，积是 20，不是加法的 9。",
+        "prompt_audio_key": "audio/prompt/g2_s1_math_02_q05.mp3"
+      },
+      {
+        "id": "g2_s1_math_02_q06",
+        "node_id": "g2_s1_math_02",
+        "speak_text": "3 × 5 = ?",
+        "speak_lang": "zh-CN",
+        "phonetic": "小提示：三五十五",
+        "audio_key": "audio/g2_s1_math_02_q06.mp3",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": false,
+        "payload": {
+          "kind": "math_input",
+          "prompt": "3 × 5 = ?",
+          "hint_visual": {
+            "leftEmoji": "⭐",
+            "leftCount": 3,
+            "op": "+",
+            "rightEmoji": "⭐",
+            "rightCount": 5
+          },
+          "choices": [
+            8,
+            12,
+            15,
+            18
+          ],
+          "answer": 15
+        },
+        "explanation": "想口诀“三五十五”，所以 3 × 5 = 15。也可以看成 5 + 5 + 5 = 15。",
+        "mistake_hint": "三五十五，结果是 15，别写成 12。",
+        "prompt_audio_key": "audio/prompt/g2_s1_math_02_q06.mp3"
+      },
+      {
+        "id": "g2_s1_math_02_q07",
+        "node_id": "g2_s1_math_02",
+        "speak_text": "下面哪道算式得数是 12？",
+        "speak_lang": "zh-CN",
+        "phonetic": "小提示：三四十二",
+        "audio_key": "audio/g2_s1_math_02_q07.mp3",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": false,
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "下面哪道算式得数是 12？",
+          "options": [
+            "3 × 3",
+            "4 × 4",
+            "3 × 4",
+            "5 × 2"
+          ],
+          "correct_index": 2
+        },
+        "explanation": "3 × 3 = 9，4 × 4 = 16，3 × 4 = 12，5 × 2 = 10，所以得数是 12 的是 3 × 4。",
+        "mistake_hint": "三四十二，3 × 4 = 12，不是 3 × 3。",
+        "prompt_audio_key": "audio/prompt/g2_s1_math_02_q07.mp3"
+      },
+      {
+        "id": "g2_s1_math_02_q08",
+        "node_id": "g2_s1_math_02",
+        "speak_text": "每盘有 4 个苹果，3 盘一共有多少个？",
+        "speak_lang": "zh-CN",
+        "phonetic": "小提示：4 × 3",
+        "audio_key": "audio/g2_s1_math_02_q08.mp3",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": false,
+        "payload": {
+          "kind": "math_input",
+          "prompt": "每盘有 4 个苹果，3 盘一共有多少个？",
+          "hint_visual": {
+            "leftEmoji": "🍎",
+            "leftCount": 4,
+            "op": "+",
+            "rightEmoji": "🍎",
+            "rightCount": 4
+          },
+          "choices": [
+            7,
+            12,
+            15,
+            16
           ],
           "answer": 12
         },
-        "explanation": "每个篮子 4 个苹果，3 个篮子就是 3 个 4，用乘法 4 × 3 = 12，口诀“三四十二”。记窍门：求几个相同加数的和用乘法。",
-        "mistake_hint": "别用 4 + 3 = 7，3 个篮子要算 3 个 4。",
+        "explanation": "每盘 4 个，有 3 盘，就是 3 个 4 相加：4 × 3 = 12（个）。记窍门：求几个几用乘法。",
+        "mistake_hint": "3 盘就是 3 个 4，不是 4 + 3，应该用乘法。",
+        "prompt_audio_key": "audio/prompt/g2_s1_math_02_q08.mp3"
+      },
+      {
+        "id": "g2_s1_math_02_q09",
+        "node_id": "g2_s1_math_02",
+        "speak_text": "5 × 5 = ?",
+        "speak_lang": "zh-CN",
+        "phonetic": "小提示：五五二十五",
+        "audio_key": "audio/g2_s1_math_02_q09.mp3",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": false,
-        "prompt_audio_key": "audio/prompt/g2s1_ma_09.mp3"
+        "payload": {
+          "kind": "math_input",
+          "prompt": "5 × 5 = ?",
+          "hint_visual": {
+            "leftEmoji": "⭐",
+            "leftCount": 5,
+            "op": "+",
+            "rightEmoji": "⭐",
+            "rightCount": 5
+          },
+          "choices": [
+            10,
+            20,
+            25,
+            30
+          ],
+          "answer": 25
+        },
+        "explanation": "想口诀“五五二十五”，所以 5 × 5 = 25。记窍门：相同加数相加用乘法最方便。",
+        "mistake_hint": "5 × 5 是 5 个 5 相加，得 25，不是 10。",
+        "prompt_audio_key": "audio/prompt/g2_s1_math_02_q09.mp3"
       },
       {
-        "id": "g2s1_ma_10",
+        "id": "g2_s1_math_02_q10",
         "node_id": "g2_s1_math_02",
-        "speak_text": "4 乘 4 等于多少？",
+        "speak_text": "4 乘 4 等于几？",
         "speak_lang": "zh-CN",
-        "phonetic": "口诀提示：四四十六",
-        "audio_key": "audio/g2s1_ma_10.mp3",
+        "phonetic": "听力提示：4 × 4",
+        "audio_key": "audio/g2_s1_math_02_q10.mp3",
+        "audio_only": true,
+        "hint_after_answer": true,
+        "play_after_answer": true,
         "payload": {
-          "kind": "multiple_choice",
-          "prompt": "4 × 4 等于多少？",
-          "hint_emoji": "🧮",
+          "kind": "listening_choice",
+          "prompt": "听一听，选出得数。",
+          "hint_emoji": "🎧",
           "options": [
             "8",
             "12",
@@ -2391,164 +2612,8 @@
           ],
           "correct_index": 2
         },
-        "explanation": "口诀“四四十六”，4 × 4 表示 4 个 4 相加：4 + 4 + 4 + 4 = 16。记窍门：四四十六要背牢。",
-        "mistake_hint": "别把 4 × 4 算成 4 + 4 = 8，乘法是 4 个 4 相加。",
-        "audio_only": false,
-        "hint_after_answer": true,
-        "play_after_answer": false,
-        "prompt_audio_key": "audio/prompt/g2s1_ma_10.mp3"
-      },
-      {
-        "id": "g2s1_ma_11",
-        "node_id": "g2_s1_math_02",
-        "speak_text": "三五十五",
-        "speak_lang": "zh-CN",
-        "phonetic": "口诀提示：三五十五，3 × 5 = 15",
-        "audio_key": "audio/g2s1_ma_11.mp3",
-        "payload": {
-          "kind": "multiple_choice",
-          "prompt": "根据 “三五十五”，15 ÷ 3 = ?",
-          "hint_emoji": "➗",
-          "options": [
-            "3",
-            "5",
-            "6",
-            "10"
-          ],
-          "correct_index": 1
-        },
-        "explanation": "口诀“三五十五”告诉我们 3 × 5 = 15，反过来 15 ÷ 3 = 5。记窍门：除法是乘法的逆运算，想口诀求商。",
-        "mistake_hint": "别选 3，用“三五十五”想 3 乘几得 15，答案是 5。",
-        "audio_only": false,
-        "hint_after_answer": true,
-        "play_after_answer": false,
-        "prompt_audio_key": "audio/prompt/g2s1_ma_11.mp3"
-      },
-      {
-        "id": "g2s1_ma_12",
-        "node_id": "g2_s1_math_02",
-        "speak_text": "每天读 5 页书，4 天读多少页？",
-        "speak_lang": "zh-CN",
-        "phonetic": "口诀提示：四五二十",
-        "audio_key": "audio/g2s1_ma_12.mp3",
-        "payload": {
-          "kind": "multiple_choice",
-          "prompt": "小明每天读 5 页书，4 天一共读了多少页？",
-          "hint_emoji": "📚",
-          "options": [
-            "9",
-            "15",
-            "20",
-            "25"
-          ],
-          "correct_index": 2
-        },
-        "explanation": "每天读 5 页，4 天就是 4 个 5，用乘法 5 × 4 = 20，口诀“四五二十”。记窍门：每天一样多，求总数用乘法。",
-        "mistake_hint": "别用 5 + 4 = 9，4 天要算 4 个 5。",
-        "audio_only": false,
-        "hint_after_answer": true,
-        "play_after_answer": false,
-        "prompt_audio_key": "audio/prompt/g2s1_ma_12.mp3"
-      },
-      {
-        "id": "g2s1_ma_14",
-        "node_id": "g2_s1_math_02",
-        "speak_text": "3 乘 4 等于多少？",
-        "speak_lang": "zh-CN",
-        "phonetic": "听力提示：3 × 4",
-        "audio_key": "audio/g2s1_ma_14.mp3",
-        "audio_only": true,
-        "hint_after_answer": true,
-        "play_after_answer": true,
-        "payload": {
-          "kind": "listening_choice",
-          "prompt": "听一听，选出正确的答案。",
-          "hint_emoji": "🎧",
-          "options": [
-            "7",
-            "10",
-            "12",
-            "14"
-          ],
-          "correct_index": 2
-        },
-        "explanation": "听到的是 3 × 4，口诀“三四十二”，所以等于 12。记窍门：3 个 4 相加就是 12。",
-        "mistake_hint": "别听成 3 + 4 算成 7，乘法口诀要听清。"
-      },
-      {
-        "id": "g2s1_ma_18",
-        "node_id": "g2_s1_math_02",
-        "speak_text": "4 乘 5 等于多少？",
-        "speak_lang": "zh-CN",
-        "phonetic": "口诀提示：4 个 5 相加",
-        "audio_key": "audio/g2s1_ma_18.mp3",
-        "audio_only": false,
-        "hint_after_answer": true,
-        "play_after_answer": false,
-        "payload": {
-          "kind": "multiple_choice",
-          "prompt": "4 × 5 = ?",
-          "options": [
-            "15",
-            "16",
-            "20",
-            "25"
-          ],
-          "correct_index": 2
-        },
-        "explanation": "4 × 5 表示 4 个 5 相加：5 + 5 + 5 + 5 = 20。记窍门：四五二十，口诀要记熟。",
-        "mistake_hint": "别算成 4 + 5 = 9 或 15，四五二十。",
-        "prompt_audio_key": "audio/prompt/g2s1_ma_18.mp3"
-      },
-      {
-        "id": "g2s1_ma_19",
-        "node_id": "g2_s1_math_02",
-        "speak_text": "每盘放 5 个桃子，2 盘一共有几个？",
-        "speak_lang": "zh-CN",
-        "phonetic": "口诀提示：2 个 5 相加",
-        "audio_key": "audio/g2s1_ma_19.mp3",
-        "audio_only": false,
-        "hint_after_answer": true,
-        "play_after_answer": false,
-        "payload": {
-          "kind": "math_input",
-          "prompt": "每盘放 5 个桃子，2 盘一共有几个？",
-          "choices": [
-            8,
-            9,
-            10,
-            11
-          ],
-          "answer": 10
-        },
-        "explanation": "每盘 5 个桃子，2 盘就是 2 个 5，5 × 2 = 10，口诀“二五一十”。记窍门：两盘一样多，用乘法。",
-        "mistake_hint": "别用 5 + 2 = 7，2 盘是 2 个 5。",
-        "prompt_audio_key": "audio/prompt/g2s1_ma_19.mp3"
-      },
-      {
-        "id": "g2s1_ma_20",
-        "node_id": "g2_s1_math_02",
-        "speak_text": "口诀 四五二十",
-        "speak_lang": "zh-CN",
-        "phonetic": "提示：四和五相乘",
-        "audio_key": "audio/g2s1_ma_20.mp3",
-        "audio_only": false,
-        "hint_after_answer": true,
-        "play_after_answer": false,
-        "payload": {
-          "kind": "multiple_choice",
-          "prompt": "口诀 “四五二十” 对应的乘法算式是？",
-          "options": [
-            "4 + 5 = 9",
-            "4 × 5 = 20",
-            "5 × 5 = 25",
-            "4 × 4 = 16"
-          ],
-          "correct_index": 1
-        },
-        "explanation": "口诀“四五二十”表示 4 和 5 相乘得 20，乘法算式是 4 × 5 = 20。记窍门：口诀前两字是乘数，后是积。",
-        "mistake_hint": "别选 5 × 5 = 25，那是“五五二十五”。",
-        "prompt_audio_key": "audio/prompt/g2s1_ma_20.mp3"
+        "explanation": "听到 4 乘 4，想口诀“四四十六”，所以结果是 16。记窍门：乘法口诀要背熟。",
+        "mistake_hint": "4 × 4 是 4 个 4 相加，等于 16，不是 4 + 4。"
       }
     ]
   }

@@ -1786,259 +1786,260 @@
     "subject": "math",
     "grade": 6,
     "semester": 1,
-    "title": "分数乘除与比",
-    "subtitle": "分数乘法、分数除法与比的认识",
+    "title": "S4-07 分数乘除法与比",
+    "subtitle": "分数乘除、化简比与求比值",
     "xp": 25,
+    "path_order": 31,
     "questions": [
       {
-        "id": "g6s1_ma_01",
+        "id": "g6_s1_math_01_q01",
         "node_id": "g6_s1_math_01",
-        "speak_text": "三分之二乘四分之三等于多少？",
+        "speak_text": "2/5 × 3 = ?",
         "speak_lang": "zh-CN",
-        "phonetic": "提示：分子乘分子，分母乘分母，能约分的先约分",
-        "audio_key": "audio/g6s1_ma_01.mp3",
-        "payload": {
-          "kind": "multiple_choice",
-          "prompt": "计算：2/3 × 3/4 = ?",
-          "options": [
-            "3/4",
-            "5/7",
-            "2/3",
-            "1/2"
-          ],
-          "correct_index": 3
-        },
-        "explanation": "分数乘分数，分子乘分子、分母乘分母：2/3 × 3/4 = (2×3)/(3×4) = 6/12，约分得 1/2。记窍门：能约分先约分，再相乘。",
-        "mistake_hint": "别把分母也相加，分数乘法是分母乘分母。",
+        "phonetic": "小提示：分母不变，分子乘整数",
+        "audio_key": "audio/g6_s1_math_01_q01.mp3",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": false,
-        "prompt_audio_key": "audio/prompt/g6s1_ma_01.mp3"
-      },
-      {
-        "id": "g6s1_ma_02",
-        "node_id": "g6_s1_math_01",
-        "speak_text": "五分之三乘 10 等于多少？",
-        "speak_lang": "zh-CN",
-        "phonetic": "提示：用分子 3 × 10 作分子",
-        "audio_key": "audio/g6s1_ma_02.mp3",
         "payload": {
           "kind": "multiple_choice",
-          "prompt": "计算：3/5 × 10 = ?",
+          "prompt": "2/5 × 3 = ?",
           "options": [
-            "3/50",
+            "6/5",
+            "2/15",
+            "6/15",
+            "3/5"
+          ],
+          "correct_index": 0
+        },
+        "explanation": "分数乘整数，用分子乘整数，分母不变：2/5 × 3 = 6/5。结果也可以写成带分数 1 又 1/5。",
+        "mistake_hint": "分母 5 不变，分子 2 × 3 = 6，结果是 6/5，不是 2/15。",
+        "prompt_audio_key": "audio/prompt/g6_s1_math_01_q01.mp3"
+      },
+      {
+        "id": "g6_s1_math_01_q02",
+        "node_id": "g6_s1_math_01",
+        "speak_text": "3/4 × 8 = ?",
+        "speak_lang": "zh-CN",
+        "phonetic": "小提示：先约分再乘",
+        "audio_key": "audio/g6_s1_math_01_q02.mp3",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": false,
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "3/4 × 8 = ?",
+          "options": [
             "6",
-            "5/3",
-            "30"
+            "3/32",
+            "11",
+            "24"
           ],
-          "correct_index": 1
+          "correct_index": 0
         },
-        "explanation": "分数乘整数，用分子 3 × 10 = 30 作分子，分母不变：30/5 = 6。记窍门：整数只乘分子，分母不变。",
-        "mistake_hint": "别把整数也乘到分母上，3/5 × 10 = 30/5 = 6。",
+        "explanation": "3/4 × 8 = (3 × 8) ÷ 4 = 24 ÷ 4 = 6。也可以先把 8 和分母 4 约分再算。",
+        "mistake_hint": "8 和分母 4 约分得 2，3 × 2 = 6，不是 24。",
+        "prompt_audio_key": "audio/prompt/g6_s1_math_01_q02.mp3"
+      },
+      {
+        "id": "g6_s1_math_01_q03",
+        "node_id": "g6_s1_math_01",
+        "speak_text": "1/2 ÷ 1/4 = ?",
+        "speak_lang": "zh-CN",
+        "phonetic": "小提示：除以分数乘倒数",
+        "audio_key": "audio/g6_s1_math_01_q03.mp3",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": false,
-        "prompt_audio_key": "audio/prompt/g6s1_ma_02.mp3"
-      },
-      {
-        "id": "g6s1_ma_03",
-        "node_id": "g6_s1_math_01",
-        "speak_text": "二分之一的倒数是多少？",
-        "speak_lang": "zh-CN",
-        "phonetic": "提示：乘积是 1 的两个数互为倒数",
-        "audio_key": "audio/g6s1_ma_03.mp3",
         "payload": {
           "kind": "multiple_choice",
-          "prompt": "1/2 的倒数是？",
+          "prompt": "1/2 ÷ 1/4 = ?",
           "options": [
-            "0",
-            "1/2",
+            "1/8",
             "2",
-            "-2"
-          ],
-          "correct_index": 2
-        },
-        "explanation": "乘积是 1 的两个数互为倒数。1/2 × 2 = 1，所以 1/2 的倒数是 2。记窍门：分数求倒数，分子分母调换。",
-        "mistake_hint": "别选 1/2 本身，倒数和原数相乘要等于 1。",
-        "audio_only": false,
-        "hint_after_answer": true,
-        "play_after_answer": false,
-        "prompt_audio_key": "audio/prompt/g6s1_ma_03.mp3"
-      },
-      {
-        "id": "g6s1_ma_04",
-        "node_id": "g6_s1_math_01",
-        "speak_text": "五分之四除以 2 等于多少？",
-        "speak_lang": "zh-CN",
-        "phonetic": "提示：除以一个数等于乘这个数的倒数",
-        "audio_key": "audio/g6s1_ma_04.mp3",
-        "payload": {
-          "kind": "multiple_choice",
-          "prompt": "计算：4/5 ÷ 2 = ?",
-          "options": [
-            "2/5",
-            "8/5",
-            "5/8",
-            "4/5"
-          ],
-          "correct_index": 0
-        },
-        "explanation": "除以一个数等于乘这个数的倒数：4/5 ÷ 2 = 4/5 × 1/2 = 4/10 = 2/5。记窍门：除以整数就乘它的倒数。",
-        "mistake_hint": "别算成 8/5，除以 2 要乘 1/2，结果变小。",
-        "audio_only": false,
-        "hint_after_answer": true,
-        "play_after_answer": false,
-        "prompt_audio_key": "audio/prompt/g6s1_ma_04.mp3"
-      },
-      {
-        "id": "g6s1_ma_05",
-        "node_id": "g6_s1_math_01",
-        "speak_text": "6 除以四分之三等于多少？",
-        "speak_lang": "zh-CN",
-        "phonetic": "提示：除以 3/4 等于乘 4/3",
-        "audio_key": "audio/g6s1_ma_05.mp3",
-        "payload": {
-          "kind": "multiple_choice",
-          "prompt": "计算：6 ÷ 3/4 = ?",
-          "options": [
-            "8",
-            "4/18",
-            "3/24",
-            "9/2"
-          ],
-          "correct_index": 0
-        },
-        "explanation": "除以 3/4 等于乘 4/3：6 × 4/3 = 24/3 = 8。记窍门：除以分数就是乘它的倒数。",
-        "mistake_hint": "别用 6 × 3/4 算成 9/2，除法要乘倒数。",
-        "audio_only": false,
-        "hint_after_answer": true,
-        "play_after_answer": false,
-        "prompt_audio_key": "audio/prompt/g6s1_ma_05.mp3"
-      },
-      {
-        "id": "g6s1_ma_06",
-        "node_id": "g6_s1_math_01",
-        "speak_text": "把 10 克盐溶解在 90 克水中，盐和水的质量比是多少？",
-        "speak_lang": "zh-CN",
-        "phonetic": "提示：比的前项是盐，后项是水",
-        "audio_key": "audio/g6s1_ma_06.mp3",
-        "payload": {
-          "kind": "multiple_choice",
-          "prompt": "把 10 克盐溶解在 90 克水中，盐和水的质量比是？",
-          "options": [
-            "1:9",
-            "9:1",
-            "1:10",
-            "10:1"
-          ],
-          "correct_index": 0
-        },
-        "explanation": "盐和水的比是盐 10 克 : 水 90 克 = 10:90，化简得 1:9。记窍门：比的前项是盐，后项是水。",
-        "mistake_hint": "别算成 1:10，1:10 是盐和盐水的比，题目问的是盐和水。",
-        "audio_only": false,
-        "hint_after_answer": true,
-        "play_after_answer": false,
-        "prompt_audio_key": "audio/prompt/g6s1_ma_06.mp3"
-      },
-      {
-        "id": "g6s1_ma_07",
-        "node_id": "g6_s1_math_01",
-        "speak_text": "12 比 18 的最简整数比是多少？",
-        "speak_lang": "zh-CN",
-        "phonetic": "提示：前项和后项同时除以它们的最大公因数 6",
-        "audio_key": "audio/g6s1_ma_07.mp3",
-        "payload": {
-          "kind": "multiple_choice",
-          "prompt": "化简比：12:18 的最简整数比是？",
-          "options": [
-            "2:3",
-            "6:9",
-            "1:2",
-            "3:2"
-          ],
-          "correct_index": 0
-        },
-        "explanation": "12 和 18 的最大公因数是 6，前项后项同时除以 6：(12÷6):(18÷6) = 2:3。记窍门：化简比用最大公因数。",
-        "mistake_hint": "别选 6:9，它还不是最简整数比，要化到 2:3。",
-        "audio_only": false,
-        "hint_after_answer": true,
-        "play_after_answer": false,
-        "prompt_audio_key": "audio/prompt/g6s1_ma_07.mp3"
-      },
-      {
-        "id": "g6s1_ma_08",
-        "node_id": "g6_s1_math_01",
-        "speak_text": "一个比的比值是四分之三，前项乘 2，后项不变，比值会怎样？",
-        "speak_lang": "zh-CN",
-        "phonetic": "提示：前项变大，比值也变大",
-        "audio_key": "audio/g6s1_ma_08.mp3",
-        "payload": {
-          "kind": "multiple_choice",
-          "prompt": "一个比的比值是 3/4，如果前项乘 2，后项不变，比值会？",
-          "options": [
-            "不变",
-            "扩大到原来的 2 倍",
-            "无法确定",
-            "缩小到原来的一半"
+            "1/6",
+            "4"
           ],
           "correct_index": 1
         },
-        "explanation": "比值 = 前项 ÷ 后项。前项乘 2，后项不变，比值也乘 2，扩大到原来的 2 倍。记窍门：前项扩大几倍，比值也扩大几倍。",
-        "mistake_hint": "别选不变，前项变了比值一定会变。",
+        "explanation": "除以一个分数等于乘它的倒数：1/2 × 4/1 = 2，所以 1/2 ÷ 1/4 = 2。",
+        "mistake_hint": "除以 1/4 等于乘 4，1/2 × 4 = 2，不是 1/8。",
+        "prompt_audio_key": "audio/prompt/g6_s1_math_01_q03.mp3"
+      },
+      {
+        "id": "g6_s1_math_01_q04",
+        "node_id": "g6_s1_math_01",
+        "speak_text": "5/6 ÷ 5 = ?",
+        "speak_lang": "zh-CN",
+        "phonetic": "小提示：除以 5 乘 1/5",
+        "audio_key": "audio/g6_s1_math_01_q04.mp3",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": false,
-        "prompt_audio_key": "audio/prompt/g6s1_ma_08.mp3"
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "5/6 ÷ 5 = ?",
+          "options": [
+            "1/6",
+            "25/6",
+            "6",
+            "1/30"
+          ],
+          "correct_index": 0
+        },
+        "explanation": "5/6 ÷ 5 = 5/6 × 1/5 = 1/6。除以一个数等于乘这个数的倒数。",
+        "mistake_hint": "除以 5 等于乘 1/5，结果约分是 1/6。",
+        "prompt_audio_key": "audio/prompt/g6_s1_math_01_q04.mp3"
       },
       {
-        "id": "g6s1_ma_09",
+        "id": "g6_s1_math_01_q05",
         "node_id": "g6_s1_math_01",
-        "speak_text": "二分之一乘三分之二等于多少？",
+        "speak_text": "化简比：12 : 18 = ?",
         "speak_lang": "zh-CN",
-        "phonetic": "听力提示：二分之一乘三分之二",
-        "audio_key": "audio/g6s1_ma_09.mp3",
+        "phonetic": "小提示：同时除以最大公因数",
+        "audio_key": "audio/g6_s1_math_01_q05.mp3",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": false,
         "payload": {
-          "kind": "listening_choice",
-          "prompt": "听一听，选出正确的答案。",
-          "hint_emoji": "🎧",
+          "kind": "multiple_choice",
+          "prompt": "化简比：12 : 18 = ?",
           "options": [
-            "2/5",
+            "2 : 3",
+            "3 : 2",
+            "6 : 9",
+            "12 : 18"
+          ],
+          "correct_index": 0
+        },
+        "explanation": "比的前项和后项同时除以它们的最大公因数 6：12 ÷ 6 = 2，18 ÷ 6 = 3，所以化简后是 2 : 3。",
+        "mistake_hint": "前后项都除以最大公因数 6，得 2 : 3，6 : 9 还没化简完。",
+        "prompt_audio_key": "audio/prompt/g6_s1_math_01_q05.mp3"
+      },
+      {
+        "id": "g6_s1_math_01_q06",
+        "node_id": "g6_s1_math_01",
+        "speak_text": "甲数是乙数的 3/4，甲数与乙数的比是多少？",
+        "speak_lang": "zh-CN",
+        "phonetic": "小提示：甲 3 份，乙 4 份",
+        "audio_key": "audio/g6_s1_math_01_q06.mp3",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": false,
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "甲数是乙数的 3/4，甲数与乙数的比是多少？",
+          "options": [
+            "3 : 4",
+            "4 : 3",
+            "3 : 7",
+            "4 : 7"
+          ],
+          "correct_index": 0
+        },
+        "explanation": "把乙数看作 4 份，甲数就是 3 份，所以甲数与乙数的比是 3 : 4。甲数占 3 份，乙数占 4 份。",
+        "mistake_hint": "甲数是乙数的 3/4，甲 : 乙 = 3 : 4，别写反。",
+        "prompt_audio_key": "audio/prompt/g6_s1_math_01_q06.mp3"
+      },
+      {
+        "id": "g6_s1_math_01_q07",
+        "node_id": "g6_s1_math_01",
+        "speak_text": "20 的 1/4 是多少？",
+        "speak_lang": "zh-CN",
+        "phonetic": "小提示：20 ÷ 4",
+        "audio_key": "audio/g6_s1_math_01_q07.mp3",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": false,
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "20 的 1/4 是多少？",
+          "options": [
+            "5",
+            "4",
+            "80",
+            "16"
+          ],
+          "correct_index": 0
+        },
+        "explanation": "求一个数的几分之几用乘法：20 × 1/4 = 5，也就是把 20 平均分成 4 份取其中 1 份。",
+        "mistake_hint": "把 20 平均分成 4 份，每份是 5，不是 4。",
+        "prompt_audio_key": "audio/prompt/g6_s1_math_01_q07.mp3"
+      },
+      {
+        "id": "g6_s1_math_01_q08",
+        "node_id": "g6_s1_math_01",
+        "speak_text": "2/3 × 3/4 = ?",
+        "speak_lang": "zh-CN",
+        "phonetic": "小提示：分子乘分子，分母乘分母",
+        "audio_key": "audio/g6_s1_math_01_q08.mp3",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": false,
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "2/3 × 3/4 = ?",
+          "options": [
             "1/2",
-            "1/3",
-            "3/4"
+            "5/7",
+            "8/9",
+            "2/7"
           ],
-          "correct_index": 2
+          "correct_index": 0
         },
-        "explanation": "听到的是 1/2 × 2/3：分子乘分子、分母乘分母得 2/6，约分是 1/3。记窍门：分数相乘，分子乘分子。",
-        "mistake_hint": "别选 2/5 或 1/2，1/2 × 2/3 = 2/6 = 1/3。",
-        "audio_only": true,
-        "hint_after_answer": true,
-        "play_after_answer": true
+        "explanation": "分数乘分数，分子乘分子作分子，分母乘分母作分母：2/3 × 3/4 = 6/12 = 1/2，能约分要先约分。",
+        "mistake_hint": "3 和 3 约掉、2 和 4 约分成 1/2，结果是 1/2 不是 5/7。",
+        "prompt_audio_key": "audio/prompt/g6_s1_math_01_q08.mp3"
       },
       {
-        "id": "g6s1_ma_10",
+        "id": "g6_s1_math_01_q09",
         "node_id": "g6_s1_math_01",
-        "speak_text": "甲数是乙数的五分之二，乙数是甲数的几分之几？",
+        "speak_text": "一架飞机 3 小时飞行 2100 千米，平均每小时飞行多少千米？",
         "speak_lang": "zh-CN",
-        "phonetic": "提示：把甲数看作 2 份，乙数看作 5 份",
-        "audio_key": "audio/g6s1_ma_10.mp3",
-        "payload": {
-          "kind": "multiple_choice",
-          "prompt": "甲数是乙数的 2/5，乙数是甲数的？",
-          "options": [
-            "3/5",
-            "5/2",
-            "2/5",
-            "5/3"
-          ],
-          "correct_index": 1
-        },
-        "explanation": "甲数是乙数的 2/5，说明甲:乙 = 2:5，那么乙是甲的 5/2。记窍门：谁是谁的几分之几，倒过来就是它的倒数倍。",
-        "mistake_hint": "别选 2/5，乙比甲多，应该是 5/2 倍。",
+        "phonetic": "小提示：路程 ÷ 时间",
+        "audio_key": "audio/g6_s1_math_01_q09.mp3",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": false,
-        "prompt_audio_key": "audio/prompt/g6s1_ma_10.mp3"
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "一架飞机 3 小时飞行 2100 千米，平均每小时飞行多少千米？",
+          "options": [
+            "700 千米",
+            "630 千米",
+            "210 千米",
+            "7000 千米"
+          ],
+          "correct_index": 0
+        },
+        "explanation": "求速度 = 路程 ÷ 时间：2100 ÷ 3 = 700（千米/时）。记窍门：速度 = 路程 ÷ 时间。",
+        "mistake_hint": "速度 = 路程 ÷ 时间 = 2100 ÷ 3 = 700 千米/时。",
+        "prompt_audio_key": "audio/prompt/g6_s1_math_01_q09.mp3"
+      },
+      {
+        "id": "g6_s1_math_01_q10",
+        "node_id": "g6_s1_math_01",
+        "speak_text": "把 3/4 米长的绳子平均分成 3 段，每段长多少米？",
+        "speak_lang": "zh-CN",
+        "phonetic": "小提示：3/4 ÷ 3",
+        "audio_key": "audio/g6_s1_math_01_q10.mp3",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": false,
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "把 3/4 米长的绳子平均分成 3 段，每段长多少米？",
+          "options": [
+            "1/4 米",
+            "1/3 米",
+            "2/3 米",
+            "9/4 米"
+          ],
+          "correct_index": 0
+        },
+        "explanation": "平均分用除法：3/4 ÷ 3 = 3/4 × 1/3 = 1/4（米），所以每段长 1/4 米。",
+        "mistake_hint": "3/4 ÷ 3 等于 3/4 × 1/3 = 1/4 米，不是 1/3 米。",
+        "prompt_audio_key": "audio/prompt/g6_s1_math_01_q10.mp3"
       }
     ]
   },
@@ -2047,120 +2048,24 @@
     "subject": "math",
     "grade": 6,
     "semester": 1,
-    "title": "圆与百分数",
-    "subtitle": "圆的认识、周长与面积，百分数与扇形统计图",
+    "title": "S4-08 百分数",
+    "subtitle": "百分数的意义、互化与应用",
     "xp": 25,
+    "path_order": 32,
     "questions": [
       {
-        "id": "g6s1_ma_11",
+        "id": "g6_s1_math_02_q01",
         "node_id": "g6_s1_math_02",
-        "speak_text": "一个圆的半径是 3 厘米，直径是多少？",
+        "speak_text": "25% 化成小数是多少？",
         "speak_lang": "zh-CN",
-        "phonetic": "提示：直径是半径的 2 倍",
-        "audio_key": "audio/g6s1_ma_11.mp3",
-        "payload": {
-          "kind": "multiple_choice",
-          "prompt": "一个圆的半径是 3 厘米，直径是？",
-          "options": [
-            "3 厘米",
-            "9 厘米",
-            "12 厘米",
-            "6 厘米"
-          ],
-          "correct_index": 3
-        },
-        "explanation": "圆的直径是半径的 2 倍：半径 3 厘米，直径 d = 2r = 2 × 3 = 6 厘米。记窍门：直径是半径的两倍。",
-        "mistake_hint": "别选 3 厘米，那是半径，直径要乘 2。",
+        "phonetic": "小提示：去掉 % 小数点左移两位",
+        "audio_key": "audio/g6_s1_math_02_q01.mp3",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": false,
-        "prompt_audio_key": "audio/prompt/g6s1_ma_11.mp3"
-      },
-      {
-        "id": "g6s1_ma_12",
-        "node_id": "g6_s1_math_02",
-        "speak_text": "圆的周长公式是什么？",
-        "speak_lang": "zh-CN",
-        "phonetic": "提示：周长与直径的比是圆周率 π",
-        "audio_key": "audio/g6s1_ma_12.mp3",
         "payload": {
           "kind": "multiple_choice",
-          "prompt": "圆的周长公式是？",
-          "options": [
-            "C = 2πr²",
-            "C = πd²",
-            "C = πd",
-            "C = πr²"
-          ],
-          "correct_index": 2
-        },
-        "explanation": "圆的周长 C = πd，也等于 2πr；πr² 是面积，不是周长。记窍门：周长 = π × 直径。",
-        "mistake_hint": "别选 πr²，那是圆的面积公式，不是周长。",
-        "audio_only": false,
-        "hint_after_answer": true,
-        "play_after_answer": false,
-        "prompt_audio_key": "audio/prompt/g6s1_ma_12.mp3"
-      },
-      {
-        "id": "g6s1_ma_13",
-        "node_id": "g6_s1_math_02",
-        "speak_text": "一个圆的半径是 2 厘米，面积是多少平方厘米？",
-        "speak_lang": "zh-CN",
-        "phonetic": "提示：圆的面积 S = πr²",
-        "audio_key": "audio/g6s1_ma_13.mp3",
-        "payload": {
-          "kind": "multiple_choice",
-          "prompt": "一个圆的半径是 2 厘米，面积是（π 取 3.14）？",
-          "options": [
-            "6.28 平方厘米",
-            "3.14 平方厘米",
-            "12.56 平方厘米",
-            "25.12 平方厘米"
-          ],
-          "correct_index": 2
-        },
-        "explanation": "圆的面积 S = πr² = 3.14 × 2² = 3.14 × 4 = 12.56 平方厘米。记窍门：先算半径的平方，再乘 π。",
-        "mistake_hint": "别选 6.28，那是周长 2πr，面积要 πr²。",
-        "audio_only": false,
-        "hint_after_answer": true,
-        "play_after_answer": false,
-        "prompt_audio_key": "audio/prompt/g6s1_ma_13.mp3"
-      },
-      {
-        "id": "g6s1_ma_14",
-        "node_id": "g6_s1_math_02",
-        "speak_text": "圆的直径扩大到原来的 2 倍，周长会怎样？",
-        "speak_lang": "zh-CN",
-        "phonetic": "提示：圆的周长和直径成正比例关系",
-        "audio_key": "audio/g6s1_ma_14.mp3",
-        "payload": {
-          "kind": "multiple_choice",
-          "prompt": "圆的直径扩大到原来的 2 倍，周长会？",
-          "options": [
-            "缩小到原来的一半",
-            "扩大到原来的 4 倍",
-            "扩大到原来的 2 倍",
-            "不变"
-          ],
-          "correct_index": 2
-        },
-        "explanation": "圆的周长 C = πd，直径扩大到原来的 2 倍，周长也扩大到原来的 2 倍。记窍门：周长和直径成正比例。",
-        "mistake_hint": "别选 4 倍，4 倍是面积的变化，周长跟着直径变 2 倍。",
-        "audio_only": false,
-        "hint_after_answer": true,
-        "play_after_answer": false,
-        "prompt_audio_key": "audio/prompt/g6s1_ma_14.mp3"
-      },
-      {
-        "id": "g6s1_ma_15",
-        "node_id": "g6_s1_math_02",
-        "speak_text": "百分之二十五化成小数是多少？",
-        "speak_lang": "zh-CN",
-        "phonetic": "提示：百分数化小数，去掉百分号，小数点左移两位",
-        "audio_key": "audio/g6s1_ma_15.mp3",
-        "payload": {
-          "kind": "multiple_choice",
-          "prompt": "25% 化成小数是？",
+          "prompt": "25% 化成小数是多少？",
           "options": [
             "0.25",
             "2.5",
@@ -2169,137 +2074,234 @@
           ],
           "correct_index": 0
         },
-        "explanation": "25% = 25 ÷ 100 = 0.25，百分数化小数要去掉百分号，小数点向左移两位。记窍门：百分号去掉，小数点左移两位。",
-        "mistake_hint": "别写成 2.5 或 0.025，25 的小数点要左移两位。",
+        "explanation": "百分数化小数，去掉百分号同时小数点向左移动两位：25% = 0.25。记住这个方法就不容易错。",
+        "mistake_hint": "去掉百分号后小数点向左移两位，25% = 0.25。",
+        "prompt_audio_key": "audio/prompt/g6_s1_math_02_q01.mp3"
+      },
+      {
+        "id": "g6_s1_math_02_q02",
+        "node_id": "g6_s1_math_02",
+        "speak_text": "0.6 化成百分数是多少？",
+        "speak_lang": "zh-CN",
+        "phonetic": "小提示：小数点右移两位",
+        "audio_key": "audio/g6_s1_math_02_q02.mp3",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": false,
-        "prompt_audio_key": "audio/prompt/g6s1_ma_15.mp3"
-      },
-      {
-        "id": "g6s1_ma_16",
-        "node_id": "g6_s1_math_02",
-        "speak_text": "四分之三化成百分数是多少？",
-        "speak_lang": "zh-CN",
-        "phonetic": "提示：先化成小数 0.75",
-        "audio_key": "audio/g6s1_ma_16.mp3",
         "payload": {
           "kind": "multiple_choice",
-          "prompt": "3/4 化成百分数是？",
+          "prompt": "0.6 化成百分数是多少？",
           "options": [
-            "43%",
-            "75%",
-            "7.5%",
-            "34%"
+            "6%",
+            "60%",
+            "0.6%",
+            "600%"
           ],
           "correct_index": 1
         },
-        "explanation": "3/4 = 3 ÷ 4 = 0.75，0.75 化成百分数是 75%。记窍门：分数化百分数，先化小数再乘 100%。",
-        "mistake_hint": "别把 3/4 写成 34%，3/4 等于 0.75，即 75%。",
+        "explanation": "小数化百分数，小数点向右移动两位并添上百分号：0.6 = 60%。记住要先移小数点再添百分号。",
+        "mistake_hint": "0.6 的小数点右移两位变成 60，再添上 % 得 60%。",
+        "prompt_audio_key": "audio/prompt/g6_s1_math_02_q02.mp3"
+      },
+      {
+        "id": "g6_s1_math_02_q03",
+        "node_id": "g6_s1_math_02",
+        "speak_text": "一袋大米有 50 千克，吃了 20%，吃了多少千克？",
+        "speak_lang": "zh-CN",
+        "phonetic": "小提示：50 × 0.2",
+        "audio_key": "audio/g6_s1_math_02_q03.mp3",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": false,
-        "prompt_audio_key": "audio/prompt/g6s1_ma_16.mp3"
-      },
-      {
-        "id": "g6s1_ma_17",
-        "node_id": "g6_s1_math_02",
-        "speak_text": "一件商品原价 100 元，打八折后的价格是多少元？",
-        "speak_lang": "zh-CN",
-        "phonetic": "提示：打八折就是按原价的 80% 出售",
-        "audio_key": "audio/g6s1_ma_17.mp3",
         "payload": {
           "kind": "multiple_choice",
-          "prompt": "一件商品原价 100 元，打八折后的价格是？",
+          "prompt": "一袋大米有 50 千克，吃了 20%，吃了多少千克？",
           "options": [
-            "88 元",
-            "80 元",
-            "20 元",
-            "92 元"
-          ],
-          "correct_index": 1
-        },
-        "explanation": "打八折就是按原价的 80% 出售：100 × 80% = 100 × 0.8 = 80 元。记窍门：几折就是十分之几，八折是 80%。",
-        "mistake_hint": "别选 88 元，八折是 80%，不是减去 8 元。",
-        "audio_only": false,
-        "hint_after_answer": true,
-        "play_after_answer": false,
-        "prompt_audio_key": "audio/prompt/g6s1_ma_17.mp3"
-      },
-      {
-        "id": "g6s1_ma_18",
-        "node_id": "g6_s1_math_02",
-        "speak_text": "40 的百分之二十五是多少？",
-        "speak_lang": "zh-CN",
-        "phonetic": "提示：求一个数的百分之几用乘法",
-        "audio_key": "audio/g6s1_ma_18.mp3",
-        "payload": {
-          "kind": "multiple_choice",
-          "prompt": "40 的 25% 是？",
-          "options": [
-            "25",
-            "10",
-            "4",
-            "16"
-          ],
-          "correct_index": 1
-        },
-        "explanation": "求 40 的 25% 用乘法：40 × 25% = 40 × 0.25 = 10。记窍门：求一个数的百分之几，用这个数乘百分数。",
-        "mistake_hint": "别选 25 或 16，40 的 25% 是把 40 平均分成 4 份取 1 份。",
-        "audio_only": false,
-        "hint_after_answer": true,
-        "play_after_answer": false,
-        "prompt_audio_key": "audio/prompt/g6s1_ma_18.mp3"
-      },
-      {
-        "id": "g6s1_ma_19",
-        "node_id": "g6_s1_math_02",
-        "speak_text": "一个圆的直径是 10 厘米，半径是多少厘米？",
-        "speak_lang": "zh-CN",
-        "phonetic": "听力提示：直径 10 厘米",
-        "audio_key": "audio/g6s1_ma_19.mp3",
-        "payload": {
-          "kind": "listening_choice",
-          "prompt": "听一听，选出正确的答案。",
-          "hint_emoji": "🎧",
-          "options": [
-            "3.14",
-            "20",
-            "5",
-            "10"
-          ],
-          "correct_index": 2
-        },
-        "explanation": "听到的是直径 10 厘米，求半径：半径是直径的一半，10 ÷ 2 = 5 厘米。记窍门：r = d ÷ 2。",
-        "mistake_hint": "别选 10，那是直径，半径要除以 2。",
-        "audio_only": true,
-        "hint_after_answer": true,
-        "play_after_answer": true
-      },
-      {
-        "id": "g6s1_ma_20",
-        "node_id": "g6_s1_math_02",
-        "speak_text": "要表示各部分数量与总数之间的关系，最好选用什么？",
-        "speak_lang": "zh-CN",
-        "phonetic": "提示：扇形统计图能清楚表示各部分占总数的百分比",
-        "audio_key": "audio/g6s1_ma_20.mp3",
-        "payload": {
-          "kind": "multiple_choice",
-          "prompt": "要表示各部分数量与总数之间的关系，最好选用？",
-          "options": [
-            "扇形统计图",
-            "条形统计图",
-            "统计表",
-            "折线统计图"
+            "10 千克",
+            "20 千克",
+            "5 千克",
+            "40 千克"
           ],
           "correct_index": 0
         },
-        "explanation": "扇形统计图能清楚地表示各部分数量与总数之间的百分比关系。记窍门：看部分占总体用扇形。",
-        "mistake_hint": "条形统计图看数量多少，折线统计图看变化趋势，扇形看占比。",
+        "explanation": "求一个数的百分之几用乘法：50 × 20% = 50 × 0.2 = 10（千克）。",
+        "mistake_hint": "50 × 20% = 50 × 0.2 = 10 千克，不是直接取 20 千克。",
+        "prompt_audio_key": "audio/prompt/g6_s1_math_02_q03.mp3"
+      },
+      {
+        "id": "g6_s1_math_02_q04",
+        "node_id": "g6_s1_math_02",
+        "speak_text": "某班有 25 人，其中男生 15 人，男生占全班的百分之几？",
+        "speak_lang": "zh-CN",
+        "phonetic": "小提示：15 ÷ 25",
+        "audio_key": "audio/g6_s1_math_02_q04.mp3",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": false,
-        "prompt_audio_key": "audio/prompt/g6s1_ma_20.mp3"
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "某班有 25 人，其中男生 15 人，男生占全班的百分之几？",
+          "options": [
+            "60%",
+            "40%",
+            "15%",
+            "25%"
+          ],
+          "correct_index": 0
+        },
+        "explanation": "求一个数占另一个数的百分之几用除法：15 ÷ 25 = 0.6 = 60%。最后要把小数化成百分数。",
+        "mistake_hint": "15 ÷ 25 = 0.6，化成百分数是 60%，不是 15%。",
+        "prompt_audio_key": "audio/prompt/g6_s1_math_02_q04.mp3"
+      },
+      {
+        "id": "g6_s1_math_02_q05",
+        "node_id": "g6_s1_math_02",
+        "speak_text": "把 1/4 化成百分数是多少？",
+        "speak_lang": "zh-CN",
+        "phonetic": "小提示：1 ÷ 4 = 0.25",
+        "audio_key": "audio/g6_s1_math_02_q05.mp3",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": false,
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "把 1/4 化成百分数是多少？",
+          "options": [
+            "14%",
+            "25%",
+            "40%",
+            "4%"
+          ],
+          "correct_index": 1
+        },
+        "explanation": "1/4 = 1 ÷ 4 = 0.25 = 25%。分数化百分数可以先化成小数，再化成百分数。",
+        "mistake_hint": "1 ÷ 4 = 0.25，化成百分数是 25%，不是 14%。",
+        "prompt_audio_key": "audio/prompt/g6_s1_math_02_q05.mp3"
+      },
+      {
+        "id": "g6_s1_math_02_q06",
+        "node_id": "g6_s1_math_02",
+        "speak_text": "一件上衣原价 200 元，打八折出售，现价是多少元？",
+        "speak_lang": "zh-CN",
+        "phonetic": "小提示：八折 = 80%",
+        "audio_key": "audio/g6_s1_math_02_q06.mp3",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": false,
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "一件上衣原价 200 元，打八折出售，现价是多少元？",
+          "options": [
+            "160 元",
+            "180 元",
+            "140 元",
+            "120 元"
+          ],
+          "correct_index": 0
+        },
+        "explanation": "八折就是按原价的 80% 出售：200 × 80% = 160（元）。记住打几折就乘百分之几十。",
+        "mistake_hint": "八折是 80%，200 × 0.8 = 160 元，不是减 80 元。",
+        "prompt_audio_key": "audio/prompt/g6_s1_math_02_q06.mp3"
+      },
+      {
+        "id": "g6_s1_math_02_q07",
+        "node_id": "g6_s1_math_02",
+        "speak_text": "下面哪个百分数最大？",
+        "speak_lang": "zh-CN",
+        "phonetic": "小提示：化成小数再比较",
+        "audio_key": "audio/g6_s1_math_02_q07.mp3",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": false,
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "下面哪个百分数最大？",
+          "options": [
+            "0.8%",
+            "8%",
+            "80%",
+            "0.08%"
+          ],
+          "correct_index": 2
+        },
+        "explanation": "百分数比较大小看数值：80% = 0.8，8% = 0.08，0.8% = 0.008，0.08% = 0.0008，所以 80% 最大。",
+        "mistake_hint": "80% 等于 0.8，比其他三个都大。",
+        "prompt_audio_key": "audio/prompt/g6_s1_math_02_q07.mp3"
+      },
+      {
+        "id": "g6_s1_math_02_q08",
+        "node_id": "g6_s1_math_02",
+        "speak_text": "六（1）班今天出勤 48 人，缺席 2 人，出勤率是多少？",
+        "speak_lang": "zh-CN",
+        "phonetic": "小提示：出勤人数 ÷ 总人数",
+        "audio_key": "audio/g6_s1_math_02_q08.mp3",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": false,
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "六（1）班今天出勤 48 人，缺席 2 人，出勤率是多少？",
+          "options": [
+            "96%",
+            "98%",
+            "4%",
+            "48%"
+          ],
+          "correct_index": 0
+        },
+        "explanation": "总人数 48 + 2 = 50 人，出勤率 = 48 ÷ 50 = 0.96 = 96%。",
+        "mistake_hint": "总人数是 48 + 2 = 50，48 ÷ 50 = 96%。",
+        "prompt_audio_key": "audio/prompt/g6_s1_math_02_q08.mp3"
+      },
+      {
+        "id": "g6_s1_math_02_q09",
+        "node_id": "g6_s1_math_02",
+        "speak_text": "比 80 多 25% 的数是多少？",
+        "speak_lang": "zh-CN",
+        "phonetic": "小提示：80 + 80 × 25%",
+        "audio_key": "audio/g6_s1_math_02_q09.mp3",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": false,
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "比 80 多 25% 的数是多少？",
+          "options": [
+            "100",
+            "105",
+            "95",
+            "120"
+          ],
+          "correct_index": 0
+        },
+        "explanation": "80 的 25% 是 20，比 80 多 20 就是 80 + 20 = 100（也可以算 80 × 125%）。",
+        "mistake_hint": "80 的 25% 是 20，80 + 20 = 100，不是 105。",
+        "prompt_audio_key": "audio/prompt/g6_s1_math_02_q09.mp3"
+      },
+      {
+        "id": "g6_s1_math_02_q10",
+        "node_id": "g6_s1_math_02",
+        "speak_text": "百分之五十写成小数是多少？",
+        "speak_lang": "zh-CN",
+        "phonetic": "听力提示：50% 化小数",
+        "audio_key": "audio/g6_s1_math_02_q10.mp3",
+        "audio_only": true,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "payload": {
+          "kind": "listening_choice",
+          "prompt": "听一听，选出答案。",
+          "hint_emoji": "🎧",
+          "options": [
+            "0.5",
+            "5",
+            "0.05",
+            "50"
+          ],
+          "correct_index": 0
+        },
+        "explanation": "听到“百分之五十”，50% 化小数是把小数点向左移动两位，得 0.5。记住百分号前面的数要缩小 100 倍。",
+        "mistake_hint": "50% 去掉百分号小数点左移两位，得 0.5。"
       }
     ]
   }

@@ -192,6 +192,36 @@ pub enum QuestionPayload {
         #[serde(default = "default_trace_score")]
         min_score: u8,
     },
+    /// 数轴题：在数轴上点出答案；start 给定时表示从起点跳到答案。
+    NumberLine {
+        prompt: String,
+        #[serde(default)]
+        hint_visual: Option<MathVisual>,
+        min: i32,
+        max: i32,
+        #[serde(default = "default_number_line_step")]
+        step: i32,
+        answer: i32,
+        #[serde(default)]
+        start: Option<i32>,
+    },
+    /// 凑十法：从右边点选一些图形移到左边，使左边凑成 10 个。
+    MakeTen {
+        prompt: String,
+        left: i32,
+        right: i32,
+        #[serde(default)]
+        emoji: Option<String>,
+    },
+    /// 图形题：展示一张内联 SVG 图，从选项里选出图形数量或名称。
+    ShapeChoice {
+        prompt: String,
+        svg: String,
+        #[serde(default)]
+        option_icons: Option<Vec<String>>,
+        options: Vec<String>,
+        correct_index: usize,
+    },
 }
 
 impl QuestionPayload {
@@ -206,7 +236,10 @@ impl QuestionPayload {
             | QuestionPayload::ReadAloud { prompt, .. }
             | QuestionPayload::StoryRead { prompt, .. }
             | QuestionPayload::PinyinReading { prompt, .. }
-            | QuestionPayload::TraceWrite { prompt, .. } => prompt,
+            | QuestionPayload::TraceWrite { prompt, .. }
+            | QuestionPayload::NumberLine { prompt, .. }
+            | QuestionPayload::MakeTen { prompt, .. }
+            | QuestionPayload::ShapeChoice { prompt, .. } => prompt,
         }
     }
 }
@@ -262,6 +295,10 @@ fn default_trace_score() -> u8 {
     80
 }
 
+fn default_number_line_step() -> i32 {
+    1
+}
+
 #[derive(Debug, Clone, PartialEq, Eq, Serialize, Deserialize)]
 pub struct Lesson {
     pub id: String,
@@ -271,6 +308,9 @@ pub struct Lesson {
     pub title: String,
     pub subtitle: String,
     pub xp: u32,
+    /// 数学王国新课标学习路径中的顺序（1 起）；缺省时按 grade/semester 排序。
+    #[serde(default, skip_serializing_if = "Option::is_none")]
+    pub path_order: Option<u32>,
     pub questions: Vec<Question>,
 }
 

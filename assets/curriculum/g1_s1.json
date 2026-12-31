@@ -833,25 +833,290 @@
     "subject": "math",
     "grade": 1,
     "semester": 1,
-    "title": "10 以内可视化加减",
-    "subtitle": "看图数一数，轻松算口算",
+    "title": "S1-01 数感启蒙：数一数、比一比",
+    "subtitle": "10 以内数的认识与比较",
     "xp": 30,
+    "path_order": 1,
     "questions": [
       {
-        "id": "ma_01",
+        "id": "g1_s1_math_01_q01",
         "node_id": "g1_s1_math_01",
-        "speak_text": "盘子里有3个苹果，又放进去2个苹果，一共有几个苹果？",
+        "speak_text": "数一数，图中一共有几个苹果？",
         "speak_lang": "zh-CN",
-        "phonetic": "口诀提示：3 往后数 2 下 → 4、5",
+        "phonetic": "小提示：4 + 3",
+        "audio_key": "audio/g1_s1_math_01_q01.mp3",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": false,
         "payload": {
           "kind": "math_input",
-          "prompt": "数一数，一共有几个苹果？",
+          "prompt": "数一数，图中一共有几个苹果？",
+          "hint_visual": {
+            "leftEmoji": "🍎",
+            "leftCount": 4,
+            "op": "+",
+            "rightEmoji": "🍏",
+            "rightCount": 3
+          },
+          "choices": [
+            6,
+            7,
+            8,
+            9
+          ],
+          "answer": 7
+        },
+        "explanation": "左边 4 个苹果，右边 3 个苹果，从 4 接着数：5、6、7，一共有 7 个。记窍门：数完一边再接着数另一边。",
+        "mistake_hint": "数的时候别把已经数过的苹果又数一遍。",
+        "prompt_audio_key": "audio/prompt/g1_s1_math_01_q01.mp3"
+      },
+      {
+        "id": "g1_s1_math_01_q02",
+        "node_id": "g1_s1_math_01",
+        "speak_text": "图中一共有几颗星星？",
+        "speak_lang": "zh-CN",
+        "phonetic": "小提示：2 + 5",
+        "audio_key": "audio/g1_s1_math_01_q02.mp3",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": false,
+        "payload": {
+          "kind": "math_input",
+          "prompt": "图中一共有几颗星星？",
+          "hint_visual": {
+            "leftEmoji": "⭐",
+            "leftCount": 2,
+            "op": "+",
+            "rightEmoji": "⭐",
+            "rightCount": 5
+          },
+          "choices": [
+            5,
+            6,
+            7,
+            8
+          ],
+          "answer": 7
+        },
+        "explanation": "左边 2 颗星，右边 5 颗星，从 2 接着数：3、4、5、6、7，一共有 7 颗星星。记窍门：数数可以接着数。",
+        "mistake_hint": "别从 1 重新数，接着 2 往后数更快。",
+        "prompt_audio_key": "audio/prompt/g1_s1_math_01_q02.mp3"
+      },
+      {
+        "id": "g1_s1_math_01_q03",
+        "node_id": "g1_s1_math_01",
+        "speak_text": "下面哪边的水果更多？",
+        "speak_lang": "zh-CN",
+        "phonetic": "小提示：3 和 5 谁大",
+        "audio_key": "audio/g1_s1_math_01_q03.mp3",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": false,
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "下面哪边的水果更多？",
           "hint_visual": {
             "leftEmoji": "🍎",
             "leftCount": 3,
-            "op": "+",
+            "op": "?",
             "rightEmoji": "🍏",
+            "rightCount": 5
+          },
+          "options": [
+            "左边多",
+            "右边多",
+            "一样多"
+          ],
+          "correct_index": 1
+        },
+        "explanation": "左边有 3 个苹果，右边有 5 个苹果，3 比 5 少，所以右边更多。比较多少时可以一一对应着比。",
+        "mistake_hint": "先把两边的数量分别数出来，再比一比谁多。",
+        "prompt_audio_key": "audio/prompt/g1_s1_math_01_q03.mp3"
+      },
+      {
+        "id": "g1_s1_math_01_q04",
+        "node_id": "g1_s1_math_01",
+        "speak_text": "比 6 多 1 的数是几？",
+        "speak_lang": "zh-CN",
+        "phonetic": "小提示：6 往后数一下",
+        "audio_key": "audio/g1_s1_math_01_q04.mp3",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": false,
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "比 6 多 1 的数是几？",
+          "hint_visual": {
+            "leftEmoji": "⭐",
+            "leftCount": 6,
+            "op": "+",
+            "rightEmoji": "⭐",
+            "rightCount": 1
+          },
+          "options": [
+            "5",
+            "6",
+            "7",
+            "8"
+          ],
+          "correct_index": 2
+        },
+        "explanation": "比 6 多 1，就是从 6 往后数一个数，6 后面是 7，所以答案是 7。记窍门：多 1 就是往后数 1 下。",
+        "mistake_hint": "多 1 不是变少，不要往前数成 5。",
+        "prompt_audio_key": "audio/prompt/g1_s1_math_01_q04.mp3"
+      },
+      {
+        "id": "g1_s1_math_01_q05",
+        "node_id": "g1_s1_math_01",
+        "speak_text": "数一数，一共有几只小鸭？",
+        "speak_lang": "zh-CN",
+        "phonetic": "小提示：4 + 4",
+        "audio_key": "audio/g1_s1_math_01_q05.mp3",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": false,
+        "payload": {
+          "kind": "math_input",
+          "prompt": "数一数，一共有几只小鸭？",
+          "hint_visual": {
+            "leftEmoji": "🦆",
+            "leftCount": 4,
+            "op": "+",
+            "rightEmoji": "🐥",
+            "rightCount": 4
+          },
+          "choices": [
+            6,
+            7,
+            8,
+            9
+          ],
+          "answer": 8
+        },
+        "explanation": "左边 4 只小鸭，右边 4 只小鸭，4 + 4 = 8，一共有 8 只。记窍门：两个 4 合起来就是 8。",
+        "mistake_hint": "两边各有 4 只，别只数了一边。",
+        "prompt_audio_key": "audio/prompt/g1_s1_math_01_q05.mp3"
+      },
+      {
+        "id": "g1_s1_math_01_q06",
+        "node_id": "g1_s1_math_01",
+        "speak_text": "下面哪个数最大？",
+        "speak_lang": "zh-CN",
+        "phonetic": "小提示：比较 3、5、6、7",
+        "audio_key": "audio/g1_s1_math_01_q06.mp3",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": false,
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "下面哪个数最大？",
+          "hint_visual": {
+            "leftEmoji": "⭐",
+            "leftCount": 7,
+            "op": "?",
+            "rightEmoji": "⭐",
+            "rightCount": 5
+          },
+          "options": [
+            "3",
+            "7",
+            "5",
+            "6"
+          ],
+          "correct_index": 1
+        },
+        "explanation": "把 3、7、5、6 按顺序排一排：3、5、6、7，排在最后、最靠右的 7 最大。记窍门：数数越往后数越大。",
+        "mistake_hint": "别只看数字的样子，要按顺序比大小。",
+        "prompt_audio_key": "audio/prompt/g1_s1_math_01_q06.mp3"
+      },
+      {
+        "id": "g1_s1_math_01_q07",
+        "node_id": "g1_s1_math_01",
+        "speak_text": "比 8 少 2 的数是几？",
+        "speak_lang": "zh-CN",
+        "phonetic": "小提示：8 - 2",
+        "audio_key": "audio/g1_s1_math_01_q07.mp3",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": false,
+        "payload": {
+          "kind": "math_input",
+          "prompt": "比 8 少 2 的数是几？",
+          "hint_visual": {
+            "leftEmoji": "⭐",
+            "leftCount": 8,
+            "op": "-",
+            "rightEmoji": "⭐",
             "rightCount": 2
+          },
+          "choices": [
+            5,
+            6,
+            7,
+            8
+          ],
+          "answer": 6
+        },
+        "explanation": "从 8 往前倒着数两下：7、6，所以比 8 少 2 的数是 6。记窍门：少几就往前数几下。",
+        "mistake_hint": "少 2 要往前数两下，只数一下会得到 7。",
+        "prompt_audio_key": "audio/prompt/g1_s1_math_01_q07.mp3"
+      },
+      {
+        "id": "g1_s1_math_01_q08",
+        "node_id": "g1_s1_math_01",
+        "speak_text": "按顺序数：1、2、3、（ ）、5，括号里是几？",
+        "speak_lang": "zh-CN",
+        "phonetic": "小提示：3 后面是谁",
+        "audio_key": "audio/g1_s1_math_01_q08.mp3",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": false,
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "按顺序数：1、2、3、（ ）、5，括号里是几？",
+          "hint_visual": {
+            "leftEmoji": "⭐",
+            "leftCount": 0,
+            "op": "pattern",
+            "rightEmoji": "",
+            "rightCount": 0,
+            "pattern": [
+              1,
+              2,
+              3
+            ]
+          },
+          "options": [
+            "3",
+            "4",
+            "5",
+            "6"
+          ],
+          "correct_index": 1
+        },
+        "explanation": "按顺序数数：1、2、3、4、5，3 的后面就是 4，所以括号里填 4。记窍门：相邻的两个数相差 1。",
+        "mistake_hint": "3 和 5 的中间才是括号里的数，别填成 5。",
+        "prompt_audio_key": "audio/prompt/g1_s1_math_01_q08.mp3"
+      },
+      {
+        "id": "g1_s1_math_01_q09",
+        "node_id": "g1_s1_math_01",
+        "speak_text": "一共有 9 个气球，飞走了 4 个，还剩几个？",
+        "speak_lang": "zh-CN",
+        "phonetic": "小提示：9 - 4",
+        "audio_key": "audio/g1_s1_math_01_q09.mp3",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": false,
+        "payload": {
+          "kind": "math_input",
+          "prompt": "一共有 9 个气球，飞走了 4 个，还剩几个？",
+          "hint_visual": {
+            "leftEmoji": "🎈",
+            "leftCount": 9,
+            "op": "-",
+            "rightEmoji": "🎈",
+            "rightCount": 4
           },
           "choices": [
             4,
@@ -861,186 +1126,23 @@
           ],
           "answer": 5
         },
-        "explanation": "左边 3 个苹果，右边 2 个苹果，合起来从 3 往后数两下：4、5，所以 3 + 2 = 5。记窍门：加法往后数，数几下就是加几。",
-        "mistake_hint": "数的时候别把 3 自己漏掉，要从 3 的后面开始数。",
-        "audio_key": "audio/ma_01.mp3",
-        "audio_only": false,
-        "hint_after_answer": true,
-        "play_after_answer": false,
-        "prompt_audio_key": "audio/prompt/ma_01.mp3"
+        "explanation": "从 9 里面去掉 4，就是倒着数 4 下：8、7、6、5，所以还剩 5 个气球。记窍门：去掉就用减法。",
+        "mistake_hint": "飞走了要去掉，别把 9 和 4 加起来。",
+        "prompt_audio_key": "audio/prompt/g1_s1_math_01_q09.mp3"
       },
       {
-        "id": "ma_02",
+        "id": "g1_s1_math_01_q10",
         "node_id": "g1_s1_math_01",
-        "speak_text": "原来有7颗星星，送给了朋友3颗，还剩几颗？",
+        "speak_text": "2 加 3 等于几？",
         "speak_lang": "zh-CN",
-        "phonetic": "口诀提示：7 去掉 3",
-        "payload": {
-          "kind": "math_input",
-          "prompt": "原来有 7 颗星，送走 3 颗，还剩几颗？",
-          "hint_visual": {
-            "leftEmoji": "⭐",
-            "leftCount": 7,
-            "op": "-",
-            "rightEmoji": "⭐",
-            "rightCount": 3
-          },
-          "choices": [
-            2,
-            3,
-            4,
-            5
-          ],
-          "answer": 4
-        },
-        "explanation": "原来 7 颗星，送走 3 颗就是从 7 往前倒着数三下：6、5、4，还剩 4 颗，所以 7 - 3 = 4。记窍门：减法往前退，数到停下的数就是剩下的。",
-        "mistake_hint": "倒着数时别把原来的 7 算进剩下的数里。",
-        "audio_key": "audio/ma_02.mp3",
-        "audio_only": false,
-        "hint_after_answer": true,
-        "play_after_answer": false,
-        "prompt_audio_key": "audio/prompt/ma_02.mp3"
-      },
-      {
-        "id": "ma_03",
-        "node_id": "g1_s1_math_01",
-        "speak_text": "4加4等于几？下面哪道算式的结果一样？",
-        "speak_lang": "zh-CN",
-        "phonetic": "口诀提示：4 + 4 = 8",
-        "payload": {
-          "kind": "multiple_choice",
-          "prompt": "下面哪道算式的结果和 “4 + 4” 一样？",
-          "options": [
-            "3 + 4",
-            "2 + 6",
-            "9 - 2",
-            "5 + 4"
-          ],
-          "correct_index": 1,
-          "hint_visual": {
-            "leftEmoji": "🍎",
-            "leftCount": 4,
-            "op": "+",
-            "rightEmoji": "🍏",
-            "rightCount": 4
-          }
-        },
-        "explanation": "4 + 4 = 8；3 + 4 = 7，2 + 6 = 8，9 - 2 = 7，5 + 4 = 9。只有 2 + 6 也等于 8。记窍门：先算出原式结果，再逐个比一比。",
-        "mistake_hint": "记得把每个选项都算一遍，别只看一个觉得像就选。",
-        "audio_key": "audio/ma_03.mp3",
-        "audio_only": false,
-        "hint_after_answer": true,
-        "play_after_answer": false,
-        "prompt_audio_key": "audio/prompt/ma_03.mp3"
-      },
-      {
-        "id": "ma_04",
-        "node_id": "g1_s1_math_01",
-        "speak_text": "左边有5只小鸭子，右边有4只小鸭子，一共有几只？",
-        "speak_lang": "zh-CN",
-        "phonetic": "口诀提示：5 + 4 = ?",
-        "payload": {
-          "kind": "math_input",
-          "prompt": "池塘里一共有几只小鸭子？",
-          "hint_visual": {
-            "leftEmoji": "🦆",
-            "leftCount": 5,
-            "op": "+",
-            "rightEmoji": "🐥",
-            "rightCount": 4
-          },
-          "choices": [
-            7,
-            8,
-            9,
-            10
-          ],
-          "answer": 9
-        },
-        "explanation": "池塘左边 5 只小鸭，右边 4 只，合起来从 5 往后数四下：6、7、8、9，所以 5 + 4 = 9。记窍门：大数记心里，小数往后数。",
-        "mistake_hint": "从 5 开始往后数，别从 6 才开始数而少算一只。",
-        "audio_key": "audio/ma_04.mp3",
-        "audio_only": false,
-        "hint_after_answer": true,
-        "play_after_answer": false,
-        "prompt_audio_key": "audio/prompt/ma_04.mp3"
-      },
-      {
-        "id": "ma_05",
-        "node_id": "g1_s1_math_01",
-        "speak_text": "8比5大还是小？选出正确的符号。",
-        "speak_lang": "zh-CN",
-        "phonetic": "口诀提示：大口朝大数",
-        "payload": {
-          "kind": "multiple_choice",
-          "prompt": "比大小：8  （  ）  5",
-          "options": [
-            ">",
-            "<",
-            "="
-          ],
-          "correct_index": 0,
-          "hint_visual": {
-            "leftEmoji": "⭐",
-            "leftCount": 8,
-            "op": "?",
-            "rightEmoji": "⭐",
-            "rightCount": 5
-          }
-        },
-        "explanation": "8 比 5 大，所以填大于号“>”。口诀：“大口朝大数，尖尖朝小数”，8 那边开口大，对着 8。记窍门：读一读“8 大于 5”，开口自然朝 8。",
-        "mistake_hint": "容易把 > 写成 <，记住开口大的永远朝大数。",
-        "audio_key": "audio/ma_05.mp3",
-        "audio_only": false,
-        "hint_after_answer": true,
-        "play_after_answer": false,
-        "prompt_audio_key": "audio/prompt/ma_05.mp3"
-      },
-      {
-        "id": "ma_06",
-        "node_id": "g1_s1_math_01",
-        "speak_text": "10个草莓吃掉了6个，还剩几个？",
-        "speak_lang": "zh-CN",
-        "phonetic": "口诀提示：6 和 4 组成 10",
-        "payload": {
-          "kind": "math_input",
-          "prompt": "10 颗草莓吃掉 6 颗，还剩几颗？",
-          "hint_visual": {
-            "leftEmoji": "🍓",
-            "leftCount": 10,
-            "op": "-",
-            "rightEmoji": "🍓",
-            "rightCount": 6
-          },
-          "choices": [
-            3,
-            4,
-            5,
-            6
-          ],
-          "answer": 4
-        },
-        "explanation": "因为 6 和 4 组成 10，所以 10 颗草莓吃掉 6 颗，还剩 4 颗。记窍门：减法可以想成凑十的好朋友，6 的好朋友是 4。",
-        "mistake_hint": "别算成 6，吃掉的数量要减掉，不是剩下的数量。",
-        "audio_key": "audio/ma_06.mp3",
-        "audio_only": false,
-        "hint_after_answer": true,
-        "play_after_answer": false,
-        "prompt_audio_key": "audio/prompt/ma_06.mp3"
-      },
-      {
-        "id": "ma_13",
-        "node_id": "g1_s1_math_01",
-        "speak_text": "3 加 2 等于几？",
-        "speak_lang": "zh-CN",
-        "phonetic": "听力提示：3 + 2",
-        "audio_key": "audio/ma_13.mp3",
+        "phonetic": "听力提示：2 + 3",
+        "audio_key": "audio/g1_s1_math_01_q10.mp3",
         "audio_only": true,
         "hint_after_answer": true,
         "play_after_answer": true,
         "payload": {
           "kind": "listening_choice",
-          "prompt": "听一听，选出正确的答案。",
+          "prompt": "听一听，选出正确答案。",
           "hint_emoji": "🎧",
           "options": [
             "4",
@@ -1050,104 +1152,8 @@
           ],
           "correct_index": 1
         },
-        "explanation": "听到的是 3 加 2，从 3 往后数两下：4、5，所以答案是 5。记窍门：听到“加”就往后数，听到“减”就往前数。",
+        "explanation": "听到 2 加 3，从 2 往后数三下：3、4、5，所以答案是 5。记窍门：加法往后数，数几下就是加几。",
         "mistake_hint": "听清是加还是减，加法变成减法结果就错了。"
-      },
-      {
-        "id": "ma_15",
-        "node_id": "g1_s1_math_01",
-        "speak_text": "盘子里有 4 根香蕉，又放进 3 根香蕉，一共有几根？",
-        "speak_lang": "zh-CN",
-        "phonetic": "提示：4 往后数 3 下",
-        "audio_key": "audio/ma_15.mp3",
-        "audio_only": false,
-        "hint_after_answer": true,
-        "play_after_answer": false,
-        "payload": {
-          "kind": "math_input",
-          "prompt": "盘子里有 4 根香蕉，又放进 3 根，一共有几根？",
-          "choices": [
-            6,
-            7,
-            8,
-            9
-          ],
-          "answer": 7,
-          "hint_visual": {
-            "leftEmoji": "🍌",
-            "leftCount": 4,
-            "op": "+",
-            "rightEmoji": "🍌",
-            "rightCount": 3
-          }
-        },
-        "explanation": "盘子里有 4 根，又放进 3 根，合起来是 4 + 3。从 4 往后数三下：5、6、7，所以一共有 7 根。记窍门：“又放进”表示增加，用加法。",
-        "mistake_hint": "“又放进”别理解成拿走，不然会算成 4 - 3。",
-        "prompt_audio_key": "audio/prompt/ma_15.mp3"
-      },
-      {
-        "id": "ma_16",
-        "node_id": "g1_s1_math_01",
-        "speak_text": "有 8 个气球，飞走了 3 个，还剩几个？",
-        "speak_lang": "zh-CN",
-        "phonetic": "提示：8 去掉 3",
-        "audio_key": "audio/ma_16.mp3",
-        "audio_only": false,
-        "hint_after_answer": true,
-        "play_after_answer": false,
-        "payload": {
-          "kind": "math_input",
-          "prompt": "有 8 个气球，飞走了 3 个，还剩几个？",
-          "choices": [
-            4,
-            5,
-            6,
-            7
-          ],
-          "answer": 5,
-          "hint_visual": {
-            "leftEmoji": "🎈",
-            "leftCount": 8,
-            "op": "-",
-            "rightEmoji": "🎈",
-            "rightCount": 3
-          }
-        },
-        "explanation": "有 8 个气球，飞走 3 个，从 8 往前倒着数三下：7、6、5，还剩 5 个。记窍门：“飞走、去掉”用减法。",
-        "mistake_hint": "倒着数三下别数错，飞走 3 个就减 3。",
-        "prompt_audio_key": "audio/prompt/ma_16.mp3"
-      },
-      {
-        "id": "ma_17",
-        "node_id": "g1_s1_math_01",
-        "speak_text": "3 加 5 等于几？",
-        "speak_lang": "zh-CN",
-        "phonetic": "提示：3 和 5 合起来",
-        "audio_key": "audio/ma_17.mp3",
-        "audio_only": false,
-        "hint_after_answer": true,
-        "play_after_answer": false,
-        "payload": {
-          "kind": "multiple_choice",
-          "prompt": "口算：3 + 5 = ?",
-          "hint_visual": {
-            "leftEmoji": "🍬",
-            "leftCount": 3,
-            "op": "+",
-            "rightEmoji": "🍬",
-            "rightCount": 5
-          },
-          "options": [
-            "7",
-            "8",
-            "9",
-            "10"
-          ],
-          "correct_index": 1
-        },
-        "explanation": "3 和 5 合起来是 8。可以数手指：先伸 3 根，再伸 5 根，一共 8 根。记窍门：记住 3 和 5 是一对凑成 8 的好朋友。",
-        "mistake_hint": "3 + 5 和 5 + 3 结果一样都是 8，别算成 9。",
-        "prompt_audio_key": "audio/prompt/ma_17.mp3"
       }
     ]
   },
@@ -1987,334 +1993,330 @@
     "subject": "math",
     "grade": 1,
     "semester": 1,
-    "title": "凑十法与找规律",
-    "subtitle": "20 以内进位加与数列小侦探",
+    "title": "S1-02 10 以内数的分与合、加减",
+    "subtitle": "用分与合算 10 以内加减",
     "xp": 35,
+    "path_order": 2,
     "questions": [
       {
-        "id": "ma_07",
+        "id": "g1_s1_math_02_q01",
         "node_id": "g1_s1_math_02",
-        "speak_text": "9加4等于几？用凑十法想一想，9和1凑成10，再加3。",
+        "speak_text": "5 可以分成 2 和几？",
         "speak_lang": "zh-CN",
-        "phonetic": "凑十法：9 + 1 = 10，10 + 3 = 13",
-        "payload": {
-          "kind": "multiple_choice",
-          "prompt": "凑十法口算：9 + 4 = ?",
-          "options": [
-            "12",
-            "13",
-            "14",
-            "15"
-          ],
-          "correct_index": 1,
-          "hint_visual": {
-            "leftEmoji": "🍊",
-            "leftCount": 9,
-            "op": "+",
-            "rightEmoji": "🍊",
-            "rightCount": 4
-          }
-        },
-        "explanation": "把 4 拆成 1 和 3：先算 9 + 1 = 10，再算 10 + 3 = 13。记窍门：看到 9 就想 1，凑成 10 更好算。",
-        "mistake_hint": "别把 4 拆成 2 和 2，9 只差 1 就凑成 10，要拆出 1。",
-        "audio_key": "audio/ma_07.mp3",
+        "phonetic": "小提示：2 和几合成 5",
+        "audio_key": "audio/g1_s1_math_02_q01.mp3",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": false,
-        "prompt_audio_key": "audio/prompt/ma_07.mp3"
-      },
-      {
-        "id": "ma_08",
-        "node_id": "g1_s1_math_02",
-        "speak_text": "找规律填数：2，4，6，8，下一个数是多少？",
-        "speak_lang": "zh-CN",
-        "phonetic": "提示：每次多加 2",
-        "payload": {
-          "kind": "multiple_choice",
-          "prompt": "找规律：2, 4, 6, 8, （  ）",
-          "options": [
-            "9",
-            "10",
-            "11",
-            "12"
-          ],
-          "correct_index": 1,
-          "hint_visual": {
-            "leftEmoji": "⭐",
-            "leftCount": 0,
-            "op": "pattern",
-            "rightEmoji": "",
-            "rightCount": 0,
-            "pattern": [
-              2,
-              4,
-              6,
-              8
-            ]
-          }
-        },
-        "explanation": "2、4、6、8 是双数，每次都比前一个多 2，所以 8 后面是 8 + 2 = 10。记窍门：双数一个一个数：2、4、6、8、10。",
-        "mistake_hint": "别只加 1，这个规律是每次加 2。",
-        "audio_key": "audio/ma_08.mp3",
-        "audio_only": false,
-        "hint_after_answer": true,
-        "play_after_answer": false,
-        "prompt_audio_key": "audio/prompt/ma_08.mp3"
-      },
-      {
-        "id": "ma_09",
-        "node_id": "g1_s1_math_02",
-        "speak_text": "8加5等于几？把5拆成2和3。",
-        "speak_lang": "zh-CN",
-        "phonetic": "凑十法：8 + 2 = 10，10 + 3 = 13",
-        "payload": {
-          "kind": "multiple_choice",
-          "prompt": "凑十法口算：8 + 5 = ?",
-          "options": [
-            "11",
-            "12",
-            "13",
-            "14"
-          ],
-          "correct_index": 2,
-          "hint_visual": {
-            "leftEmoji": "🔵",
-            "leftCount": 8,
-            "op": "+",
-            "rightEmoji": "🔵",
-            "rightCount": 5
-          }
-        },
-        "explanation": "把 5 拆成 2 和 3：先算 8 + 2 = 10，再算 10 + 3 = 13。记窍门：8 缺 2 凑成 10，所以从 5 里拿出 2。",
-        "mistake_hint": "别把 8 拆开，拆小数 5 更方便凑成 10。",
-        "audio_key": "audio/ma_09.mp3",
-        "audio_only": false,
-        "hint_after_answer": true,
-        "play_after_answer": false,
-        "prompt_audio_key": "audio/prompt/ma_09.mp3"
-      },
-      {
-        "id": "ma_10",
-        "node_id": "g1_s1_math_02",
-        "speak_text": "小明有6支铅笔，小红有6支铅笔，两人一共有几支？",
-        "speak_lang": "zh-CN",
-        "phonetic": "提示：6 + 6 = ?",
         "payload": {
           "kind": "math_input",
-          "prompt": "小明和小红一共有几支铅笔？",
+          "prompt": "5 可以分成 2 和几？",
           "hint_visual": {
-            "leftEmoji": "✏️",
-            "leftCount": 6,
+            "leftEmoji": "⭐",
+            "leftCount": 5,
+            "op": "-",
+            "rightEmoji": "⭐",
+            "rightCount": 2
+          },
+          "choices": [
+            2,
+            3,
+            4,
+            5
+          ],
+          "answer": 3
+        },
+        "explanation": "5 分成两部分，一部分是 2，另一部分就是 5 − 2 = 3。记窍门：分成两部分，合起来还是原来的数。",
+        "mistake_hint": "5 分成 2 和几，可以想 2 再添几等于 5。",
+        "prompt_audio_key": "audio/prompt/g1_s1_math_02_q01.mp3"
+      },
+      {
+        "id": "g1_s1_math_02_q02",
+        "node_id": "g1_s1_math_02",
+        "speak_text": "3 和 4 合起来是几？",
+        "speak_lang": "zh-CN",
+        "phonetic": "小提示：3 + 4",
+        "audio_key": "audio/g1_s1_math_02_q02.mp3",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": false,
+        "payload": {
+          "kind": "math_input",
+          "prompt": "3 和 4 合起来是几？",
+          "hint_visual": {
+            "leftEmoji": "⭐",
+            "leftCount": 3,
             "op": "+",
-            "rightEmoji": "🖍️",
+            "rightEmoji": "⭐",
+            "rightCount": 4
+          },
+          "choices": [
+            5,
+            6,
+            7,
+            8
+          ],
+          "answer": 7
+        },
+        "explanation": "3 和 4 合起来，就是从 3 接着数 4 下：4、5、6、7，所以合起来是 7。记窍门：合起来用加法。",
+        "mistake_hint": "合起来要把两个数都算上，不要漏掉一个。",
+        "prompt_audio_key": "audio/prompt/g1_s1_math_02_q02.mp3"
+      },
+      {
+        "id": "g1_s1_math_02_q03",
+        "node_id": "g1_s1_math_02",
+        "speak_text": "下面哪道算式的结果是 6？",
+        "speak_lang": "zh-CN",
+        "phonetic": "小提示：分别算一算",
+        "audio_key": "audio/g1_s1_math_02_q03.mp3",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": false,
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "下面哪道算式的结果是 6？",
+          "hint_visual": {
+            "leftEmoji": "⭐",
+            "leftCount": 1,
+            "op": "+",
+            "rightEmoji": "⭐",
+            "rightCount": 5
+          },
+          "options": [
+            "2 + 3",
+            "1 + 5",
+            "4 + 3",
+            "2 + 2"
+          ],
+          "correct_index": 1
+        },
+        "explanation": "2 + 3 = 5，1 + 5 = 6，4 + 3 = 7，2 + 2 = 4，只有 1 + 5 的结果是 6。记窍门：逐个算一算再选。",
+        "mistake_hint": "别只看第一个算式就选，每个都要算一遍。",
+        "prompt_audio_key": "audio/prompt/g1_s1_math_02_q03.mp3"
+      },
+      {
+        "id": "g1_s1_math_02_q04",
+        "node_id": "g1_s1_math_02",
+        "speak_text": "10 - 3 = ?",
+        "speak_lang": "zh-CN",
+        "phonetic": "小提示：10 减 3",
+        "audio_key": "audio/g1_s1_math_02_q04.mp3",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": false,
+        "payload": {
+          "kind": "math_input",
+          "prompt": "10 - 3 = ?",
+          "hint_visual": {
+            "leftEmoji": "⭐",
+            "leftCount": 10,
+            "op": "-",
+            "rightEmoji": "⭐",
+            "rightCount": 3
+          },
+          "choices": [
+            6,
+            7,
+            8,
+            9
+          ],
+          "answer": 7
+        },
+        "explanation": "从 10 往前倒着数 3 下：9、8、7，所以 10 − 3 = 7。记窍门：10 减几，想想几和几合成 10。",
+        "mistake_hint": "倒着数的时候别把 10 自己算进去。",
+        "prompt_audio_key": "audio/prompt/g1_s1_math_02_q04.mp3"
+      },
+      {
+        "id": "g1_s1_math_02_q05",
+        "node_id": "g1_s1_math_02",
+        "speak_text": "9 - 4 = ?",
+        "speak_lang": "zh-CN",
+        "phonetic": "小提示：9 减 4",
+        "audio_key": "audio/g1_s1_math_02_q05.mp3",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": false,
+        "payload": {
+          "kind": "math_input",
+          "prompt": "9 - 4 = ?",
+          "hint_visual": {
+            "leftEmoji": "⭐",
+            "leftCount": 9,
+            "op": "-",
+            "rightEmoji": "⭐",
+            "rightCount": 4
+          },
+          "choices": [
+            3,
+            4,
+            5,
+            6
+          ],
+          "answer": 5
+        },
+        "explanation": "从 9 往前倒着数 4 下：8、7、6、5，所以 9 − 4 = 5。记窍门：减法往前退，退几下就是减几。",
+        "mistake_hint": "倒着数时数少了一下，会得到 6，要数满 4 下。",
+        "prompt_audio_key": "audio/prompt/g1_s1_math_02_q05.mp3"
+      },
+      {
+        "id": "g1_s1_math_02_q06",
+        "node_id": "g1_s1_math_02",
+        "speak_text": "5 + 5 = ?",
+        "speak_lang": "zh-CN",
+        "phonetic": "小提示：5 和 5 凑十",
+        "audio_key": "audio/g1_s1_math_02_q06.mp3",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": false,
+        "payload": {
+          "kind": "math_input",
+          "prompt": "5 + 5 = ?",
+          "hint_visual": {
+            "leftEmoji": "⭐",
+            "leftCount": 5,
+            "op": "+",
+            "rightEmoji": "⭐",
+            "rightCount": 5
+          },
+          "choices": [
+            8,
+            9,
+            10,
+            11
+          ],
+          "answer": 10
+        },
+        "explanation": "两个 5 合起来就是 10，可以掰着手指一对一对地数。记窍门：5 和 5 凑成 10，要牢牢记住。",
+        "mistake_hint": "5 + 5 不是 9，两个 5 正好凑成一双手 10 个手指。",
+        "prompt_audio_key": "audio/prompt/g1_s1_math_02_q06.mp3"
+      },
+      {
+        "id": "g1_s1_math_02_q07",
+        "node_id": "g1_s1_math_02",
+        "speak_text": "6 可以分成 1 和几？",
+        "speak_lang": "zh-CN",
+        "phonetic": "小提示：1 和几合成 6",
+        "audio_key": "audio/g1_s1_math_02_q07.mp3",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": false,
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "6 可以分成 1 和几？",
+          "hint_visual": {
+            "leftEmoji": "⭐",
+            "leftCount": 6,
+            "op": "?",
+            "rightEmoji": "⭐",
+            "rightCount": 1
+          },
+          "options": [
+            "4",
+            "5",
+            "6",
+            "7"
+          ],
+          "correct_index": 1
+        },
+        "explanation": "6 分成 1 和几，就是 6 − 1 = 5，所以 6 可以分成 1 和 5。记窍门：想 1 和几合起来是 6。",
+        "mistake_hint": "6 分成 1 和 5，别把答案写成 6。",
+        "prompt_audio_key": "audio/prompt/g1_s1_math_02_q07.mp3"
+      },
+      {
+        "id": "g1_s1_math_02_q08",
+        "node_id": "g1_s1_math_02",
+        "speak_text": "10 - 6 = ?",
+        "speak_lang": "zh-CN",
+        "phonetic": "小提示：6 和几凑十",
+        "audio_key": "audio/g1_s1_math_02_q08.mp3",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": false,
+        "payload": {
+          "kind": "math_input",
+          "prompt": "10 - 6 = ?",
+          "hint_visual": {
+            "leftEmoji": "⭐",
+            "leftCount": 10,
+            "op": "-",
+            "rightEmoji": "⭐",
             "rightCount": 6
           },
           "choices": [
-            10,
-            11,
-            12,
-            13
+            3,
+            4,
+            5,
+            6
           ],
-          "answer": 12
+          "answer": 4
         },
-        "explanation": "小明 6 支，小红 6 支，合起来就是 6 + 6。两个 6 相加等于 12。记窍门：6 + 6 记成“六六十二”。",
-        "mistake_hint": "别算成 6 + 6 = 6，两个人都有铅笔，要加起来。",
-        "audio_key": "audio/ma_10.mp3",
+        "explanation": "想 6 和几合成 10：6 + 4 = 10，所以 10 − 6 = 4。记窍门：减法可以想对应的加法。",
+        "mistake_hint": "10 减 6 等于 4，别和 6 减 4 弄混。",
+        "prompt_audio_key": "audio/prompt/g1_s1_math_02_q08.mp3"
+      },
+      {
+        "id": "g1_s1_math_02_q09",
+        "node_id": "g1_s1_math_02",
+        "speak_text": "下面哪道算式的结果和 3 + 3 一样？",
+        "speak_lang": "zh-CN",
+        "phonetic": "小提示：3 + 3 = 6",
+        "audio_key": "audio/g1_s1_math_02_q09.mp3",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": false,
-        "prompt_audio_key": "audio/prompt/ma_10.mp3"
-      },
-      {
-        "id": "ma_11",
-        "node_id": "g1_s1_math_02",
-        "speak_text": "15里面有几个十和几个一？",
-        "speak_lang": "zh-CN",
-        "phonetic": "提示：十位是 1，个位是 5",
         "payload": {
           "kind": "multiple_choice",
-          "prompt": "15 里面有（  ）个十和（  ）个一。",
-          "options": [
-            "5 个十和 1 个一",
-            "1 个十和 5 个一",
-            "1 个十和 1 个一",
-            "15 个十"
-          ],
-          "correct_index": 1,
-          "hint_visual": {
-            "leftEmoji": "🍬",
-            "leftCount": 10,
-            "op": "+",
-            "rightEmoji": "🍬",
-            "rightCount": 5
-          }
-        },
-        "explanation": "15 的十位是 1，表示 1 个十；个位是 5，表示 5 个一。合起来就是 1 个十和 5 个一。记窍门：十位看十，个位看一。",
-        "mistake_hint": "别把十位和个位看反，十位在左边、个位在右边。",
-        "audio_key": "audio/ma_11.mp3",
-        "audio_only": false,
-        "hint_after_answer": true,
-        "play_after_answer": false,
-        "prompt_audio_key": "audio/prompt/ma_11.mp3"
-      },
-      {
-        "id": "ma_12",
-        "node_id": "g1_s1_math_02",
-        "speak_text": "17减去7等于几？",
-        "speak_lang": "zh-CN",
-        "phonetic": "提示：个位 7 - 7 = 0",
-        "payload": {
-          "kind": "multiple_choice",
-          "prompt": "口算：17 - 7 = ?",
-          "options": [
-            "7",
-            "9",
-            "10",
-            "11"
-          ],
-          "correct_index": 2,
+          "prompt": "下面哪道算式的结果和 3 + 3 一样？",
           "hint_visual": {
             "leftEmoji": "⭐",
-            "leftCount": 17,
-            "op": "-",
+            "leftCount": 3,
+            "op": "+",
             "rightEmoji": "⭐",
-            "rightCount": 7
-          }
-        },
-        "explanation": "17 是 1 个十和 7 个一，去掉个位上的 7，就剩下 1 个十，也就是 10。记窍门：个位相同相减得 0，只剩十位。",
-        "mistake_hint": "别写成 7，减完后个位是 0，十位的 1 要保留。",
-        "audio_key": "audio/ma_12.mp3",
-        "audio_only": false,
-        "hint_after_answer": true,
-        "play_after_answer": false,
-        "prompt_audio_key": "audio/prompt/ma_12.mp3"
-      },
-      {
-        "id": "ma_14",
-        "node_id": "g1_s1_math_02",
-        "speak_text": "9 加 4 等于几？",
-        "speak_lang": "zh-CN",
-        "phonetic": "听力提示：9 加 4",
-        "audio_key": "audio/ma_14.mp3",
-        "audio_only": true,
-        "hint_after_answer": true,
-        "play_after_answer": true,
-        "payload": {
-          "kind": "listening_choice",
-          "prompt": "听一听，选出正确的答案。",
-          "hint_emoji": "🎧",
-          "options": [
-            "12",
-            "13",
-            "14",
-            "15"
-          ],
-          "correct_index": 1
-        },
-        "explanation": "听到的是 9 加 4，用凑十法：9 + 1 = 10，10 + 3 = 13。记窍门：9 缺 1，从 4 里借 1 凑成 10。",
-        "mistake_hint": "听清数字是 9 和 4，别听成 9 和 5 算成 14。"
-      },
-      {
-        "id": "ma_18",
-        "node_id": "g1_s1_math_02",
-        "speak_text": "9 加 7 等于几？用凑十法想一想。",
-        "speak_lang": "zh-CN",
-        "phonetic": "凑十法：把 7 拆成 1 和 6，9 + 1 = 10",
-        "audio_key": "audio/ma_18.mp3",
-        "audio_only": false,
-        "hint_after_answer": true,
-        "play_after_answer": false,
-        "payload": {
-          "kind": "multiple_choice",
-          "prompt": "凑十法口算：9 + 7 = ?",
-          "hint_visual": {
-            "leftEmoji": "🍊",
-            "leftCount": 9,
-            "op": "+",
-            "rightEmoji": "🍊",
-            "rightCount": 7
+            "rightCount": 3
           },
           "options": [
-            "15",
-            "16",
-            "17",
-            "18"
+            "2 + 3",
+            "4 + 2",
+            "5 + 2",
+            "6 + 2"
           ],
           "correct_index": 1
         },
-        "explanation": "把 7 拆成 1 和 6：先算 9 + 1 = 10，再算 10 + 6 = 16。记窍门：看到 9 就找 1 凑成 10。",
-        "mistake_hint": "别把 7 拆成 2 和 5，9 只需要 1 就凑成 10。",
-        "prompt_audio_key": "audio/prompt/ma_18.mp3"
+        "explanation": "3 + 3 = 6；2 + 3 = 5，4 + 2 = 6，5 + 2 = 7，6 + 2 = 8，所以 4 + 2 和 3 + 3 的结果一样。记窍门：先算原式再比较。",
+        "mistake_hint": "要先把每道算式的结果都算出来再比较。",
+        "prompt_audio_key": "audio/prompt/g1_s1_math_02_q09.mp3"
       },
       {
-        "id": "ma_19",
+        "id": "g1_s1_math_02_q10",
         "node_id": "g1_s1_math_02",
-        "speak_text": "找规律：5，10，15，20，下一个数是多少？",
+        "speak_text": "10 以内，和是 8 的算式是哪个？",
         "speak_lang": "zh-CN",
-        "phonetic": "提示：每次多加 5",
-        "audio_key": "audio/ma_19.mp3",
+        "phonetic": "小提示：谁等于 8",
+        "audio_key": "audio/g1_s1_math_02_q10.mp3",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": false,
         "payload": {
           "kind": "multiple_choice",
-          "prompt": "找规律：5, 10, 15, 20, （  ）",
+          "prompt": "10 以内，和是 8 的算式是哪个？",
           "hint_visual": {
             "leftEmoji": "⭐",
-            "leftCount": 0,
-            "op": "pattern",
-            "rightEmoji": "",
-            "rightCount": 0,
-            "pattern": [
-              5,
-              10,
-              15,
-              20
-            ]
-          },
-          "options": [
-            "23",
-            "24",
-            "25",
-            "26"
-          ],
-          "correct_index": 2
-        },
-        "explanation": "5、10、15、20 每次多 5，所以 20 后面是 20 + 5 = 25。记窍门：五个五个地数：5、10、15、20、25。",
-        "mistake_hint": "别只加 1 或加 4，这个规律是每次加 5。",
-        "prompt_audio_key": "audio/prompt/ma_19.mp3"
-      },
-      {
-        "id": "ma_20",
-        "node_id": "g1_s1_math_02",
-        "speak_text": "8 加 9 等于几？",
-        "speak_lang": "zh-CN",
-        "phonetic": "凑十法：把 8 拆成 7 和 1，9 + 1 = 10",
-        "audio_key": "audio/ma_20.mp3",
-        "audio_only": false,
-        "hint_after_answer": true,
-        "play_after_answer": false,
-        "payload": {
-          "kind": "multiple_choice",
-          "prompt": "口算：8 + 9 = ?",
-          "hint_visual": {
-            "leftEmoji": "🍭",
-            "leftCount": 8,
+            "leftCount": 3,
             "op": "+",
-            "rightEmoji": "🍭",
-            "rightCount": 9
+            "rightEmoji": "⭐",
+            "rightCount": 5
           },
           "options": [
-            "16",
-            "17",
-            "18",
-            "19"
+            "2 + 5",
+            "3 + 5",
+            "4 + 6",
+            "7 + 2"
           ],
           "correct_index": 1
         },
-        "explanation": "把 8 拆成 7 和 1：先算 9 + 1 = 10，再算 10 + 7 = 17。记窍门：看到 9 缺 1，从 8 里拿出 1 凑成 10。",
-        "mistake_hint": "9 和 8 谁凑十都可以，别算出 18 或 16。",
-        "prompt_audio_key": "audio/prompt/ma_20.mp3"
+        "explanation": "2 + 5 = 7，3 + 5 = 8，4 + 6 = 10，7 + 2 = 9，所以和是 8 的算式是 3 + 5。记窍门：逐个算，看谁等于 8。",
+        "mistake_hint": "4 + 6 等于 10 超过 8 了，要和是 8 的算式。",
+        "prompt_audio_key": "audio/prompt/g1_s1_math_02_q10.mp3"
       }
     ]
   }

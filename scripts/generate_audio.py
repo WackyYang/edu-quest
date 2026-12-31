@@ -24,10 +24,12 @@ VOICE_MAP = {
 
 
 def prompt_voice(prompt_text):
-    """题干含中文用中文声音，纯英文题干（绘本理解题等）用英文声音。"""
+    """题干含中文或纯数字算式（数学题）用中文声音，纯英文题干（绘本理解题等）用英文声音。"""
     if any('\u4e00' <= ch <= '\u9fff' for ch in prompt_text):
         return VOICE_MAP["zh-CN"]
-    return VOICE_MAP["en-US"]
+    if any(ch.isalpha() for ch in prompt_text):
+        return VOICE_MAP["en-US"]
+    return VOICE_MAP["zh-CN"]
 
 
 def resolve_banks(argv):

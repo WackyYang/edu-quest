@@ -10,6 +10,7 @@ use gloo_storage::{LocalStorage, Storage};
 mod game;
 mod hanzi;
 mod mastery;
+mod math_interact;
 mod mistakes;
 mod motivation;
 mod quest;
@@ -117,6 +118,8 @@ const ENGLISH_PATH_P3_JSON: &str = include_str!("../../../assets/curriculum/engl
 /// 分级绘本 Level A（story_read 读者 + 读后理解题）。
 const ENGLISH_PATH_STORY_JSON: &str =
     include_str!("../../../assets/curriculum/english_path_story.json");
+/// 数学王国新课标学习路径新增关卡（与 12 册重写后的数学关按 path_order 合并）。
+const MATH_PATH_JSON: &str = include_str!("../../../assets/curriculum/math_path.json");
 
 fn load_all_lessons() -> Vec<Lesson> {
     let mut lessons: Vec<Lesson> = BANKS
@@ -132,6 +135,7 @@ fn load_all_lessons() -> Vec<Lesson> {
     lessons.extend(
         load_lessons_from_json(ENGLISH_PATH_STORY_JSON).expect("英语分级绘本题库 JSON 必须合法"),
     );
+    lessons.extend(load_lessons_from_json(MATH_PATH_JSON).expect("数学学习路径题库 JSON 必须合法"));
     lessons
 }
 
@@ -703,6 +707,7 @@ fn App() -> Element {
                                                 let content_note = match world_subject {
                                                     Subject::English => "拼读 · 高频词 + 12 册英语",
                                                     Subject::Chinese => "汉字森林第一学段 240 关 + 12 册语文",
+                                                    Subject::Math => "课标新路径 5 段 · 40 关 · 400 题",
                                                     _ => "12 册全部题目",
                                                 };
                                                 rsx! {
@@ -1140,6 +1145,9 @@ fn App() -> Element {
                                 word_build.read().len() == answer.len()
                             }
                             QuestionPayload::MathInput { .. } => math_choice.read().is_some(),
+                            QuestionPayload::NumberLine { .. }
+                            | QuestionPayload::MakeTen { .. } => math_choice.read().is_some(),
+                            QuestionPayload::ShapeChoice { .. } => selected_choice.read().is_some(),
                             QuestionPayload::ReadAloud { .. } => speech_transcript.read().is_some(),
                             QuestionPayload::PinyinReading { .. }
                             | QuestionPayload::StoryRead { .. } => selected_choice.read().is_some(),
@@ -1439,6 +1447,59 @@ fn App() -> Element {
                                                         }
                                                     }
                                                 }
+                                            }
+                                        },
+                                        QuestionPayload::NumberLine { min, max, step, answer, start, hint_visual, .. } => rsx! {
+                                            div { class: "space-y-4",
+                                                if let Some(visual) = hint_visual.as_ref() {
+                                                    {render_math_visual(visual)}
+                                                }
+                                                math_interact::NumberLineQuestion {
+                                                    key: "{q.id}",
+                                                    min: min,
+                                                    max: max,
+                                                    step: step,
+                                                    answer: answer,
+                                                    start: start,
+                                                    selected: *math_choice.read(),
+                                                    feedback_correct: feedback.read().as_ref().map(|f| f.is_correct),
+                                                    on_select: move |v: i32| {
+                                                        if feedback.read().is_none() {
+                                                            math_choice.set(Some(v));
+                                                        }
+                                                    },
+                                                }
+                                            }
+                                        },
+                                        QuestionPayload::MakeTen { left, right, emoji, .. } => rsx! {
+                                            math_interact::MakeTenQuestion {
+                                                key: "{q.id}",
+                                                left: left,
+                                                right: right,
+                                                emoji: emoji.clone().unwrap_or_else(|| "🍎".to_string()),
+                                                selected: *math_choice.read(),
+                                                feedback_correct: feedback.read().as_ref().map(|f| f.is_correct),
+                                                on_select: move |n: i32| {
+                                                    if feedback.read().is_none() {
+                                                        math_choice.set(Some(n));
+                                                    }
+                                                },
+                                            }
+                                        },
+                                        QuestionPayload::ShapeChoice { svg, options, correct_index, option_icons, .. } => rsx! {
+                                            math_interact::ShapeChoiceQuestion {
+                                                key: "{q.id}",
+                                                svg: svg.clone(),
+                                                options: options.clone(),
+                                                correct_index: correct_index,
+                                                option_icons: option_icons.clone(),
+                                                selected: *selected_choice.read(),
+                                                feedback_open: feedback.read().is_some(),
+                                                on_select: move |idx: usize| {
+                                                    if feedback.read().is_none() {
+                                                        selected_choice.set(Some(idx));
+                                                    }
+                                                },
                                             }
                                         },
                                         QuestionPayload::ListeningChoice { options, correct_index, option_icons, .. } => rsx! {
@@ -1896,8 +1957,13 @@ fn App() -> Element {
                                                                 .collect(),
                                                         )
                                                     }
-                                                    QuestionPayload::MathInput { .. } => {
+                                                    QuestionPayload::MathInput { .. }
+                                                    | QuestionPayload::NumberLine { .. }
+                                                    | QuestionPayload::MakeTen { .. } => {
                                                         Answer::Math(math_choice.read().unwrap_or(0))
+                                                    }
+                                                    QuestionPayload::ShapeChoice { .. } => {
+                                                        Answer::Choice(selected_choice.read().unwrap_or(0))
                                                     }
                                                     QuestionPayload::TraceWrite { .. } => Answer::Trace {
                                                         score: trace_score.read().unwrap_or(0),
