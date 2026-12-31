@@ -1750,7 +1750,7 @@
           "options": [
             "+50 米",
             "-50 米",
-            "50 米",
+            "100 米",
             "0 米"
           ],
           "correct_index": 1
@@ -2244,7 +2244,7 @@
           "correct_index": 1
         },
         "explanation": "速度 = 路程 ÷ 时间 = 900 ÷ 15 = 60（米/分）。记窍门：速度 = 路程 ÷ 时间。",
-        "mistake_hint": "900 ÷ 15 = 60 米/分，不是 900 ÷ 15 算错成 50。",
+        "mistake_hint": "900 ÷ 15 = 60 米/分，别算成 50。",
         "prompt_audio_key": "audio/prompt/g6_s2_math_02_q10.mp3"
       }
     ]
