@@ -384,10 +384,10 @@ mod tests {
                         match option_icons {
                             Some(icons) => {
                                 assert_eq!(icons.len(), options.len());
-                                if icons.iter().any(|icon| icon.chars().count() > 2) {
-                                    listen_picture += 1;
-                                } else {
+                                if icons == options {
                                     letter_cards += 1;
+                                } else {
+                                    listen_picture += 1;
                                 }
                             }
                             None => listen_word += 1,
