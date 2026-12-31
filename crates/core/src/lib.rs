@@ -2,7 +2,10 @@ pub mod engine;
 pub mod schema;
 
 pub use engine::{speech_score, Answer, LessonSession, LessonSummary, QueuedQuestion, UserProgress};
-pub use schema::{compose_pinyin, Lesson, MathVisual, Question, QuestionPayload, Subject};
+pub use schema::{
+    compose_pinyin, Lesson, MathVisual, PassageLine, Question, QuestionPayload, ReadingPassage,
+    ReadingQuestion, Subject,
+};
 
 /// 从 JSON 字符串解析课程列表
 pub fn load_lessons_from_json(json: &str) -> Result<Vec<Lesson>, serde_json::Error> {
@@ -40,6 +43,70 @@ mod tests {
         assert_eq!(compose_pinyin(Some("b"), Some("a"), Some(1)), "bā");
         assert_eq!(compose_pinyin(Some("m"), Some("a"), Some(3)), "mǎ");
         assert_eq!(compose_pinyin(Some("t"), Some("u"), Some(4)), "tù");
+    }
+
+    #[test]
+    fn pinyin_composer_handles_compound_and_nasal_finals() {
+        // 有 a 标 a
+        assert_eq!(compose_pinyin(Some("b"), Some("ang"), Some(1)), "bāng");
+        assert_eq!(compose_pinyin(Some("x"), Some("iao"), Some(3)), "xiǎo");
+        // 无 a 找 o、e
+        assert_eq!(compose_pinyin(Some("g"), Some("ou"), Some(3)), "gǒu");
+        assert_eq!(compose_pinyin(Some("m"), Some("en"), Some(2)), "mén");
+        assert_eq!(compose_pinyin(Some("q"), Some("ie"), Some(1)), "qiē");
+        assert_eq!(compose_pinyin(Some("n"), Some("üe"), Some(4)), "nüè");
+        // i u 并列标在后
+        assert_eq!(compose_pinyin(Some("l"), Some("iu"), Some(2)), "liú");
+        assert_eq!(compose_pinyin(Some("sh"), Some("ui"), Some(3)), "shuǐ");
+        // i 标调去点
+        assert_eq!(compose_pinyin(Some("l"), Some("in"), Some(2)), "lín");
+        assert_eq!(compose_pinyin(Some("x"), Some("in"), Some(1)), "xīn");
+        // 前鼻音 un / 后鼻音 ing
+        assert_eq!(compose_pinyin(Some("ch"), Some("un"), Some(1)), "chūn");
+        assert_eq!(compose_pinyin(Some("x"), Some("ing"), Some(1)), "xīng");
+        // ü 标调
+        assert_eq!(compose_pinyin(Some("n"), Some("ü"), Some(3)), "nǚ");
+        // 轻声/无调保持原样
+        assert_eq!(compose_pinyin(Some("m"), Some("a"), None), "ma");
+    }
+
+    #[test]
+    fn bundled_pinyin_reading_lesson_grades_and_keeps_passages() {
+        let raw = include_str!("../../../assets/curriculum/g5_s1.json");
+        let lessons = load_lessons_from_json(raw).unwrap();
+        let lesson = lessons
+            .iter()
+            .find(|l| l.id == "g5_s1_pinyin_01")
+            .expect("拼音岛第 17 关应为注音小故事");
+        let reading = lesson
+            .questions
+            .iter()
+            .find_map(|q| match &q.payload {
+                QuestionPayload::PinyinReading {
+                    passages, question, ..
+                } => Some((passages, question)),
+                _ => None,
+            })
+            .expect("注音小故事应包含 PinyinReading 题目");
+        assert_eq!(reading.0.len(), 2);
+        for passage in reading.0 {
+            assert_eq!(passage.lines.len(), 4);
+            for line in &passage.lines {
+                assert!(!line.hanzi.trim().is_empty());
+                assert!(!line.pinyin.trim().is_empty());
+            }
+        }
+        let target = reading.1.correct_index;
+        let mut session = LessonSession::new(Lesson {
+            questions: lesson
+                .questions
+                .iter()
+                .filter(|q| matches!(q.payload, QuestionPayload::PinyinReading { .. }))
+                .cloned()
+                .collect(),
+            ..lesson.clone()
+        });
+        assert_eq!(session.check_answer(&Answer::Choice(target)), Some(true));
     }
 
     #[test]

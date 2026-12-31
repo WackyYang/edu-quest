@@ -240,7 +240,7 @@ impl Validator {
                 ));
             }
             self.validate_explanation(q);
-            self.validate_payload(q);
+            self.validate_payload(q, audio_dir, missing_audio);
         }
     }
 
@@ -290,7 +290,34 @@ impl Validator {
         }
     }
 
-    fn validate_payload(&mut self, q: &edu_quest_core::Question) {
+    fn check_extra_audio_key(
+        &mut self,
+        qid: &str,
+        key: &str,
+        audio_dir: &Path,
+        missing_audio: &mut Vec<String>,
+    ) {
+        let key = key.trim();
+        if key.is_empty() {
+            return;
+        }
+        if !self.audio_keys.insert(key.to_string()) {
+            self.errors
+                .push(format!("重复的 audio_key: {}（题目 `{}`）", key, qid));
+        }
+        let file_part = key.strip_prefix("audio/").unwrap_or(key);
+        let audio_path = audio_dir.join(file_part);
+        if !audio_path.exists() {
+            missing_audio.push(format!("{} -> {}", qid, audio_path.display()));
+        }
+    }
+
+    fn validate_payload(
+        &mut self,
+        q: &edu_quest_core::Question,
+        audio_dir: &Path,
+        missing_audio: &mut Vec<String>,
+    ) {
         match &q.payload {
             QuestionPayload::MultipleChoice {
                 options,
@@ -441,6 +468,63 @@ impl Validator {
                     ));
                 }
             }
+            QuestionPayload::PinyinReading {
+                passages,
+                question,
+                ..
+            } => {
+                if passages.is_empty() {
+                    self.errors
+                        .push(format!("注音短文题 `{}` 至少需要一篇短文", q.id));
+                }
+                for (pi, passage) in passages.iter().enumerate() {
+                    if passage.lines.is_empty() {
+                        self.errors.push(format!(
+                            "注音短文题 `{}` 的第 {} 篇短文没有句子",
+                            q.id,
+                            pi + 1
+                        ));
+                    }
+                    if let Some(key) = passage.audio_key.as_deref() {
+                        self.check_extra_audio_key(&q.id, key, audio_dir, missing_audio);
+                    }
+                    for (li, line) in passage.lines.iter().enumerate() {
+                        if line.hanzi.trim().is_empty() || line.pinyin.trim().is_empty() {
+                            self.errors.push(format!(
+                                "注音短文题 `{}` 第 {} 篇第 {} 句缺少汉字或拼音",
+                                q.id,
+                                pi + 1,
+                                li + 1
+                            ));
+                        }
+                        if let Some(key) = line.audio_key.as_deref() {
+                            self.check_extra_audio_key(&q.id, key, audio_dir, missing_audio);
+                        }
+                    }
+                }
+                if question.prompt.trim().is_empty() {
+                    self.errors
+                        .push(format!("注音短文题 `{}` 缺少读后问题题干", q.id));
+                }
+                if question.options.len() < 2 {
+                    self.errors.push(format!(
+                        "注音短文题 `{}` 的读后问题至少需要 2 个选项",
+                        q.id
+                    ));
+                }
+                if question.correct_index >= question.options.len() {
+                    self.errors
+                        .push(format!("注音短文题 `{}` 的读后问题答案越界", q.id));
+                }
+                if has_duplicates(&question.options) {
+                    self.errors
+                        .push(format!("注音短文题 `{}` 的读后问题选项有重复", q.id));
+                }
+                if question.options.iter().any(|o| o.trim().is_empty()) {
+                    self.errors
+                        .push(format!("注音短文题 `{}` 的读后问题存在空选项", q.id));
+                }
+            }
         }
     }
 }
@@ -515,6 +599,13 @@ fn answer_texts(q: &edu_quest_core::Question) -> Vec<String> {
             texts
         }
         QuestionPayload::ReadAloud { target_text, .. } => vec![target_text.clone()],
+        QuestionPayload::PinyinReading { question, .. } => {
+            let mut texts = question.options.clone();
+            if let Some(answer) = question.options.get(question.correct_index) {
+                texts.push(answer.clone());
+            }
+            texts
+        }
     }
 }
 

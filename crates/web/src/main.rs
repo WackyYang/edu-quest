@@ -12,6 +12,7 @@ mod mastery;
 mod mistakes;
 mod motivation;
 mod quest;
+mod reading;
 mod speech;
 mod srs;
 mod tracing;
@@ -1039,6 +1040,7 @@ fn App() -> Element {
                             }
                             QuestionPayload::MathInput { .. } => math_choice.read().is_some(),
                             QuestionPayload::ReadAloud { .. } => speech_transcript.read().is_some(),
+                            QuestionPayload::PinyinReading { .. } => selected_choice.read().is_some(),
                         };
 
                         rsx! {
@@ -1334,6 +1336,20 @@ fn App() -> Element {
                                                 }
                                             }
                                         },
+                                        QuestionPayload::PinyinReading { passages, question, .. } => rsx! {
+                                            reading::PinyinReadingView {
+                                                key: "{q.id}",
+                                                passages: passages.clone(),
+                                                question: question.clone(),
+                                                selected: *selected_choice.read(),
+                                                answered: feedback.read().is_some(),
+                                                on_select: move |idx: usize| {
+                                                    if feedback.read().is_none() {
+                                                        selected_choice.set(Some(idx));
+                                                    }
+                                                },
+                                            }
+                                        },
                                         QuestionPayload::ReadAloud { target_text, min_score, .. } => {
                                             let transcript = speech_transcript.read().clone();
                                             let recognized_score = transcript
@@ -1552,7 +1568,8 @@ fn App() -> Element {
                                                 audio::stop();
                                                 let answer = match &q.payload {
                                                     QuestionPayload::MultipleChoice { .. }
-                                                    | QuestionPayload::ListeningChoice { .. } => {
+                                                    | QuestionPayload::ListeningChoice { .. }
+                                                    | QuestionPayload::PinyinReading { .. } => {
                                                         Answer::Choice(selected_choice.read().unwrap_or(0))
                                                     }
                                                     QuestionPayload::ReadAloud { .. } => Answer::ReadAloud {
