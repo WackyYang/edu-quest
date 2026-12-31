@@ -335,6 +335,7 @@ mod tests {
         let mut letter_cards = 0;
         let mut sight_flash = 0;
         let mut listen_picture = 0;
+        let mut listen_word = 0;
         for lesson in &lessons {
             for q in &lesson.questions {
                 let audio_key = q.audio_key.as_deref().unwrap_or("");
@@ -379,13 +380,17 @@ mod tests {
                         option_icons,
                         ..
                     } => {
-                        let icons = option_icons.as_ref().expect("听力题需要图卡或字母卡");
-                        assert_eq!(icons.len(), options.len());
                         assert!(*correct_index < options.len());
-                        if icons.iter().any(|icon| icon.chars().count() > 2) {
-                            listen_picture += 1;
-                        } else {
-                            letter_cards += 1;
+                        match option_icons {
+                            Some(icons) => {
+                                assert_eq!(icons.len(), options.len());
+                                if icons.iter().any(|icon| icon.chars().count() > 2) {
+                                    listen_picture += 1;
+                                } else {
+                                    letter_cards += 1;
+                                }
+                            }
+                            None => listen_word += 1,
                         }
                     }
                     QuestionPayload::MultipleChoice {
@@ -412,6 +417,7 @@ mod tests {
         assert_eq!(word_build, 24);
         assert_eq!(letter_cards, 12);
         assert_eq!(listen_picture, 12);
+        assert_eq!(listen_word, 8);
         assert_eq!(sight_flash, 16);
     }
 
