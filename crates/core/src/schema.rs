@@ -119,9 +119,15 @@ pub enum QuestionPayload {
         #[serde(default)]
         hint_emoji: Option<String>,
         initials: Vec<String>,
+        /// 三拼音节的介母候选（i / u / ü），两拼音节留空。
+        #[serde(default)]
+        medial: Option<Vec<String>>,
         finals: Vec<String>,
         tones: Vec<u8>,
         answer_initial: String,
+        /// 三拼音节的正确介母；两拼音节留空。
+        #[serde(default)]
+        answer_medial: Option<String>,
         answer_final: String,
         answer_tone: u8,
     },
@@ -230,6 +236,9 @@ pub struct Question {
     /// 描红目标字（显式字段，避免从题干猜字）。
     #[serde(default)]
     pub trace_char: Option<String>,
+    /// 拼音技能标签，如 ["pinyin:final:ang", "pinyin:tone:3"]；用于掌握度聚合与缺口审计。
+    #[serde(default)]
+    pub skill: Vec<String>,
 }
 
 fn default_lang() -> String {
@@ -254,7 +263,17 @@ pub struct Lesson {
 
 /// 合成带声调的拼音展示文本，例如 ("b", "a", 1) -> "bā"
 pub fn compose_pinyin(initial: Option<&str>, final_vowel: Option<&str>, tone: Option<u8>) -> String {
-    if initial.is_none() && final_vowel.is_none() {
+    compose_pinyin_with_medial(initial, None, final_vowel, tone)
+}
+
+/// 合成带介母的拼音展示文本，例如 ("h", Some("u"), "a", 1) -> "huā"
+pub fn compose_pinyin_with_medial(
+    initial: Option<&str>,
+    medial: Option<&str>,
+    final_vowel: Option<&str>,
+    tone: Option<u8>,
+) -> String {
+    if initial.is_none() && medial.is_none() && final_vowel.is_none() {
         return "___".to_string();
     }
     let marked = match (final_vowel, tone) {
@@ -262,7 +281,12 @@ pub fn compose_pinyin(initial: Option<&str>, final_vowel: Option<&str>, tone: Op
         (Some(f), _) => f.to_string(),
         (None, _) => "_".to_string(),
     };
-    format!("{}{}", initial.unwrap_or("_"), marked)
+    format!(
+        "{}{}{}",
+        initial.unwrap_or("_"),
+        medial.unwrap_or(""),
+        marked
+    )
 }
 
 fn tone_char(base: char, tone: u8) -> Option<char> {

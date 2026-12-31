@@ -245,7 +245,35 @@ impl Validator {
                 ));
             }
             self.validate_explanation(q);
+            self.validate_skill(lesson, q);
             self.validate_payload(q, audio_dir, missing_audio);
+        }
+    }
+
+    fn validate_skill(&mut self, lesson: &Lesson, q: &edu_quest_core::Question) {
+        if lesson.subject == edu_quest_core::Subject::Pinyin && q.skill.is_empty() {
+            self.errors.push(format!(
+                "拼音题 `{}` 缺少 skill 技能标签（如 pinyin:final:ang）",
+                q.id
+            ));
+        }
+        let mut seen = HashSet::new();
+        for tag in &q.skill {
+            if !seen.insert(tag.as_str()) {
+                self.errors
+                    .push(format!("题目 `{}` 的 skill 标签 `{}` 重复", q.id, tag));
+            }
+            if tag.trim().is_empty() || !tag.starts_with("pinyin:") {
+                self.errors.push(format!(
+                    "题目 `{}` 的 skill 标签 `{}` 应以 pinyin: 开头",
+                    q.id, tag
+                ));
+                continue;
+            }
+            if !skill_tag_is_valid(tag) {
+                self.errors
+                    .push(format!("题目 `{}` 的 skill 标签 `{}` 不在词表内", q.id, tag));
+            }
         }
     }
 
@@ -380,9 +408,11 @@ impl Validator {
             QuestionPayload::PinyinBuild {
                 target_syllable,
                 initials,
+                medial,
                 finals,
                 tones,
                 answer_initial,
+                answer_medial,
                 answer_final,
                 answer_tone,
                 ..
@@ -405,6 +435,33 @@ impl Validator {
                 {
                     self.errors
                         .push(format!("题目 `{}` 的拼音答案不在候选项中", q.id));
+                }
+                match (medial, answer_medial) {
+                    (Some(options), Some(answer)) => {
+                        if options.is_empty() {
+                            self.errors
+                                .push(format!("题目 `{}` 的介母候选项为空", q.id));
+                        }
+                        if has_duplicates(options) {
+                            self.errors
+                                .push(format!("题目 `{}` 的介母候选项有重复", q.id));
+                        }
+                        if !options.contains(answer) {
+                            self.errors.push(format!(
+                                "题目 `{}` 的介母答案 `{}` 不在候选项中",
+                                q.id, answer
+                            ));
+                        }
+                    }
+                    (None, None) => {}
+                    (Some(_), None) => self.errors.push(format!(
+                        "题目 `{}` 设置了三拼介母候选项但缺少 answer_medial",
+                        q.id
+                    )),
+                    (None, Some(_)) => self.errors.push(format!(
+                        "题目 `{}` 设置了 answer_medial 但缺少 medial 候选项",
+                        q.id
+                    )),
                 }
             }
             QuestionPayload::WordOrder {
@@ -656,6 +713,45 @@ impl Validator {
                 }
             }
         }
+    }
+}
+
+const PINYIN_INITIALS: [&str; 23] = [
+    "b", "p", "m", "f", "d", "t", "n", "l", "g", "k", "h", "j", "q", "x", "zh", "ch", "sh",
+    "r", "z", "c", "s", "y", "w",
+];
+
+const PINYIN_FINALS: [&str; 24] = [
+    "a", "o", "e", "i", "u", "ü", "ai", "ei", "ui", "ao", "ou", "iu", "ie", "üe", "er", "an",
+    "en", "in", "un", "ün", "ang", "eng", "ing", "ong",
+];
+
+const PINYIN_WHOLES: [&str; 16] = [
+    "zhi", "chi", "shi", "ri", "zi", "ci", "si", "yi", "wu", "yu", "ye", "yue", "yuan", "yin",
+    "yun", "ying",
+];
+
+fn skill_tag_is_valid(tag: &str) -> bool {
+    if matches!(
+        tag,
+        "pinyin:decode" | "pinyin:build" | "pinyin:listen" | "pinyin:read" | "pinyin:classify"
+    ) {
+        return true;
+    }
+    let parts: Vec<&str> = tag.split(':').collect();
+    if parts.len() != 3 {
+        return false;
+    }
+    match parts[1] {
+        "initial" => PINYIN_INITIALS.contains(&parts[2]),
+        "final" => PINYIN_FINALS.contains(&parts[2]),
+        "whole" => PINYIN_WHOLES.contains(&parts[2]),
+        "tone" => matches!(parts[2], "0" | "1" | "2" | "3" | "4"),
+        "rule" => !parts[2].is_empty()
+            && parts[2]
+                .chars()
+                .all(|c| c.is_ascii_lowercase() || c.is_ascii_digit() || c == '-'),
+        _ => false,
     }
 }
 
@@ -1154,6 +1250,7 @@ mod tests {
             mistake_hint: None,
             hanzi: None,
             trace_char: None,
+            skill: Vec::new(),
         }
     }
 
@@ -1280,6 +1377,32 @@ mod tests {
     #[test]
     fn accepts_valid_pinyin_and_word_order() {
         let mut validator = Validator::new();
+        let mut sample_q1 = sample_question(
+            "q1",
+            QuestionPayload::PinyinBuild {
+                        prompt: "p".to_string(),
+                        target_syllable: "mā".to_string(),
+                        hint_emoji: None,
+                        initials: vec!["m".into(), "b".into()],
+                        medial: None,
+                        finals: vec!["a".into(), "o".into()],
+                        tones: vec![1, 2],
+                        answer_initial: "m".into(),
+                        answer_medial: None,
+                        answer_final: "a".into(),
+                        answer_tone: 1,
+                    },
+        );
+        sample_q1.skill = vec!["pinyin:build".into()];
+        let mut sample_q2 = sample_question(
+            "q2",
+            QuestionPayload::WordOrder {
+                prompt: "p".to_string(),
+                tokens: vec!["a".into(), "b".into()],
+                correct_order: vec![1, 0],
+            },
+        );
+        sample_q2.skill = vec!["pinyin:build".into()];
         let lesson = Lesson {
             id: "g1_s1_math_01".to_string(),
             subject: Subject::Pinyin,
@@ -1288,30 +1411,7 @@ mod tests {
             title: "测试".to_string(),
             subtitle: "测试".to_string(),
             xp: 25,
-            questions: vec![
-                sample_question(
-                    "q1",
-                    QuestionPayload::PinyinBuild {
-                        prompt: "p".to_string(),
-                        target_syllable: "mā".to_string(),
-                        hint_emoji: None,
-                        initials: vec!["m".into(), "b".into()],
-                        finals: vec!["a".into(), "o".into()],
-                        tones: vec![1, 2],
-                        answer_initial: "m".into(),
-                        answer_final: "a".into(),
-                        answer_tone: 1,
-                    },
-                ),
-                sample_question(
-                    "q2",
-                    QuestionPayload::WordOrder {
-                        prompt: "p".to_string(),
-                        tokens: vec!["a".into(), "b".into()],
-                        correct_order: vec![1, 0],
-                    },
-                ),
-            ],
+            questions: vec![sample_q1, sample_q2],
         };
         let mut missing = Vec::new();
         validator.validate_lesson(

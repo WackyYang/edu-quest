@@ -3,7 +3,7 @@ pub mod schema;
 
 pub use engine::{speech_score, Answer, LessonSession, LessonSummary, QueuedQuestion, UserProgress};
 pub use schema::{
-    compose_pinyin, Lesson, MathVisual, PassageLine, Question, QuestionPayload, ReadingPassage,
+    compose_pinyin, compose_pinyin_with_medial, Lesson, MathVisual, PassageLine, Question, QuestionPayload, ReadingPassage,
     ReadingQuestion, StoryPage, Subject,
 };
 
@@ -29,6 +29,7 @@ mod tests {
         // 故意答错第 1 题，应回到队列末尾
         let wrong = Answer::Pinyin {
             initial: "p".into(),
+            medial: None,
             final_vowel: "a".into(),
             tone: 2,
         };
@@ -68,6 +69,15 @@ mod tests {
         assert_eq!(compose_pinyin(Some("n"), Some("ü"), Some(3)), "nǚ");
         // 轻声/无调保持原样
         assert_eq!(compose_pinyin(Some("m"), Some("a"), None), "ma");
+        // 三拼：介母插在声母和韵母之间
+        assert_eq!(
+            compose_pinyin_with_medial(Some("h"), Some("u"), Some("a"), Some(1)),
+            "huā"
+        );
+        assert_eq!(
+            compose_pinyin_with_medial(Some("q"), Some("i"), Some("ao"), Some(2)),
+            "qiáo"
+        );
     }
 
     #[test]
@@ -454,6 +464,7 @@ mod tests {
                 mistake_hint: None,
                 hanzi: None,
                 trace_char: None,
+                skill: Vec::new(),
             }],
         };
         let mut session = LessonSession::new(lesson);

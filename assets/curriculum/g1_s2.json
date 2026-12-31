@@ -4,335 +4,299 @@
     "subject": "pinyin",
     "grade": 1,
     "semester": 2,
-    "title": "复韵母与鼻韵母",
-    "subtitle": "前鼻韵母 an en in un 与后鼻韵母 ang eng ing ong",
+    "title": "S1 四声与轻声 · 听音辨调",
+    "subtitle": "纯音节听辨一、二、三、四声和轻声",
     "xp": 25,
     "questions": [
       {
-        "id": "g1s2_py_01",
+        "id": "g1_s2_pinyin_01_q01",
         "node_id": "g1_s2_pinyin_01",
-        "speak_text": "门，大门的门",
+        "speak_text": "妈",
         "speak_lang": "zh-CN",
-        "phonetic": "读音提示：m + én → mén（二声上扬）",
-        "audio_key": "audio/g1s2_py_01.mp3",
-        "payload": {
-          "kind": "pinyin_build",
-          "prompt": "拼一拼 “门” 的拼音",
-          "target_syllable": "mén",
-          "hint_emoji": "🚪",
-          "initials": [
-            "m",
-            "f",
-            "n",
-            "b"
-          ],
-          "finals": [
-            "en",
-            "an",
-            "in",
-            "un"
-          ],
-          "tones": [
-            1,
-            2,
-            3,
-            4
-          ],
-          "answer_initial": "m",
-          "answer_final": "en",
-          "answer_tone": 2
-        },
-        "explanation": "“门”读二声 mén，声音往上扬。声母是 m，韵母是前鼻音 en，声调标在 e 上。记口诀：二声上扬像爬坡。",
-        "mistake_hint": "前鼻音 en 舌尖要顶住上牙龈，别读成后鼻音 eng。",
-        "audio_only": false,
-        "hint_after_answer": true,
-        "play_after_answer": true,
-        "prompt_audio_key": "audio/prompt/g1s2_py_01.mp3"
-      },
-      {
-        "id": "g1s2_py_02",
-        "node_id": "g1_s2_pinyin_01",
-        "speak_text": "风，大风的风",
-        "speak_lang": "zh-CN",
-        "phonetic": "读音提示：fēng（后鼻音 eng）",
-        "audio_key": "audio/g1s2_py_02.mp3",
-        "payload": {
-          "kind": "multiple_choice",
-          "prompt": "下面哪个拼音是 “风”？",
-          "hint_emoji": "🌬️",
-          "options": [
-            "fēn",
-            "fēng",
-            "fōng",
-            "fén"
-          ],
-          "correct_index": 1
-        },
-        "explanation": "“风”读后鼻音 fēng，韵母是 eng，要经过鼻子发音。fēn 是“分”，韵母是前鼻音 en。记窍门：风从鼻子出，后鼻音 eng。",
-        "mistake_hint": "常见错误是读成 fēn，把“风”和“分”混在一起。",
-        "audio_only": false,
-        "hint_after_answer": true,
-        "play_after_answer": true,
-        "prompt_audio_key": "audio/prompt/g1s2_py_02.mp3"
-      },
-      {
-        "id": "g1s2_py_03",
-        "node_id": "g1_s2_pinyin_01",
-        "speak_text": "林，树林的林",
-        "speak_lang": "zh-CN",
-        "phonetic": "读音提示：l + ín → lín（前鼻音 in）",
-        "audio_key": "audio/g1s2_py_03.mp3",
-        "payload": {
-          "kind": "pinyin_build",
-          "prompt": "拼一拼 “林” 的拼音",
-          "target_syllable": "lín",
-          "hint_emoji": "🌳",
-          "initials": [
-            "l",
-            "n",
-            "m",
-            "h"
-          ],
-          "finals": [
-            "in",
-            "ing",
-            "en",
-            "an"
-          ],
-          "tones": [
-            1,
-            2,
-            3,
-            4
-          ],
-          "answer_initial": "l",
-          "answer_final": "in",
-          "answer_tone": 2
-        },
-        "explanation": "“林”读二声 lín：声母是 l，韵母是前鼻音 in，声音往上扬。两棵树并排就是“林”。记口诀：前鼻音 in 舌尖抵住上牙龈。",
-        "mistake_hint": "别把 lín 读成后鼻音 líng，那是“铃”的音。",
-        "audio_only": false,
-        "hint_after_answer": true,
-        "play_after_answer": true,
-        "prompt_audio_key": "audio/prompt/g1s2_py_03.mp3"
-      },
-      {
-        "id": "g1s2_py_04",
-        "node_id": "g1_s2_pinyin_01",
-        "speak_text": "星，星星的星",
-        "speak_lang": "zh-CN",
-        "phonetic": "读音提示：xīng（后鼻音 ing）",
-        "audio_key": "audio/g1s2_py_04.mp3",
-        "payload": {
-          "kind": "multiple_choice",
-          "prompt": "“星”的正确拼音是哪一个？",
-          "hint_emoji": "⭐",
-          "options": [
-            "xīn",
-            "xīng",
-            "shīng",
-            "xīg"
-          ],
-          "correct_index": 1
-        },
-        "explanation": "“星”读后鼻音 xīng，韵母是 ing。xīn 是“新”，韵母是前鼻音 in；xīg 少了 n，不是正确的拼音。记窍门：星星在天上亮晶晶，后鼻音 ing。",
-        "mistake_hint": "xīn 和 xīng 极易混，“星”要带上后鼻音 g。",
-        "audio_only": false,
-        "hint_after_answer": true,
-        "play_after_answer": true,
-        "prompt_audio_key": "audio/prompt/g1s2_py_04.mp3"
-      },
-      {
-        "id": "g1s2_py_05",
-        "node_id": "g1_s2_pinyin_01",
-        "speak_text": "四，数字四",
-        "speak_lang": "zh-CN",
-        "phonetic": "读音提示：sì（平舌音整体认读）",
-        "audio_key": "audio/g1s2_py_05.mp3",
-        "payload": {
-          "kind": "multiple_choice",
-          "prompt": "下面哪个是整体认读音节？",
-          "hint_emoji": "4️⃣",
-          "options": [
-            "ba",
-            "si",
-            "ma",
-            "ge"
-          ],
-          "correct_index": 1
-        },
-        "explanation": "si 是整体认读音节，要一口读出来，不能拆开拼。ba、ma、ge 都是要拼的两拼音节。记窍门：zi、ci、si 这一组都是整体认读。",
-        "mistake_hint": "很多同学看到 si 会去拼 s-i，整体认读音节直接读。",
-        "audio_only": false,
-        "hint_after_answer": true,
-        "play_after_answer": true,
-        "prompt_audio_key": "audio/prompt/g1s2_py_05.mp3"
-      },
-      {
-        "id": "g1s2_py_06",
-        "node_id": "g1_s2_pinyin_01",
-        "speak_text": "春，春天的春",
-        "speak_lang": "zh-CN",
-        "phonetic": "读音提示：ch + ūn → chūn（一声）",
-        "audio_key": "audio/g1s2_py_06.mp3",
-        "payload": {
-          "kind": "pinyin_build",
-          "prompt": "拼一拼 “春” 的拼音",
-          "target_syllable": "chūn",
-          "hint_emoji": "🌸",
-          "initials": [
-            "ch",
-            "c",
-            "zh",
-            "sh"
-          ],
-          "finals": [
-            "un",
-            "en",
-            "in",
-            "an"
-          ],
-          "tones": [
-            1,
-            2,
-            3,
-            4
-          ],
-          "answer_initial": "ch",
-          "answer_final": "un",
-          "answer_tone": 1
-        },
-        "explanation": "“春”读一声 chūn：声母是翘舌音 ch，韵母是 un，声调平平地标在 u 上。记窍门：春天到来，chūn 的一声要读平。",
-        "mistake_hint": "ch 是翘舌音，别读成平舌的 cūn；也别把声调标到别处。",
-        "audio_only": false,
-        "hint_after_answer": true,
-        "play_after_answer": true,
-        "prompt_audio_key": "audio/prompt/g1s2_py_06.mp3"
-      },
-      {
-        "id": "g1s2_py_13",
-        "node_id": "g1_s2_pinyin_01",
-        "speak_text": "门，大门的门",
-        "speak_lang": "zh-CN",
-        "phonetic": "听力提示：mén（门，前鼻韵母 en）",
-        "audio_key": "audio/g1s2_py_13.mp3",
+        "phonetic": "mā（一声，平又长）",
         "audio_only": true,
         "hint_after_answer": true,
         "play_after_answer": true,
         "payload": {
           "kind": "listening_choice",
-          "prompt": "听一听，选出你听到的音节。",
-          "hint_emoji": "🎧",
+          "prompt": "听一听，选出你听到的声调。",
           "options": [
-            "mén",
-            "mēn",
-            "mín",
-            "máng"
+            "mā",
+            "má",
+            "mǎ",
+            "mà"
           ],
           "correct_index": 0
         },
-        "explanation": "听到的是 mén（门），声母 m，韵母是前鼻音 en，二声往上扬。mēn 是一声，mín 韵母不同。记窍门：门字读二声，尾音在鼻尖。",
-        "mistake_hint": "前鼻音 en 要收住舌尖，别听成后鼻音 méng。"
+        "explanation": "听到的“妈”读mā，是第一声，第一声，平又长；在韵母 a 上标出对应的声调符号，就得到 mā。",
+        "mistake_hint": "注意听声音的走向：一声平平、二声上扬、三声拐弯、四声下降。",
+        "skill": [
+          "pinyin:tone:1",
+          "pinyin:final:i",
+          "pinyin:listen"
+        ],
+        "audio_key": "audio/g1_s2_pinyin_01_q01.mp3"
       },
       {
-        "id": "g1s2_py_14",
+        "id": "g1_s2_pinyin_01_q02",
         "node_id": "g1_s2_pinyin_01",
-        "speak_text": "春天",
+        "speak_text": "麻",
         "speak_lang": "zh-CN",
-        "phonetic": "跟读提示：春天 chūn tiān（前鼻韵母 en）",
-        "audio_key": "audio/g1s2_py_14.mp3",
-        "audio_only": false,
+        "phonetic": "má（二声，往上扬）",
+        "audio_only": true,
         "hint_after_answer": true,
         "play_after_answer": true,
         "payload": {
-          "kind": "read_aloud",
-          "prompt": "跟读这个词语：春天（chūn tiān）。",
-          "target_text": "春天",
-          "min_score": 60
+          "kind": "listening_choice",
+          "prompt": "听一听，选出你听到的声调。",
+          "options": [
+            "mā",
+            "má",
+            "mǎ",
+            "mà"
+          ],
+          "correct_index": 1
         },
-        "explanation": "跟读“春天”读 chūn tiān：chūn 是翘舌音 ch 加 un，一声平平；tiān 是三拼音节 t-i-ān，一声。记窍门：春天来了，chūn 要读得又平又清楚。",
-        "mistake_hint": "chūn 易读成平舌的 cūn，翘舌要记得舌尖上卷。",
-        "prompt_audio_key": "audio/prompt/g1s2_py_14.mp3"
+        "explanation": "听到的“麻”读má，是第二声，第二声，往上扬；在韵母 a 上标出对应的声调符号，就得到 má。",
+        "mistake_hint": "注意听声音的走向：一声平平、二声上扬、三声拐弯、四声下降。",
+        "skill": [
+          "pinyin:tone:2",
+          "pinyin:final:i",
+          "pinyin:listen"
+        ],
+        "audio_key": "audio/g1_s2_pinyin_01_q02.mp3"
       },
       {
-        "id": "g1s2_py_17",
+        "id": "g1_s2_pinyin_01_q03",
         "node_id": "g1_s2_pinyin_01",
-        "speak_text": "心，爱心的心",
+        "speak_text": "马",
         "speak_lang": "zh-CN",
-        "phonetic": "读音提示：声母 x，前鼻韵母 in，一声",
-        "audio_key": "audio/g1s2_py_17.mp3",
-        "audio_only": false,
+        "phonetic": "mǎ（三声，先降后升）",
+        "audio_only": true,
         "hint_after_answer": true,
         "play_after_answer": true,
         "payload": {
-          "kind": "pinyin_build",
-          "prompt": "拼一拼 “心” 的拼音",
-          "target_syllable": "xīn",
-          "initials": [
-            "x",
-            "sh",
-            "s",
-            "q"
+          "kind": "listening_choice",
+          "prompt": "听一听，选出你听到的声调。",
+          "options": [
+            "mā",
+            "má",
+            "mǎ",
+            "mà"
           ],
-          "finals": [
-            "in",
-            "ing",
-            "en",
-            "an"
-          ],
-          "tones": [
-            1,
-            2,
-            3,
-            4
-          ],
-          "answer_initial": "x",
-          "answer_final": "in",
-          "answer_tone": 1
+          "correct_index": 2
         },
-        "explanation": "“心”读一声 xīn：声母是 x，韵母是前鼻音 in，声调横线标在 i 上。记窍门：心在胸口，读音短促，前鼻音收在舌尖。",
-        "mistake_hint": "xīn 不要读成 xīng，“心”是前鼻音，没有后鼻音 g。",
-        "prompt_audio_key": "audio/prompt/g1s2_py_17.mp3"
+        "explanation": "听到的“马”读mǎ，是第三声，第三声，先降后升；在韵母 a 上标出对应的声调符号，就得到 mǎ。",
+        "mistake_hint": "注意听声音的走向：一声平平、二声上扬、三声拐弯、四声下降。",
+        "skill": [
+          "pinyin:tone:3",
+          "pinyin:final:i",
+          "pinyin:listen"
+        ],
+        "audio_key": "audio/g1_s2_pinyin_01_q03.mp3"
       },
       {
-        "id": "g1s2_py_18",
+        "id": "g1_s2_pinyin_01_q04",
         "node_id": "g1_s2_pinyin_01",
-        "speak_text": "帮，帮忙的帮",
+        "speak_text": "骂",
         "speak_lang": "zh-CN",
-        "phonetic": "读音提示：声母 b，后鼻韵母 ang，一声",
-        "audio_key": "audio/g1s2_py_18.mp3",
-        "audio_only": false,
+        "phonetic": "mà（四声，往下落）",
+        "audio_only": true,
         "hint_after_answer": true,
         "play_after_answer": true,
         "payload": {
-          "kind": "pinyin_build",
-          "prompt": "拼一拼 “帮” 的拼音",
-          "target_syllable": "bāng",
-          "initials": [
-            "b",
-            "p",
-            "m",
-            "f"
+          "kind": "listening_choice",
+          "prompt": "听一听，选出你听到的声调。",
+          "options": [
+            "mā",
+            "má",
+            "mǎ",
+            "mà"
           ],
-          "finals": [
-            "ang",
-            "an",
-            "eng",
-            "ing"
-          ],
-          "tones": [
-            1,
-            2,
-            3,
-            4
-          ],
-          "answer_initial": "b",
-          "answer_final": "ang",
-          "answer_tone": 1
+          "correct_index": 3
         },
-        "explanation": "“帮”读一声 bāng：声母是 b，韵母是后鼻音 ang，声调标在 a 上。记窍门：后鼻音 ang 嘴巴张大，声音从鼻子出来。",
-        "mistake_hint": "别把 bāng 读成前鼻音 bān，后鼻音要带 ang。",
-        "prompt_audio_key": "audio/prompt/g1s2_py_18.mp3"
+        "explanation": "听到的“骂”读mà，是第四声，第四声，往下落；在韵母 a 上标出对应的声调符号，就得到 mà。",
+        "mistake_hint": "注意听声音的走向：一声平平、二声上扬、三声拐弯、四声下降。",
+        "skill": [
+          "pinyin:tone:4",
+          "pinyin:final:i",
+          "pinyin:listen"
+        ],
+        "audio_key": "audio/g1_s2_pinyin_01_q04.mp3"
+      },
+      {
+        "id": "g1_s2_pinyin_01_q05",
+        "node_id": "g1_s2_pinyin_01",
+        "speak_text": "八",
+        "speak_lang": "zh-CN",
+        "phonetic": "bā（一声，平又长）",
+        "audio_only": true,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "payload": {
+          "kind": "listening_choice",
+          "prompt": "听一听，选出你听到的声调。",
+          "options": [
+            "bā",
+            "bá",
+            "bǎ",
+            "bà"
+          ],
+          "correct_index": 0
+        },
+        "explanation": "听到的“八”读bā，是第一声，第一声，平又长；在韵母 a 上标出对应的声调符号，就得到 bā。",
+        "mistake_hint": "注意听声音的走向：一声平平、二声上扬、三声拐弯、四声下降。",
+        "skill": [
+          "pinyin:tone:1",
+          "pinyin:final:i",
+          "pinyin:listen"
+        ],
+        "audio_key": "audio/g1_s2_pinyin_01_q05.mp3"
+      },
+      {
+        "id": "g1_s2_pinyin_01_q06",
+        "node_id": "g1_s2_pinyin_01",
+        "speak_text": "拔",
+        "speak_lang": "zh-CN",
+        "phonetic": "bá（二声，往上扬）",
+        "audio_only": true,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "payload": {
+          "kind": "listening_choice",
+          "prompt": "听一听，选出你听到的声调。",
+          "options": [
+            "bā",
+            "bá",
+            "bǎ",
+            "bà"
+          ],
+          "correct_index": 1
+        },
+        "explanation": "听到的“拔”读bá，是第二声，第二声，往上扬；在韵母 a 上标出对应的声调符号，就得到 bá。",
+        "mistake_hint": "注意听声音的走向：一声平平、二声上扬、三声拐弯、四声下降。",
+        "skill": [
+          "pinyin:tone:2",
+          "pinyin:final:i",
+          "pinyin:listen"
+        ],
+        "audio_key": "audio/g1_s2_pinyin_01_q06.mp3"
+      },
+      {
+        "id": "g1_s2_pinyin_01_q07",
+        "node_id": "g1_s2_pinyin_01",
+        "speak_text": "把",
+        "speak_lang": "zh-CN",
+        "phonetic": "bǎ（三声，先降后升）",
+        "audio_only": true,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "payload": {
+          "kind": "listening_choice",
+          "prompt": "听一听，选出你听到的声调。",
+          "options": [
+            "bā",
+            "bá",
+            "bǎ",
+            "bà"
+          ],
+          "correct_index": 2
+        },
+        "explanation": "听到的“把”读bǎ，是第三声，第三声，先降后升；在韵母 a 上标出对应的声调符号，就得到 bǎ。",
+        "mistake_hint": "注意听声音的走向：一声平平、二声上扬、三声拐弯、四声下降。",
+        "skill": [
+          "pinyin:tone:3",
+          "pinyin:final:i",
+          "pinyin:listen"
+        ],
+        "audio_key": "audio/g1_s2_pinyin_01_q07.mp3"
+      },
+      {
+        "id": "g1_s2_pinyin_01_q08",
+        "node_id": "g1_s2_pinyin_01",
+        "speak_text": "爸",
+        "speak_lang": "zh-CN",
+        "phonetic": "bà（四声，往下落）",
+        "audio_only": true,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "payload": {
+          "kind": "listening_choice",
+          "prompt": "听一听，选出你听到的声调。",
+          "options": [
+            "bā",
+            "bá",
+            "bǎ",
+            "bà"
+          ],
+          "correct_index": 3
+        },
+        "explanation": "听到的“爸”读bà，是第四声，第四声，往下落；在韵母 a 上标出对应的声调符号，就得到 bà。",
+        "mistake_hint": "注意听声音的走向：一声平平、二声上扬、三声拐弯、四声下降。",
+        "skill": [
+          "pinyin:tone:4",
+          "pinyin:final:i",
+          "pinyin:listen"
+        ],
+        "audio_key": "audio/g1_s2_pinyin_01_q08.mp3"
+      },
+      {
+        "id": "g1_s2_pinyin_01_q09",
+        "node_id": "g1_s2_pinyin_01",
+        "speak_text": "吗",
+        "speak_lang": "zh-CN",
+        "phonetic": "ma（轻声，又轻又短）",
+        "audio_only": true,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "payload": {
+          "kind": "listening_choice",
+          "prompt": "听一听，这个音节读得又轻又短，选出声调。",
+          "options": [
+            "mā",
+            "má",
+            "mǎ",
+            "ma"
+          ],
+          "correct_index": 3
+        },
+        "explanation": "“吗”在句尾常读轻声，读起来又轻又短，没有明显的高低变化，所以我们把它标成不带调号的 ma。",
+        "mistake_hint": "轻声不标声调，听起来轻轻的，别当成第一声。",
+        "skill": [
+          "pinyin:tone:0",
+          "pinyin:final:a",
+          "pinyin:listen"
+        ],
+        "audio_key": "audio/g1_s2_pinyin_01_q09.mp3"
+      },
+      {
+        "id": "g1_s2_pinyin_01_q10",
+        "node_id": "g1_s2_pinyin_01",
+        "speak_text": "的",
+        "speak_lang": "zh-CN",
+        "phonetic": "de（轻声，又轻又短）",
+        "audio_only": true,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "payload": {
+          "kind": "listening_choice",
+          "prompt": "听一听，这个音节读得又轻又短，选出声调。",
+          "options": [
+            "dē",
+            "dé",
+            "dě",
+            "de"
+          ],
+          "correct_index": 3
+        },
+        "explanation": "助词“的”经常读轻声，声音轻轻的、短短的，不需要标声调，所以选 de。 记住声母、韵母和声调，自己拼一拼、读一读，就能记得更牢。",
+        "mistake_hint": "“的”一般读轻声，不要读成第二声 dé。",
+        "skill": [
+          "pinyin:tone:0",
+          "pinyin:final:e",
+          "pinyin:listen"
+        ],
+        "audio_key": "audio/g1_s2_pinyin_01_q10.mp3"
       }
     ]
   },
@@ -341,260 +305,297 @@
     "subject": "pinyin",
     "grade": 1,
     "semester": 2,
-    "title": "三拼音节与查字典",
-    "subtitle": "三拼音节、标调规则与音序查字法",
+    "title": "S1 四声与标调② · 标调位置和 i 去点",
+    "subtitle": "标调位置口诀、i 去点、iu/ui 标后",
     "xp": 25,
     "questions": [
       {
-        "id": "g1s2_py_07",
+        "id": "g1_s2_pinyin_02_q01",
         "node_id": "g1_s2_pinyin_02",
-        "speak_text": "花，花朵的花",
+        "speak_text": "包",
         "speak_lang": "zh-CN",
-        "phonetic": "读音提示：huā = h + u + ā",
-        "audio_key": "audio/g1s2_py_07.mp3",
+        "phonetic": "标调口诀：有 a 不放过",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": true,
         "payload": {
           "kind": "multiple_choice",
-          "prompt": "“花 (huā)” 是三拼音节，它的声母是哪一个？",
-          "hint_emoji": "🌺",
+          "prompt": "「bāo」的声调应该标在哪个字母上？",
           "options": [
-            "f",
-            "h",
+            "a",
+            "o",
+            "b",
+            "都不标"
+          ],
+          "correct_index": 0
+        },
+        "explanation": "韵母 bao 里有 a，按照标调规则“有 a 不放过”，声调要标在 a 上面，写成 bāo。",
+        "mistake_hint": "看到 a 就直接标在 a 上，别标到 o 上。",
+        "skill": [
+          "pinyin:rule:mark-a",
+          "pinyin:final:ao"
+        ],
+        "audio_key": "audio/g1_s2_pinyin_02_q01.mp3",
+        "prompt_audio_key": "audio/prompt/g1_s2_pinyin_02_q01.mp3"
+      },
+      {
+        "id": "g1_s2_pinyin_02_q02",
+        "node_id": "g1_s2_pinyin_02",
+        "speak_text": "花",
+        "speak_lang": "zh-CN",
+        "phonetic": "有 a 标 a：huā",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "「huā」的声调标在哪个字母上？",
+          "options": [
+            "a",
             "u",
-            "a"
-          ],
-          "correct_index": 1
-        },
-        "explanation": "“花”读 huā，是三拼音节，由声母 h、介母 u、韵母 a 组成。声母在最前面，所以是 h。记窍门：三拼音节声母、介母、韵母排队站。",
-        "mistake_hint": "容易把介母 u 当声母，声母是开头的 h。",
-        "audio_only": false,
-        "hint_after_answer": true,
-        "play_after_answer": true,
-        "prompt_audio_key": "audio/prompt/g1s2_py_07.mp3"
-      },
-      {
-        "id": "g1s2_py_08",
-        "node_id": "g1_s2_pinyin_02",
-        "speak_text": "家，家里",
-        "speak_lang": "zh-CN",
-        "phonetic": "读音提示：jiā = j + i + ā",
-        "audio_key": "audio/g1s2_py_08.mp3",
-        "payload": {
-          "kind": "multiple_choice",
-          "prompt": "“家”的正确拼音是哪一个？",
-          "hint_emoji": "🏠",
-          "options": [
-            "jā",
-            "jiā",
-            "jīa",
-            "jiá"
-          ],
-          "correct_index": 1
-        },
-        "explanation": "“家”读 jiā，是 j-i-ā 组成的三拼音节，声调标在 a 上。jā 少了介母 i，jīa 位置写错了。记窍门：介母 i 站在声母和韵母中间。",
-        "mistake_hint": "别漏掉中间的 i，写成 jā 就不对了。",
-        "audio_only": false,
-        "hint_after_answer": true,
-        "play_after_answer": true,
-        "prompt_audio_key": "audio/prompt/g1s2_py_08.mp3"
-      },
-      {
-        "id": "g1s2_py_09",
-        "node_id": "g1_s2_pinyin_02",
-        "speak_text": "水，喝水的水",
-        "speak_lang": "zh-CN",
-        "phonetic": "读音提示：shuǐ（标调标在 i 上）",
-        "audio_key": "audio/g1s2_py_09.mp3",
-        "payload": {
-          "kind": "multiple_choice",
-          "prompt": "“水”的正确读音是哪一个？",
-          "hint_emoji": "💧",
-          "options": [
-            "shuǐ",
-            "suǐ",
-            "shǔi",
-            "shuí"
+            "h",
+            "都不标"
           ],
           "correct_index": 0
         },
-        "explanation": "“水”读 shuǐ，声母是翘舌音 sh。i 和 u 并列时，声调标在后面的字母 i 上，所以写作 shuǐ。记口诀：i、u 并列标在后。",
-        "mistake_hint": "常见错误是写成 shǔi，把声调标到了 u 上。",
+        "explanation": "huā 的韵母是 ua，里面有一个 a，标调时先找 a，声调就标在 a 上，写成 huā。",
+        "mistake_hint": "介母 u 不标调，有 a 一定让 a 戴帽子。",
+        "skill": [
+          "pinyin:rule:mark-a",
+          "pinyin:final:a"
+        ],
+        "audio_key": "audio/g1_s2_pinyin_02_q02.mp3",
+        "prompt_audio_key": "audio/prompt/g1_s2_pinyin_02_q02.mp3"
+      },
+      {
+        "id": "g1_s2_pinyin_02_q03",
+        "node_id": "g1_s2_pinyin_02",
+        "speak_text": "多",
+        "speak_lang": "zh-CN",
+        "phonetic": "无 a 找 o：duō",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": true,
-        "prompt_audio_key": "audio/prompt/g1s2_py_09.mp3"
-      },
-      {
-        "id": "g1s2_py_10",
-        "node_id": "g1_s2_pinyin_02",
-        "speak_text": "查字典",
-        "speak_lang": "zh-CN",
-        "phonetic": "读音提示：春 chūn，音序是第一个字母 C",
-        "audio_key": "audio/g1s2_py_10.mp3",
         "payload": {
           "kind": "multiple_choice",
-          "prompt": "音序查字法查 “春 (chūn)”，应先查哪个大写字母？",
-          "hint_emoji": "📖",
+          "prompt": "「duō」的声调标在哪个字母上？",
           "options": [
-            "C",
-            "H",
-            "U",
-            "S"
+            "o",
+            "u",
+            "d",
+            "都不标"
           ],
           "correct_index": 0
         },
-        "explanation": "音序查字法先看音节 chūn 的第一个字母 c，再写成大写 C。记窍门：音序查字法只取拼音的第一个字母，并且要大写。",
-        "mistake_hint": "别取第二个字母 h 或韵母，音序只看第一个字母。",
+        "explanation": "duō 的韵母是 uo，没有 a，就找 o，声调标在 o 上，写成 duō，读第一声。",
+        "mistake_hint": "没有 a 的时候先找 o 或 e，别标在 u 上。",
+        "skill": [
+          "pinyin:rule:mark-oe",
+          "pinyin:final:o"
+        ],
+        "audio_key": "audio/g1_s2_pinyin_02_q03.mp3",
+        "prompt_audio_key": "audio/prompt/g1_s2_pinyin_02_q03.mp3"
+      },
+      {
+        "id": "g1_s2_pinyin_02_q04",
+        "node_id": "g1_s2_pinyin_02",
+        "speak_text": "写",
+        "speak_lang": "zh-CN",
+        "phonetic": "无 a 找 e：xiě",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": true,
-        "prompt_audio_key": "audio/prompt/g1s2_py_10.mp3"
-      },
-      {
-        "id": "g1s2_py_11",
-        "node_id": "g1_s2_pinyin_02",
-        "speak_text": "月，月亮",
-        "speak_lang": "zh-CN",
-        "phonetic": "读音提示：yuè，y 后面的 ü 省略两点",
-        "audio_key": "audio/g1s2_py_11.mp3",
         "payload": {
           "kind": "multiple_choice",
-          "prompt": "“月 (yuè)” 中 ü 上面的两点应该怎样？",
-          "hint_emoji": "🌙",
+          "prompt": "「xiě」的声调标在哪个字母上？",
           "options": [
-            "省略不写",
-            "保留两点",
-            "写在下面",
-            "变成 a"
+            "e",
+            "i",
+            "x",
+            "都不标"
           ],
           "correct_index": 0
         },
-        "explanation": "j、q、x、y 和 ü 相拼时，ü 上的两点要省略不写，所以“月”写作 yuè。记口诀：小 ü 见到 j、q、x、y，擦掉眼泪笑嘻嘻。",
-        "mistake_hint": "不少同学会把 yuè 写成 yüè，记住见了 y 要去掉两点。",
-        "audio_only": false,
-        "hint_after_answer": true,
-        "play_after_answer": true,
-        "prompt_audio_key": "audio/prompt/g1s2_py_11.mp3"
+        "explanation": "xiě 的韵母是 ie，没有 a 也没有 o，就找 e，声调标在 e 上，写成 xiě。",
+        "mistake_hint": "ie 里标在 e 上，不要标在 i 上。",
+        "skill": [
+          "pinyin:rule:mark-oe",
+          "pinyin:final:ie"
+        ],
+        "audio_key": "audio/g1_s2_pinyin_02_q04.mp3",
+        "prompt_audio_key": "audio/prompt/g1_s2_pinyin_02_q04.mp3"
       },
       {
-        "id": "g1s2_py_12",
+        "id": "g1_s2_pinyin_02_q05",
         "node_id": "g1_s2_pinyin_02",
-        "speak_text": "云，白云",
+        "speak_text": "月",
         "speak_lang": "zh-CN",
-        "phonetic": "读音提示：yún（二声）",
-        "audio_key": "audio/g1s2_py_12.mp3",
-        "payload": {
-          "kind": "multiple_choice",
-          "prompt": "“云 (yún)” 的声调是第几声？",
-          "hint_emoji": "☁️",
-          "options": [
-            "一声",
-            "二声",
-            "三声",
-            "四声"
-          ],
-          "correct_index": 1
-        },
-        "explanation": "“云”读 yún，声调符号往上扬，是第二声。记窍门：二声像爬上云朵的小山坡，声音往上走。",
-        "mistake_hint": "容易把 yún 当成三声，记住“云”读起来是往上升的。",
+        "phonetic": "无 a 找 e：yuè",
         "audio_only": false,
-        "hint_after_answer": true,
-        "play_after_answer": true,
-        "prompt_audio_key": "audio/prompt/g1s2_py_12.mp3"
-      },
-      {
-        "id": "g1s2_py_15",
-        "node_id": "g1_s2_pinyin_02",
-        "speak_text": "花，花朵的花",
-        "speak_lang": "zh-CN",
-        "phonetic": "听力提示：huā（花，三拼音节）",
-        "audio_key": "audio/g1s2_py_15.mp3",
-        "audio_only": true,
         "hint_after_answer": true,
         "play_after_answer": true,
         "payload": {
-          "kind": "listening_choice",
-          "prompt": "听一听，选出你听到的音节。",
-          "hint_emoji": "🎧",
+          "kind": "multiple_choice",
+          "prompt": "「yuè」的声调标在哪个字母上？",
           "options": [
-            "huā",
-            "hā",
-            "huá",
-            "fā"
+            "e",
+            "u",
+            "y",
+            "都不标"
           ],
           "correct_index": 0
         },
-        "explanation": "听到的是 huā（花），声母 h、介母 u、韵母 a，是一声。hā 少了介母 u，huá 是二声。记窍门：三拼音节中间的 u 要滑出来。",
-        "mistake_hint": "容易听成两拼音节 hā，中间有个轻轻的 u。"
+        "explanation": "yuè 是整体认读音节，韵母 üe 里没有 a，标调找 e，声调标在 e 上，写成 yuè。",
+        "mistake_hint": "üe 的声调标在 e 上，而且 ü 的两点已经去掉了。",
+        "skill": [
+          "pinyin:rule:mark-oe",
+          "pinyin:whole:yue"
+        ],
+        "audio_key": "audio/g1_s2_pinyin_02_q05.mp3",
+        "prompt_audio_key": "audio/prompt/g1_s2_pinyin_02_q05.mp3"
       },
       {
-        "id": "g1s2_py_16",
+        "id": "g1_s2_pinyin_02_q06",
         "node_id": "g1_s2_pinyin_02",
-        "speak_text": "月亮",
+        "speak_text": "六",
         "speak_lang": "zh-CN",
-        "phonetic": "跟读提示：月亮 yuè liang（ü 上两点省写）",
-        "audio_key": "audio/g1s2_py_16.mp3",
-        "audio_only": false,
-        "hint_after_answer": true,
-        "play_after_answer": true,
-        "payload": {
-          "kind": "read_aloud",
-          "prompt": "跟读这个词语：月亮（yuè liang）。",
-          "target_text": "月亮",
-          "min_score": 60
-        },
-        "explanation": "跟读“月亮”读 yuè liang：yuè 里 ü 上的两点省略了，读第四声；liang 的第二个字读轻声。记窍门：小 ü 见 y 去两点，后字轻轻带过。",
-        "mistake_hint": "别把 yuè 读成两段，也别把“亮”读得太重。",
-        "prompt_audio_key": "audio/prompt/g1s2_py_16.mp3"
-      },
-      {
-        "id": "g1s2_py_19",
-        "node_id": "g1_s2_pinyin_02",
-        "speak_text": "桥，小桥的桥",
-        "speak_lang": "zh-CN",
-        "phonetic": "提示：找一找 q 和 áo 中间的那个字母",
-        "audio_key": "audio/g1s2_py_19.mp3",
+        "phonetic": "i、u 并列标在后：liù",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": true,
         "payload": {
           "kind": "multiple_choice",
-          "prompt": "“桥 (qiáo)” 是三拼音节，它的介母是哪一个？",
+          "prompt": "「liù」的声调标在哪个字母上？",
+          "options": [
+            "u",
+            "i",
+            "l",
+            "都不标"
+          ],
+          "correct_index": 0
+        },
+        "explanation": "liù 的韵母是 iu，i 和 u 并排，按“i、u 并列标在后”的口诀，声调标在后面的 u 上。",
+        "mistake_hint": "iu、ui 都要标在后面那个字母上。",
+        "skill": [
+          "pinyin:rule:mark-iu",
+          "pinyin:final:iu"
+        ],
+        "audio_key": "audio/g1_s2_pinyin_02_q06.mp3",
+        "prompt_audio_key": "audio/prompt/g1_s2_pinyin_02_q06.mp3"
+      },
+      {
+        "id": "g1_s2_pinyin_02_q07",
+        "node_id": "g1_s2_pinyin_02",
+        "speak_text": "水",
+        "speak_lang": "zh-CN",
+        "phonetic": "i、u 并列标在后：shuǐ",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "「shuǐ」的声调标在哪个字母上？",
           "options": [
             "i",
-            "q",
-            "a",
-            "o"
+            "u",
+            "sh",
+            "都不标"
           ],
           "correct_index": 0
         },
-        "explanation": "“桥”读 qiáo，是三拼音节，由声母 q、介母 i、韵母 ao 组成。中间的 i 就是介母。记窍门：声母和韵母中间那个字母就是介母。",
-        "mistake_hint": "别把 q 或 a 当介母，介母夹在声母和韵母中间。",
-        "prompt_audio_key": "audio/prompt/g1s2_py_19.mp3"
+        "explanation": "shuǐ 的韵母是 ui，u 在前 i 在后，按并列标后的规则，第三声标在后面的 i 上。",
+        "mistake_hint": "ui 的声调标在 i 上，别标在前面的 u。",
+        "skill": [
+          "pinyin:rule:mark-ui",
+          "pinyin:final:ui"
+        ],
+        "audio_key": "audio/g1_s2_pinyin_02_q07.mp3",
+        "prompt_audio_key": "audio/prompt/g1_s2_pinyin_02_q07.mp3"
       },
       {
-        "id": "g1s2_py_20",
+        "id": "g1_s2_pinyin_02_q08",
         "node_id": "g1_s2_pinyin_02",
-        "speak_text": "田，田地的田",
+        "speak_text": "你",
         "speak_lang": "zh-CN",
-        "phonetic": "提示：三拼音节 t-i-án，二声",
-        "audio_key": "audio/g1s2_py_20.mp3",
+        "phonetic": "i 标调要去点：nǐ",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": true,
         "payload": {
           "kind": "multiple_choice",
-          "prompt": "“田”的正确拼音是哪一个？",
+          "prompt": "给「nǐ」标调后，i 上面的点会怎样？",
           "options": [
-            "tián",
-            "tán",
-            "tiāng",
-            "tiǎn"
+            "去掉点",
+            "保留着",
+            "变成圆点",
+            "变成两点"
           ],
           "correct_index": 0
         },
-        "explanation": "“田”读 tián，是 t-i-án 三拼音节，二声上扬，声调标在 a 上。tán 少了介母 i。记窍门：田字四四方方，中间的 i 别漏掉。",
-        "mistake_hint": "容易漏掉介母 i 写成 tán，那就变成“谈”的音了。",
-        "prompt_audio_key": "audio/prompt/g1s2_py_20.mp3"
+        "explanation": "小 i 戴上声调帽子后，头上的圆点就要摘掉，避免重复，所以 nǐ 里 i 上面只有第三声的符号。",
+        "mistake_hint": "写带调的 i 时别忘了去掉原来的点。",
+        "skill": [
+          "pinyin:rule:i-dot"
+        ],
+        "audio_key": "audio/g1_s2_pinyin_02_q08.mp3",
+        "prompt_audio_key": "audio/prompt/g1_s2_pinyin_02_q08.mp3"
+      },
+      {
+        "id": "g1_s2_pinyin_02_q09",
+        "node_id": "g1_s2_pinyin_02",
+        "speak_text": "衣",
+        "speak_lang": "zh-CN",
+        "phonetic": "i 的第三声写成 ǐ",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "给「i」标第三声，正确写法是？",
+          "options": [
+            "ǐ",
+            "ī",
+            "í",
+            "ì"
+          ],
+          "correct_index": 0
+        },
+        "explanation": "第三声的符号像一个小拐弯，标在 i 上时去掉原来的点，得到 ǐ，表示先降后升的声调。",
+        "mistake_hint": "第三声是拐弯的符号，不是平线或斜线。",
+        "skill": [
+          "pinyin:rule:i-dot",
+          "pinyin:tone:3"
+        ],
+        "audio_key": "audio/g1_s2_pinyin_02_q09.mp3",
+        "prompt_audio_key": "audio/prompt/g1_s2_pinyin_02_q09.mp3"
+      },
+      {
+        "id": "g1_s2_pinyin_02_q10",
+        "node_id": "g1_s2_pinyin_02",
+        "speak_text": "有 a 标 a，无 a 找 o、e",
+        "speak_lang": "zh-CN",
+        "phonetic": "有 a 找 a，没 a 找 o、e",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "标调口诀：有 a 标 a，没有 a 时先找谁？",
+          "options": [
+            "o、e",
+            "i、u",
+            "b、p",
+            "声母"
+          ],
+          "correct_index": 0
+        },
+        "explanation": "记住标调口诀：有 a 不放过，没 a 找 o、e；i、u 并列标在后，单个韵母不必说，所以没有 a 时先找 o、e。",
+        "mistake_hint": "背一背口诀：有 a 标 a，无 a 找 o、e。",
+        "skill": [
+          "pinyin:rule:mark-oe"
+        ],
+        "audio_key": "audio/g1_s2_pinyin_02_q10.mp3",
+        "prompt_audio_key": "audio/prompt/g1_s2_pinyin_02_q10.mp3"
       }
     ]
   },

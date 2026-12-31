@@ -2,8 +2,8 @@ mod audio;
 
 use dioxus::prelude::*;
 use edu_quest_core::{
-    compose_pinyin, load_lessons_from_json, speech_score, Answer, Lesson, LessonSession,
-    MathVisual, Question, QuestionPayload, Subject, UserProgress,
+    compose_pinyin_with_medial, load_lessons_from_json, speech_score, Answer, Lesson,
+    LessonSession, MathVisual, Question, QuestionPayload, Subject, UserProgress,
 };
 use gloo_storage::{LocalStorage, Storage};
 
@@ -461,6 +461,7 @@ fn App() -> Element {
     // 各题型临时输入状态
     let mut selected_choice = use_signal(|| Option::<usize>::None);
     let mut pinyin_init = use_signal(|| Option::<String>::None);
+    let mut pinyin_medial = use_signal(|| Option::<String>::None);
     let mut pinyin_final = use_signal(|| Option::<String>::None);
     let mut pinyin_tone = use_signal(|| Option::<u8>::None);
     let mut word_order = use_signal(Vec::<usize>::new);
@@ -470,6 +471,7 @@ fn App() -> Element {
     let mut reset_inputs = move || {
         selected_choice.set(None);
         pinyin_init.set(None);
+        pinyin_medial.set(None);
         pinyin_final.set(None);
         pinyin_tone.set(None);
         word_order.set(Vec::new());
@@ -1056,8 +1058,9 @@ fn App() -> Element {
                             | QuestionPayload::ListeningChoice { .. } => {
                                 selected_choice.read().is_some()
                             }
-                            QuestionPayload::PinyinBuild { .. } => {
+                            QuestionPayload::PinyinBuild { medial, .. } => {
                                 pinyin_init.read().is_some()
+                                    && (medial.is_none() || pinyin_medial.read().is_some())
                                     && pinyin_final.read().is_some()
                                     && pinyin_tone.read().is_some()
                             }
@@ -1229,9 +1232,10 @@ fn App() -> Element {
                                                 }
                                             }
                                         },
-                                        QuestionPayload::PinyinBuild { initials, finals, tones, .. } => {
-                                            let preview = compose_pinyin(
+                                        QuestionPayload::PinyinBuild { initials, medial, finals, tones, .. } => {
+                                            let preview = compose_pinyin_with_medial(
                                                 pinyin_init.read().as_deref(),
+                                                pinyin_medial.read().as_deref(),
                                                 pinyin_final.read().as_deref(),
                                                 *pinyin_tone.read(),
                                             );
@@ -1249,6 +1253,24 @@ fn App() -> Element {
                                                                         class: if selected { "py-2.5 rounded-xl border-2 border-[#1cb0f6] bg-sky-50 font-extrabold" } else { "py-2.5 rounded-xl border-2 border-slate-200 bg-white font-extrabold" },
                                                                         onclick: move |_| pinyin_init.set(Some(v.clone())),
                                                                         "{init}"
+                                                                    }
+                                                                }
+                                                            }
+                                                        }
+                                                    }
+                                                    if let Some(medials) = medial {
+                                                        div { class: "grid grid-cols-3 gap-2",
+                                                            for med in medials {
+                                                                {
+                                                                    let v = med.clone();
+                                                                    let selected = pinyin_medial.read().as_deref() == Some(v.as_str());
+                                                                    rsx! {
+                                                                        button {
+                                                                            key: "medial-{med}",
+                                                                            class: if selected { "py-2.5 rounded-xl border-2 border-[#1cb0f6] bg-sky-50 font-extrabold" } else { "py-2.5 rounded-xl border-2 border-slate-200 bg-white font-extrabold" },
+                                                                            onclick: move |_| pinyin_medial.set(Some(v.clone())),
+                                                                            "{med}"
+                                                                        }
                                                                     }
                                                                 }
                                                             }
@@ -1774,6 +1796,7 @@ fn App() -> Element {
                                                     },
                                                     QuestionPayload::PinyinBuild { .. } => Answer::Pinyin {
                                                         initial: pinyin_init.read().clone().unwrap_or_default(),
+                                                        medial: pinyin_medial.read().clone(),
                                                         final_vowel: pinyin_final.read().clone().unwrap_or_default(),
                                                         tone: pinyin_tone.read().unwrap_or(1),
                                                     },

@@ -4,254 +4,350 @@
     "subject": "pinyin",
     "grade": 4,
     "semester": 1,
-    "title": "多音字辨析（上册）",
-    "subtitle": "四年级上册常见多音字：笼、薄、号、闷、屏等",
+    "title": "S3 复韵母补缺 · ou iu üe er",
+    "subtitle": "补齐 ou、iu、üe、er 听辨与拼读",
     "xp": 25,
     "questions": [
       {
-        "id": "g4s1_py_01",
+        "id": "g4_s1_pinyin_01_q01",
         "node_id": "g4_s1_pinyin_01",
-        "speak_text": "笼罩",
+        "speak_text": "狗",
         "speak_lang": "zh-CN",
-        "phonetic": "提示：“笼罩”指像笼子似的罩在上面",
-        "audio_key": "audio/g4s1_py_01.mp3",
-        "payload": {
-          "kind": "multiple_choice",
-          "prompt": "“笼罩”的“笼”读作？",
-          "options": [
-            "lǒng",
-            "lóng",
-            "lōng",
-            "lòng"
-          ],
-          "correct_index": 0
-        },
-        "explanation": "“笼罩”的“笼”读 lǒng，表示像笼子一样罩住；“笼子”的“笼”读 lóng。记窍门：笼罩读 lǒng，笼子读 lóng。",
-        "mistake_hint": "容易把“笼罩”读成 lóng zhào，笼罩的笼读第三声 lǒng。",
-        "audio_only": false,
-        "hint_after_answer": true,
-        "play_after_answer": true,
-        "prompt_audio_key": "audio/prompt/g4s1_py_01.mp3"
-      },
-      {
-        "id": "g4s1_py_02",
-        "node_id": "g4_s1_pinyin_01",
-        "speak_text": "薄雾",
-        "speak_lang": "zh-CN",
-        "phonetic": "提示：“薄雾”指淡淡的雾气，这里的“薄”不读 báo",
-        "audio_key": "audio/g4s1_py_02.mp3",
-        "payload": {
-          "kind": "multiple_choice",
-          "prompt": "“薄雾”的“薄”读作？",
-          "options": [
-            "báo",
-            "bō",
-            "bò",
-            "bó"
-          ],
-          "correct_index": 3
-        },
-        "explanation": "“薄雾”的“薄”读 bó，表示淡而少；“薄饼”的“薄”读 báo，表示厚度小；“薄荷”读 bò。记窍门：薄雾读 bó，薄饼读 báo。",
-        "mistake_hint": "容易把“薄雾”读成 báo wù，书面的“淡薄”读 bó。",
-        "audio_only": false,
-        "hint_after_answer": true,
-        "play_after_answer": true,
-        "prompt_audio_key": "audio/prompt/g4s1_py_02.mp3"
-      },
-      {
-        "id": "g4s1_py_03",
-        "node_id": "g4_s1_pinyin_01",
-        "speak_text": "风号浪吼",
-        "speak_lang": "zh-CN",
-        "phonetic": "提示：这里形容风浪大声呼啸",
-        "audio_key": "audio/g4s1_py_03.mp3",
-        "payload": {
-          "kind": "multiple_choice",
-          "prompt": "“风号浪吼”的“号”读作？",
-          "options": [
-            "hāo",
-            "hào",
-            "háo",
-            "hǎo"
-          ],
-          "correct_index": 2
-        },
-        "explanation": "“风号浪吼”的“号”读 háo，意思是大声呼喊、呼啸；“号码、号令”的“号”读 hào。记窍门：大声叫喊读 háo。",
-        "mistake_hint": "容易把“风号浪吼”的“号”读成 hào，这里读二声 háo。",
-        "audio_only": false,
-        "hint_after_answer": true,
-        "play_after_answer": true,
-        "prompt_audio_key": "audio/prompt/g4s1_py_03.mp3"
-      },
-      {
-        "id": "g4s1_py_04",
-        "node_id": "g4_s1_pinyin_01",
-        "speak_text": "闷雷滚动",
-        "speak_lang": "zh-CN",
-        "phonetic": "提示：这里形容雷声低沉、不响亮",
-        "audio_key": "audio/g4s1_py_04.mp3",
-        "payload": {
-          "kind": "multiple_choice",
-          "prompt": "“闷雷滚动”的“闷”读作？",
-          "options": [
-            "mǔn",
-            "mēn",
-            "mèn",
-            "mèng"
-          ],
-          "correct_index": 2
-        },
-        "explanation": "“闷雷”的“闷”读 mèn，形容雷声低沉；“闷热”的“闷”读 mēn，形容空气不流通。记窍门：闷雷读 mèn，闷热读 mēn。",
-        "mistake_hint": "容易把“闷雷”读成 mēn léi，闷雷的闷读第四声 mèn。",
-        "audio_only": false,
-        "hint_after_answer": true,
-        "play_after_answer": true,
-        "prompt_audio_key": "audio/prompt/g4s1_py_04.mp3"
-      },
-      {
-        "id": "g4s1_py_05",
-        "node_id": "g4_s1_pinyin_01",
-        "speak_text": "踮着脚",
-        "speak_lang": "zh-CN",
-        "phonetic": "提示：这个动作是抬起脚后跟用脚尖站着",
-        "audio_key": "audio/g4s1_py_05.mp3",
-        "payload": {
-          "kind": "multiple_choice",
-          "prompt": "“踮着脚”的“踮”读作？",
-          "options": [
-            "zhān",
-            "tiǎn",
-            "diǎn",
-            "diàn"
-          ],
-          "correct_index": 2
-        },
-        "explanation": "“踮”读 diǎn，意思是抬起脚后跟、用脚尖站着。记窍门：踮着脚就是悄悄抬起脚尖，diǎn 三声。",
-        "mistake_hint": "容易读成 diàn，踮读三声 diǎn，不是四声。",
-        "audio_only": false,
-        "hint_after_answer": true,
-        "play_after_answer": true,
-        "prompt_audio_key": "audio/prompt/g4s1_py_05.mp3"
-      },
-      {
-        "id": "g4s1_py_06",
-        "node_id": "g4_s1_pinyin_01",
-        "speak_text": "屏息凝视",
-        "speak_lang": "zh-CN",
-        "phonetic": "提示：这里表示忍住呼吸",
-        "audio_key": "audio/g4s1_py_06.mp3",
-        "payload": {
-          "kind": "multiple_choice",
-          "prompt": "“屏息凝视”的“屏”读作？",
-          "options": [
-            "bīng",
-            "píng",
-            "bìng",
-            "bǐng"
-          ],
-          "correct_index": 3
-        },
-        "explanation": "“屏息凝视”的“屏”读 bǐng，表示忍住、抑止呼吸；“屏幕”的“屏”读 píng。记窍门：屏息读 bǐng，屏幕读 píng。",
-        "mistake_hint": "容易把“屏息”读成 píng xī，屏息的屏读三声 bǐng。",
-        "audio_only": false,
-        "hint_after_answer": true,
-        "play_after_answer": true,
-        "prompt_audio_key": "audio/prompt/g4s1_py_06.mp3"
-      },
-      {
-        "id": "g4s1_py_07",
-        "node_id": "g4_s1_pinyin_01",
-        "speak_text": "慎重",
-        "speak_lang": "zh-CN",
-        "phonetic": "提示：这个字表示小心谨慎",
-        "audio_key": "audio/g4s1_py_07.mp3",
-        "payload": {
-          "kind": "multiple_choice",
-          "prompt": "“慎重”的“慎”读作？",
-          "options": [
-            "shèn",
-            "shèng",
-            "shěn",
-            "zhèn"
-          ],
-          "correct_index": 0
-        },
-        "explanation": "“慎重”的“慎”读 shèn，第四声，表示小心谨慎。记窍门：慎重就是认真地想清楚再做，shèn 四声。",
-        "mistake_hint": "容易读成 shèng 或 zhèn，慎读 shèn。",
-        "audio_only": false,
-        "hint_after_answer": true,
-        "play_after_answer": true,
-        "prompt_audio_key": "audio/prompt/g4s1_py_07.mp3"
-      },
-      {
-        "id": "g4s1_py_08",
-        "node_id": "g4_s1_pinyin_01",
-        "speak_text": "供品",
-        "speak_lang": "zh-CN",
-        "phonetic": "提示：摆出来祭祀用的物品",
-        "audio_key": "audio/g4s1_py_08.mp3",
-        "payload": {
-          "kind": "multiple_choice",
-          "prompt": "“供品”的“供”读作？",
-          "options": [
-            "gùn",
-            "gōng",
-            "gòng",
-            "gǒng"
-          ],
-          "correct_index": 2
-        },
-        "explanation": "“供品”的“供”读 gòng，指摆出来祭祀的东西；“提供”的“供”读 gōng。记窍门：供品读 gòng，提供读 gōng。",
-        "mistake_hint": "容易把“供品”读成 gōng pǐn，供品读四声 gòng。",
-        "audio_only": false,
-        "hint_after_answer": true,
-        "play_after_answer": true,
-        "prompt_audio_key": "audio/prompt/g4s1_py_08.mp3"
-      },
-      {
-        "id": "g4s1_py_09",
-        "node_id": "g4_s1_pinyin_01",
-        "speak_text": "风平浪静",
-        "speak_lang": "zh-CN",
-        "phonetic": "听力提示：风平浪静 fēng píng làng jìng",
-        "audio_key": "audio/g4s1_py_09.mp3",
-        "payload": {
-          "kind": "listening_choice",
-          "prompt": "听一听，选出正确的答案。",
-          "hint_emoji": "🎧",
-          "options": [
-            "fēng píng làng jìn",
-            "fēng píng nàng jìng",
-            "fēng pín làng jìng",
-            "fēng píng làng jìng"
-          ],
-          "correct_index": 3
-        },
-        "explanation": "听到的是 fēng píng làng jìng（风平浪静）：“平”是后鼻音 píng，“静”是后鼻音 jìng。记窍门：风平浪静，两个字都带后鼻音。",
-        "mistake_hint": "容易把“平”听成前鼻音 pín，“静”听成前鼻音 jìn。",
+        "phonetic": "gǒu（ou 韵母）",
         "audio_only": true,
         "hint_after_answer": true,
-        "play_after_answer": true
+        "play_after_answer": true,
+        "payload": {
+          "kind": "listening_choice",
+          "prompt": "听一听，选出你听到的音节。",
+          "options": [
+            "gǒu",
+            "gǎo",
+            "gǒng",
+            "guǒ"
+          ],
+          "correct_index": 0
+        },
+        "explanation": "“狗”读 gǒu，声母 g，韵母 ou，第三声标在 o 上，是复韵母 ou 的常用字。",
+        "mistake_hint": "ou 和 ao 开头不同，听准中间的音。",
+        "skill": [
+          "pinyin:final:ou",
+          "pinyin:tone:3",
+          "pinyin:listen"
+        ],
+        "audio_key": "audio/g4_s1_pinyin_01_q01.mp3"
       },
       {
-        "id": "g4s1_py_10",
+        "id": "g4_s1_pinyin_01_q02",
         "node_id": "g4_s1_pinyin_01",
-        "speak_text": "笼罩",
+        "speak_text": "秋",
         "speak_lang": "zh-CN",
-        "phonetic": "跟读提示：笼罩 lǒng zhào（“笼”读第三声）",
-        "audio_key": "audio/g4s1_py_10.mp3",
+        "phonetic": "qiū（iu 韵母）",
+        "audio_only": true,
+        "hint_after_answer": true,
+        "play_after_answer": true,
         "payload": {
-          "kind": "read_aloud",
-          "prompt": "跟读这个词语：笼罩（lǒng zhào）。",
-          "target_text": "笼罩",
-          "min_score": 60
+          "kind": "listening_choice",
+          "prompt": "听一听，选出你听到的音节。",
+          "options": [
+            "qiū",
+            "qiāo",
+            "qiú",
+            "chōu"
+          ],
+          "correct_index": 0
         },
-        "explanation": "跟读“笼罩”读 lǒng zhào：“笼”读第三声 lǒng，“罩”读第四声。记窍门：笼罩的笼读 lǒng，笼子才读 lóng。",
-        "mistake_hint": "别把“笼罩”读成 lóng zhào，笼罩读 lǒng zhào。",
+        "explanation": "“秋”读 qiū，声母 q，韵母 iu，是第一声，声调标在后面的 u 上，读起来又平又长。",
+        "mistake_hint": "iu 标调标在 u 上，一声和 o 声要听声调。",
+        "skill": [
+          "pinyin:final:iu",
+          "pinyin:tone:1",
+          "pinyin:listen"
+        ],
+        "audio_key": "audio/g4_s1_pinyin_01_q02.mp3"
+      },
+      {
+        "id": "g4_s1_pinyin_01_q03",
+        "node_id": "g4_s1_pinyin_01",
+        "speak_text": "雪",
+        "speak_lang": "zh-CN",
+        "phonetic": "xuě（üe 韵母）",
+        "audio_only": true,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "payload": {
+          "kind": "listening_choice",
+          "prompt": "听一听，选出你听到的音节。",
+          "options": [
+            "xuě",
+            "xiě",
+            "shuě",
+            "xüě"
+          ],
+          "correct_index": 0
+        },
+        "explanation": "“雪”读 xuě，声母 x，韵母 üe 两点去掉写成 ue，第三声标在 e 上，拼成 xuě。",
+        "mistake_hint": "x 后面的 üe 要去掉两点，写成 ue。",
+        "skill": [
+          "pinyin:final:üe",
+          "pinyin:tone:3",
+          "pinyin:listen"
+        ],
+        "audio_key": "audio/g4_s1_pinyin_01_q03.mp3"
+      },
+      {
+        "id": "g4_s1_pinyin_01_q04",
+        "node_id": "g4_s1_pinyin_01",
+        "speak_text": "二",
+        "speak_lang": "zh-CN",
+        "phonetic": "èr（特殊韵母 er）",
+        "audio_only": true,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "payload": {
+          "kind": "listening_choice",
+          "prompt": "听一听，选出你听到的音节。",
+          "options": [
+            "èr",
+            "è",
+            "ào",
+            "ōu"
+          ],
+          "correct_index": 0
+        },
+        "explanation": "“二”读 èr，韵母是特殊韵母 er，发 e 时舌头轻轻卷起，第四声标在 e 上。",
+        "mistake_hint": "er 是特殊韵母，不和声母相拼，自己就能成音节。",
+        "skill": [
+          "pinyin:final:er",
+          "pinyin:tone:4",
+          "pinyin:listen"
+        ],
+        "audio_key": "audio/g4_s1_pinyin_01_q04.mp3"
+      },
+      {
+        "id": "g4_s1_pinyin_01_q05",
+        "node_id": "g4_s1_pinyin_01",
+        "speak_text": "走",
+        "speak_lang": "zh-CN",
+        "phonetic": "z + ou → zǒu",
+        "audio_only": true,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "payload": {
+          "kind": "pinyin_build",
+          "prompt": "听一听，拼出你听到的音节。",
+          "target_syllable": "zǒu",
+          "initials": [
+            "z",
+            "zh",
+            "c",
+            "s"
+          ],
+          "finals": [
+            "ou",
+            "ao",
+            "iu",
+            "uo"
+          ],
+          "tones": [
+            1,
+            2,
+            3,
+            4
+          ],
+          "answer_initial": "z",
+          "answer_final": "ou",
+          "answer_tone": 3
+        },
+        "explanation": "“走”读 zǒu，声母 z 平舌，韵母 ou 先发 o 再滑向 u，第三声先降后升，拼成 zǒu。",
+        "mistake_hint": "ou 的嘴形一直圆圆地拢着，别选成 ao。",
+        "skill": [
+          "pinyin:initial:z",
+          "pinyin:final:ou",
+          "pinyin:tone:3",
+          "pinyin:build"
+        ],
+        "audio_key": "audio/g4_s1_pinyin_01_q05.mp3"
+      },
+      {
+        "id": "g4_s1_pinyin_01_q06",
+        "node_id": "g4_s1_pinyin_01",
+        "speak_text": "牛",
+        "speak_lang": "zh-CN",
+        "phonetic": "n + iu → niú",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": true,
-        "prompt_audio_key": "audio/prompt/g4s1_py_10.mp3"
+        "payload": {
+          "kind": "pinyin_build",
+          "prompt": "拼一拼「牛」的拼音。",
+          "target_syllable": "niú",
+          "initials": [
+            "n",
+            "l",
+            "m",
+            "d"
+          ],
+          "finals": [
+            "iu",
+            "ui",
+            "ou",
+            "ie"
+          ],
+          "tones": [
+            1,
+            2,
+            3,
+            4
+          ],
+          "answer_initial": "n",
+          "answer_final": "iu",
+          "answer_tone": 2,
+          "hint_emoji": "🐮"
+        },
+        "explanation": "“牛”读 niú，声母 n，韵母 iu 先发 i 再滑向 u，声调标在 u 上，第二声读 niú。",
+        "mistake_hint": "iu 标调标在后面的 u 上。",
+        "skill": [
+          "pinyin:initial:n",
+          "pinyin:final:iu",
+          "pinyin:tone:2",
+          "pinyin:build"
+        ],
+        "audio_key": "audio/g4_s1_pinyin_01_q06.mp3",
+        "prompt_audio_key": "audio/prompt/g4_s1_pinyin_01_q06.mp3"
+      },
+      {
+        "id": "g4_s1_pinyin_01_q07",
+        "node_id": "g4_s1_pinyin_01",
+        "speak_text": "略",
+        "speak_lang": "zh-CN",
+        "phonetic": "l + üe → lüè",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "payload": {
+          "kind": "pinyin_build",
+          "prompt": "拼一拼「略」的拼音。",
+          "target_syllable": "lüè",
+          "initials": [
+            "n",
+            "l",
+            "m",
+            "x"
+          ],
+          "finals": [
+            "üe",
+            "ie",
+            "ue",
+            "ü"
+          ],
+          "tones": [
+            1,
+            2,
+            3,
+            4
+          ],
+          "answer_initial": "l",
+          "answer_final": "üe",
+          "answer_tone": 4
+        },
+        "explanation": "“略”读 lüè，声母 l，韵母 üe 保留两点，第四声标在 e 上，拼成 lüè。",
+        "mistake_hint": "l 后面的 ü 要保留两点，声调标在 e 上。",
+        "skill": [
+          "pinyin:initial:l",
+          "pinyin:final:üe",
+          "pinyin:tone:4",
+          "pinyin:build"
+        ],
+        "audio_key": "audio/g4_s1_pinyin_01_q07.mp3",
+        "prompt_audio_key": "audio/prompt/g4_s1_pinyin_01_q07.mp3"
+      },
+      {
+        "id": "g4_s1_pinyin_01_q08",
+        "node_id": "g4_s1_pinyin_01",
+        "speak_text": "因",
+        "speak_lang": "zh-CN",
+        "phonetic": "yin 是整体认读音节",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "下面哪一个是整体认读音节？",
+          "options": [
+            "yin",
+            "yia",
+            "wuo",
+            "siong"
+          ],
+          "correct_index": 0
+        },
+        "explanation": "yin 是 16 个整体认读音节之一，直接读出“因”的音；yia、wuo、siong 都不是普通话音节。",
+        "mistake_hint": "yin 要整体记，不要拆成 y 和 in 拼。",
+        "skill": [
+          "pinyin:whole:yin",
+          "pinyin:classify"
+        ],
+        "audio_key": "audio/g4_s1_pinyin_01_q08.mp3",
+        "prompt_audio_key": "audio/prompt/g4_s1_pinyin_01_q08.mp3"
+      },
+      {
+        "id": "g4_s1_pinyin_01_q09",
+        "node_id": "g4_s1_pinyin_01",
+        "speak_text": "秋",
+        "speak_lang": "zh-CN",
+        "phonetic": "秋 qiū（iu 标后）",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "「秋」的正确拼音是？",
+          "options": [
+            "qiū",
+            "qīu",
+            "quī",
+            "chōu"
+          ],
+          "correct_index": 0
+        },
+        "explanation": "“秋”读 qiū，声母 q，韵母 iu，iu 并列标调标在后面的 u 上，所以写成 qiū。",
+        "mistake_hint": "iu 的声调标在 u 上，别标在 i 上。",
+        "skill": [
+          "pinyin:final:iu",
+          "pinyin:rule:mark-iu"
+        ],
+        "audio_key": "audio/g4_s1_pinyin_01_q09.mp3",
+        "prompt_audio_key": "audio/prompt/g4_s1_pinyin_01_q09.mp3"
+      },
+      {
+        "id": "g4_s1_pinyin_01_q10",
+        "node_id": "g4_s1_pinyin_01",
+        "speak_text": "雪",
+        "speak_lang": "zh-CN",
+        "phonetic": "雪 xuě（x + üe）",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "「雪」的正确拼音是？",
+          "options": [
+            "xuě",
+            "xüě",
+            "shuě",
+            "xuē"
+          ],
+          "correct_index": 0
+        },
+        "explanation": "“雪”读 xuě，声母 x 与 üe 相拼时 ü 去掉两点，第三声标在 e 上，写成 xuě。",
+        "mistake_hint": "x 后面的 üe 要去点，声调标在 e 上。",
+        "skill": [
+          "pinyin:final:üe",
+          "pinyin:rule:jqx-u"
+        ],
+        "audio_key": "audio/g4_s1_pinyin_01_q10.mp3",
+        "prompt_audio_key": "audio/prompt/g4_s1_pinyin_01_q10.mp3"
       }
     ]
   },
@@ -260,254 +356,279 @@
     "subject": "pinyin",
     "grade": 4,
     "semester": 1,
-    "title": "易错字音与成语",
-    "subtitle": "四年级上册易读错的字音与四字词语",
+    "title": "S4 看拼音选字 · 音 → 字解码",
+    "subtitle": "看拼音选出汉字，同音字靠语境区分",
     "xp": 25,
     "questions": [
       {
-        "id": "g4s1_py_11",
+        "id": "g4_s1_pinyin_02_q01",
         "node_id": "g4_s1_pinyin_02",
-        "speak_text": "人声鼎沸",
+        "speak_text": "妈",
         "speak_lang": "zh-CN",
-        "phonetic": "提示：这个字是古代的一种三足炊器",
-        "audio_key": "audio/g4s1_py_11.mp3",
-        "payload": {
-          "kind": "multiple_choice",
-          "prompt": "“人声鼎沸”的“鼎”读作？",
-          "options": [
-            "dǐng",
-            "dǐn",
-            "dìng",
-            "tǐng"
-          ],
-          "correct_index": 0
-        },
-        "explanation": "“鼎”读 dǐng，第三声，后鼻音 ng。记窍门：人声鼎沸形容人多声音大，鼎读 dǐng。",
-        "mistake_hint": "容易读成 dǐn，鼎是后鼻音 dǐng。",
-        "audio_only": false,
-        "hint_after_answer": true,
-        "play_after_answer": true,
-        "prompt_audio_key": "audio/prompt/g4s1_py_11.mp3"
-      },
-      {
-        "id": "g4s1_py_12",
-        "node_id": "g4_s1_pinyin_02",
-        "speak_text": "窃窃私语",
-        "speak_lang": "zh-CN",
-        "phonetic": "提示：这里形容小声说话",
-        "audio_key": "audio/g4s1_py_12.mp3",
-        "payload": {
-          "kind": "multiple_choice",
-          "prompt": "“窃窃私语”的“窃”读作？",
-          "options": [
-            "qiè",
-            "qiē",
-            "xiè",
-            "qì"
-          ],
-          "correct_index": 0
-        },
-        "explanation": "“窃窃私语”的“窃”读 qiè，第四声，意思是偷偷地、小声地。记窍门：窃窃私语就是小声悄悄说话。",
-        "mistake_hint": "容易读成 xiè 或 qiē，窃读 qiè。",
-        "audio_only": false,
-        "hint_after_answer": true,
-        "play_after_answer": true,
-        "prompt_audio_key": "audio/prompt/g4s1_py_12.mp3"
-      },
-      {
-        "id": "g4s1_py_13",
-        "node_id": "g4_s1_pinyin_02",
-        "speak_text": "半明半昧",
-        "speak_lang": "zh-CN",
-        "phonetic": "提示：这个字表示昏暗、不明",
-        "audio_key": "audio/g4s1_py_13.mp3",
-        "payload": {
-          "kind": "multiple_choice",
-          "prompt": "“半明半昧”的“昧”读作？",
-          "options": [
-            "wèi",
-            "mài",
-            "mò",
-            "mèi"
-          ],
-          "correct_index": 3
-        },
-        "explanation": "“昧”读 mèi，第四声，表示昏暗、不明白；半明半昧指忽明忽暗。记窍门：昧和“妹”同音，都读 mèi。",
-        "mistake_hint": "容易读成 wèi，昧的声母是 m 不是 w。",
-        "audio_only": false,
-        "hint_after_answer": true,
-        "play_after_answer": true,
-        "prompt_audio_key": "audio/prompt/g4s1_py_13.mp3"
-      },
-      {
-        "id": "g4s1_py_14",
-        "node_id": "g4_s1_pinyin_02",
-        "speak_text": "摇摇欲坠",
-        "speak_lang": "zh-CN",
-        "phonetic": "提示：这个字表示往下掉、落下",
-        "audio_key": "audio/g4s1_py_14.mp3",
-        "payload": {
-          "kind": "multiple_choice",
-          "prompt": "“摇摇欲坠”的“坠”读作？",
-          "options": [
-            "chuí",
-            "zuì",
-            "duò",
-            "zhuì"
-          ],
-          "correct_index": 3
-        },
-        "explanation": "“坠”读 zhuì，第四声，翘舌音，表示往下掉。记窍门：摇摇欲坠就是快要掉下来了。",
-        "mistake_hint": "容易读成 zuì 或 chuí，坠读 zhuì。",
-        "audio_only": false,
-        "hint_after_answer": true,
-        "play_after_answer": true,
-        "prompt_audio_key": "audio/prompt/g4s1_py_14.mp3"
-      },
-      {
-        "id": "g4s1_py_15",
-        "node_id": "g4_s1_pinyin_02",
-        "speak_text": "昂首东望",
-        "speak_lang": "zh-CN",
-        "phonetic": "提示：这里表示抬起头",
-        "audio_key": "audio/g4s1_py_15.mp3",
-        "payload": {
-          "kind": "multiple_choice",
-          "prompt": "“昂首东望”的“昂”读作？",
-          "options": [
-            "yáng",
-            "áng",
-            "áo",
-            "àng"
-          ],
-          "correct_index": 1
-        },
-        "explanation": "“昂”读 áng，第二声，后鼻音，表示抬头、高涨。记窍门：昂首挺胸的昂读 áng。",
-        "mistake_hint": "容易读成 yáng，昂的声母是零声母，读 áng。",
-        "audio_only": false,
-        "hint_after_answer": true,
-        "play_after_answer": true,
-        "prompt_audio_key": "audio/prompt/g4s1_py_15.mp3"
-      },
-      {
-        "id": "g4s1_py_16",
-        "node_id": "g4_s1_pinyin_02",
-        "speak_text": "齐头并进",
-        "speak_lang": "zh-CN",
-        "phonetic": "提示：这个字表示一起、同时",
-        "audio_key": "audio/g4s1_py_16.mp3",
-        "payload": {
-          "kind": "multiple_choice",
-          "prompt": "“齐头并进”的“并”读作？",
-          "options": [
-            "bìn",
-            "bīng",
-            "bìng",
-            "pìng"
-          ],
-          "correct_index": 2
-        },
-        "explanation": "“并”读 bìng，第四声，后鼻音，表示一起、同时。记窍门：齐头并进的并读 bìng。",
-        "mistake_hint": "容易读成 bìn，并是后鼻音 bìng。",
-        "audio_only": false,
-        "hint_after_answer": true,
-        "play_after_answer": true,
-        "prompt_audio_key": "audio/prompt/g4s1_py_16.mp3"
-      },
-      {
-        "id": "g4s1_py_17",
-        "node_id": "g4_s1_pinyin_02",
-        "speak_text": "漫天卷地",
-        "speak_lang": "zh-CN",
-        "phonetic": "提示：这里表示翻卷、席卷",
-        "audio_key": "audio/g4s1_py_17.mp3",
-        "payload": {
-          "kind": "multiple_choice",
-          "prompt": "“漫天卷地”的“卷”读作？",
-          "options": [
-            "juàn",
-            "quán",
-            "juǎn",
-            "jiǎn"
-          ],
-          "correct_index": 2
-        },
-        "explanation": "“漫天卷地”的“卷”读 juǎn，第三声，表示翻卷、席卷；“试卷”的“卷”读 juàn。记窍门：动作读 juǎn，名词读 juàn。",
-        "mistake_hint": "容易把“漫天卷地”的“卷”读成 juàn，动作翻卷读 juǎn。",
-        "audio_only": false,
-        "hint_after_answer": true,
-        "play_after_answer": true,
-        "prompt_audio_key": "audio/prompt/g4s1_py_17.mp3"
-      },
-      {
-        "id": "g4s1_py_18",
-        "node_id": "g4_s1_pinyin_02",
-        "speak_text": "若隐若现",
-        "speak_lang": "zh-CN",
-        "phonetic": "提示：这个字表示隐藏、不明显",
-        "audio_key": "audio/g4s1_py_18.mp3",
-        "payload": {
-          "kind": "multiple_choice",
-          "prompt": "“若隐若现”的“隐”读作？",
-          "options": [
-            "yǐn",
-            "yín",
-            "wěn",
-            "yìng"
-          ],
-          "correct_index": 0
-        },
-        "explanation": "“隐”读 yǐn，第三声，前鼻音，表示隐藏、不明显。记窍门：若隐若现，隐就是藏起来。",
-        "mistake_hint": "容易读成 yǐng，隐是前鼻音 yǐn。",
-        "audio_only": false,
-        "hint_after_answer": true,
-        "play_after_answer": true,
-        "prompt_audio_key": "audio/prompt/g4s1_py_18.mp3"
-      },
-      {
-        "id": "g4s1_py_19",
-        "node_id": "g4_s1_pinyin_02",
-        "speak_text": "山崩地裂",
-        "speak_lang": "zh-CN",
-        "phonetic": "听力提示：山崩地裂 shān bēng dì liè",
-        "audio_key": "audio/g4s1_py_19.mp3",
-        "payload": {
-          "kind": "listening_choice",
-          "prompt": "听一听，选出正确的答案。",
-          "hint_emoji": "🎧",
-          "options": [
-            "shān bēn dì liè",
-            "shān bēng dì niè",
-            "shān bēng dì liè",
-            "shān pēng dì liè"
-          ],
-          "correct_index": 2
-        },
-        "explanation": "听到的是 shān bēng dì liè（山崩地裂）：“崩”读 bēng，后鼻音；“裂”读 liè。记窍门：山崩地裂形容声音巨响。",
-        "mistake_hint": "容易把“崩”听成 pēng 或 bēn，崩是后鼻音 bēng。",
+        "phonetic": "mā → 妈",
         "audio_only": true,
         "hint_after_answer": true,
-        "play_after_answer": true
+        "play_after_answer": true,
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "看拼音「mā」，它是哪个字？",
+          "options": [
+            "妈",
+            "马",
+            "骂",
+            "麻"
+          ],
+          "correct_index": 0
+        },
+        "explanation": "mā 是第一声，读起来平平的，对应的字是“妈”。 先在心里拼出声母和韵母，再连起来读，最后从同音字里选合适的。",
+        "mistake_hint": "读一读 mā，想想哪个字读这个音，别被同音字骗了。",
+        "skill": [
+          "pinyin:decode"
+        ],
+        "audio_key": "audio/g4_s1_pinyin_02_q01.mp3"
       },
       {
-        "id": "g4s1_py_20",
+        "id": "g4_s1_pinyin_02_q02",
         "node_id": "g4_s1_pinyin_02",
-        "speak_text": "人声鼎沸",
+        "speak_text": "马",
         "speak_lang": "zh-CN",
-        "phonetic": "跟读提示：人声鼎沸 rén shēng dǐng fèi",
-        "audio_key": "audio/g4s1_py_20.mp3",
-        "payload": {
-          "kind": "read_aloud",
-          "prompt": "跟读这个词语：人声鼎沸（rén shēng dǐng fèi）。",
-          "target_text": "人声鼎沸",
-          "min_score": 60
-        },
-        "explanation": "跟读“人声鼎沸”读 rén shēng dǐng fèi：“鼎”读 dǐng，后鼻音；“沸”读 fèi。记窍门：人声鼎沸形容人多热闹。",
-        "mistake_hint": "别把“鼎”读成 dǐn，“沸”读成 fú，鼎沸读 dǐng fèi。",
-        "audio_only": false,
+        "phonetic": "mǎ → 马",
+        "audio_only": true,
         "hint_after_answer": true,
         "play_after_answer": true,
-        "prompt_audio_key": "audio/prompt/g4s1_py_20.mp3"
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "看拼音「mǎ」，它是哪个字？",
+          "options": [
+            "马",
+            "妈",
+            "码",
+            "吗"
+          ],
+          "correct_index": 0
+        },
+        "explanation": "mǎ 是第三声，先降后升，对应的字是“马”。 先在心里拼出声母和韵母，再连起来读，最后从同音字里选合适的。",
+        "mistake_hint": "读一读 mǎ，想想哪个字读这个音，别被同音字骗了。",
+        "skill": [
+          "pinyin:decode"
+        ],
+        "audio_key": "audio/g4_s1_pinyin_02_q02.mp3"
+      },
+      {
+        "id": "g4_s1_pinyin_02_q03",
+        "node_id": "g4_s1_pinyin_02",
+        "speak_text": "水",
+        "speak_lang": "zh-CN",
+        "phonetic": "shuǐ → 水",
+        "audio_only": true,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "看拼音「shuǐ」，它是哪个字？",
+          "options": [
+            "水",
+            "火",
+            "山",
+            "石"
+          ],
+          "correct_index": 0
+        },
+        "explanation": "shuǐ 声母 sh，韵母 ui，第三声，对应的汉字是“水”。 先在心里拼出声母和韵母，再连起来读，最后从同音字里选合适的。",
+        "mistake_hint": "读一读 shuǐ，想想哪个字读这个音，别被同音字骗了。",
+        "skill": [
+          "pinyin:decode"
+        ],
+        "audio_key": "audio/g4_s1_pinyin_02_q03.mp3"
+      },
+      {
+        "id": "g4_s1_pinyin_02_q04",
+        "node_id": "g4_s1_pinyin_02",
+        "speak_text": "山",
+        "speak_lang": "zh-CN",
+        "phonetic": "shān → 山",
+        "audio_only": true,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "看拼音「shān」，它是哪个字？",
+          "options": [
+            "山",
+            "川",
+            "出",
+            "三"
+          ],
+          "correct_index": 0
+        },
+        "explanation": "shān 是一声，声母 sh，韵母 an，对应的汉字是“山”。 先在心里拼出声母和韵母，再连起来读，最后从同音字里选合适的。",
+        "mistake_hint": "读一读 shān，想想哪个字读这个音，别被同音字骗了。",
+        "skill": [
+          "pinyin:decode"
+        ],
+        "audio_key": "audio/g4_s1_pinyin_02_q04.mp3"
+      },
+      {
+        "id": "g4_s1_pinyin_02_q05",
+        "node_id": "g4_s1_pinyin_02",
+        "speak_text": "天",
+        "speak_lang": "zh-CN",
+        "phonetic": "tiān → 天",
+        "audio_only": true,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "看拼音「tiān」，它是哪个字？",
+          "options": [
+            "天",
+            "大",
+            "夫",
+            "太"
+          ],
+          "correct_index": 0
+        },
+        "explanation": "tiān 是三拼音节 t + i + an，一声，对应的汉字是“天”。 先在心里拼出声母和韵母，再连起来读，最后从同音字里选合适的。",
+        "mistake_hint": "读一读 tiān，想想哪个字读这个音，别被同音字骗了。",
+        "skill": [
+          "pinyin:decode"
+        ],
+        "audio_key": "audio/g4_s1_pinyin_02_q05.mp3"
+      },
+      {
+        "id": "g4_s1_pinyin_02_q06",
+        "node_id": "g4_s1_pinyin_02",
+        "speak_text": "鸟",
+        "speak_lang": "zh-CN",
+        "phonetic": "niǎo → 鸟",
+        "audio_only": true,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "看拼音「niǎo」，它是哪个字？",
+          "options": [
+            "鸟",
+            "乌",
+            "马",
+            "鱼"
+          ],
+          "correct_index": 0
+        },
+        "explanation": "niǎo 声母 n，介母 i，韵母 ao，第三声，对应的汉字是“鸟”。 先在心里拼出声母和韵母，再连起来读，最后从同音字里选合适的。",
+        "mistake_hint": "读一读 niǎo，想想哪个字读这个音，别被同音字骗了。",
+        "skill": [
+          "pinyin:decode"
+        ],
+        "audio_key": "audio/g4_s1_pinyin_02_q06.mp3"
+      },
+      {
+        "id": "g4_s1_pinyin_02_q07",
+        "node_id": "g4_s1_pinyin_02",
+        "speak_text": "花",
+        "speak_lang": "zh-CN",
+        "phonetic": "huā → 花",
+        "audio_only": true,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "看拼音「huā」，它是哪个字？",
+          "options": [
+            "花",
+            "草",
+            "树",
+            "叶"
+          ],
+          "correct_index": 0
+        },
+        "explanation": "huā 是三拼 h + u + a，一声，对应的汉字是“花”。 先在心里拼出声母和韵母，再连起来读，最后从同音字里选合适的。",
+        "mistake_hint": "读一读 huā，想想哪个字读这个音，别被同音字骗了。",
+        "skill": [
+          "pinyin:decode"
+        ],
+        "audio_key": "audio/g4_s1_pinyin_02_q07.mp3"
+      },
+      {
+        "id": "g4_s1_pinyin_02_q08",
+        "node_id": "g4_s1_pinyin_02",
+        "speak_text": "风",
+        "speak_lang": "zh-CN",
+        "phonetic": "fēng → 风",
+        "audio_only": true,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "看拼音「fēng」，它是哪个字？",
+          "options": [
+            "风",
+            "雨",
+            "云",
+            "雪"
+          ],
+          "correct_index": 0
+        },
+        "explanation": "fēng 声母 f，韵母 eng，后鼻音，一声，对应的汉字是“风”。 先在心里拼出声母和韵母，再连起来读，最后从同音字里选合适的。",
+        "mistake_hint": "读一读 fēng，想想哪个字读这个音，别被同音字骗了。",
+        "skill": [
+          "pinyin:decode"
+        ],
+        "audio_key": "audio/g4_s1_pinyin_02_q08.mp3"
+      },
+      {
+        "id": "g4_s1_pinyin_02_q09",
+        "node_id": "g4_s1_pinyin_02",
+        "speak_text": "包",
+        "speak_lang": "zh-CN",
+        "phonetic": "bāo → 包",
+        "audio_only": true,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "句子「小明的书包很重」里，「bāo」是哪个字？",
+          "options": [
+            "包",
+            "跑",
+            "抱",
+            "饱"
+          ],
+          "correct_index": 0
+        },
+        "explanation": "在“书包”这个词里，读 bāo 的字是“包”，所以选“包”。 先在心里拼出声母和韵母，再连起来读，最后从同音字里选合适的。",
+        "mistake_hint": "读一读 bāo，想想哪个字读这个音，别被同音字骗了。",
+        "skill": [
+          "pinyin:decode"
+        ],
+        "audio_key": "audio/g4_s1_pinyin_02_q09.mp3"
+      },
+      {
+        "id": "g4_s1_pinyin_02_q10",
+        "node_id": "g4_s1_pinyin_02",
+        "speak_text": "鱼",
+        "speak_lang": "zh-CN",
+        "phonetic": "yú → 鱼",
+        "audio_only": true,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "句子「小鱼在河里游」里，「yú」是哪个字？",
+          "options": [
+            "鱼",
+            "渔",
+            "于",
+            "余"
+          ],
+          "correct_index": 0
+        },
+        "explanation": "在“小鱼”这个词里，读 yú 的字是“鱼”，所以选“鱼”。 先在心里拼出声母和韵母，再连起来读，最后从同音字里选合适的。",
+        "mistake_hint": "读一读 yú，想想哪个字读这个音，别被同音字骗了。",
+        "skill": [
+          "pinyin:decode"
+        ],
+        "audio_key": "audio/g4_s1_pinyin_02_q10.mp3"
       }
     ]
   },
