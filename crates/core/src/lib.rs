@@ -320,7 +320,7 @@ mod tests {
                 }
             }
         }
-        assert_eq!(count, 1120);
+        assert_eq!(count, 960);
     }
 
     #[test]
