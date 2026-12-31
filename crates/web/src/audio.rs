@@ -102,13 +102,9 @@ fn speak_fallback(generation: u64, pending: &PendingAudio) {
     });
 }
 
-fn handle_play_failure(generation: u64, pending: PendingAudio, err: Option<JsValue>) {
-    let name = err.as_ref().map(error_name).unwrap_or_default();
-    if name == "NotAllowedError" {
-        // Autoplay was blocked before the first user gesture: keep it pending so the
-        // next click retries playback instead of giving up.
-        return;
-    }
+/// 播放失败（含同步失败）后的收尾：清掉当前音频，再用浏览器语音兜底。
+/// 必须在释放 `STATE` 借用之后调用，否则 `speak_fallback` 会再次 `borrow_mut` 触发 panic。
+fn finish_fallback(generation: u64, pending: &PendingAudio) {
     STATE.with(|cell| {
         let mut state = cell.borrow_mut();
         if state.generation != generation {
@@ -116,48 +112,58 @@ fn handle_play_failure(generation: u64, pending: PendingAudio, err: Option<JsVal
         }
         clear_current(&mut state);
     });
-    speak_fallback(generation, &pending);
+    speak_fallback(generation, pending);
 }
 
-fn start_playback(state: &mut AudioState, generation: u64, pending: &PendingAudio) {
-    let url = pending.audio_key.as_deref().and_then(audio_url);
+fn handle_play_failure(generation: u64, pending: PendingAudio, err: Option<JsValue>) {
+    let name = err.as_ref().map(error_name).unwrap_or_default();
+    if name == "NotAllowedError" {
+        // Autoplay was blocked before the first user gesture: keep it pending so the
+        // next click retries playback instead of giving up.
+        return;
+    }
+    finish_fallback(generation, &pending);
+}
 
-    if let Some(url) = url {
-        match HtmlAudioElement::new_with_src(&url) {
-            Ok(audio) => {
-                state.current = Some(audio.clone());
-                match audio.play() {
-                    Ok(promise) => {
-                        let pending = pending.clone();
-                        spawn_local(async move {
-                            match JsFuture::from(promise).await {
-                                Ok(_) => {
-                                    STATE.with(|cell| {
-                                        let mut state = cell.borrow_mut();
-                                        if state.generation == generation {
-                                            state.pending = None;
-                                        }
-                                    });
-                                }
-                                Err(err) => handle_play_failure(generation, pending, Some(err)),
+#[derive(Clone, Copy, PartialEq, Eq)]
+enum PlaybackStart {
+    Playing,
+    Fallback,
+}
+
+fn start_playback(
+    state: &mut AudioState,
+    generation: u64,
+    pending: &PendingAudio,
+) -> PlaybackStart {
+    let Some(url) = pending.audio_key.as_deref().and_then(audio_url) else {
+        return PlaybackStart::Fallback;
+    };
+    let audio = match HtmlAudioElement::new_with_src(&url) {
+        Ok(audio) => audio,
+        Err(_) => return PlaybackStart::Fallback,
+    };
+    state.current = Some(audio.clone());
+    match audio.play() {
+        Ok(promise) => {
+            let pending = pending.clone();
+            spawn_local(async move {
+                match JsFuture::from(promise).await {
+                    Ok(_) => {
+                        STATE.with(|cell| {
+                            let mut state = cell.borrow_mut();
+                            if state.generation == generation {
+                                state.pending = None;
                             }
                         });
-                        return;
                     }
-                    Err(err) => {
-                        handle_play_failure(generation, pending.clone(), Some(err));
-                        return;
-                    }
+                    Err(err) => handle_play_failure(generation, pending, Some(err)),
                 }
-            }
-            Err(err) => {
-                handle_play_failure(generation, pending.clone(), Some(err));
-                return;
-            }
+            });
+            PlaybackStart::Playing
         }
+        Err(_) => PlaybackStart::Fallback,
     }
-
-    speak_fallback(generation, pending);
 }
 
 /// Play the pre-generated MP3 for a question, falling back to Web Speech API.
@@ -175,14 +181,20 @@ pub fn play(audio_key: Option<&str>, speak_text: Option<&str>, speak_lang: &str)
         speak_lang: speak_lang.to_string(),
     };
 
+    let mut fallback: Option<(u64, PendingAudio)> = None;
     STATE.with(|cell| {
         let mut state = cell.borrow_mut();
         state.generation += 1;
         let generation = state.generation;
         clear_current(&mut state);
         state.pending = Some(pending.clone());
-        start_playback(&mut state, generation, &pending);
+        if start_playback(&mut state, generation, &pending) == PlaybackStart::Fallback {
+            fallback = Some((generation, pending.clone()));
+        }
     });
+    if let Some((generation, pending)) = fallback {
+        finish_fallback(generation, &pending);
+    }
 }
 
 /// 作答前朗读题干：优先播放预生成的题干 mp3，缺失时回退到浏览器语音朗读中文题干。
@@ -206,11 +218,17 @@ pub fn retry_pending() {
     let Some(pending) = pending else {
         return;
     };
+    let mut fallback: Option<(u64, PendingAudio)> = None;
     STATE.with(|cell| {
         let mut state = cell.borrow_mut();
         state.generation += 1;
         let generation = state.generation;
         clear_current(&mut state);
-        start_playback(&mut state, generation, &pending);
+        if start_playback(&mut state, generation, &pending) == PlaybackStart::Fallback {
+            fallback = Some((generation, pending.clone()));
+        }
     });
+    if let Some((generation, pending)) = fallback {
+        finish_fallback(generation, &pending);
+    }
 }

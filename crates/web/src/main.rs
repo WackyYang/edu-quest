@@ -527,12 +527,8 @@ fn App() -> Element {
             game::shuffle_lesson(&lesson)
         };
         let next_session = LessonSession::new(lesson);
-        if let Some(cur) = next_session.current() {
-            play_question_audio(&cur.question);
-        }
-        if let Some(next) = next_session.upcoming() {
-            prefetch_question_audio(&next.question);
-        }
+        let cur_question = next_session.current().map(|q| q.question.clone());
+        let next_question = next_session.upcoming().map(|q| q.question.clone());
         session.set(Some(next_session));
         reset_inputs();
         combo.set(game::ComboState::default());
@@ -543,6 +539,12 @@ fn App() -> Element {
         run_finished_at.set(0.0);
         last_stars.set(None);
         view.set(View::Lesson);
+        if let Some(q) = cur_question {
+            play_question_audio(&q);
+        }
+        if let Some(q) = next_question {
+            prefetch_question_audio(&q);
+        }
     };
 
     let bank_idx = *bank_index.read();
