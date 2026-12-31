@@ -323,10 +323,37 @@ impl Validator {
                 options,
                 correct_index,
                 hint_visual,
+                option_icons,
+                sight_word,
+                flash_ms,
                 ..
             } => {
                 if let Some(visual) = hint_visual {
                     validate_math_visual(&q.id, visual, &mut self.errors);
+                }
+                validate_option_icons(&q.id, options, option_icons.as_deref(), &mut self.errors);
+                if let Some(word) = sight_word.as_deref() {
+                    if word.trim().is_empty() {
+                        self.errors
+                            .push(format!("闪卡题 `{}` 的 sight_word 不能为空", q.id));
+                    } else if options.get(*correct_index).map(String::as_str) != Some(word) {
+                        self.errors.push(format!(
+                            "闪卡题 `{}` 的 sight_word 必须等于正确选项",
+                            q.id
+                        ));
+                    }
+                    let ms = flash_ms.unwrap_or(1500);
+                    if !(500..=5000).contains(&ms) {
+                        self.errors.push(format!(
+                            "闪卡题 `{}` 的 flash_ms ({}) 应在 500–5000 之间",
+                            q.id, ms
+                        ));
+                    }
+                } else if flash_ms.is_some() {
+                    self.errors.push(format!(
+                        "题目 `{}` 设置了 flash_ms 但缺少 sight_word",
+                        q.id
+                    ));
                 }
                 if options.len() < 2 {
                     self.errors
@@ -415,8 +442,10 @@ impl Validator {
             QuestionPayload::ListeningChoice {
                 options,
                 correct_index,
+                option_icons,
                 ..
             } => {
+                validate_option_icons(&q.id, options, option_icons.as_deref(), &mut self.errors);
                 if !q.audio_only {
                     self.errors.push(format!(
                         "听力选择题 `{}` 必须设置 audio_only = true，否则作答前不会播放题目音频",
@@ -525,6 +554,72 @@ impl Validator {
                         .push(format!("注音短文题 `{}` 的读后问题存在空选项", q.id));
                 }
             }
+            QuestionPayload::WordBuild {
+                audio_word,
+                tiles,
+                answer,
+                ..
+            } => {
+                if audio_word.trim().is_empty() {
+                    self.errors
+                        .push(format!("拼词题 `{}` 缺少 audio_word", q.id));
+                }
+                if tiles.is_empty() {
+                    self.errors
+                        .push(format!("拼词题 `{}` 没有字母磁贴", q.id));
+                }
+                if tiles.iter().any(|t| t.trim().is_empty()) {
+                    self.errors
+                        .push(format!("拼词题 `{}` 的字母磁贴有空项", q.id));
+                }
+                if answer.is_empty() {
+                    self.errors
+                        .push(format!("拼词题 `{}` 缺少 answer", q.id));
+                }
+                if answer.iter().any(|a| a.trim().is_empty()) {
+                    self.errors
+                        .push(format!("拼词题 `{}` 的 answer 有空项", q.id));
+                }
+                let available = multiset_counts(tiles);
+                let need = multiset_counts(answer);
+                for (tile, count) in &need {
+                    if available.get(tile).copied().unwrap_or(0) < *count {
+                        self.errors.push(format!(
+                            "拼词题 `{}` 的 answer 含磁贴里没有（或数量不够）的字母 `{}`",
+                            q.id, tile
+                        ));
+                    }
+                }
+            }
+        }
+    }
+}
+
+fn multiset_counts(items: &[String]) -> BTreeMap<&str, usize> {
+    let mut counts: BTreeMap<&str, usize> = BTreeMap::new();
+    for item in items {
+        *counts.entry(item.as_str()).or_insert(0) += 1;
+    }
+    counts
+}
+
+fn validate_option_icons(
+    qid: &str,
+    options: &[String],
+    icons: Option<&[String]>,
+    errors: &mut Vec<String>,
+) {
+    if let Some(icons) = icons {
+        if icons.len() != options.len() {
+            errors.push(format!(
+                "题目 `{}` 的 option_icons 数量（{}）与选项数量（{}）不一致",
+                qid,
+                icons.len(),
+                options.len()
+            ));
+        }
+        if icons.iter().any(|icon| icon.trim().is_empty()) {
+            errors.push(format!("题目 `{}` 的 option_icons 有空项", qid));
         }
     }
 }
@@ -596,6 +691,11 @@ fn answer_texts(q: &edu_quest_core::Question) -> Vec<String> {
         } => {
             let mut texts: Vec<String> = choices.iter().map(|c| c.to_string()).collect();
             texts.push(answer.to_string());
+            texts
+        }
+        QuestionPayload::WordBuild { answer, .. } => {
+            let mut texts = answer.clone();
+            texts.push(answer.join(""));
             texts
         }
         QuestionPayload::ReadAloud { target_text, .. } => vec![target_text.clone()],
@@ -886,6 +986,9 @@ mod tests {
                         prompt: "p".to_string(),
                         hint_emoji: None,
                         hint_visual: None,
+                        option_icons: None,
+                        sight_word: None,
+                        flash_ms: None,
                         options: vec!["a".into(), "a".into()],
                         correct_index: 5,
                     },
@@ -925,6 +1028,9 @@ mod tests {
                 prompt: "p".to_string(),
                 hint_emoji: None,
                 hint_visual: None,
+                option_icons: None,
+                sight_word: None,
+                flash_ms: None,
                 options: vec!["日".into(), "月".into()],
                 correct_index: 0,
             },
@@ -936,6 +1042,9 @@ mod tests {
                 prompt: "p".to_string(),
                 hint_emoji: None,
                 hint_visual: None,
+                option_icons: None,
+                sight_word: None,
+                flash_ms: None,
                 options: vec!["日".into(), "月".into()],
                 correct_index: 0,
             },
@@ -947,6 +1056,9 @@ mod tests {
                 prompt: "p".to_string(),
                 hint_emoji: None,
                 hint_visual: None,
+                option_icons: None,
+                sight_word: None,
+                flash_ms: None,
                 options: vec!["日".into(), "月".into()],
                 correct_index: 0,
             },
@@ -1020,5 +1132,86 @@ mod tests {
             &mut missing,
         );
         assert!(validator.errors.is_empty(), "{:?}", validator.errors);
+    }
+
+    #[test]
+    fn validates_word_build_tiles_and_option_icons() {
+        let mut validator = Validator::new();
+        let mut good_lesson = Lesson {
+            id: "g1_s1_math_01".to_string(),
+            subject: Subject::English,
+            grade: 1,
+            semester: 1,
+            title: "测试".to_string(),
+            subtitle: "测试".to_string(),
+            xp: 25,
+            questions: vec![sample_question(
+                "q1",
+                QuestionPayload::WordBuild {
+                    prompt: "拼一拼".to_string(),
+                    audio_word: "cat".to_string(),
+                    tiles: vec!["c".into(), "a".into(), "t".into(), "m".into()],
+                    answer: vec!["c".into(), "a".into(), "t".into()],
+                    picture_emoji: Some("🐱".to_string()),
+                },
+            )],
+        };
+        let mut missing = Vec::new();
+        validator.validate_lesson(
+            Path::new("g1_s1.json"),
+            &good_lesson,
+            Path::new("assets/audio"),
+            &mut missing,
+        );
+        assert!(validator.errors.is_empty(), "{:?}", validator.errors);
+
+        let mut validator = Validator::new();
+        good_lesson.questions = vec![
+            sample_question(
+                "q1",
+                QuestionPayload::WordBuild {
+                    prompt: "拼一拼".to_string(),
+                    audio_word: "cat".to_string(),
+                    tiles: vec!["c".into(), "a".into()],
+                    answer: vec!["c".into(), "a".into(), "t".into()],
+                    picture_emoji: None,
+                },
+            ),
+            sample_question(
+                "q2",
+                QuestionPayload::ListeningChoice {
+                    prompt: "听一听".to_string(),
+                    hint_emoji: None,
+                    option_icons: Some(vec!["🐱".into()]),
+                    options: vec!["cat".into(), "dog".into()],
+                    correct_index: 0,
+                },
+            ),
+            sample_question(
+                "q3",
+                QuestionPayload::MultipleChoice {
+                    prompt: "看单词".to_string(),
+                    hint_emoji: None,
+                    hint_visual: None,
+                    option_icons: None,
+                    sight_word: Some("said".into()),
+                    flash_ms: Some(1500),
+                    options: vec!["said".into(), "sad".into(), "side".into()],
+                    correct_index: 1,
+                },
+            ),
+        ];
+        good_lesson.questions[0].audio_only = true;
+        good_lesson.questions[1].audio_only = true;
+        validator.validate_lesson(
+            Path::new("g1_s1.json"),
+            &good_lesson,
+            Path::new("assets/audio"),
+            &mut missing,
+        );
+        let joined = validator.errors.join("\n");
+        assert!(joined.contains("数量不够"), "{}", joined);
+        assert!(joined.contains("option_icons 数量"), "{}", joined);
+        assert!(joined.contains("sight_word 必须等于正确选项"), "{}", joined);
     }
 }

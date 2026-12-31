@@ -109,11 +109,18 @@ fn load_bank_index() -> usize {
         .unwrap_or(0)
 }
 
+/// 英语城堡新学习路径（P2 CVC 拼读 + P4 高频词），不进入选册模式题库。
+const ENGLISH_PATH_JSON: &str = include_str!("../../../assets/curriculum/english_path.json");
+
 fn load_all_lessons() -> Vec<Lesson> {
-    BANKS
+    let mut lessons: Vec<Lesson> = BANKS
         .iter()
         .flat_map(|b| load_lessons_from_json(b.json).expect("内置题库 JSON 必须合法"))
-        .collect()
+        .collect();
+    lessons.extend(
+        load_lessons_from_json(ENGLISH_PATH_JSON).expect("英语学习路径题库 JSON 必须合法"),
+    );
+    lessons
 }
 
 /// 进入题目时的自动播放：audio_only 题播放题目音频本身，其他题朗读题干。
@@ -243,6 +250,99 @@ fn render_math_visual(visual: &MathVisual) -> Element {
     }
 }
 
+fn sleep_ms(ms: u32) -> js_sys::Promise {
+    js_sys::Promise::new(&mut |resolve, _| {
+        if let Some(window) = web_sys::window() {
+            let _ = window.set_timeout_with_callback_and_timeout_and_arguments_0(
+                &resolve,
+                ms.min(60_000) as i32,
+            );
+        }
+    })
+}
+
+/// 高频词闪卡：先闪现单词 flash_ms 毫秒（可点击「再看一遍」），再从 4 个选项里选出它。
+#[component]
+fn SightFlashQuestion(
+    word: String,
+    flash_ms: u32,
+    options: Vec<String>,
+    correct_index: usize,
+    selected: Option<usize>,
+    feedback_open: bool,
+    on_select: EventHandler<usize>,
+) -> Element {
+    let mut hidden = use_signal(|| false);
+    let ms = flash_ms.max(500);
+    use_effect(move || {
+        let mut hidden_sig = hidden;
+        spawn(async move {
+            let _ = wasm_bindgen_futures::JsFuture::from(sleep_ms(ms)).await;
+            hidden_sig.set(true);
+        });
+    });
+    let mut peek = move |_| {
+        let mut h1 = hidden;
+        h1.set(false);
+        let mut h2 = hidden;
+        spawn(async move {
+            let _ = wasm_bindgen_futures::JsFuture::from(sleep_ms(ms)).await;
+            h2.set(true);
+        });
+    };
+    let is_hidden = *hidden.read();
+    let show_word = !is_hidden || feedback_open;
+    rsx! {
+        div { class: "space-y-4",
+            if show_word {
+                div { class: "py-6 rounded-2xl bg-gradient-to-r from-violet-50 via-white to-fuchsia-50 border-2 border-violet-200 flex flex-col items-center gap-2",
+                    div { class: "text-5xl sm:text-6xl font-extrabold tracking-wide text-violet-700 eq-pop", "{word}" }
+                    div { class: "text-[11px] font-extrabold text-violet-400", if feedback_open { "刚才闪现的单词" } else { "记住它！马上藏起来" } }
+                }
+            } else {
+                div { class: "py-5 rounded-2xl bg-violet-50 border-2 border-dashed border-violet-300 flex flex-col items-center gap-2",
+                    div { class: "text-3xl", "🙈" }
+                    div { class: "text-xs font-extrabold text-violet-500", "单词藏起来了，它就在下面 4 个词里" }
+                    button {
+                        class: "px-3.5 py-2 rounded-xl bg-[#1cb0f6] hover:bg-sky-500 text-white text-xs font-extrabold shadow-sm",
+                        onclick: move |ev| peek(ev),
+                        "👀 再看一遍"
+                    }
+                }
+            }
+            div { class: "grid grid-cols-2 gap-3",
+                for (idx, opt) in options.into_iter().enumerate() {
+                    {
+                        let option_selected = selected == Some(idx);
+                        let fb_now = feedback_open;
+                        let cls = match fb_now {
+                            true if idx == correct_index => "py-5 px-3 rounded-2xl border-2 border-[#58cc02] bg-[#d7ffb8] text-center font-extrabold text-2xl eq-pop",
+                            true if option_selected => "py-5 px-3 rounded-2xl border-2 border-[#ff4b4b] bg-[#ffdfe0] text-center font-extrabold text-2xl eq-shake",
+                            true => "py-5 px-3 rounded-2xl border-2 border-slate-200 bg-white text-center font-extrabold text-2xl opacity-50",
+                            false if option_selected => "py-5 px-3 rounded-2xl border-2 border-[#1cb0f6] bg-sky-50 text-center font-extrabold text-2xl",
+                            false => "py-5 px-3 rounded-2xl border-2 border-slate-200 bg-white hover:bg-slate-50 text-center font-extrabold text-2xl",
+                        };
+                        let locked = show_word || feedback_open;
+                        rsx! {
+                            button {
+                                key: "sight-{idx}",
+                                class: "{cls}",
+                                disabled: locked,
+                                onclick: move |_| {
+                                    if !feedback_open {
+                                        on_select.call(idx);
+                                    }
+                                },
+                                "{opt}"
+                            }
+                        }
+                    }
+                }
+            }
+        }
+    }
+}
+
 #[derive(Clone, Copy, PartialEq, Eq)]
 enum View {
     Map,
@@ -341,6 +441,7 @@ fn App() -> Element {
     let mut pinyin_final = use_signal(|| Option::<String>::None);
     let mut pinyin_tone = use_signal(|| Option::<u8>::None);
     let mut word_order = use_signal(Vec::<usize>::new);
+    let mut word_build = use_signal(Vec::<usize>::new);
     let mut math_choice = use_signal(|| Option::<i32>::None);
 
     let mut reset_inputs = move || {
@@ -349,6 +450,7 @@ fn App() -> Element {
         pinyin_final.set(None);
         pinyin_tone.set(None);
         word_order.set(Vec::new());
+        word_build.set(Vec::new());
         math_choice.set(None);
         feedback.set(None);
         speech_listening.set(false);
@@ -1038,6 +1140,9 @@ fn App() -> Element {
                             QuestionPayload::WordOrder { tokens, .. } => {
                                 word_order.read().len() == tokens.len()
                             }
+                            QuestionPayload::WordBuild { answer, .. } => {
+                                word_build.read().len() == answer.len()
+                            }
                             QuestionPayload::MathInput { .. } => math_choice.read().is_some(),
                             QuestionPayload::ReadAloud { .. } => speech_transcript.read().is_some(),
                             QuestionPayload::PinyinReading { .. } => selected_choice.read().is_some(),
@@ -1147,33 +1252,51 @@ fn App() -> Element {
 
                                     // 动态题型渲染
                                     match q.payload.clone() {
-                                        QuestionPayload::MultipleChoice { options, correct_index, hint_visual, .. } => rsx! {
+                                        QuestionPayload::MultipleChoice { options, correct_index, hint_visual, option_icons, sight_word, flash_ms, .. } => rsx! {
                                             div { class: "space-y-4",
                                                 if let Some(visual) = hint_visual.as_ref() {
                                                     {render_math_visual(visual)}
                                                 }
-                                                div { class: "grid grid-cols-1 sm:grid-cols-2 gap-3",
-                                                    for (idx, opt) in options.into_iter().enumerate() {
-                                                        {
-                                                            let selected = *selected_choice.read() == Some(idx);
-                                                            let fb_now = feedback.read().clone();
-                                                            let cls = match fb_now {
-                                                                Some(_) if idx == correct_index => "p-4 rounded-2xl border-2 border-[#58cc02] bg-[#d7ffb8] text-left font-extrabold text-lg eq-pop",
-                                                                Some(_) if selected => "p-4 rounded-2xl border-2 border-[#ff4b4b] bg-[#ffdfe0] text-left font-extrabold text-lg eq-shake",
-                                                                Some(_) => "p-4 rounded-2xl border-2 border-slate-200 bg-white text-left font-extrabold text-lg opacity-50",
-                                                                None if selected => "p-4 rounded-2xl border-2 border-[#1cb0f6] bg-sky-50 text-left font-extrabold text-lg",
-                                                                None => "p-4 rounded-2xl border-2 border-slate-200 bg-white hover:bg-slate-50 text-left font-extrabold text-lg",
-                                                            };
-                                                            rsx! {
-                                                                button {
-                                                                    key: "{idx}",
-                                                                    class: "{cls}",
-                                                                    onclick: move |_| {
-                                                                        if feedback.read().is_none() {
-                                                                            selected_choice.set(Some(idx));
+                                                if let Some(word) = sight_word {
+                                                    SightFlashQuestion {
+                                                        key: "{q.id}",
+                                                        word: word.clone(),
+                                                        flash_ms: flash_ms.unwrap_or(1500),
+                                                        options: options.clone(),
+                                                        correct_index,
+                                                        selected: *selected_choice.read(),
+                                                        feedback_open: fb.is_some(),
+                                                        on_select: move |idx| selected_choice.set(Some(idx)),
+                                                    }
+                                                } else {
+                                                    div { class: "grid grid-cols-1 sm:grid-cols-2 gap-3",
+                                                        for (idx, opt) in options.clone().into_iter().enumerate() {
+                                                            {
+                                                                let selected = *selected_choice.read() == Some(idx);
+                                                                let fb_now = feedback.read().clone();
+                                                                let icon = option_icons.clone().as_ref().and_then(|v| v.get(idx)).cloned();
+                                                                let cls = match fb_now {
+                                                                    Some(_) if idx == correct_index => "p-4 rounded-2xl border-2 border-[#58cc02] bg-[#d7ffb8] text-left font-extrabold text-lg eq-pop",
+                                                                    Some(_) if selected => "p-4 rounded-2xl border-2 border-[#ff4b4b] bg-[#ffdfe0] text-left font-extrabold text-lg eq-shake",
+                                                                    Some(_) => "p-4 rounded-2xl border-2 border-slate-200 bg-white text-left font-extrabold text-lg opacity-50",
+                                                                    None if selected => "p-4 rounded-2xl border-2 border-[#1cb0f6] bg-sky-50 text-left font-extrabold text-lg",
+                                                                    None => "p-4 rounded-2xl border-2 border-slate-200 bg-white hover:bg-slate-50 text-left font-extrabold text-lg",
+                                                                };
+                                                                rsx! {
+                                                                    button {
+                                                                        key: "{idx}",
+                                                                        class: "{cls}",
+                                                                        onclick: move |_| {
+                                                                            if feedback.read().is_none() {
+                                                                                selected_choice.set(Some(idx));
+                                                                            }
+                                                                        },
+                                                                        if let Some(icon) = icon {
+                                                                            span { class: "block text-center text-4xl sm:text-5xl leading-none", "{icon}" }
+                                                                        } else {
+                                                                            "{idx + 1}. {opt}"
                                                                         }
-                                                                    },
-                                                                    "{idx + 1}. {opt}"
+                                                                    }
                                                                 }
                                                             }
                                                         }
@@ -1301,17 +1424,18 @@ fn App() -> Element {
                                                 }
                                             }
                                         },
-                                        QuestionPayload::ListeningChoice { options, correct_index, .. } => rsx! {
+                                        QuestionPayload::ListeningChoice { options, correct_index, option_icons, .. } => rsx! {
                                             div { class: "space-y-4",
                                                 div { class: "flex items-center gap-2 text-xs font-extrabold text-sky-600",
                                                     span { class: "px-2.5 py-1 rounded-xl bg-sky-50 border border-sky-200", "🎧 听力题" }
                                                     span { "先听音频，再选出你听到的内容" }
                                                 }
-                                                div { class: "grid grid-cols-1 sm:grid-cols-2 gap-3",
-                                                    for (idx, opt) in options.into_iter().enumerate() {
+                                                div { class: "grid grid-cols-2 gap-3",
+                                                    for (idx, opt) in options.clone().into_iter().enumerate() {
                                                         {
                                                             let selected = *selected_choice.read() == Some(idx);
                                                             let fb_now = feedback.read().clone();
+                                                            let icon = option_icons.clone().as_ref().and_then(|v| v.get(idx)).cloned();
                                                             let cls = match fb_now {
                                                                 Some(_) if idx == correct_index => "p-4 rounded-2xl border-2 border-[#58cc02] bg-[#d7ffb8] text-left font-extrabold text-lg eq-pop",
                                                                 Some(_) if selected => "p-4 rounded-2xl border-2 border-[#ff4b4b] bg-[#ffdfe0] text-left font-extrabold text-lg eq-shake",
@@ -1328,7 +1452,11 @@ fn App() -> Element {
                                                                             selected_choice.set(Some(idx));
                                                                         }
                                                                     },
-                                                                    "{idx + 1}. {opt}"
+                                                                    if let Some(icon) = icon {
+                                                                        span { class: "block text-center text-4xl sm:text-5xl leading-none", "{icon}" }
+                                                                    } else {
+                                                                        "{idx + 1}. {opt}"
+                                                                    }
                                                                 }
                                                             }
                                                         }
@@ -1348,6 +1476,94 @@ fn App() -> Element {
                                                         selected_choice.set(Some(idx));
                                                     }
                                                 },
+                                            }
+                                        },
+                                        QuestionPayload::WordBuild { tiles, answer, picture_emoji, audio_word, .. } => {
+                                            let chosen = word_build.read().clone();
+                                            let fb_now = feedback.read().clone();
+                                            let is_correct_now = fb_now.as_ref().is_some_and(|f| f.is_correct);
+                                            let locked = fb_now.is_some();
+                                            let slot_count = answer.len();
+                                            let speak_key = q.audio_key.clone();
+                                            let speak_text_w = q.speak_text.clone().or_else(|| Some(audio_word.clone()));
+                                            let speak_lang_w = q.speak_lang.clone();
+                                            let replay_key = speak_key.clone();
+                                            let replay_text = speak_text_w.clone();
+                                            let replay_lang = speak_lang_w.clone();
+                                            rsx! {
+                                                div { class: "space-y-4",
+                                                    if let Some(emoji) = picture_emoji.clone() {
+                                                        div { class: "flex flex-col items-center gap-1",
+                                                            div { class: "w-24 h-24 rounded-3xl bg-amber-50 border-2 border-amber-200 flex items-center justify-center text-6xl eq-pop", "{emoji}" }
+                                                        }
+                                                    }
+                                                    div { class: "flex flex-wrap justify-center gap-2",
+                                                        for pos in 0..slot_count {
+                                                            {
+                                                                let filled = chosen.get(pos).and_then(|&i| tiles.get(i)).cloned();
+                                                                let cls = if is_correct_now {
+                                                                    "w-14 h-14 sm:w-16 sm:h-16 rounded-2xl border-2 border-[#58cc02] bg-[#d7ffb8] flex items-center justify-center text-3xl font-extrabold text-[#46a302] eq-pop"
+                                                                } else if fb_now.is_some() {
+                                                                    "w-14 h-14 sm:w-16 sm:h-16 rounded-2xl border-2 border-[#ff4b4b] bg-[#ffdfe0] flex items-center justify-center text-3xl font-extrabold text-rose-500"
+                                                                } else if filled.is_some() {
+                                                                    "w-14 h-14 sm:w-16 sm:h-16 rounded-2xl border-2 border-[#1cb0f6] bg-sky-50 flex items-center justify-center text-3xl font-extrabold text-slate-800"
+                                                                } else {
+                                                                    "w-14 h-14 sm:w-16 sm:h-16 rounded-2xl border-2 border-dashed border-slate-300 bg-white flex items-center justify-center text-3xl font-extrabold text-slate-300"
+                                                                };
+                                                                rsx! {
+                                                                    button {
+                                                                        key: "slot-{pos}",
+                                                                        class: "{cls}",
+                                                                        style: if is_correct_now { format!("animation-delay: {}ms", pos * 160) } else { String::new() },
+                                                                        onclick: move |_| {
+                                                                            if !locked {
+                                                                                let mut c = word_build.write();
+                                                                                if pos < c.len() {
+                                                                                    c.remove(pos);
+                                                                                }
+                                                                            }
+                                                                        },
+                                                                        if let Some(letter) = filled { "{letter}" } else { "_" }
+                                                                    }
+                                                                }
+                                                            }
+                                                        }
+                                                    }
+                                                    div { class: "flex flex-wrap justify-center gap-2",
+                                                        for (idx, tile) in tiles.clone().into_iter().enumerate() {
+                                                            {
+                                                                let used = chosen.contains(&idx);
+                                                                let cls = if used {
+                                                                    "w-12 h-12 sm:w-14 sm:h-14 rounded-xl bg-slate-100 border-2 border-slate-200 text-slate-300 flex items-center justify-center text-2xl font-extrabold"
+                                                                } else {
+                                                                    "w-12 h-12 sm:w-14 sm:h-14 rounded-xl bg-white border-2 border-slate-300 border-b-4 hover:border-[#1cb0f6] active:translate-y-0.5 flex items-center justify-center text-2xl font-extrabold text-slate-800 cursor-pointer"
+                                                                };
+                                                                rsx! {
+                                                                    button {
+                                                                        key: "tile-{idx}",
+                                                                        class: "{cls}",
+                                                                        disabled: used || locked || chosen.len() >= slot_count,
+                                                                        onclick: move |_| {
+                                                                            if !locked && !used && word_build.read().len() < slot_count {
+                                                                                word_build.write().push(idx);
+                                                                            }
+                                                                        },
+                                                                        "{tile}"
+                                                                    }
+                                                                }
+                                                            }
+                                                        }
+                                                    }
+                                                    div { class: "flex justify-center",
+                                                        button {
+                                                            class: "px-4 py-2 rounded-xl bg-[#1cb0f6] hover:bg-sky-500 text-white text-xs font-extrabold shadow-sm",
+                                                            onclick: move |_| {
+                                                                audio::play(replay_key.as_deref(), replay_text.as_deref(), &replay_lang);
+                                                            },
+                                                            "🔊 再听一遍"
+                                                        }
+                                                    }
+                                                }
                                             }
                                         },
                                         QuestionPayload::ReadAloud { target_text, min_score, .. } => {
@@ -1583,6 +1799,15 @@ fn App() -> Element {
                                                     QuestionPayload::WordOrder { .. } => {
                                                         Answer::WordOrder(word_order.read().clone())
                                                     }
+                                                    QuestionPayload::WordBuild { tiles, .. } => {
+                                                        let chosen = word_build.read().clone();
+                                                        Answer::WordBuild(
+                                                            chosen
+                                                                .iter()
+                                                                .filter_map(|&i| tiles.get(i).cloned())
+                                                                .collect(),
+                                                        )
+                                                    }
                                                     QuestionPayload::MathInput { .. } => {
                                                         Answer::Math(math_choice.read().unwrap_or(0))
                                                     }
@@ -1597,6 +1822,9 @@ fn App() -> Element {
                                                         .as_ref()
                                                         .is_some_and(|s| mistakes::is_review_lesson(&s.lesson));
                                                     let combo_bonus = combo.write().on_answer(ok);
+                                                    if !ok {
+                                                        word_build.set(Vec::new());
+                                                    }
                                                     if ok {
                                                         *run_xp.write() += motivation::XP_PER_CORRECT + combo_bonus;
                                                     } else {

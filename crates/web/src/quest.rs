@@ -73,7 +73,11 @@ pub fn subject_key(subject: Subject) -> &'static str {
     }
 }
 
+/// 英语新学习路径（P2 CVC 拼读 + P4 高频词）的关卡 ID 前缀，源文件 english_path.json。
+pub const ENGLISH_PATH_PREFIX: &str = "english_path_";
+
 /// 按 g1_s1 → g6_s2 的顺序取出某学科的全部 24 关。
+/// 英语城堡先走英语新学习路径（P2 拼读 + P4 高频词），其余节点沿用旧英语关卡补齐 24 关。
 pub fn world_lessons(all: &[Lesson], subject: Subject) -> Vec<Lesson> {
     let mut out: Vec<Lesson> = all
         .iter()
@@ -82,6 +86,20 @@ pub fn world_lessons(all: &[Lesson], subject: Subject) -> Vec<Lesson> {
         .collect();
     // 稳定排序：同学期两关保持题库原有先后顺序。
     out.sort_by_key(|lesson| (lesson.grade, lesson.semester));
+    if subject == Subject::English {
+        let mut path: Vec<Lesson> = all
+            .iter()
+            .filter(|lesson| lesson.id.starts_with(ENGLISH_PATH_PREFIX))
+            .cloned()
+            .collect();
+        if !path.is_empty() {
+            path.truncate(TOTAL_NODES);
+            let remaining = TOTAL_NODES.saturating_sub(path.len());
+            let skip = out.len().saturating_sub(remaining);
+            path.extend(out.into_iter().skip(skip).take(remaining));
+            return path;
+        }
+    }
     out
 }
 
@@ -300,6 +318,43 @@ mod tests {
         }
         assert_eq!(per_level.len(), NODES_PER_SEGMENT);
         assert!(per_level.values().all(|&c| (1..=2).contains(&c)));
+    }
+
+    #[test]
+    fn english_world_starts_with_new_path_and_keeps_24_nodes() {
+        const ENGLISH_PATH: &str = include_str!("../../../assets/curriculum/english_path.json");
+        let path = load_lessons_from_json(ENGLISH_PATH).unwrap();
+        assert_eq!(path.len(), 10);
+        let old = sample_lessons();
+        // 复制旧英语关卡到 24 关，模拟 12 册题库里的英语关卡。
+        let mut all = path;
+        let english_old: Vec<Lesson> = old
+            .iter()
+            .filter(|lesson| lesson.subject == Subject::English)
+            .cloned()
+            .collect();
+        assert!(!english_old.is_empty());
+        while all
+            .iter()
+            .filter(|l| l.subject == Subject::English && !l.id.starts_with(ENGLISH_PATH_PREFIX))
+            .count()
+            < 24
+        {
+            for lesson in &english_old {
+                let idx = all.len();
+                let mut cloned = lesson.clone();
+                cloned.id = format!("old_{idx}_{}", lesson.id);
+                cloned.grade = 1 + (idx % 6) as u8;
+                cloned.semester = 1 + (idx % 2) as u8;
+                all.push(cloned);
+            }
+        }
+        let world = world_lessons(&all, Subject::English);
+        assert_eq!(world.len(), 24);
+        assert!(world[0].id.starts_with(ENGLISH_PATH_PREFIX));
+        assert!(world[9].id.starts_with(ENGLISH_PATH_PREFIX));
+        assert!(!world[10].id.starts_with(ENGLISH_PATH_PREFIX));
+        assert!(is_boss(7) && is_boss(15) && is_boss(23));
     }
 
     #[test]

@@ -91,6 +91,15 @@ pub enum QuestionPayload {
         hint_emoji: Option<String>,
         #[serde(default)]
         hint_visual: Option<MathVisual>,
+        /// 选项图标：听音选图用 emoji，听音选字母用大字母卡。
+        #[serde(default)]
+        option_icons: Option<Vec<String>>,
+        /// 高频词闪卡：作答前先闪现这个词，再让小朋友从 4 选 1 里找出它。
+        #[serde(default)]
+        sight_word: Option<String>,
+        /// 闪卡停留毫秒数（默认 1500ms）。
+        #[serde(default)]
+        flash_ms: Option<u32>,
         options: Vec<String>,
         correct_index: usize,
     },
@@ -123,8 +132,19 @@ pub enum QuestionPayload {
         prompt: String,
         #[serde(default)]
         hint_emoji: Option<String>,
+        #[serde(default)]
+        option_icons: Option<Vec<String>>,
         options: Vec<String>,
         correct_index: usize,
+    },
+    /// 拼词题：听目标词，把字母磁贴按顺序放进空格拼出单词（也兼容听写模式）。
+    WordBuild {
+        prompt: String,
+        audio_word: String,
+        tiles: Vec<String>,
+        answer: Vec<String>,
+        #[serde(default)]
+        picture_emoji: Option<String>,
     },
     /// 跟读题：朗读 target_text，用语音识别评分。
     ReadAloud {
@@ -149,6 +169,7 @@ impl QuestionPayload {
             | QuestionPayload::WordOrder { prompt, .. }
             | QuestionPayload::MathInput { prompt, .. }
             | QuestionPayload::ListeningChoice { prompt, .. }
+            | QuestionPayload::WordBuild { prompt, .. }
             | QuestionPayload::ReadAloud { prompt, .. }
             | QuestionPayload::PinyinReading { prompt, .. } => prompt,
         }

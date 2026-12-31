@@ -325,6 +325,143 @@ mod tests {
     }
 
     #[test]
+    fn english_path_bank_parses_with_new_interactions() {
+        let raw = include_str!("../../../assets/curriculum/english_path.json");
+        let lessons = load_lessons_from_json(raw).expect("english_path.json should parse cleanly");
+        assert_eq!(lessons.len(), 10);
+        assert_eq!(lessons.iter().map(|l| l.questions.len()).sum::<usize>(), 80);
+        assert!(lessons.iter().all(|l| l.subject == Subject::English));
+        let mut word_build = 0;
+        let mut letter_cards = 0;
+        let mut sight_flash = 0;
+        let mut listen_picture = 0;
+        let mut listen_word = 0;
+        for lesson in &lessons {
+            for q in &lesson.questions {
+                let audio_key = q.audio_key.as_deref().unwrap_or("");
+                assert!(
+                    audio_key.starts_with("audio/") && audio_key.ends_with(".mp3"),
+                    "题目 {} 缺少可用的 audio_key",
+                    q.id
+                );
+                if !q.audio_only {
+                    let prompt_key = q.prompt_audio_key.as_deref().unwrap_or("");
+                    assert!(
+                        prompt_key.starts_with("audio/prompt/") && prompt_key.ends_with(".mp3"),
+                        "题目 {} 缺少可用的 prompt_audio_key",
+                        q.id
+                    );
+                }
+                assert_eq!(q.speak_lang, "en-US", "题目 {} 应使用英语发音", q.id);
+                let len = q.explanation.trim().chars().count();
+                assert!((40..=100).contains(&len), "题目 {} 讲解长度 {}", q.id, len);
+                match &q.payload {
+                    QuestionPayload::WordBuild {
+                        audio_word,
+                        tiles,
+                        answer,
+                        ..
+                    } => {
+                        word_build += 1;
+                        assert!(!audio_word.trim().is_empty());
+                        assert_eq!(answer.join(""), *audio_word);
+                        for letter in answer {
+                            assert!(
+                                tiles.iter().any(|t| t == letter),
+                                "题目 {} 的答案字母 {} 不在磁贴里",
+                                q.id,
+                                letter
+                            );
+                        }
+                    }
+                    QuestionPayload::ListeningChoice {
+                        options,
+                        correct_index,
+                        option_icons,
+                        ..
+                    } => {
+                        assert!(*correct_index < options.len());
+                        match option_icons {
+                            Some(icons) => {
+                                assert_eq!(icons.len(), options.len());
+                                if icons == options {
+                                    letter_cards += 1;
+                                } else {
+                                    listen_picture += 1;
+                                }
+                            }
+                            None => listen_word += 1,
+                        }
+                    }
+                    QuestionPayload::MultipleChoice {
+                        options,
+                        correct_index,
+                        sight_word,
+                        flash_ms,
+                        option_icons,
+                        ..
+                    } => {
+                        if let Some(word) = sight_word {
+                            sight_flash += 1;
+                            assert_eq!(Some(word), options.get(*correct_index));
+                            assert!(flash_ms.unwrap_or(0) >= 500);
+                        }
+                        if let Some(icons) = option_icons {
+                            assert_eq!(icons.len(), options.len());
+                        }
+                    }
+                    other => panic!("英语路径出现未预期题型: {:?}", other),
+                }
+            }
+        }
+        assert_eq!(word_build, 24);
+        assert_eq!(letter_cards, 12);
+        assert_eq!(listen_picture, 12);
+        assert_eq!(listen_word, 8);
+        assert_eq!(sight_flash, 16);
+    }
+
+    #[test]
+    fn word_build_checks_letters_in_order() {
+        let lesson = Lesson {
+            id: "english_path_p2_01".to_string(),
+            subject: Subject::English,
+            grade: 1,
+            semester: 1,
+            title: "t".to_string(),
+            subtitle: "t".to_string(),
+            xp: 10,
+            questions: vec![Question {
+                id: "q1".to_string(),
+                node_id: "english_path_p2_01".to_string(),
+                speak_text: Some("cat".to_string()),
+                speak_lang: "en-US".to_string(),
+                phonetic: Some("cat".to_string()),
+                audio_key: Some("audio/q1.mp3".to_string()),
+                prompt_audio_key: None,
+                audio_only: true,
+                hint_after_answer: true,
+                play_after_answer: true,
+                payload: QuestionPayload::WordBuild {
+                    prompt: "拼一拼".to_string(),
+                    audio_word: "cat".to_string(),
+                    tiles: vec!["c".into(), "a".into(), "t".into(), "m".into()],
+                    answer: vec!["c".into(), "a".into(), "t".into()],
+                    picture_emoji: Some("🐱".to_string()),
+                },
+                explanation: "c 发 /k/，a 发 /æ/，t 发 /t/，连起来拼成 cat；先听清三个音再依次放入字母磁贴。"
+                    .to_string(),
+                mistake_hint: None,
+            }],
+        };
+        let mut session = LessonSession::new(lesson);
+        let wrong = Answer::WordBuild(vec!["c".into(), "t".into(), "a".into()]);
+        assert_eq!(session.check_answer(&wrong), Some(false));
+        let right = Answer::WordBuild(vec!["c".into(), "a".into(), "t".into()]);
+        assert_eq!(session.check_answer(&right), Some(true));
+    }
+
+    #[test]
     fn optional_mistake_hint_defaults_to_none() {
         let minimal = r#"[{"id":"l","subject":"english","grade":1,"semester":1,"title":"t","subtitle":"t","xp":1,"questions":[{"id":"q","node_id":"l","audio_only":false,"hint_after_answer":true,"play_after_answer":true,"payload":{"kind":"read_aloud","prompt":"读一读","target_text":"Hi"},"explanation":"这是一段用于测试可选字段的讲解，长度足够并且说明了答案和记忆小窍门，因此可以顺利解析。"}]}]"#;
         let lessons = load_lessons_from_json(minimal).unwrap();
