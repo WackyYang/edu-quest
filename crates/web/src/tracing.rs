@@ -279,11 +279,7 @@ fn build_script(key: &str, character: &str) -> String {
 
 /// 汉字描红面板：优先用 hanzi-writer 做笔顺引导；CDN/字库加载失败时自动降级为纯 Canvas 底字描红。
 #[component]
-pub fn TracingPanel(
-    character: String,
-    dom_key: String,
-    #[props(default)] on_score: EventHandler<u32>,
-) -> Element {
+pub fn TracingPanel(character: String, dom_key: String, on_score: EventHandler<u32>) -> Element {
     let mut mode = use_signal(|| "canvas".to_string());
     let mut feedback = use_signal(|| Option::<TracingFeedback>::None);
 
