@@ -820,6 +820,30 @@ mod tests {
     }
 
     #[test]
+    fn non_chinese_worlds_keep_all_bank_lessons_without_hanzi() {
+        // 地图渲染只给汉字森林传动态字表；拼音岛 / 英语城堡 / 数学王国不传也能拿到题库关卡。
+        let mut all = synthetic_world(Subject::Pinyin, 24);
+        all.extend(synthetic_world(Subject::English, 24));
+        all.extend(synthetic_world(Subject::Math, 24));
+        all.extend(synthetic_world(Subject::Chinese, 24));
+        for subject in [Subject::Pinyin, Subject::English, Subject::Math] {
+            let world = world_lessons_with(&all, subject, &[]);
+            assert_eq!(world.len(), 24, "{subject:?}");
+            assert!(world.iter().all(|lesson| lesson.subject == subject));
+            assert_eq!(segment_count(world.len()), 3);
+            let mut progress = WorldProgress::default();
+            assert!(progress.is_unlocked(subject, &world, 0));
+            assert_eq!(progress.revealed_segments(subject, &world), 1);
+        }
+        // 汉字森林：字表未就绪时保留 12 册语文关，字表来了以后排在最前。
+        assert_eq!(world_lessons_with(&all, Subject::Chinese, &[]).len(), 24);
+        let hanzi = synthetic_world(Subject::Chinese, 2);
+        let chinese = world_lessons_with(&all, Subject::Chinese, &hanzi);
+        assert_eq!(chinese.len(), 26);
+        assert!(chinese[..2].iter().all(|l| l.id.starts_with("chinese_")));
+    }
+
+    #[test]
     fn revealed_segments_keep_legacy_progress_visible() {
         let lessons = synthetic_world(Subject::Math, 24);
         let mut progress = WorldProgress::default();

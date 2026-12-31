@@ -805,10 +805,15 @@ fn App() -> Element {
                                             {
                                                 let world_subject = world.subject;
                                                 let cached_chinese = chinese_world_cache.read();
+                                                let bank_world = if world_subject == Subject::Chinese {
+                                                    Vec::new()
+                                                } else {
+                                                    quest::world_lessons_with(&all_courses, world_subject, &[])
+                                                };
                                                 let lessons: &[Lesson] = if world_subject == Subject::Chinese {
                                                     &cached_chinese[..]
                                                 } else {
-                                                    &[]
+                                                    &bank_world[..]
                                                 };
                                                 let total = lessons.len();
                                                 let prog = quest_store.read().world(world_subject);
@@ -950,10 +955,15 @@ fn App() -> Element {
                         };
                         let meta = quest::world_meta(subject);
                         let cached_chinese = chinese_world_cache.read();
+                        let bank_world = if subject == Subject::Chinese {
+                            Vec::new()
+                        } else {
+                            quest::world_lessons_with(&all_courses, subject, &[])
+                        };
                         let lessons: &[Lesson] = if subject == Subject::Chinese {
                             &cached_chinese[..]
                         } else {
-                            &[]
+                            &bank_world[..]
                         };
                         let total = lessons.len();
                         let prog = quest_store.read().world(subject);
@@ -1046,7 +1056,13 @@ fn App() -> Element {
                                                     spawn(async move {
                                                         match hanzi::load_stage(1).await {
                                                             Ok(entries) => {
-                                                                hanzi_lessons.set(hanzi::build_stage1_lessons(&entries));
+                                                                let built = hanzi::build_stage1_lessons(&entries);
+                                                                {
+                                                                    let courses = all_courses_signal.read();
+                                                                    chinese_world_cache
+                                                                        .set(quest::world_lessons_with(&courses[..], Subject::Chinese, &built));
+                                                                }
+                                                                hanzi_lessons.set(built);
                                                                 hanzi_stage1.set(entries);
                                                             }
                                                             Err(err) => hanzi_error.set(Some(err)),
