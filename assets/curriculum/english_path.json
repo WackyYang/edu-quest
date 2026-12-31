@@ -1,0 +1,2312 @@
+[
+  {
+    "id": "english_path_p2_01",
+    "subject": "english",
+    "grade": 1,
+    "semester": 1,
+    "title": "拼读 1 · s a t p",
+    "subtitle": "听音拼词：sat · pat · tap · sap",
+    "xp": 25,
+    "questions": [
+      {
+        "id": "english_path_p2_01_01",
+        "node_id": "english_path_p2_01",
+        "speak_text": "sat",
+        "speak_lang": "en-US",
+        "phonetic": "sat s/s/a/æ/t/t/（坐下）",
+        "audio_only": true,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "payload": {
+          "kind": "word_build",
+          "prompt": "听一听，拼出这个单词",
+          "audio_word": "sat",
+          "tiles": [
+            "t",
+            "p",
+            "s",
+            "a",
+            "m"
+          ],
+          "answer": [
+            "s",
+            "a",
+            "t"
+          ],
+          "picture_emoji": "🪑"
+        },
+        "explanation": "s 发 /s/，a 发 /æ/，t 发 /t/。三个音慢慢连起来就是 sat，表示「坐过」。 先点字母放进空格，再连读整词。",
+        "mistake_hint": "小提示：先把三个音慢慢读出来，再一个音一个音找字母。",
+        "audio_key": "audio/english_path_p2_01_01.mp3"
+      },
+      {
+        "id": "english_path_p2_01_02",
+        "node_id": "english_path_p2_01",
+        "speak_text": "pat",
+        "speak_lang": "en-US",
+        "phonetic": "pat p/p/a/æ/t/t/（轻拍）",
+        "audio_only": true,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "payload": {
+          "kind": "word_build",
+          "prompt": "听一听，拼出这个单词",
+          "audio_word": "pat",
+          "tiles": [
+            "s",
+            "t",
+            "a",
+            "p",
+            "i"
+          ],
+          "answer": [
+            "p",
+            "a",
+            "t"
+          ],
+          "picture_emoji": "🤚"
+        },
+        "explanation": "p 发 /p/，a 发 /æ/，t 发 /t/。p-a-t 一口气拼出来，就是轻拍的 pat。 先点字母放进空格，再连读整词。",
+        "mistake_hint": "小提示：先把三个音慢慢读出来，再一个音一个音找字母。",
+        "audio_key": "audio/english_path_p2_01_02.mp3"
+      },
+      {
+        "id": "english_path_p2_01_03",
+        "node_id": "english_path_p2_01",
+        "speak_text": "tap",
+        "speak_lang": "en-US",
+        "phonetic": "tap t/t/a/æ/p/p/（水龙头；轻敲）",
+        "audio_only": true,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "payload": {
+          "kind": "word_build",
+          "prompt": "听一听，拼出这个单词",
+          "audio_word": "tap",
+          "tiles": [
+            "s",
+            "a",
+            "t",
+            "w",
+            "p"
+          ],
+          "answer": [
+            "t",
+            "a",
+            "p"
+          ],
+          "picture_emoji": "🚰"
+        },
+        "explanation": "t 发 /t/，a 发 /æ/，p 发 /p/。把三个音连读，就是 tap，像轻敲桌子。 先点字母放进空格，再连读整词。",
+        "mistake_hint": "小提示：先把三个音慢慢读出来，再一个音一个音找字母。",
+        "audio_key": "audio/english_path_p2_01_03.mp3"
+      },
+      {
+        "id": "english_path_p2_01_04",
+        "node_id": "english_path_p2_01",
+        "speak_text": "sap",
+        "speak_lang": "en-US",
+        "phonetic": "sap s/s/a/æ/p/p/（树液）",
+        "audio_only": true,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "payload": {
+          "kind": "word_build",
+          "prompt": "听一听，拼出这个单词",
+          "audio_word": "sap",
+          "tiles": [
+            "y",
+            "t",
+            "p",
+            "a",
+            "s"
+          ],
+          "answer": [
+            "s",
+            "a",
+            "p"
+          ],
+          "picture_emoji": "🌳"
+        },
+        "explanation": "s 发 /s/，a 发 /æ/，p 发 /p/。s-a-p 连在一起读 sap，是树里流出来的汁液。 先点字母放进空格，再连读整词。",
+        "mistake_hint": "小提示：先把三个音慢慢读出来，再一个音一个音找字母。",
+        "audio_key": "audio/english_path_p2_01_04.mp3"
+      },
+      {
+        "id": "english_path_p2_01_05",
+        "node_id": "english_path_p2_01",
+        "speak_text": "sat",
+        "speak_lang": "en-US",
+        "phonetic": "首音 /s/ → 字母 s",
+        "audio_only": true,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "payload": {
+          "kind": "listening_choice",
+          "prompt": "听一听，选出这个单词的第一个字母",
+          "options": [
+            "t",
+            "s",
+            "a",
+            "p"
+          ],
+          "option_icons": [
+            "t",
+            "s",
+            "a",
+            "p"
+          ],
+          "correct_index": 1
+        },
+        "explanation": "sat 的第一个音是 /s/，写出来就是字母 s，意思是「坐下」。听清楚开头的声音，再点对应的大字母卡。",
+        "audio_key": "audio/english_path_p2_01_05.mp3"
+      },
+      {
+        "id": "english_path_p2_01_06",
+        "node_id": "english_path_p2_01",
+        "speak_text": "pat",
+        "speak_lang": "en-US",
+        "phonetic": "首音 /p/ → 字母 p",
+        "audio_only": true,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "payload": {
+          "kind": "listening_choice",
+          "prompt": "听一听，选出这个单词的第一个字母",
+          "options": [
+            "p",
+            "a",
+            "s",
+            "t"
+          ],
+          "option_icons": [
+            "p",
+            "a",
+            "s",
+            "t"
+          ],
+          "correct_index": 0
+        },
+        "explanation": "pat 的第一个音是 /p/，写出来就是字母 p，意思是「轻拍」。听清楚开头的声音，再点对应的大字母卡。",
+        "audio_key": "audio/english_path_p2_01_06.mp3"
+      },
+      {
+        "id": "english_path_p2_01_07",
+        "node_id": "english_path_p2_01",
+        "speak_text": "tap",
+        "speak_lang": "en-US",
+        "phonetic": "tap t/t/a/æ/p/p/（水龙头；轻敲）",
+        "audio_only": true,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "payload": {
+          "kind": "listening_choice",
+          "prompt": "听一听，选出你听到的图片",
+          "options": [
+            "tap",
+            "sap",
+            "pat"
+          ],
+          "option_icons": [
+            "🚰",
+            "🌳",
+            "🤚"
+          ],
+          "correct_index": 0
+        },
+        "explanation": "听到的单词是 tap，意思是「水龙头；轻敲」，所以选 🚰。t 发 /t/，a 发 /æ/，p 发 /p/，连起来就是 tap。",
+        "audio_key": "audio/english_path_p2_01_07.mp3"
+      },
+      {
+        "id": "english_path_p2_01_08",
+        "node_id": "english_path_p2_01",
+        "speak_text": "sap",
+        "speak_lang": "en-US",
+        "phonetic": "sap s/s/a/æ/p/p/（树液）",
+        "audio_only": true,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "payload": {
+          "kind": "listening_choice",
+          "prompt": "听一听，选出你听到的图片",
+          "options": [
+            "sat",
+            "tap",
+            "sap"
+          ],
+          "option_icons": [
+            "🪑",
+            "🚰",
+            "🌳"
+          ],
+          "correct_index": 2
+        },
+        "explanation": "听到的单词是 sap，意思是「树液」，所以选 🌳。s 发 /s/，a 发 /æ/，p 发 /p/，连起来就是 sap。",
+        "audio_key": "audio/english_path_p2_01_08.mp3"
+      }
+    ]
+  },
+  {
+    "id": "english_path_p2_02",
+    "subject": "english",
+    "grade": 1,
+    "semester": 1,
+    "title": "拼读 2 · i n m d",
+    "subtitle": "听音拼词：pin · mad · pan · dip",
+    "xp": 25,
+    "questions": [
+      {
+        "id": "english_path_p2_02_01",
+        "node_id": "english_path_p2_02",
+        "speak_text": "pin",
+        "speak_lang": "en-US",
+        "phonetic": "pin p/p/i/ɪ/n/n/（图钉）",
+        "audio_only": true,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "payload": {
+          "kind": "word_build",
+          "prompt": "听一听，拼出这个单词",
+          "audio_word": "pin",
+          "tiles": [
+            "d",
+            "m",
+            "i",
+            "p",
+            "n"
+          ],
+          "answer": [
+            "p",
+            "i",
+            "n"
+          ],
+          "picture_emoji": "📌"
+        },
+        "explanation": "p 发 /p/，i 发 /ɪ/，n 发 /n/。p-i-n 拼起来读 pin，圆圆的图钉叫 pin。 先点字母放进空格，再连读整词。",
+        "mistake_hint": "小提示：先把三个音慢慢读出来，再一个音一个音找字母。",
+        "audio_key": "audio/english_path_p2_02_01.mp3"
+      },
+      {
+        "id": "english_path_p2_02_02",
+        "node_id": "english_path_p2_02",
+        "speak_text": "mad",
+        "speak_lang": "en-US",
+        "phonetic": "mad m/m/a/æ/d/d/（生气的）",
+        "audio_only": true,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "payload": {
+          "kind": "word_build",
+          "prompt": "听一听，拼出这个单词",
+          "audio_word": "mad",
+          "tiles": [
+            "i",
+            "d",
+            "m",
+            "n",
+            "a"
+          ],
+          "answer": [
+            "m",
+            "a",
+            "d"
+          ],
+          "picture_emoji": "😠"
+        },
+        "explanation": "m 发 /m/，a 发 /æ/，d 发 /d/。m-a-d 拼在一起是 mad，表示生气。 先点字母放进空格，再连读整词。",
+        "mistake_hint": "小提示：先把三个音慢慢读出来，再一个音一个音找字母。",
+        "audio_key": "audio/english_path_p2_02_02.mp3"
+      },
+      {
+        "id": "english_path_p2_02_03",
+        "node_id": "english_path_p2_02",
+        "speak_text": "pan",
+        "speak_lang": "en-US",
+        "phonetic": "pan p/p/a/æ/n/n/（平底锅）",
+        "audio_only": true,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "payload": {
+          "kind": "word_build",
+          "prompt": "听一听，拼出这个单词",
+          "audio_word": "pan",
+          "tiles": [
+            "p",
+            "d",
+            "m",
+            "n",
+            "a"
+          ],
+          "answer": [
+            "p",
+            "a",
+            "n"
+          ],
+          "picture_emoji": "🍳"
+        },
+        "explanation": "p 发 /p/，a 发 /æ/，n 发 /n/。p-a-n 拼起来是 pan，厨房里的平底锅。 先点字母放进空格，再连读整词。",
+        "mistake_hint": "小提示：先把三个音慢慢读出来，再一个音一个音找字母。",
+        "audio_key": "audio/english_path_p2_02_03.mp3"
+      },
+      {
+        "id": "english_path_p2_02_04",
+        "node_id": "english_path_p2_02",
+        "speak_text": "dip",
+        "speak_lang": "en-US",
+        "phonetic": "dip d/d/i/ɪ/p/p/（蘸一下）",
+        "audio_only": true,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "payload": {
+          "kind": "word_build",
+          "prompt": "听一听，拼出这个单词",
+          "audio_word": "dip",
+          "tiles": [
+            "d",
+            "n",
+            "p",
+            "i",
+            "m"
+          ],
+          "answer": [
+            "d",
+            "i",
+            "p"
+          ],
+          "picture_emoji": "🥣"
+        },
+        "explanation": "d 发 /d/，i 发 /ɪ/，p 发 /p/。d-i-p 连读是 dip，把饼干蘸进牛奶里。 先点字母放进空格，再连读整词。",
+        "mistake_hint": "小提示：先把三个音慢慢读出来，再一个音一个音找字母。",
+        "audio_key": "audio/english_path_p2_02_04.mp3"
+      },
+      {
+        "id": "english_path_p2_02_05",
+        "node_id": "english_path_p2_02",
+        "speak_text": "pin",
+        "speak_lang": "en-US",
+        "phonetic": "首音 /p/ → 字母 p",
+        "audio_only": true,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "payload": {
+          "kind": "listening_choice",
+          "prompt": "听一听，选出这个单词的第一个字母",
+          "options": [
+            "n",
+            "m",
+            "p",
+            "d"
+          ],
+          "option_icons": [
+            "n",
+            "m",
+            "p",
+            "d"
+          ],
+          "correct_index": 2
+        },
+        "explanation": "pin 的第一个音是 /p/，写出来就是字母 p，意思是「图钉」。听清楚开头的声音，再点对应的大字母卡。",
+        "audio_key": "audio/english_path_p2_02_05.mp3"
+      },
+      {
+        "id": "english_path_p2_02_06",
+        "node_id": "english_path_p2_02",
+        "speak_text": "mad",
+        "speak_lang": "en-US",
+        "phonetic": "首音 /m/ → 字母 m",
+        "audio_only": true,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "payload": {
+          "kind": "listening_choice",
+          "prompt": "听一听，选出这个单词的第一个字母",
+          "options": [
+            "d",
+            "n",
+            "m",
+            "i"
+          ],
+          "option_icons": [
+            "d",
+            "n",
+            "m",
+            "i"
+          ],
+          "correct_index": 2
+        },
+        "explanation": "mad 的第一个音是 /m/，写出来就是字母 m，意思是「生气的」。听清楚开头的声音，再点对应的大字母卡。",
+        "audio_key": "audio/english_path_p2_02_06.mp3"
+      },
+      {
+        "id": "english_path_p2_02_07",
+        "node_id": "english_path_p2_02",
+        "speak_text": "pan",
+        "speak_lang": "en-US",
+        "phonetic": "pan p/p/a/æ/n/n/（平底锅）",
+        "audio_only": true,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "payload": {
+          "kind": "listening_choice",
+          "prompt": "听一听，选出你听到的图片",
+          "options": [
+            "pan",
+            "pin",
+            "mad"
+          ],
+          "option_icons": [
+            "🍳",
+            "📌",
+            "😠"
+          ],
+          "correct_index": 0
+        },
+        "explanation": "听到的单词是 pan，意思是「平底锅」，所以选 🍳。p 发 /p/，a 发 /æ/，n 发 /n/，连起来就是 pan。",
+        "audio_key": "audio/english_path_p2_02_07.mp3"
+      },
+      {
+        "id": "english_path_p2_02_08",
+        "node_id": "english_path_p2_02",
+        "speak_text": "dip",
+        "speak_lang": "en-US",
+        "phonetic": "dip d/d/i/ɪ/p/p/（蘸一下）",
+        "audio_only": true,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "payload": {
+          "kind": "listening_choice",
+          "prompt": "听一听，选出你听到的图片",
+          "options": [
+            "mad",
+            "pan",
+            "dip"
+          ],
+          "option_icons": [
+            "😠",
+            "🍳",
+            "🥣"
+          ],
+          "correct_index": 2
+        },
+        "explanation": "听到的单词是 dip，意思是「蘸一下」，所以选 🥣。d 发 /d/，i 发 /ɪ/，p 发 /p/，连起来就是 dip。",
+        "audio_key": "audio/english_path_p2_02_08.mp3"
+      }
+    ]
+  },
+  {
+    "id": "english_path_p2_03",
+    "subject": "english",
+    "grade": 1,
+    "semester": 1,
+    "title": "拼读 3 · 短元音 a",
+    "subtitle": "听音拼词：cat · hat · bat · map",
+    "xp": 25,
+    "questions": [
+      {
+        "id": "english_path_p2_03_01",
+        "node_id": "english_path_p2_03",
+        "speak_text": "cat",
+        "speak_lang": "en-US",
+        "phonetic": "cat c/k/a/æ/t/t/（猫）",
+        "audio_only": true,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "payload": {
+          "kind": "word_build",
+          "prompt": "听一听，拼出这个单词",
+          "audio_word": "cat",
+          "tiles": [
+            "a",
+            "c",
+            "t",
+            "m",
+            "h"
+          ],
+          "answer": [
+            "c",
+            "a",
+            "t"
+          ],
+          "picture_emoji": "🐱"
+        },
+        "explanation": "c 发 /k/，a 发 /æ/，t 发 /t/。把三个音连起来拼一拼，c-a-t 就是 cat。 先点字母放进空格，再连读整词。",
+        "mistake_hint": "小提示：先把三个音慢慢读出来，再一个音一个音找字母。",
+        "audio_key": "audio/english_path_p2_03_01.mp3"
+      },
+      {
+        "id": "english_path_p2_03_02",
+        "node_id": "english_path_p2_03",
+        "speak_text": "hat",
+        "speak_lang": "en-US",
+        "phonetic": "hat h/h/a/æ/t/t/（帽子）",
+        "audio_only": true,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "payload": {
+          "kind": "word_build",
+          "prompt": "听一听，拼出这个单词",
+          "audio_word": "hat",
+          "tiles": [
+            "m",
+            "h",
+            "a",
+            "t",
+            "b"
+          ],
+          "answer": [
+            "h",
+            "a",
+            "t"
+          ],
+          "picture_emoji": "🎩"
+        },
+        "explanation": "h 发 /h/，a 发 /æ/，t 发 /t/。h-a-t 连起来读 hat，头上戴的帽子。 先点字母放进空格，再连读整词。",
+        "mistake_hint": "小提示：先把三个音慢慢读出来，再一个音一个音找字母。",
+        "audio_key": "audio/english_path_p2_03_02.mp3"
+      },
+      {
+        "id": "english_path_p2_03_03",
+        "node_id": "english_path_p2_03",
+        "speak_text": "bat",
+        "speak_lang": "en-US",
+        "phonetic": "bat b/b/a/æ/t/t/（蝙蝠；球棒）",
+        "audio_only": true,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "payload": {
+          "kind": "word_build",
+          "prompt": "听一听，拼出这个单词",
+          "audio_word": "bat",
+          "tiles": [
+            "m",
+            "a",
+            "b",
+            "t",
+            "h"
+          ],
+          "answer": [
+            "b",
+            "a",
+            "t"
+          ],
+          "picture_emoji": "🦇"
+        },
+        "explanation": "b 发 /b/，a 发 /æ/，t 发 /t/。b-a-t 拼起来是 bat，夜里飞的蝙蝠。 先点字母放进空格，再连读整词。",
+        "mistake_hint": "小提示：先把三个音慢慢读出来，再一个音一个音找字母。",
+        "audio_key": "audio/english_path_p2_03_03.mp3"
+      },
+      {
+        "id": "english_path_p2_03_04",
+        "node_id": "english_path_p2_03",
+        "speak_text": "map",
+        "speak_lang": "en-US",
+        "phonetic": "map m/m/a/æ/p/p/（地图）",
+        "audio_only": true,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "payload": {
+          "kind": "word_build",
+          "prompt": "听一听，拼出这个单词",
+          "audio_word": "map",
+          "tiles": [
+            "c",
+            "a",
+            "p",
+            "h",
+            "m"
+          ],
+          "answer": [
+            "m",
+            "a",
+            "p"
+          ],
+          "picture_emoji": "🗺️"
+        },
+        "explanation": "m 发 /m/，a 发 /æ/，p 发 /p/。m-a-p 连读是 map，迷路时看的地图。 先点字母放进空格，再连读整词。",
+        "mistake_hint": "小提示：先把三个音慢慢读出来，再一个音一个音找字母。",
+        "audio_key": "audio/english_path_p2_03_04.mp3"
+      },
+      {
+        "id": "english_path_p2_03_05",
+        "node_id": "english_path_p2_03",
+        "speak_text": "cat",
+        "speak_lang": "en-US",
+        "phonetic": "首音 /k/ → 字母 c",
+        "audio_only": true,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "payload": {
+          "kind": "listening_choice",
+          "prompt": "听一听，选出这个单词的第一个字母",
+          "options": [
+            "p",
+            "c",
+            "a",
+            "h"
+          ],
+          "option_icons": [
+            "p",
+            "c",
+            "a",
+            "h"
+          ],
+          "correct_index": 1
+        },
+        "explanation": "cat 的第一个音是 /k/，写出来就是字母 c，意思是「猫」。听清楚开头的声音，再点对应的大字母卡。",
+        "audio_key": "audio/english_path_p2_03_05.mp3"
+      },
+      {
+        "id": "english_path_p2_03_06",
+        "node_id": "english_path_p2_03",
+        "speak_text": "hat",
+        "speak_lang": "en-US",
+        "phonetic": "首音 /h/ → 字母 h",
+        "audio_only": true,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "payload": {
+          "kind": "listening_choice",
+          "prompt": "听一听，选出这个单词的第一个字母",
+          "options": [
+            "a",
+            "c",
+            "b",
+            "h"
+          ],
+          "option_icons": [
+            "a",
+            "c",
+            "b",
+            "h"
+          ],
+          "correct_index": 3
+        },
+        "explanation": "hat 的第一个音是 /h/，写出来就是字母 h，意思是「帽子」。听清楚开头的声音，再点对应的大字母卡。",
+        "audio_key": "audio/english_path_p2_03_06.mp3"
+      },
+      {
+        "id": "english_path_p2_03_07",
+        "node_id": "english_path_p2_03",
+        "speak_text": "bat",
+        "speak_lang": "en-US",
+        "phonetic": "bat b/b/a/æ/t/t/（蝙蝠；球棒）",
+        "audio_only": true,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "payload": {
+          "kind": "listening_choice",
+          "prompt": "听一听，选出你听到的图片",
+          "options": [
+            "hat",
+            "bat",
+            "map"
+          ],
+          "option_icons": [
+            "🎩",
+            "🦇",
+            "🗺️"
+          ],
+          "correct_index": 1
+        },
+        "explanation": "听到的单词是 bat，意思是「蝙蝠；球棒」，所以选 🦇。b 发 /b/，a 发 /æ/，t 发 /t/，连起来就是 bat。",
+        "audio_key": "audio/english_path_p2_03_07.mp3"
+      },
+      {
+        "id": "english_path_p2_03_08",
+        "node_id": "english_path_p2_03",
+        "speak_text": "map",
+        "speak_lang": "en-US",
+        "phonetic": "map m/m/a/æ/p/p/（地图）",
+        "audio_only": true,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "payload": {
+          "kind": "listening_choice",
+          "prompt": "听一听，选出你听到的图片",
+          "options": [
+            "bat",
+            "hat",
+            "map"
+          ],
+          "option_icons": [
+            "🦇",
+            "🎩",
+            "🗺️"
+          ],
+          "correct_index": 2
+        },
+        "explanation": "听到的单词是 map，意思是「地图」，所以选 🗺️。m 发 /m/，a 发 /æ/，p 发 /p/，连起来就是 map。",
+        "audio_key": "audio/english_path_p2_03_08.mp3"
+      }
+    ]
+  },
+  {
+    "id": "english_path_p2_04",
+    "subject": "english",
+    "grade": 1,
+    "semester": 1,
+    "title": "拼读 4 · 短元音 e",
+    "subtitle": "听音拼词：hen · net · pen · bed",
+    "xp": 25,
+    "questions": [
+      {
+        "id": "english_path_p2_04_01",
+        "node_id": "english_path_p2_04",
+        "speak_text": "hen",
+        "speak_lang": "en-US",
+        "phonetic": "hen h/h/e/e/n/n/（母鸡）",
+        "audio_only": true,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "payload": {
+          "kind": "word_build",
+          "prompt": "听一听，拼出这个单词",
+          "audio_word": "hen",
+          "tiles": [
+            "h",
+            "n",
+            "p",
+            "e",
+            "t"
+          ],
+          "answer": [
+            "h",
+            "e",
+            "n"
+          ],
+          "picture_emoji": "🐔"
+        },
+        "explanation": "h 发 /h/，e 发 /e/，n 发 /n/。h-e-n 拼在一起是 hen，会下蛋的母鸡。 先点字母放进空格，再连读整词。",
+        "mistake_hint": "小提示：先把三个音慢慢读出来，再一个音一个音找字母。",
+        "audio_key": "audio/english_path_p2_04_01.mp3"
+      },
+      {
+        "id": "english_path_p2_04_02",
+        "node_id": "english_path_p2_04",
+        "speak_text": "net",
+        "speak_lang": "en-US",
+        "phonetic": "net n/n/e/e/t/t/（网）",
+        "audio_only": true,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "payload": {
+          "kind": "word_build",
+          "prompt": "听一听，拼出这个单词",
+          "audio_word": "net",
+          "tiles": [
+            "e",
+            "b",
+            "t",
+            "h",
+            "n"
+          ],
+          "answer": [
+            "n",
+            "e",
+            "t"
+          ],
+          "picture_emoji": "🥅"
+        },
+        "explanation": "n 发 /n/，e 发 /e/，t 发 /t/。n-e-t 连读是 net，网住小球或蝴蝶的网。 先点字母放进空格，再连读整词。",
+        "mistake_hint": "小提示：先把三个音慢慢读出来，再一个音一个音找字母。",
+        "audio_key": "audio/english_path_p2_04_02.mp3"
+      },
+      {
+        "id": "english_path_p2_04_03",
+        "node_id": "english_path_p2_04",
+        "speak_text": "pen",
+        "speak_lang": "en-US",
+        "phonetic": "pen p/p/e/e/n/n/（钢笔；笔）",
+        "audio_only": true,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "payload": {
+          "kind": "word_build",
+          "prompt": "听一听，拼出这个单词",
+          "audio_word": "pen",
+          "tiles": [
+            "b",
+            "e",
+            "t",
+            "p",
+            "n"
+          ],
+          "answer": [
+            "p",
+            "e",
+            "n"
+          ],
+          "picture_emoji": "🖊️"
+        },
+        "explanation": "p 发 /p/，e 发 /e/，n 发 /n/。p-e-n 拼起来是 pen，写字用的笔。 先点字母放进空格，再连读整词。",
+        "mistake_hint": "小提示：先把三个音慢慢读出来，再一个音一个音找字母。",
+        "audio_key": "audio/english_path_p2_04_03.mp3"
+      },
+      {
+        "id": "english_path_p2_04_04",
+        "node_id": "english_path_p2_04",
+        "speak_text": "bed",
+        "speak_lang": "en-US",
+        "phonetic": "bed b/b/e/e/d/d/（床）",
+        "audio_only": true,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "payload": {
+          "kind": "word_build",
+          "prompt": "听一听，拼出这个单词",
+          "audio_word": "bed",
+          "tiles": [
+            "d",
+            "b",
+            "n",
+            "e",
+            "t"
+          ],
+          "answer": [
+            "b",
+            "e",
+            "d"
+          ],
+          "picture_emoji": "🛏️"
+        },
+        "explanation": "b 发 /b/，e 发 /e/，d 发 /d/。b-e-d 连读是 bed，晚上睡觉的床。 先点字母放进空格，再连读整词。",
+        "mistake_hint": "小提示：先把三个音慢慢读出来，再一个音一个音找字母。",
+        "audio_key": "audio/english_path_p2_04_04.mp3"
+      },
+      {
+        "id": "english_path_p2_04_05",
+        "node_id": "english_path_p2_04",
+        "speak_text": "hen",
+        "speak_lang": "en-US",
+        "phonetic": "首音 /h/ → 字母 h",
+        "audio_only": true,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "payload": {
+          "kind": "listening_choice",
+          "prompt": "听一听，选出这个单词的第一个字母",
+          "options": [
+            "h",
+            "d",
+            "n",
+            "e"
+          ],
+          "option_icons": [
+            "h",
+            "d",
+            "n",
+            "e"
+          ],
+          "correct_index": 0
+        },
+        "explanation": "hen 的第一个音是 /h/，写出来就是字母 h，意思是「母鸡」。听清楚开头的声音，再点对应的大字母卡。",
+        "audio_key": "audio/english_path_p2_04_05.mp3"
+      },
+      {
+        "id": "english_path_p2_04_06",
+        "node_id": "english_path_p2_04",
+        "speak_text": "net",
+        "speak_lang": "en-US",
+        "phonetic": "首音 /n/ → 字母 n",
+        "audio_only": true,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "payload": {
+          "kind": "listening_choice",
+          "prompt": "听一听，选出这个单词的第一个字母",
+          "options": [
+            "p",
+            "d",
+            "h",
+            "n"
+          ],
+          "option_icons": [
+            "p",
+            "d",
+            "h",
+            "n"
+          ],
+          "correct_index": 3
+        },
+        "explanation": "net 的第一个音是 /n/，写出来就是字母 n，意思是「网」。听清楚开头的声音，再点对应的大字母卡。",
+        "audio_key": "audio/english_path_p2_04_06.mp3"
+      },
+      {
+        "id": "english_path_p2_04_07",
+        "node_id": "english_path_p2_04",
+        "speak_text": "pen",
+        "speak_lang": "en-US",
+        "phonetic": "pen p/p/e/e/n/n/（钢笔；笔）",
+        "audio_only": true,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "payload": {
+          "kind": "listening_choice",
+          "prompt": "听一听，选出你听到的图片",
+          "options": [
+            "bed",
+            "pen",
+            "net"
+          ],
+          "option_icons": [
+            "🛏️",
+            "🖊️",
+            "🥅"
+          ],
+          "correct_index": 1
+        },
+        "explanation": "听到的单词是 pen，意思是「钢笔；笔」，所以选 🖊️。p 发 /p/，e 发 /e/，n 发 /n/，连起来就是 pen。",
+        "audio_key": "audio/english_path_p2_04_07.mp3"
+      },
+      {
+        "id": "english_path_p2_04_08",
+        "node_id": "english_path_p2_04",
+        "speak_text": "bed",
+        "speak_lang": "en-US",
+        "phonetic": "bed b/b/e/e/d/d/（床）",
+        "audio_only": true,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "payload": {
+          "kind": "listening_choice",
+          "prompt": "听一听，选出你听到的图片",
+          "options": [
+            "net",
+            "bed",
+            "hen"
+          ],
+          "option_icons": [
+            "🥅",
+            "🛏️",
+            "🐔"
+          ],
+          "correct_index": 1
+        },
+        "explanation": "听到的单词是 bed，意思是「床」，所以选 🛏️。b 发 /b/，e 发 /e/，d 发 /d/，连起来就是 bed。",
+        "audio_key": "audio/english_path_p2_04_08.mp3"
+      }
+    ]
+  },
+  {
+    "id": "english_path_p2_05",
+    "subject": "english",
+    "grade": 1,
+    "semester": 1,
+    "title": "拼读 5 · 短元音 i",
+    "subtitle": "听音拼词：pig · sit · six · lip",
+    "xp": 25,
+    "questions": [
+      {
+        "id": "english_path_p2_05_01",
+        "node_id": "english_path_p2_05",
+        "speak_text": "pig",
+        "speak_lang": "en-US",
+        "phonetic": "pig p/p/i/ɪ/g/g/（小猪）",
+        "audio_only": true,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "payload": {
+          "kind": "word_build",
+          "prompt": "听一听，拼出这个单词",
+          "audio_word": "pig",
+          "tiles": [
+            "l",
+            "p",
+            "t",
+            "g",
+            "i"
+          ],
+          "answer": [
+            "p",
+            "i",
+            "g"
+          ],
+          "picture_emoji": "🐷"
+        },
+        "explanation": "p 发 /p/，i 发 /ɪ/，g 发 /g/。p-i-g 拼起来是 pig，圆鼻子的粉红小猪。 先点字母放进空格，再连读整词。",
+        "mistake_hint": "小提示：先把三个音慢慢读出来，再一个音一个音找字母。",
+        "audio_key": "audio/english_path_p2_05_01.mp3"
+      },
+      {
+        "id": "english_path_p2_05_02",
+        "node_id": "english_path_p2_05",
+        "speak_text": "sit",
+        "speak_lang": "en-US",
+        "phonetic": "sit s/s/i/ɪ/t/t/（坐下）",
+        "audio_only": true,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "payload": {
+          "kind": "word_build",
+          "prompt": "听一听，拼出这个单词",
+          "audio_word": "sit",
+          "tiles": [
+            "i",
+            "l",
+            "s",
+            "p",
+            "t"
+          ],
+          "answer": [
+            "s",
+            "i",
+            "t"
+          ],
+          "picture_emoji": "🪑"
+        },
+        "explanation": "s 发 /s/，i 发 /ɪ/，t 发 /t/。s-i-t 连读是 sit，坐到椅子上。 先点字母放进空格，再连读整词。",
+        "mistake_hint": "小提示：先把三个音慢慢读出来，再一个音一个音找字母。",
+        "audio_key": "audio/english_path_p2_05_02.mp3"
+      },
+      {
+        "id": "english_path_p2_05_03",
+        "node_id": "english_path_p2_05",
+        "speak_text": "six",
+        "speak_lang": "en-US",
+        "phonetic": "six s/s/i/ɪ/x/ks/（数字 6）",
+        "audio_only": true,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "payload": {
+          "kind": "word_build",
+          "prompt": "听一听，拼出这个单词",
+          "audio_word": "six",
+          "tiles": [
+            "p",
+            "i",
+            "x",
+            "g",
+            "s"
+          ],
+          "answer": [
+            "s",
+            "i",
+            "x"
+          ],
+          "picture_emoji": "6️⃣"
+        },
+        "explanation": "s 发 /s/，i 发 /ɪ/，x 发 /ks/。s-i-x 拼起来是 six，表示数字六。 先点字母放进空格，再连读整词。",
+        "mistake_hint": "小提示：先把三个音慢慢读出来，再一个音一个音找字母。",
+        "audio_key": "audio/english_path_p2_05_03.mp3"
+      },
+      {
+        "id": "english_path_p2_05_04",
+        "node_id": "english_path_p2_05",
+        "speak_text": "lip",
+        "speak_lang": "en-US",
+        "phonetic": "lip l/l/i/ɪ/p/p/（嘴唇）",
+        "audio_only": true,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "payload": {
+          "kind": "word_build",
+          "prompt": "听一听，拼出这个单词",
+          "audio_word": "lip",
+          "tiles": [
+            "l",
+            "i",
+            "x",
+            "p",
+            "s"
+          ],
+          "answer": [
+            "l",
+            "i",
+            "p"
+          ],
+          "picture_emoji": "👄"
+        },
+        "explanation": "l 发 /l/，i 发 /ɪ/，p 发 /p/。l-i-p 连读是 lip，嘴巴上的嘴唇。 先点字母放进空格，再连读整词。",
+        "mistake_hint": "小提示：先把三个音慢慢读出来，再一个音一个音找字母。",
+        "audio_key": "audio/english_path_p2_05_04.mp3"
+      },
+      {
+        "id": "english_path_p2_05_05",
+        "node_id": "english_path_p2_05",
+        "speak_text": "pig",
+        "speak_lang": "en-US",
+        "phonetic": "首音 /p/ → 字母 p",
+        "audio_only": true,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "payload": {
+          "kind": "listening_choice",
+          "prompt": "听一听，选出这个单词的第一个字母",
+          "options": [
+            "p",
+            "l",
+            "g",
+            "s"
+          ],
+          "option_icons": [
+            "p",
+            "l",
+            "g",
+            "s"
+          ],
+          "correct_index": 0
+        },
+        "explanation": "pig 的第一个音是 /p/，写出来就是字母 p，意思是「小猪」。听清楚开头的声音，再点对应的大字母卡。",
+        "audio_key": "audio/english_path_p2_05_05.mp3"
+      },
+      {
+        "id": "english_path_p2_05_06",
+        "node_id": "english_path_p2_05",
+        "speak_text": "sit",
+        "speak_lang": "en-US",
+        "phonetic": "首音 /s/ → 字母 s",
+        "audio_only": true,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "payload": {
+          "kind": "listening_choice",
+          "prompt": "听一听，选出这个单词的第一个字母",
+          "options": [
+            "x",
+            "s",
+            "p",
+            "t"
+          ],
+          "option_icons": [
+            "x",
+            "s",
+            "p",
+            "t"
+          ],
+          "correct_index": 1
+        },
+        "explanation": "sit 的第一个音是 /s/，写出来就是字母 s，意思是「坐下」。听清楚开头的声音，再点对应的大字母卡。",
+        "audio_key": "audio/english_path_p2_05_06.mp3"
+      },
+      {
+        "id": "english_path_p2_05_07",
+        "node_id": "english_path_p2_05",
+        "speak_text": "six",
+        "speak_lang": "en-US",
+        "phonetic": "six s/s/i/ɪ/x/ks/（数字 6）",
+        "audio_only": true,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "payload": {
+          "kind": "listening_choice",
+          "prompt": "听一听，选出你听到的图片",
+          "options": [
+            "lip",
+            "six",
+            "sit"
+          ],
+          "option_icons": [
+            "👄",
+            "6️⃣",
+            "🪑"
+          ],
+          "correct_index": 1
+        },
+        "explanation": "听到的单词是 six，意思是「数字 6」，所以选 6️⃣。s 发 /s/，i 发 /ɪ/，x 发 /ks/，连起来就是 six。",
+        "audio_key": "audio/english_path_p2_05_07.mp3"
+      },
+      {
+        "id": "english_path_p2_05_08",
+        "node_id": "english_path_p2_05",
+        "speak_text": "lip",
+        "speak_lang": "en-US",
+        "phonetic": "lip l/l/i/ɪ/p/p/（嘴唇）",
+        "audio_only": true,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "payload": {
+          "kind": "listening_choice",
+          "prompt": "听一听，选出你听到的图片",
+          "options": [
+            "lip",
+            "six",
+            "pig"
+          ],
+          "option_icons": [
+            "👄",
+            "6️⃣",
+            "🐷"
+          ],
+          "correct_index": 0
+        },
+        "explanation": "听到的单词是 lip，意思是「嘴唇」，所以选 👄。l 发 /l/，i 发 /ɪ/，p 发 /p/，连起来就是 lip。",
+        "audio_key": "audio/english_path_p2_05_08.mp3"
+      }
+    ]
+  },
+  {
+    "id": "english_path_p2_06",
+    "subject": "english",
+    "grade": 1,
+    "semester": 1,
+    "title": "拼读 6 · 短元音 o / u",
+    "subtitle": "听音拼词：dog · box · sun · cup",
+    "xp": 25,
+    "questions": [
+      {
+        "id": "english_path_p2_06_01",
+        "node_id": "english_path_p2_06",
+        "speak_text": "dog",
+        "speak_lang": "en-US",
+        "phonetic": "dog d/d/o/ɒ/g/g/（狗）",
+        "audio_only": true,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "payload": {
+          "kind": "word_build",
+          "prompt": "听一听，拼出这个单词",
+          "audio_word": "dog",
+          "tiles": [
+            "d",
+            "x",
+            "s",
+            "o",
+            "g"
+          ],
+          "answer": [
+            "d",
+            "o",
+            "g"
+          ],
+          "picture_emoji": "🐶"
+        },
+        "explanation": "d 发 /d/，o 发 /ɒ/，g 发 /g/。d-o-g 拼起来是 dog，摇尾巴的小狗。 先点字母放进空格，再连读整词。",
+        "mistake_hint": "小提示：先把三个音慢慢读出来，再一个音一个音找字母。",
+        "audio_key": "audio/english_path_p2_06_01.mp3"
+      },
+      {
+        "id": "english_path_p2_06_02",
+        "node_id": "english_path_p2_06",
+        "speak_text": "box",
+        "speak_lang": "en-US",
+        "phonetic": "box b/b/o/ɒ/x/ks/（盒子）",
+        "audio_only": true,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "payload": {
+          "kind": "word_build",
+          "prompt": "听一听，拼出这个单词",
+          "audio_word": "box",
+          "tiles": [
+            "p",
+            "x",
+            "g",
+            "o",
+            "b"
+          ],
+          "answer": [
+            "b",
+            "o",
+            "x"
+          ],
+          "picture_emoji": "📦"
+        },
+        "explanation": "b 发 /b/，o 发 /ɒ/，x 发 /ks/。b-o-x 连读是 box，装玩具的盒子。 先点字母放进空格，再连读整词。",
+        "mistake_hint": "小提示：先把三个音慢慢读出来，再一个音一个音找字母。",
+        "audio_key": "audio/english_path_p2_06_02.mp3"
+      },
+      {
+        "id": "english_path_p2_06_03",
+        "node_id": "english_path_p2_06",
+        "speak_text": "sun",
+        "speak_lang": "en-US",
+        "phonetic": "sun s/s/u/ʌ/n/n/（太阳）",
+        "audio_only": true,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "payload": {
+          "kind": "word_build",
+          "prompt": "听一听，拼出这个单词",
+          "audio_word": "sun",
+          "tiles": [
+            "s",
+            "b",
+            "u",
+            "g",
+            "n"
+          ],
+          "answer": [
+            "s",
+            "u",
+            "n"
+          ],
+          "picture_emoji": "☀️"
+        },
+        "explanation": "s 发 /s/，u 发 /ʌ/，n 发 /n/。s-u-n 拼起来是 sun，天上的太阳。 先点字母放进空格，再连读整词。",
+        "mistake_hint": "小提示：先把三个音慢慢读出来，再一个音一个音找字母。",
+        "audio_key": "audio/english_path_p2_06_03.mp3"
+      },
+      {
+        "id": "english_path_p2_06_04",
+        "node_id": "english_path_p2_06",
+        "speak_text": "cup",
+        "speak_lang": "en-US",
+        "phonetic": "cup c/k/u/ʌ/p/p/（杯子）",
+        "audio_only": true,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "payload": {
+          "kind": "word_build",
+          "prompt": "听一听，拼出这个单词",
+          "audio_word": "cup",
+          "tiles": [
+            "s",
+            "c",
+            "p",
+            "u",
+            "o"
+          ],
+          "answer": [
+            "c",
+            "u",
+            "p"
+          ],
+          "picture_emoji": "☕"
+        },
+        "explanation": "c 发 /k/，u 发 /ʌ/，p 发 /p/。c-u-p 连读是 cup，喝水用的小杯子。 先点字母放进空格，再连读整词。",
+        "mistake_hint": "小提示：先把三个音慢慢读出来，再一个音一个音找字母。",
+        "audio_key": "audio/english_path_p2_06_04.mp3"
+      },
+      {
+        "id": "english_path_p2_06_05",
+        "node_id": "english_path_p2_06",
+        "speak_text": "dog",
+        "speak_lang": "en-US",
+        "phonetic": "首音 /d/ → 字母 d",
+        "audio_only": true,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "payload": {
+          "kind": "listening_choice",
+          "prompt": "听一听，选出这个单词的第一个字母",
+          "options": [
+            "p",
+            "u",
+            "d",
+            "b"
+          ],
+          "option_icons": [
+            "p",
+            "u",
+            "d",
+            "b"
+          ],
+          "correct_index": 2
+        },
+        "explanation": "dog 的第一个音是 /d/，写出来就是字母 d，意思是「狗」。听清楚开头的声音，再点对应的大字母卡。",
+        "audio_key": "audio/english_path_p2_06_05.mp3"
+      },
+      {
+        "id": "english_path_p2_06_06",
+        "node_id": "english_path_p2_06",
+        "speak_text": "box",
+        "speak_lang": "en-US",
+        "phonetic": "首音 /b/ → 字母 b",
+        "audio_only": true,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "payload": {
+          "kind": "listening_choice",
+          "prompt": "听一听，选出这个单词的第一个字母",
+          "options": [
+            "g",
+            "u",
+            "x",
+            "b"
+          ],
+          "option_icons": [
+            "g",
+            "u",
+            "x",
+            "b"
+          ],
+          "correct_index": 3
+        },
+        "explanation": "box 的第一个音是 /b/，写出来就是字母 b，意思是「盒子」。听清楚开头的声音，再点对应的大字母卡。",
+        "audio_key": "audio/english_path_p2_06_06.mp3"
+      },
+      {
+        "id": "english_path_p2_06_07",
+        "node_id": "english_path_p2_06",
+        "speak_text": "sun",
+        "speak_lang": "en-US",
+        "phonetic": "sun s/s/u/ʌ/n/n/（太阳）",
+        "audio_only": true,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "payload": {
+          "kind": "listening_choice",
+          "prompt": "听一听，选出你听到的图片",
+          "options": [
+            "box",
+            "dog",
+            "sun"
+          ],
+          "option_icons": [
+            "📦",
+            "🐶",
+            "☀️"
+          ],
+          "correct_index": 2
+        },
+        "explanation": "听到的单词是 sun，意思是「太阳」，所以选 ☀️。s 发 /s/，u 发 /ʌ/，n 发 /n/，连起来就是 sun。",
+        "audio_key": "audio/english_path_p2_06_07.mp3"
+      },
+      {
+        "id": "english_path_p2_06_08",
+        "node_id": "english_path_p2_06",
+        "speak_text": "cup",
+        "speak_lang": "en-US",
+        "phonetic": "cup c/k/u/ʌ/p/p/（杯子）",
+        "audio_only": true,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "payload": {
+          "kind": "listening_choice",
+          "prompt": "听一听，选出你听到的图片",
+          "options": [
+            "box",
+            "cup",
+            "dog"
+          ],
+          "option_icons": [
+            "📦",
+            "☕",
+            "🐶"
+          ],
+          "correct_index": 1
+        },
+        "explanation": "听到的单词是 cup，意思是「杯子」，所以选 ☕。c 发 /k/，u 发 /ʌ/，p 发 /p/，连起来就是 cup。",
+        "audio_key": "audio/english_path_p2_06_08.mp3"
+      }
+    ]
+  },
+  {
+    "id": "english_path_p4_01",
+    "subject": "english",
+    "grade": 1,
+    "semester": 1,
+    "title": "高频词 1 · a / big / blue",
+    "subtitle": "闪卡 4 选 1 · 听音选词 · 句子填空",
+    "xp": 30,
+    "questions": [
+      {
+        "id": "english_path_p4_01_01",
+        "node_id": "english_path_p4_01",
+        "speak_text": "a",
+        "speak_lang": "en-US",
+        "phonetic": "a /ə/ 或 /eɪ/（一个、一件）",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "看单词，选出你刚才看到的词",
+          "sight_word": "a",
+          "flash_ms": 1500,
+          "options": [
+            "away",
+            "for",
+            "big",
+            "a"
+          ],
+          "correct_index": 3
+        },
+        "explanation": "刚才闪现的词是 a，读 /ə/ 或 /eɪ/，意思是「一个、一件」。a 是最常见的小词，后面跟单数名词，比如 a cat、a red hat。 一眼认住整个词更快哦。",
+        "audio_key": "audio/english_path_p4_01_01.mp3",
+        "prompt_audio_key": "audio/prompt/english_path_p4_01_01.mp3"
+      },
+      {
+        "id": "english_path_p4_01_02",
+        "node_id": "english_path_p4_01",
+        "speak_text": "and",
+        "speak_lang": "en-US",
+        "phonetic": "and /ænd/（和、还有）",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "看单词，选出你刚才看到的词",
+          "sight_word": "and",
+          "flash_ms": 1500,
+          "options": [
+            "and",
+            "for",
+            "help",
+            "look"
+          ],
+          "correct_index": 0
+        },
+        "explanation": "刚才闪现的词是 and，读 /ænd/，意思是「和、还有」。and 把两个词连在一起，比如 red and blue、you and me。 一眼认住整个词更快哦。",
+        "audio_key": "audio/english_path_p4_01_02.mp3",
+        "prompt_audio_key": "audio/prompt/english_path_p4_01_02.mp3"
+      },
+      {
+        "id": "english_path_p4_01_03",
+        "node_id": "english_path_p4_01",
+        "speak_text": "big",
+        "speak_lang": "en-US",
+        "phonetic": "big /bɪɡ/（大的）",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "看单词，选出你刚才看到的词",
+          "sight_word": "big",
+          "flash_ms": 1500,
+          "options": [
+            "big",
+            "to",
+            "here",
+            "and"
+          ],
+          "correct_index": 0
+        },
+        "explanation": "刚才闪现的词是 big，读 /bɪɡ/，意思是「大的」。big 的 i 发短音 /ɪ/，g 发 /ɡ/，和 pig、dig 是同一个韵。 一眼认住整个词更快哦。",
+        "audio_key": "audio/english_path_p4_01_03.mp3",
+        "prompt_audio_key": "audio/prompt/english_path_p4_01_03.mp3"
+      },
+      {
+        "id": "english_path_p4_01_04",
+        "node_id": "english_path_p4_01",
+        "speak_text": "blue",
+        "speak_lang": "en-US",
+        "phonetic": "blue /bluː/（蓝色）",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "看单词，选出你刚才看到的词",
+          "sight_word": "blue",
+          "flash_ms": 1500,
+          "options": [
+            "away",
+            "you",
+            "big",
+            "blue"
+          ],
+          "correct_index": 3
+        },
+        "explanation": "刚才闪现的词是 blue，读 /bluː/，意思是「蓝色」。blue 里 bl 连读，ue 发长音 /uː/，颜色词，和 red、yellow 一起记。 一眼认住整个词更快哦。",
+        "audio_key": "audio/english_path_p4_01_04.mp3",
+        "prompt_audio_key": "audio/prompt/english_path_p4_01_04.mp3"
+      },
+      {
+        "id": "english_path_p4_01_05",
+        "node_id": "english_path_p4_01",
+        "speak_text": "can",
+        "speak_lang": "en-US",
+        "phonetic": "can /kæn/（能、会；罐头）",
+        "audio_only": true,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "payload": {
+          "kind": "listening_choice",
+          "prompt": "听一听，选出你听到的单词",
+          "options": [
+            "can",
+            "go",
+            "two",
+            "the"
+          ],
+          "correct_index": 0
+        },
+        "explanation": "听到的单词是 can，读 /kæn/，意思是「能、会；罐头」。can 的 a 发 /æ/，和 man、fan 是同一个韵，常放在动作前面。",
+        "audio_key": "audio/english_path_p4_01_05.mp3"
+      },
+      {
+        "id": "english_path_p4_01_06",
+        "node_id": "english_path_p4_01",
+        "speak_text": "come",
+        "speak_lang": "en-US",
+        "phonetic": "come /kʌm/（来）",
+        "audio_only": true,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "payload": {
+          "kind": "listening_choice",
+          "prompt": "听一听，选出你听到的单词",
+          "options": [
+            "funny",
+            "come",
+            "find",
+            "look"
+          ],
+          "correct_index": 1
+        },
+        "explanation": "听到的单词是 come，读 /kʌm/，意思是「来」。come 里的 o 不发 /ɒ/ 而发 /ʌ/，像 up 的音，拼法要整体记住。",
+        "audio_key": "audio/english_path_p4_01_06.mp3"
+      },
+      {
+        "id": "english_path_p4_01_07",
+        "node_id": "english_path_p4_01",
+        "speak_text": "The bird flew away.",
+        "speak_lang": "en-US",
+        "phonetic": "away /əˈweɪ/（离开、走开）",
+        "audio_only": true,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "The bird flew ___.",
+          "options": [
+            "and",
+            "for",
+            "find",
+            "away"
+          ],
+          "correct_index": 3
+        },
+        "explanation": "完整句子是 “The bird flew away.”，空里填 away（离开、走开）。away 分两半读 a-way，尾巴的 way 读 /weɪ/，像 wave 里的 wa。",
+        "audio_key": "audio/english_path_p4_01_07.mp3"
+      },
+      {
+        "id": "english_path_p4_01_08",
+        "node_id": "english_path_p4_01",
+        "speak_text": "Please sit down.",
+        "speak_lang": "en-US",
+        "phonetic": "down /daʊn/（向下）",
+        "audio_only": true,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "Please sit ___.",
+          "options": [
+            "for",
+            "down",
+            "big",
+            "away"
+          ],
+          "correct_index": 1
+        },
+        "explanation": "完整句子是 “Please sit down.”，空里填 down（向下）。down 的 ow 发 /aʊ/，像 cow、how，和 up 是反义词。",
+        "audio_key": "audio/english_path_p4_01_08.mp3"
+      }
+    ]
+  },
+  {
+    "id": "english_path_p4_02",
+    "subject": "english",
+    "grade": 1,
+    "semester": 1,
+    "title": "高频词 2 · funny / go / help",
+    "subtitle": "闪卡 4 选 1 · 听音选词 · 句子填空",
+    "xp": 30,
+    "questions": [
+      {
+        "id": "english_path_p4_02_01",
+        "node_id": "english_path_p4_02",
+        "speak_text": "funny",
+        "speak_lang": "en-US",
+        "phonetic": "funny /ˈfʌni/（滑稽的、有趣的）",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "看单词，选出你刚才看到的词",
+          "sight_word": "funny",
+          "flash_ms": 1500,
+          "options": [
+            "little",
+            "come",
+            "funny",
+            "is"
+          ],
+          "correct_index": 2
+        },
+        "explanation": "刚才闪现的词是 funny，读 /ˈfʌni/，意思是「滑稽的、有趣的」。funny 的 u 发 /ʌ/，结尾 y 发 /i/，看见小丑就想到 funny。 一眼认住整个词更快哦。",
+        "audio_key": "audio/english_path_p4_02_01.mp3",
+        "prompt_audio_key": "audio/prompt/english_path_p4_02_01.mp3"
+      },
+      {
+        "id": "english_path_p4_02_02",
+        "node_id": "english_path_p4_02",
+        "speak_text": "go",
+        "speak_lang": "en-US",
+        "phonetic": "go /ɡoʊ/（去）",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "看单词，选出你刚才看到的词",
+          "sight_word": "go",
+          "flash_ms": 1500,
+          "options": [
+            "come",
+            "go",
+            "in",
+            "and"
+          ],
+          "correct_index": 1
+        },
+        "explanation": "刚才闪现的词是 go，读 /ɡoʊ/，意思是「去」。go 的 o 发长音 /oʊ/，和 no、so 押韵，走出去就说 Let's go。 一眼认住整个词更快哦。",
+        "audio_key": "audio/english_path_p4_02_02.mp3",
+        "prompt_audio_key": "audio/prompt/english_path_p4_02_02.mp3"
+      },
+      {
+        "id": "english_path_p4_02_03",
+        "node_id": "english_path_p4_02",
+        "speak_text": "help",
+        "speak_lang": "en-US",
+        "phonetic": "help /help/（帮助）",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "看单词，选出你刚才看到的词",
+          "sight_word": "help",
+          "flash_ms": 1500,
+          "options": [
+            "run",
+            "help",
+            "in",
+            "you"
+          ],
+          "correct_index": 1
+        },
+        "explanation": "刚才闪现的词是 help，读 /help/，意思是「帮助」。help 的 e 发 /e/，结尾是 lp，别人需要帮忙时就可以说 help。 一眼认住整个词更快哦。",
+        "audio_key": "audio/english_path_p4_02_03.mp3",
+        "prompt_audio_key": "audio/prompt/english_path_p4_02_03.mp3"
+      },
+      {
+        "id": "english_path_p4_02_04",
+        "node_id": "english_path_p4_02",
+        "speak_text": "here",
+        "speak_lang": "en-US",
+        "phonetic": "here /hɪr/（这里）",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "看单词，选出你刚才看到的词",
+          "sight_word": "here",
+          "flash_ms": 1500,
+          "options": [
+            "here",
+            "one",
+            "run",
+            "not"
+          ],
+          "correct_index": 0
+        },
+        "explanation": "刚才闪现的词是 here，读 /hɪr/，意思是「这里」。here 里的 e 发 /ɪ/，结尾是 re，指向身边就说 here。 一眼认住整个词更快哦。",
+        "audio_key": "audio/english_path_p4_02_04.mp3",
+        "prompt_audio_key": "audio/prompt/english_path_p4_02_04.mp3"
+      },
+      {
+        "id": "english_path_p4_02_05",
+        "node_id": "english_path_p4_02",
+        "speak_text": "I",
+        "speak_lang": "en-US",
+        "phonetic": "I /aɪ/（我）",
+        "audio_only": true,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "payload": {
+          "kind": "listening_choice",
+          "prompt": "听一听，选出你听到的单词",
+          "options": [
+            "to",
+            "play",
+            "me",
+            "I"
+          ],
+          "correct_index": 3
+        },
+        "explanation": "听到的单词是 I，读 /aɪ/，意思是「我」。I 永远大写，读音 /aɪ/，和 my、hi 押韵，介绍自己就用 I。",
+        "audio_key": "audio/english_path_p4_02_05.mp3"
+      },
+      {
+        "id": "english_path_p4_02_06",
+        "node_id": "english_path_p4_02",
+        "speak_text": "in",
+        "speak_lang": "en-US",
+        "phonetic": "in /ɪn/（在里面）",
+        "audio_only": true,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "payload": {
+          "kind": "listening_choice",
+          "prompt": "听一听，选出你听到的单词",
+          "options": [
+            "up",
+            "is",
+            "in",
+            "for"
+          ],
+          "correct_index": 2
+        },
+        "explanation": "听到的单词是 in，读 /ɪn/，意思是「在里面」。in 的两字母都短促，i 发 /ɪ/，和 on、under 一起表示位置。",
+        "audio_key": "audio/english_path_p4_02_06.mp3"
+      },
+      {
+        "id": "english_path_p4_02_07",
+        "node_id": "english_path_p4_02",
+        "speak_text": "It is a red hat.",
+        "speak_lang": "en-US",
+        "phonetic": "is /ɪz/（是）",
+        "audio_only": true,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "It ___ a red hat.",
+          "options": [
+            "in",
+            "it",
+            "I",
+            "is"
+          ],
+          "correct_index": 3
+        },
+        "explanation": "完整句子是 “It is a red hat.”，空里填 is（是）。is 的 s 发 /z/，读 /ɪz/，前面常接 he、she 或 it。",
+        "audio_key": "audio/english_path_p4_02_07.mp3"
+      },
+      {
+        "id": "english_path_p4_02_08",
+        "node_id": "english_path_p4_02",
+        "speak_text": "I can jump high.",
+        "speak_lang": "en-US",
+        "phonetic": "jump /dʒʌmp/（跳）",
+        "audio_only": true,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "I can ___ high.",
+          "options": [
+            "go",
+            "little",
+            "jump",
+            "help"
+          ],
+          "correct_index": 2
+        },
+        "explanation": "完整句子是 “I can jump high.”，空里填 jump（跳）。jump 的 u 发 /ʌ/，mp 两个辅音连着收尾，跳起来就说 jump。",
+        "audio_key": "audio/english_path_p4_02_08.mp3"
+      }
+    ]
+  },
+  {
+    "id": "english_path_p4_03",
+    "subject": "english",
+    "grade": 1,
+    "semester": 1,
+    "title": "高频词 3 · look / make / me",
+    "subtitle": "闪卡 4 选 1 · 听音选词 · 句子填空",
+    "xp": 30,
+    "questions": [
+      {
+        "id": "english_path_p4_03_01",
+        "node_id": "english_path_p4_03",
+        "speak_text": "look",
+        "speak_lang": "en-US",
+        "phonetic": "look /lʊk/（看）",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "看单词，选出你刚才看到的词",
+          "sight_word": "look",
+          "flash_ms": 1500,
+          "options": [
+            "can",
+            "down",
+            "I",
+            "look"
+          ],
+          "correct_index": 3
+        },
+        "explanation": "刚才闪现的词是 look，读 /lʊk/，意思是「看」。look 的 oo 发短音 /ʊ/，结尾 k，看什么东西就说 look。 一眼认住整个词更快哦。",
+        "audio_key": "audio/english_path_p4_03_01.mp3",
+        "prompt_audio_key": "audio/prompt/english_path_p4_03_01.mp3"
+      },
+      {
+        "id": "english_path_p4_03_02",
+        "node_id": "english_path_p4_03",
+        "speak_text": "make",
+        "speak_lang": "en-US",
+        "phonetic": "make /meɪk/（做、制作）",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "看单词，选出你刚才看到的词",
+          "sight_word": "make",
+          "flash_ms": 1500,
+          "options": [
+            "up",
+            "run",
+            "play",
+            "make"
+          ],
+          "correct_index": 3
+        },
+        "explanation": "刚才闪现的词是 make，读 /meɪk/，意思是「做、制作」。make 里的 a 后面跟魔法 e，a 读长音 /eɪ/，结尾 k 轻轻收住。 一眼认住整个词更快哦。",
+        "audio_key": "audio/english_path_p4_03_02.mp3",
+        "prompt_audio_key": "audio/prompt/english_path_p4_03_02.mp3"
+      },
+      {
+        "id": "english_path_p4_03_03",
+        "node_id": "english_path_p4_03",
+        "speak_text": "me",
+        "speak_lang": "en-US",
+        "phonetic": "me /miː/（我（宾格））",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "看单词，选出你刚才看到的词",
+          "sight_word": "me",
+          "flash_ms": 1500,
+          "options": [
+            "said",
+            "here",
+            "me",
+            "come"
+          ],
+          "correct_index": 2
+        },
+        "explanation": "刚才闪现的词是 me，读 /miː/，意思是「我（宾格）」。me 的 e 发长音 /iː/，和 be、see 押韵，给别人东西时说 for me。 一眼认住整个词更快哦。",
+        "audio_key": "audio/english_path_p4_03_03.mp3",
+        "prompt_audio_key": "audio/prompt/english_path_p4_03_03.mp3"
+      },
+      {
+        "id": "english_path_p4_03_04",
+        "node_id": "english_path_p4_03",
+        "speak_text": "my",
+        "speak_lang": "en-US",
+        "phonetic": "my /maɪ/（我的）",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "看单词，选出你刚才看到的词",
+          "sight_word": "my",
+          "flash_ms": 1500,
+          "options": [
+            "can",
+            "for",
+            "my",
+            "run"
+          ],
+          "correct_index": 2
+        },
+        "explanation": "刚才闪现的词是 my，读 /maɪ/，意思是「我的」。my 的 y 发 /aɪ/，和 try、fly 押韵，表示「我的东西」。 一眼认住整个词更快哦。",
+        "audio_key": "audio/english_path_p4_03_04.mp3",
+        "prompt_audio_key": "audio/prompt/english_path_p4_03_04.mp3"
+      },
+      {
+        "id": "english_path_p4_03_05",
+        "node_id": "english_path_p4_03",
+        "speak_text": "not",
+        "speak_lang": "en-US",
+        "phonetic": "not /nɑːt/（不）",
+        "audio_only": true,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "payload": {
+          "kind": "listening_choice",
+          "prompt": "听一听，选出你听到的单词",
+          "options": [
+            "and",
+            "down",
+            "not",
+            "to"
+          ],
+          "correct_index": 2
+        },
+        "explanation": "听到的单词是 not，读 /nɑːt/，意思是「不」。not 的 o 发 /ɒ/，否定词，Don't 就是 do not 的缩写。",
+        "audio_key": "audio/english_path_p4_03_05.mp3"
+      },
+      {
+        "id": "english_path_p4_03_06",
+        "node_id": "english_path_p4_03",
+        "speak_text": "one",
+        "speak_lang": "en-US",
+        "phonetic": "one /wʌn/（一）",
+        "audio_only": true,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "payload": {
+          "kind": "listening_choice",
+          "prompt": "听一听，选出你听到的单词",
+          "options": [
+            "for",
+            "little",
+            "one",
+            "three"
+          ],
+          "correct_index": 2
+        },
+        "explanation": "听到的单词是 one，读 /wʌn/，意思是「一」。one 拼写像 o，读音却是 /wʌn/，开头是 w 的音，要整体记住。",
+        "audio_key": "audio/english_path_p4_03_06.mp3"
+      },
+      {
+        "id": "english_path_p4_03_07",
+        "node_id": "english_path_p4_03",
+        "speak_text": "We play in the park.",
+        "speak_lang": "en-US",
+        "phonetic": "play /pleɪ/（玩；演奏）",
+        "audio_only": true,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "We ___ in the park.",
+          "options": [
+            "not",
+            "play",
+            "one",
+            "my"
+          ],
+          "correct_index": 1
+        },
+        "explanation": "完整句子是 “We play in the park.”，空里填 play（玩；演奏）。play 的 ay 发 /eɪ/，像 day、say，玩球就说 play ball。",
+        "audio_key": "audio/english_path_p4_03_07.mp3"
+      },
+      {
+        "id": "english_path_p4_03_08",
+        "node_id": "english_path_p4_03",
+        "speak_text": "The apple is red.",
+        "speak_lang": "en-US",
+        "phonetic": "red /red/（红色）",
+        "audio_only": true,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "The apple is ___.",
+          "options": [
+            "my",
+            "said",
+            "run",
+            "red"
+          ],
+          "correct_index": 3
+        },
+        "explanation": "完整句子是 “The apple is red.”，空里填 red（红色）。red 的 e 发 /e/，d 收尾，颜色词，和 bed、ted 押韵。",
+        "audio_key": "audio/english_path_p4_03_08.mp3"
+      }
+    ]
+  },
+  {
+    "id": "english_path_p4_04",
+    "subject": "english",
+    "grade": 1,
+    "semester": 1,
+    "title": "高频词 4 · see / the / three",
+    "subtitle": "闪卡 4 选 1 · 听音选词 · 句子填空",
+    "xp": 30,
+    "questions": [
+      {
+        "id": "english_path_p4_04_01",
+        "node_id": "english_path_p4_04",
+        "speak_text": "see",
+        "speak_lang": "en-US",
+        "phonetic": "see /siː/（看见）",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "看单词，选出你刚才看到的词",
+          "sight_word": "see",
+          "flash_ms": 1500,
+          "options": [
+            "go",
+            "jump",
+            "it",
+            "see"
+          ],
+          "correct_index": 3
+        },
+        "explanation": "刚才闪现的词是 see，读 /siː/，意思是「看见」。see 的 ee 发长音 /iː/，和 bee、tree 押韵，看见就说 I see。 一眼认住整个词更快哦。",
+        "audio_key": "audio/english_path_p4_04_01.mp3",
+        "prompt_audio_key": "audio/prompt/english_path_p4_04_01.mp3"
+      },
+      {
+        "id": "english_path_p4_04_02",
+        "node_id": "english_path_p4_04",
+        "speak_text": "the",
+        "speak_lang": "en-US",
+        "phonetic": "the /ðə/ 或 /ðiː/（这个、那个）",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "看单词，选出你刚才看到的词",
+          "sight_word": "the",
+          "flash_ms": 1500,
+          "options": [
+            "you",
+            "two",
+            "the",
+            "a"
+          ],
+          "correct_index": 2
+        },
+        "explanation": "刚才闪现的词是 the，读 /ðə/ 或 /ðiː/，意思是「这个、那个」。the 是最常用的词，th 要咬舌头，后面再接你指的东西。 一眼认住整个词更快哦。",
+        "audio_key": "audio/english_path_p4_04_02.mp3",
+        "prompt_audio_key": "audio/prompt/english_path_p4_04_02.mp3"
+      },
+      {
+        "id": "english_path_p4_04_03",
+        "node_id": "english_path_p4_04",
+        "speak_text": "three",
+        "speak_lang": "en-US",
+        "phonetic": "three /θriː/（三）",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "看单词，选出你刚才看到的词",
+          "sight_word": "three",
+          "flash_ms": 1500,
+          "options": [
+            "you",
+            "big",
+            "look",
+            "three"
+          ],
+          "correct_index": 3
+        },
+        "explanation": "刚才闪现的词是 three，读 /θriː/，意思是「三」。three 开头 th 咬舌头，ee 发 /iː/，后面有三只小熊就数 three。 一眼认住整个词更快哦。",
+        "audio_key": "audio/english_path_p4_04_03.mp3",
+        "prompt_audio_key": "audio/prompt/english_path_p4_04_03.mp3"
+      },
+      {
+        "id": "english_path_p4_04_04",
+        "node_id": "english_path_p4_04",
+        "speak_text": "to",
+        "speak_lang": "en-US",
+        "phonetic": "to /tuː/（到、向）",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "看单词，选出你刚才看到的词",
+          "sight_word": "to",
+          "flash_ms": 1500,
+          "options": [
+            "two",
+            "funny",
+            "to",
+            "go"
+          ],
+          "correct_index": 2
+        },
+        "explanation": "刚才闪现的词是 to，读 /tuː/，意思是「到、向」。to 的 o 发长音 /uː/，和 two、too 读音一样，但意思不同。 一眼认住整个词更快哦。",
+        "audio_key": "audio/english_path_p4_04_04.mp3",
+        "prompt_audio_key": "audio/prompt/english_path_p4_04_04.mp3"
+      },
+      {
+        "id": "english_path_p4_04_05",
+        "node_id": "english_path_p4_04",
+        "speak_text": "two",
+        "speak_lang": "en-US",
+        "phonetic": "two /tuː/（二）",
+        "audio_only": true,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "payload": {
+          "kind": "listening_choice",
+          "prompt": "听一听，选出你听到的单词",
+          "options": [
+            "two",
+            "help",
+            "see",
+            "one"
+          ],
+          "correct_index": 0
+        },
+        "explanation": "听到的单词是 two，读 /tuː/，意思是「二」。two 里的 w 不发音，读 /tuː/，和 to、too 同音，表示数字二。",
+        "audio_key": "audio/english_path_p4_04_05.mp3"
+      },
+      {
+        "id": "english_path_p4_04_06",
+        "node_id": "english_path_p4_04",
+        "speak_text": "up",
+        "speak_lang": "en-US",
+        "phonetic": "up /ʌp/（向上）",
+        "audio_only": true,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "payload": {
+          "kind": "listening_choice",
+          "prompt": "听一听，选出你听到的单词",
+          "options": [
+            "a",
+            "play",
+            "up",
+            "look"
+          ],
+          "correct_index": 2
+        },
+        "explanation": "听到的单词是 up，读 /ʌp/，意思是「向上」。up 的 u 发 /ʌ/，和 cup、sun 押韵，往上爬就说 up。",
+        "audio_key": "audio/english_path_p4_04_06.mp3"
+      },
+      {
+        "id": "english_path_p4_04_07",
+        "node_id": "english_path_p4_04",
+        "speak_text": "We are happy.",
+        "speak_lang": "en-US",
+        "phonetic": "We /wiː/（我们）",
+        "audio_only": true,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "___ are happy.",
+          "options": [
+            "The",
+            "You",
+            "Where",
+            "We"
+          ],
+          "correct_index": 3
+        },
+        "explanation": "完整句子是 “We are happy.”，空里填 We（我们）。we 的 e 发长音 /iː/，和 he、she 押韵，指自己和伙伴。",
+        "audio_key": "audio/english_path_p4_04_07.mp3"
+      },
+      {
+        "id": "english_path_p4_04_08",
+        "node_id": "english_path_p4_04",
+        "speak_text": "Where is my cat?",
+        "speak_lang": "en-US",
+        "phonetic": "Where /wer/（哪里）",
+        "audio_only": true,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "___ is my cat?",
+          "options": [
+            "We",
+            "Where",
+            "You",
+            "Yellow"
+          ],
+          "correct_index": 1
+        },
+        "explanation": "完整句子是 “Where is my cat?”，空里填 Where（哪里）。where 开头 wh 发 /w/，结尾 ere，问地点就用 where。",
+        "audio_key": "audio/english_path_p4_04_08.mp3"
+      }
+    ]
+  }
+]

@@ -13,6 +13,7 @@ pub enum Answer {
         tone: u8,
     },
     WordOrder(Vec<usize>),
+    WordBuild(Vec<String>),
     Math(i32),
     ReadAloud { transcript: String },
 }
@@ -175,6 +176,7 @@ impl LessonSession {
             (QuestionPayload::WordOrder { correct_order, .. }, Answer::WordOrder(order)) => {
                 order == correct_order
             }
+            (QuestionPayload::WordBuild { answer, .. }, Answer::WordBuild(built)) => built == answer,
             (QuestionPayload::MathInput { answer: expected, .. }, Answer::Math(val)) => {
                 val == expected
             }
