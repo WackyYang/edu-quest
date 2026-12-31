@@ -9,6 +9,7 @@ pub enum Answer {
     Choice(usize),
     Pinyin {
         initial: String,
+        medial: Option<String>,
         final_vowel: String,
         tone: u8,
     },
@@ -163,17 +164,22 @@ impl LessonSession {
             (
                 QuestionPayload::PinyinBuild {
                     answer_initial,
+                    answer_medial,
                     answer_final,
                     answer_tone,
                     ..
                 },
                 Answer::Pinyin {
                     initial,
+                    medial,
                     final_vowel,
                     tone,
                 },
             ) => {
-                initial == answer_initial && final_vowel == answer_final && tone == answer_tone
+                initial == answer_initial
+                    && medial.as_ref() == answer_medial.as_ref()
+                    && final_vowel == answer_final
+                    && tone == answer_tone
             }
             (QuestionPayload::WordOrder { correct_order, .. }, Answer::WordOrder(order)) => {
                 order == correct_order

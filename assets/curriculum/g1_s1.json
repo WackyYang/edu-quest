@@ -4,335 +4,289 @@
     "subject": "pinyin",
     "grade": 1,
     "semester": 1,
-    "title": "声韵拼读入门",
-    "subtitle": "单韵母 a o e i u 与四声",
+    "title": "S0 字母认读① · 单韵母和复韵母",
+    "subtitle": "听音选韵母、看韵母选读音",
     "xp": 25,
     "questions": [
       {
-        "id": "py_01",
+        "id": "g1_s1_pinyin_01_q01",
         "node_id": "g1_s1_pinyin_01",
-        "speak_text": "八，数字的八",
+        "speak_text": "啊",
         "speak_lang": "zh-CN",
-        "phonetic": "读音提示：b + ā → bā（一声平平）",
-        "payload": {
-          "kind": "pinyin_build",
-          "prompt": "听一听，拼出 “八 (8)” 的正确拼音",
-          "target_syllable": "bā",
-          "hint_emoji": "8️⃣",
-          "initials": [
-            "b",
-            "p",
-            "m",
-            "d"
-          ],
-          "finals": [
-            "a",
-            "o",
-            "e",
-            "u"
-          ],
-          "tones": [
-            1,
-            2,
-            3,
-            4
-          ],
-          "answer_initial": "b",
-          "answer_final": "a",
-          "answer_tone": 1
-        },
-        "explanation": "“八”读一声，声调平平的。声母 b 轻轻一碰，韵母 a 张开嘴巴，合起来就是 bā；记口诀：一声平平像直线。",
-        "mistake_hint": "容易漏标声调或在 b、a 之间标错位置，声调要标在 a 上。",
-        "audio_key": "audio/py_01.mp3",
-        "audio_only": true,
-        "hint_after_answer": true,
-        "play_after_answer": true
-      },
-      {
-        "id": "py_02",
-        "node_id": "g1_s1_pinyin_01",
-        "speak_text": "马，小马的马",
-        "speak_lang": "zh-CN",
-        "phonetic": "读音提示：mǎ（三声先降后升）",
-        "payload": {
-          "kind": "multiple_choice",
-          "prompt": "下面哪个拼音是 “马”？",
-          "hint_emoji": "🐴",
-          "options": [
-            "mā",
-            "má",
-            "mǎ",
-            "mà"
-          ],
-          "correct_index": 2
-        },
-        "explanation": "“马”读第三声，声音先降下去再升上来，像小马在跑坡。声母 m，韵母 a，声调记号像小勾，写成 mǎ。记口诀：三声拐弯像对勾。",
-        "mistake_hint": "容易和二声 má 混淆，想想小马跑下坡又上坡的弯。",
-        "audio_key": "audio/py_02.mp3",
-        "audio_only": false,
-        "hint_after_answer": true,
-        "play_after_answer": true,
-        "prompt_audio_key": "audio/prompt/py_02.mp3"
-      },
-      {
-        "id": "py_03",
-        "node_id": "g1_s1_pinyin_01",
-        "speak_text": "大，大象的大",
-        "speak_lang": "zh-CN",
-        "phonetic": "读音提示：d + à → dà（四声往下掉）",
-        "payload": {
-          "kind": "pinyin_build",
-          "prompt": "拼一拼 “大” 的正确拼音",
-          "target_syllable": "dà",
-          "hint_emoji": "🐘",
-          "initials": [
-            "b",
-            "d",
-            "t",
-            "l"
-          ],
-          "finals": [
-            "a",
-            "i",
-            "u",
-            "e"
-          ],
-          "tones": [
-            1,
-            2,
-            3,
-            4
-          ],
-          "answer_initial": "d",
-          "answer_final": "a",
-          "answer_tone": 4
-        },
-        "explanation": "“大”读第四声，声音从高处一直往下落。声母 d，韵母 a，在 a 上标去声，合起来是 dà。记口诀：四声下降像跳水。",
-        "mistake_hint": "b 的圆圈在右，d 的圆圈在左，别把声母写反。",
-        "audio_key": "audio/py_03.mp3",
-        "audio_only": false,
-        "hint_after_answer": true,
-        "play_after_answer": true,
-        "prompt_audio_key": "audio/prompt/py_03.mp3"
-      },
-      {
-        "id": "py_04",
-        "node_id": "g1_s1_pinyin_01",
-        "speak_text": "米，大米的米",
-        "speak_lang": "zh-CN",
-        "phonetic": "读音提示：m + ǐ → mǐ（三声小勾）",
-        "payload": {
-          "kind": "pinyin_build",
-          "prompt": "拼一拼 “米” 的拼音",
-          "target_syllable": "mǐ",
-          "hint_emoji": "🍚",
-          "initials": [
-            "m",
-            "f",
-            "n",
-            "b"
-          ],
-          "finals": [
-            "a",
-            "i",
-            "u",
-            "o"
-          ],
-          "tones": [
-            1,
-            2,
-            3,
-            4
-          ],
-          "answer_initial": "m",
-          "answer_final": "i",
-          "answer_tone": 3
-        },
-        "explanation": "“米”读第三声 mǐ：声母 m，韵母 i。标调时 i 上的小圆点要去掉，变成戴帽子的 ǐ。记口诀：小 i 有礼貌，帽子一戴点就摘。",
-        "mistake_hint": "常见错误是写了 mǐ 还留着 i 的点，或者把声调标成二声。",
-        "audio_key": "audio/py_04.mp3",
-        "audio_only": false,
-        "hint_after_answer": true,
-        "play_after_answer": true,
-        "prompt_audio_key": "audio/prompt/py_04.mp3"
-      },
-      {
-        "id": "py_05",
-        "node_id": "g1_s1_pinyin_01",
-        "speak_text": "爸爸",
-        "speak_lang": "zh-CN",
-        "phonetic": "读音提示：bà ba（第二个字读轻声）",
-        "payload": {
-          "kind": "multiple_choice",
-          "prompt": "“爸爸”的正确标调是哪一个？",
-          "hint_emoji": "👨",
-          "options": [
-            "bā ba",
-            "bà ba",
-            "bá bá",
-            "bǎ ba"
-          ],
-          "correct_index": 1
-        },
-        "explanation": "“爸爸”的“爸”本读第四声 bà，但叠词第二个字要读轻声，不标声调，所以写作 bà ba。记口诀：叠词第二字，轻轻带过读轻声。",
-        "mistake_hint": "很多同学会把两个“爸”都标成四声，记得后一个字读轻声。",
-        "audio_key": "audio/py_05.mp3",
-        "audio_only": false,
-        "hint_after_answer": true,
-        "play_after_answer": true,
-        "prompt_audio_key": "audio/prompt/py_05.mp3"
-      },
-      {
-        "id": "py_06",
-        "node_id": "g1_s1_pinyin_01",
-        "speak_text": "兔子",
-        "speak_lang": "zh-CN",
-        "phonetic": "读音提示：t + ù → tù（四声）",
-        "payload": {
-          "kind": "pinyin_build",
-          "prompt": "拼一拼 “兔” 的正确拼音",
-          "target_syllable": "tù",
-          "hint_emoji": "🐰",
-          "initials": [
-            "d",
-            "t",
-            "n",
-            "l"
-          ],
-          "finals": [
-            "a",
-            "e",
-            "i",
-            "u"
-          ],
-          "tones": [
-            1,
-            2,
-            3,
-            4
-          ],
-          "answer_initial": "t",
-          "answer_final": "u",
-          "answer_tone": 4
-        },
-        "explanation": "“兔”读第四声 tù，声母是 t，韵母是 u，去声标在 u 上。小兔蹦蹦跳，声音也从上往下落。记口诀：四声往下掉。",
-        "mistake_hint": "t 和 d 都是舌尖音，发 t 时要送气，别写成 dù。",
-        "audio_key": "audio/py_06.mp3",
-        "audio_only": false,
-        "hint_after_answer": true,
-        "play_after_answer": true,
-        "prompt_audio_key": "audio/prompt/py_06.mp3"
-      },
-      {
-        "id": "py_13",
-        "node_id": "g1_s1_pinyin_01",
-        "speak_text": "八，数字的八",
-        "speak_lang": "zh-CN",
-        "phonetic": "听力提示：bā（八，一声）",
-        "audio_key": "audio/py_13.mp3",
+        "phonetic": "a（啊，嘴巴张大）",
         "audio_only": true,
         "hint_after_answer": true,
         "play_after_answer": true,
         "payload": {
           "kind": "listening_choice",
-          "prompt": "听一听，选出你听到的音节。",
-          "hint_emoji": "🎧",
+          "prompt": "听一听，选出你听到的单韵母。",
           "options": [
-            "bā",
-            "pā",
-            "mǎ",
-            "dā"
-          ],
-          "correct_index": 0
-        },
-        "explanation": "听到的是 bā（八）：声母 b，韵母 a，一声平平。pā 送气更强，mǎ 是三声，dā 声母不同。记口诀：b 不送气，p 要送气。",
-        "mistake_hint": "b 和 p 容易听混，把手放嘴前，b 吹不动纸，p 能吹动。"
-      },
-      {
-        "id": "py_14",
-        "node_id": "g1_s1_pinyin_01",
-        "speak_text": "爸爸",
-        "speak_lang": "zh-CN",
-        "phonetic": "跟读提示：爸爸 bà ba（第二个字读轻声）",
-        "audio_key": "audio/py_14.mp3",
-        "audio_only": false,
-        "hint_after_answer": true,
-        "play_after_answer": true,
-        "payload": {
-          "kind": "read_aloud",
-          "prompt": "跟读这个词语：爸爸（bà ba），第二个字读轻声。",
-          "target_text": "爸爸",
-          "min_score": 60
-        },
-        "explanation": "跟读“爸爸”读 bà ba：第一个“爸”读第四声，第二个“爸”读轻声，又轻又短。记口诀：叠词后一个字读轻声，像轻轻带过。",
-        "mistake_hint": "容易把两个“爸”都读得很重，第二个字要轻短。",
-        "prompt_audio_key": "audio/prompt/py_14.mp3"
-      },
-      {
-        "id": "py_17",
-        "node_id": "g1_s1_pinyin_01",
-        "speak_text": "七，数字的七",
-        "speak_lang": "zh-CN",
-        "phonetic": "读音提示：声母 q，韵母 i，注意声调",
-        "audio_key": "audio/py_17.mp3",
-        "audio_only": false,
-        "hint_after_answer": true,
-        "play_after_answer": true,
-        "payload": {
-          "kind": "pinyin_build",
-          "prompt": "听一听，拼出 “七 (7)” 的正确拼音",
-          "target_syllable": "qī",
-          "initials": [
-            "q",
-            "j",
-            "x",
-            "d"
-          ],
-          "finals": [
             "a",
             "o",
             "e",
-            "i",
-            "u"
+            "i"
           ],
-          "tones": [
-            1,
-            2,
-            3,
-            4
-          ],
-          "answer_initial": "q",
-          "answer_final": "i",
-          "answer_tone": 1
+          "correct_index": 0
         },
-        "explanation": "“七”读一声 qī，声母是 q，韵母是 i，一声横线标在 i 上，同时去掉 i 的小点。记口诀：小 i 标调去点，一声平平。",
-        "mistake_hint": "q、j、x 都能和 i 相拼，注意声母读起来是 q 不是 j。",
-        "prompt_audio_key": "audio/prompt/py_17.mp3"
+        "explanation": "单韵母 a 的读音像“啊”，嘴巴大大张开，声音响亮。听到这个音，就选出字母 a。",
+        "mistake_hint": "a 和 o 都是圆口形，记得 a 要把嘴巴张得最大。",
+        "skill": [
+          "pinyin:final:a",
+          "pinyin:listen"
+        ],
+        "audio_key": "audio/g1_s1_pinyin_01_q01.mp3"
       },
       {
-        "id": "py_18",
+        "id": "g1_s1_pinyin_01_q02",
         "node_id": "g1_s1_pinyin_01",
-        "speak_text": "五，数字的五",
+        "speak_text": "喔",
         "speak_lang": "zh-CN",
-        "phonetic": "读音提示：三声先降后升",
-        "audio_key": "audio/py_18.mp3",
+        "phonetic": "o（喔，嘴巴圆圆的）",
+        "audio_only": true,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "payload": {
+          "kind": "listening_choice",
+          "prompt": "听一听，选出你听到的单韵母。",
+          "options": [
+            "o",
+            "e",
+            "u",
+            "a"
+          ],
+          "correct_index": 0
+        },
+        "explanation": "单韵母 o 的读音像公鸡打鸣“喔”，嘴唇圆圆地拢起来，所以选出字母 o。 记住声母、韵母和声调，自己拼一拼、读一读，就能记得更牢。",
+        "mistake_hint": "别把 o 和 e 弄混，o 的嘴形更圆，e 是扁扁地笑。",
+        "skill": [
+          "pinyin:final:o",
+          "pinyin:listen"
+        ],
+        "audio_key": "audio/g1_s1_pinyin_01_q02.mp3"
+      },
+      {
+        "id": "g1_s1_pinyin_01_q03",
+        "node_id": "g1_s1_pinyin_01",
+        "speak_text": "鹅",
+        "speak_lang": "zh-CN",
+        "phonetic": "e（鹅，嘴巴扁扁的）",
+        "audio_only": true,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "payload": {
+          "kind": "listening_choice",
+          "prompt": "听一听，选出你听到的单韵母。",
+          "options": [
+            "e",
+            "a",
+            "o",
+            "i"
+          ],
+          "correct_index": 0
+        },
+        "explanation": "单韵母 e 的读音像“鹅”，嘴巴扁扁地向两边展开，声音从喉咙里出来，所以选 e。",
+        "mistake_hint": "e 和 a 都是张嘴音，e 的嘴形更扁，不要选成 a。",
+        "skill": [
+          "pinyin:final:e",
+          "pinyin:listen"
+        ],
+        "audio_key": "audio/g1_s1_pinyin_01_q03.mp3"
+      },
+      {
+        "id": "g1_s1_pinyin_01_q04",
+        "node_id": "g1_s1_pinyin_01",
+        "speak_text": "衣",
+        "speak_lang": "zh-CN",
+        "phonetic": "i（衣，牙齿对齐）",
+        "audio_only": true,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "payload": {
+          "kind": "listening_choice",
+          "prompt": "听一听，选出你听到的单韵母。",
+          "options": [
+            "i",
+            "u",
+            "ü",
+            "e"
+          ],
+          "correct_index": 0
+        },
+        "explanation": "单韵母 i 的读音像“衣”，上下牙齿对齐，嘴角向两边展开，所以选出字母 i。 记住声母、韵母和声调，自己拼一拼、读一读，就能记得更牢。",
+        "mistake_hint": "i 和 ü 都是撮口音，i 不圆唇，ü 要噘起小嘴。",
+        "skill": [
+          "pinyin:final:i",
+          "pinyin:listen"
+        ],
+        "audio_key": "audio/g1_s1_pinyin_01_q04.mp3"
+      },
+      {
+        "id": "g1_s1_pinyin_01_q05",
+        "node_id": "g1_s1_pinyin_01",
+        "speak_text": "乌",
+        "speak_lang": "zh-CN",
+        "phonetic": "u（乌，嘴巴噘起来）",
+        "audio_only": true,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "payload": {
+          "kind": "listening_choice",
+          "prompt": "听一听，选出你听到的单韵母。",
+          "options": [
+            "u",
+            "ü",
+            "i",
+            "o"
+          ],
+          "correct_index": 0
+        },
+        "explanation": "单韵母 u 的读音像“乌”，嘴唇噘成小圆孔，舌头往后缩，所以选出字母 u。 记住声母、韵母和声调，自己拼一拼、读一读，就能记得更牢。",
+        "mistake_hint": "u 和 ü 都是圆唇，u 嘴唇不撮得那么紧，ü 像吹口哨。",
+        "skill": [
+          "pinyin:final:u",
+          "pinyin:listen"
+        ],
+        "audio_key": "audio/g1_s1_pinyin_01_q05.mp3"
+      },
+      {
+        "id": "g1_s1_pinyin_01_q06",
+        "node_id": "g1_s1_pinyin_01",
+        "speak_text": "鱼",
+        "speak_lang": "zh-CN",
+        "phonetic": "ü 读作“迂”，像小鱼吐泡泡",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": true,
         "payload": {
           "kind": "multiple_choice",
-          "prompt": "下面哪个拼音是 “五”？",
+          "prompt": "看到单韵母 ü，它的读音像哪个字？",
           "options": [
-            "wǔ",
-            "wū",
-            "wú",
-            "wù"
+            "鱼",
+            "衣",
+            "乌",
+            "鹅"
           ],
           "correct_index": 0
         },
-        "explanation": "“五”读第三声 wǔ：w 是声母，u 是韵母，三声先降后升，标作 wǔ。记口诀：三声像小勾，先下再上。",
-        "mistake_hint": "容易写成二声 wú 或四声 wù，读“一二三四五”找找感觉。",
-        "prompt_audio_key": "audio/prompt/py_18.mp3"
+        "explanation": "单韵母 ü 读起来像“鱼”的音，嘴唇撮圆像吹口哨，舌位靠前，所以选“鱼”这个字。",
+        "mistake_hint": "ü 上面的两点不能丢，读音要噘嘴，别选成“乌”。",
+        "skill": [
+          "pinyin:final:ü"
+        ],
+        "audio_key": "audio/g1_s1_pinyin_01_q06.mp3",
+        "prompt_audio_key": "audio/prompt/g1_s1_pinyin_01_q06.mp3"
+      },
+      {
+        "id": "g1_s1_pinyin_01_q07",
+        "node_id": "g1_s1_pinyin_01",
+        "speak_text": "爱",
+        "speak_lang": "zh-CN",
+        "phonetic": "ai（爱，先发 a 再滑到 i）",
+        "audio_only": true,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "payload": {
+          "kind": "listening_choice",
+          "prompt": "听一听，选出你听到的复韵母。",
+          "options": [
+            "ai",
+            "ei",
+            "ui",
+            "ao"
+          ],
+          "correct_index": 0
+        },
+        "explanation": "复韵母 ai 的读音像“爱”，先发 a 的音，再滑向 i，两个音连成一个，选 ai。",
+        "mistake_hint": "ai 和 ei 区别在开口大小，ai 的嘴张得更大。",
+        "skill": [
+          "pinyin:final:ai",
+          "pinyin:listen"
+        ],
+        "audio_key": "audio/g1_s1_pinyin_01_q07.mp3"
+      },
+      {
+        "id": "g1_s1_pinyin_01_q08",
+        "node_id": "g1_s1_pinyin_01",
+        "speak_text": "诶",
+        "speak_lang": "zh-CN",
+        "phonetic": "ei 读作“诶”，嘴角向两边展开",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "看到复韵母 ei，它的读音像哪个字？",
+          "options": [
+            "诶",
+            "爱",
+            "熬",
+            "欧"
+          ],
+          "correct_index": 0
+        },
+        "explanation": "复韵母 ei 的读音像答应人时说的“诶”，先发 e 再把嘴角向两边展开，所以选“诶”。",
+        "mistake_hint": "ei 容易和 ai 混，ei 的开口比 ai 小。",
+        "skill": [
+          "pinyin:final:ei"
+        ],
+        "audio_key": "audio/g1_s1_pinyin_01_q08.mp3",
+        "prompt_audio_key": "audio/prompt/g1_s1_pinyin_01_q08.mp3"
+      },
+      {
+        "id": "g1_s1_pinyin_01_q09",
+        "node_id": "g1_s1_pinyin_01",
+        "speak_text": "威",
+        "speak_lang": "zh-CN",
+        "phonetic": "ui（威，先发 u 再滑到 i）",
+        "audio_only": true,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "payload": {
+          "kind": "listening_choice",
+          "prompt": "听一听，选出你听到的复韵母。",
+          "options": [
+            "ui",
+            "iu",
+            "ei",
+            "üe"
+          ],
+          "correct_index": 0
+        },
+        "explanation": "复韵母 ui 的读音像“威”，从圆圆的 u 快速滑到 i，读的时候嘴形由圆变扁，选 ui。",
+        "mistake_hint": "ui 和 iu 顺序不同，读出来声音也不一样，注意听开头。",
+        "skill": [
+          "pinyin:final:ui",
+          "pinyin:listen"
+        ],
+        "audio_key": "audio/g1_s1_pinyin_01_q09.mp3"
+      },
+      {
+        "id": "g1_s1_pinyin_01_q10",
+        "node_id": "g1_s1_pinyin_01",
+        "speak_text": "熬",
+        "speak_lang": "zh-CN",
+        "phonetic": "ao（熬，先发 a 再滑到 o）",
+        "audio_only": true,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "payload": {
+          "kind": "listening_choice",
+          "prompt": "听一听，选出你听到的复韵母。",
+          "options": [
+            "ao",
+            "ou",
+            "iu",
+            "ai"
+          ],
+          "correct_index": 0
+        },
+        "explanation": "复韵母 ao 的读音像“熬”，先发 a，再把嘴唇拢圆滑向 o，两个音连起来，选 ao。",
+        "mistake_hint": "ao 和 ou 都要拢嘴，ao 的开口更大、声音更响。",
+        "skill": [
+          "pinyin:final:ao",
+          "pinyin:listen"
+        ],
+        "audio_key": "audio/g1_s1_pinyin_01_q10.mp3"
       }
     ]
   },
@@ -1202,335 +1156,289 @@
     "subject": "pinyin",
     "grade": 1,
     "semester": 1,
-    "title": "两拼进阶与辨音",
-    "subtitle": "g k h 与平翘舌辨析",
+    "title": "S0 字母认读② · 复韵母和鼻韵母",
+    "subtitle": "听音选复韵母、鼻韵母，看韵母选读音",
     "xp": 30,
     "questions": [
       {
-        "id": "py_07",
+        "id": "g1_s1_pinyin_02_q01",
         "node_id": "g1_s1_pinyin_02",
-        "speak_text": "鸽子，哥的发音",
+        "speak_text": "欧",
         "speak_lang": "zh-CN",
-        "phonetic": "读音提示：g + ē → gē（一声）",
-        "payload": {
-          "kind": "pinyin_build",
-          "prompt": "拼一拼 “歌 (gē)” 的拼音",
-          "target_syllable": "gē",
-          "hint_emoji": "🎵",
-          "initials": [
-            "g",
-            "k",
-            "h",
-            "b"
-          ],
-          "finals": [
-            "a",
-            "e",
-            "o",
-            "u"
-          ],
-          "tones": [
-            1,
-            2,
-            3,
-            4
-          ],
-          "answer_initial": "g",
-          "answer_final": "e",
-          "answer_tone": 1
-        },
-        "explanation": "“歌”读一声 gē：声母 g，韵母 e，一声的横线标在 e 上。唱歌的声音长长的平平的，正好是一声。记窍门：一声平平像一条直路。",
-        "mistake_hint": "g 和 k 容易混，发 g 时嘴唇不送气，比 k 轻。",
-        "audio_key": "audio/py_07.mp3",
+        "phonetic": "ou 读作“欧”，先发 o 再滑到 u",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": true,
-        "prompt_audio_key": "audio/prompt/py_07.mp3"
-      },
-      {
-        "id": "py_08",
-        "node_id": "g1_s1_pinyin_02",
-        "speak_text": "苦瓜的苦",
-        "speak_lang": "zh-CN",
-        "phonetic": "读音提示：k + ǔ → kǔ（三声）",
-        "payload": {
-          "kind": "pinyin_build",
-          "prompt": "拼一拼 “苦 (kǔ)” 的拼音",
-          "target_syllable": "kǔ",
-          "hint_emoji": "😖",
-          "initials": [
-            "g",
-            "k",
-            "h",
-            "t"
-          ],
-          "finals": [
-            "a",
-            "e",
-            "i",
-            "u"
-          ],
-          "tones": [
-            1,
-            2,
-            3,
-            4
-          ],
-          "answer_initial": "k",
-          "answer_final": "u",
-          "answer_tone": 3
-        },
-        "explanation": "“苦”读三声 kǔ：声母 k，韵母 u，声调先降后升，标成 kǔ。发 k 时要有气流送出来。记窍门：三声拐个弯，先低后高。",
-        "mistake_hint": "k 和 g 容易混，把手放嘴前，k 送出的气更多。",
-        "audio_key": "audio/py_08.mp3",
-        "audio_only": false,
-        "hint_after_answer": true,
-        "play_after_answer": true,
-        "prompt_audio_key": "audio/prompt/py_08.mp3"
-      },
-      {
-        "id": "py_09",
-        "node_id": "g1_s1_pinyin_02",
-        "speak_text": "河流的河",
-        "speak_lang": "zh-CN",
-        "phonetic": "读音提示：h + é → hé（二声往上扬）",
-        "payload": {
-          "kind": "pinyin_build",
-          "prompt": "拼一拼 “河 (hé)” 的拼音",
-          "target_syllable": "hé",
-          "hint_emoji": "🏞️",
-          "initials": [
-            "g",
-            "k",
-            "h",
-            "f"
-          ],
-          "finals": [
-            "a",
-            "e",
-            "o",
-            "u"
-          ],
-          "tones": [
-            1,
-            2,
-            3,
-            4
-          ],
-          "answer_initial": "h",
-          "answer_final": "e",
-          "answer_tone": 2
-        },
-        "explanation": "“河”读二声 hé：声母 h，韵母 e，声调往上扬，标成 hé。二声像爬上小山坡。记窍门：二声往上扬，像问“什么”的语气。",
-        "mistake_hint": "hé 是二声，别标成三声 hě，读音要往上升。",
-        "audio_key": "audio/py_09.mp3",
-        "audio_only": false,
-        "hint_after_answer": true,
-        "play_after_answer": true,
-        "prompt_audio_key": "audio/prompt/py_09.mp3"
-      },
-      {
-        "id": "py_10",
-        "node_id": "g1_s1_pinyin_02",
-        "speak_text": "山水",
-        "speak_lang": "zh-CN",
-        "phonetic": "读音提示：shān shuǐ（都是翘舌音 sh）",
         "payload": {
           "kind": "multiple_choice",
-          "prompt": "“山”的声母是翘舌音，选出正确拼写",
-          "hint_emoji": "⛰️",
+          "prompt": "看到复韵母 ou，它的读音像哪个字？",
           "options": [
-            "sān",
-            "shān",
-            "zān",
-            "zhān"
+            "欧",
+            "熬",
+            "优",
+            "耶"
           ],
-          "correct_index": 1
+          "correct_index": 0
         },
-        "explanation": "“山”读 shān，声母是翘舌音 sh，不是平舌音 s。发 sh 时舌尖要翘起来。记窍门：翘舌 sh 像“狮子”，平舌 s 像“蚕丝”。",
-        "mistake_hint": "平翘舌最容易混，“三”读 sān，“山”读 shān。",
-        "audio_key": "audio/py_10.mp3",
-        "audio_only": false,
-        "hint_after_answer": true,
-        "play_after_answer": true,
-        "prompt_audio_key": "audio/prompt/py_10.mp3"
+        "explanation": "复韵母 ou 的读音像“欧”，先发圆唇的 o，再滑向 u，嘴唇一直圆圆的，所以选“欧”。",
+        "mistake_hint": "ou 和 ao 开头不同，ou 开头是圆圆的 o。",
+        "skill": [
+          "pinyin:final:ou"
+        ],
+        "audio_key": "audio/g1_s1_pinyin_02_q01.mp3",
+        "prompt_audio_key": "audio/prompt/g1_s1_pinyin_02_q01.mp3"
       },
       {
-        "id": "py_11",
+        "id": "g1_s1_pinyin_02_q02",
         "node_id": "g1_s1_pinyin_02",
-        "speak_text": "下雨",
+        "speak_text": "优",
         "speak_lang": "zh-CN",
-        "phonetic": "读音提示：xià yǔ（整体认读音节 yu）",
-        "payload": {
-          "kind": "multiple_choice",
-          "prompt": "下面哪个是整体认读音节？",
-          "hint_emoji": "🌧️",
-          "options": [
-            "ba",
-            "ma",
-            "yu",
-            "ge"
-          ],
-          "correct_index": 2
-        },
-        "explanation": "yu 是整体认读音节，要一口读出来，不用拼。整体认读音节有 zhi、chi、shi、ri、zi、ci、si、yi、wu、yu 等。记窍门：整体认读音节直接喊出来。",
-        "mistake_hint": "ba、ma、ge 都是要拼的两拼音节，别选它们。",
-        "audio_key": "audio/py_11.mp3",
-        "audio_only": false,
-        "hint_after_answer": true,
-        "play_after_answer": true,
-        "prompt_audio_key": "audio/prompt/py_11.mp3"
-      },
-      {
-        "id": "py_12",
-        "node_id": "g1_s1_pinyin_02",
-        "speak_text": "花朵的花",
-        "speak_lang": "zh-CN",
-        "phonetic": "读音提示：huā（三拼音节 h-u-ā）",
-        "payload": {
-          "kind": "multiple_choice",
-          "prompt": "“花”的正确拼音是哪一个？",
-          "hint_emoji": "🌸",
-          "options": [
-            "hā",
-            "huā",
-            "huá",
-            "hūa"
-          ],
-          "correct_index": 1
-        },
-        "explanation": "“花”读 huā，是 h-u-ā 组成的三拼音节。口诀“有 a 不放过”，声调要标在 a 上。记窍门：三拼音节中间有个介母 u。",
-        "mistake_hint": "别把声调标在 u 上，有 a 时标调一定找 a。",
-        "audio_key": "audio/py_12.mp3",
-        "audio_only": false,
-        "hint_after_answer": true,
-        "play_after_answer": true,
-        "prompt_audio_key": "audio/prompt/py_12.mp3"
-      },
-      {
-        "id": "py_15",
-        "node_id": "g1_s1_pinyin_02",
-        "speak_text": "山，大山",
-        "speak_lang": "zh-CN",
-        "phonetic": "听力提示：shān（山，翘舌音）",
-        "audio_key": "audio/py_15.mp3",
+        "phonetic": "iu（优，先发 i 再滑到 u）",
         "audio_only": true,
         "hint_after_answer": true,
         "play_after_answer": true,
         "payload": {
           "kind": "listening_choice",
-          "prompt": "听一听，选出你听到的音节。",
-          "hint_emoji": "🎧",
+          "prompt": "听一听，选出你听到的复韵母。",
           "options": [
-            "shān",
-            "sān",
-            "shāng",
-            "sāng"
+            "iu",
+            "ui",
+            "ou",
+            "ie"
           ],
           "correct_index": 0
         },
-        "explanation": "听到的是 shān（山），声母是翘舌音 sh，韵母 an，一声。sān 是平舌的“三”，shāng 韵母不同。记窍门：翘舌 sh 时舌尖往上翘。",
-        "mistake_hint": "听“山”和“三”先分平翘舌，sh 翘舌，s 平舌。"
+        "explanation": "复韵母 iu 的读音像“优”，先发 i 再滑向 u，嘴形由扁变圆，所以选 iu。",
+        "mistake_hint": "iu 和 ui 顺序不同，听开头是 i 还是 u 就能分清。",
+        "skill": [
+          "pinyin:final:iu",
+          "pinyin:listen"
+        ],
+        "audio_key": "audio/g1_s1_pinyin_02_q02.mp3"
       },
       {
-        "id": "py_16",
+        "id": "g1_s1_pinyin_02_q03",
         "node_id": "g1_s1_pinyin_02",
-        "speak_text": "花朵",
+        "speak_text": "耶",
         "speak_lang": "zh-CN",
-        "phonetic": "跟读提示：花朵 huā duǒ（三拼音节）",
-        "audio_key": "audio/py_16.mp3",
+        "phonetic": "ie（耶，先发 i 再滑到 e）",
+        "audio_only": true,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "payload": {
+          "kind": "listening_choice",
+          "prompt": "听一听，选出你听到的复韵母。",
+          "options": [
+            "ie",
+            "üe",
+            "ei",
+            "er"
+          ],
+          "correct_index": 0
+        },
+        "explanation": "复韵母 ie 的读音像“耶”，先发 i，再滑向 e，嘴角向两边展开，所以选 ie。",
+        "mistake_hint": "ie 和 üe 只差圆唇，ie 不噘嘴。",
+        "skill": [
+          "pinyin:final:ie",
+          "pinyin:listen"
+        ],
+        "audio_key": "audio/g1_s1_pinyin_02_q03.mp3"
+      },
+      {
+        "id": "g1_s1_pinyin_02_q04",
+        "node_id": "g1_s1_pinyin_02",
+        "speak_text": "约",
+        "speak_lang": "zh-CN",
+        "phonetic": "üe（约，先发 ü 再滑到 e）",
+        "audio_only": true,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "payload": {
+          "kind": "listening_choice",
+          "prompt": "听一听，选出你听到的复韵母。",
+          "options": [
+            "üe",
+            "ie",
+            "ui",
+            "iu"
+          ],
+          "correct_index": 0
+        },
+        "explanation": "复韵母 üe 的读音像“约”，先噘嘴发 ü，再滑向 e，所以选 üe。 记住声母、韵母和声调，自己拼一拼、读一读，就能记得更牢。",
+        "mistake_hint": "üe 开头要噘嘴，ie 开头嘴角是扁的，别弄混。",
+        "skill": [
+          "pinyin:final:üe",
+          "pinyin:listen"
+        ],
+        "audio_key": "audio/g1_s1_pinyin_02_q04.mp3"
+      },
+      {
+        "id": "g1_s1_pinyin_02_q05",
+        "node_id": "g1_s1_pinyin_02",
+        "speak_text": "儿",
+        "speak_lang": "zh-CN",
+        "phonetic": "er 读作“儿”，舌头轻轻卷起",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": true,
         "payload": {
-          "kind": "read_aloud",
-          "prompt": "跟读这个词语：花朵（huā duǒ），注意 huā 是三拼音节。",
-          "target_text": "花朵",
-          "min_score": 60
+          "kind": "multiple_choice",
+          "prompt": "看到复韵母 er，它的读音像哪个字？",
+          "options": [
+            "儿",
+            "一",
+            "安",
+            "恩"
+          ],
+          "correct_index": 0
         },
-        "explanation": "跟读“花朵”读 huā duǒ：huā 是三拼音节 h-u-ā，声调标在 a 上；duǒ 是三声，读时拐个弯。记窍门：三拼音节别漏掉中间的 u。",
-        "mistake_hint": "huā 容易读成两拼音节 ha，中间的 u 要滑过去。",
-        "prompt_audio_key": "audio/prompt/py_16.mp3"
+        "explanation": "特殊韵母 er 的读音像“儿”，发 e 的同时把舌头轻轻卷起来，它总是自己成音节。",
+        "mistake_hint": "er 里的 r 不是声母，是卷舌的动作，别拆开拼。",
+        "skill": [
+          "pinyin:final:er"
+        ],
+        "audio_key": "audio/g1_s1_pinyin_02_q05.mp3",
+        "prompt_audio_key": "audio/prompt/g1_s1_pinyin_02_q05.mp3"
       },
       {
-        "id": "py_19",
+        "id": "g1_s1_pinyin_02_q06",
         "node_id": "g1_s1_pinyin_02",
-        "speak_text": "虎，老虎的虎",
+        "speak_text": "安",
         "speak_lang": "zh-CN",
-        "phonetic": "读音提示：声母 h，韵母 u，三声先降后升",
-        "audio_key": "audio/py_19.mp3",
-        "audio_only": false,
+        "phonetic": "an（安，前鼻音）",
+        "audio_only": true,
         "hint_after_answer": true,
         "play_after_answer": true,
         "payload": {
-          "kind": "pinyin_build",
-          "prompt": "拼一拼 “虎” 的拼音",
-          "target_syllable": "hǔ",
-          "initials": [
-            "g",
-            "k",
-            "h",
-            "j"
+          "kind": "listening_choice",
+          "prompt": "听一听，选出你听到的前鼻韵母。",
+          "options": [
+            "an",
+            "en",
+            "ang",
+            "ai"
           ],
-          "finals": [
-            "a",
-            "o",
-            "e",
-            "u"
-          ],
-          "tones": [
-            1,
-            2,
-            3,
-            4
-          ],
-          "answer_initial": "h",
-          "answer_final": "u",
-          "answer_tone": 3
+          "correct_index": 0
         },
-        "explanation": "“虎”读三声 hǔ：声母 h，韵母 u，标调后写作 hǔ。三声先降后升，像老虎轻轻吼了一声。记窍门：声调标在唯一的韵母 u 上。",
-        "mistake_hint": "别把 h 和 g 搞混，h 发音时喉咙送气。",
-        "prompt_audio_key": "audio/prompt/py_19.mp3"
+        "explanation": "前鼻韵母 an 的读音像“安”，读完后舌尖要顶住上牙床，所以选 an。 记住声母、韵母和声调，自己拼一拼、读一读，就能记得更牢。",
+        "mistake_hint": "an 和 ang 不同，an 是前鼻音，舌头不要往后缩。",
+        "skill": [
+          "pinyin:final:an",
+          "pinyin:listen"
+        ],
+        "audio_key": "audio/g1_s1_pinyin_02_q06.mp3"
       },
       {
-        "id": "py_20",
+        "id": "g1_s1_pinyin_02_q07",
         "node_id": "g1_s1_pinyin_02",
-        "speak_text": "哭，哭泣的哭",
+        "speak_text": "恩",
         "speak_lang": "zh-CN",
-        "phonetic": "读音提示：声母 k，韵母 u，一声平平",
-        "audio_key": "audio/py_20.mp3",
-        "audio_only": false,
+        "phonetic": "en（恩，前鼻音）",
+        "audio_only": true,
         "hint_after_answer": true,
         "play_after_answer": true,
         "payload": {
-          "kind": "pinyin_build",
-          "prompt": "拼一拼 “哭” 的拼音",
-          "target_syllable": "kū",
-          "initials": [
-            "g",
-            "k",
-            "h",
-            "t"
+          "kind": "listening_choice",
+          "prompt": "听一听，选出你听到的前鼻韵母。",
+          "options": [
+            "en",
+            "an",
+            "eng",
+            "er"
           ],
-          "finals": [
-            "a",
-            "e",
-            "i",
-            "u"
-          ],
-          "tones": [
-            1,
-            2,
-            3,
-            4
-          ],
-          "answer_initial": "k",
-          "answer_final": "u",
-          "answer_tone": 1
+          "correct_index": 0
         },
-        "explanation": "“哭”读一声 kū：声母 k，韵母 u，一声的横线标在 u 上。一声平平的，像哭声拖得长长的。记窍门：一声平又长。",
-        "mistake_hint": "kū 是一声，别读成三声 kǔ，那是“苦”。",
-        "prompt_audio_key": "audio/prompt/py_20.mp3"
+        "explanation": "前鼻韵母 en 的读音像“恩”，先发 e，再让舌尖顶住上牙床带出鼻音，选 en。",
+        "mistake_hint": "en 和 eng 的区别在前后鼻音，舌尖往前顶才是 en。",
+        "skill": [
+          "pinyin:final:en",
+          "pinyin:listen"
+        ],
+        "audio_key": "audio/g1_s1_pinyin_02_q07.mp3"
+      },
+      {
+        "id": "g1_s1_pinyin_02_q08",
+        "node_id": "g1_s1_pinyin_02",
+        "speak_text": "因",
+        "speak_lang": "zh-CN",
+        "phonetic": "in（因，前鼻音）",
+        "audio_only": true,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "payload": {
+          "kind": "listening_choice",
+          "prompt": "听一听，选出你听到的前鼻韵母。",
+          "options": [
+            "in",
+            "ing",
+            "un",
+            "en"
+          ],
+          "correct_index": 0
+        },
+        "explanation": "前鼻韵母 in 的读音像“因”，先发 i，再把舌尖抵住上牙床让气流从鼻腔出来，选 in。",
+        "mistake_hint": "in 和 ing 很容易混，in 的舌尖要往前顶。",
+        "skill": [
+          "pinyin:final:in",
+          "pinyin:listen"
+        ],
+        "audio_key": "audio/g1_s1_pinyin_02_q08.mp3"
+      },
+      {
+        "id": "g1_s1_pinyin_02_q09",
+        "node_id": "g1_s1_pinyin_02",
+        "speak_text": "温",
+        "speak_lang": "zh-CN",
+        "phonetic": "un（温，前鼻音）",
+        "audio_only": true,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "payload": {
+          "kind": "listening_choice",
+          "prompt": "听一听，选出你听到的前鼻韵母。",
+          "options": [
+            "un",
+            "ün",
+            "in",
+            "eng"
+          ],
+          "correct_index": 0
+        },
+        "explanation": "前鼻韵母 un 的读音像“温”，由 u 滑到前鼻音 n，双唇先圆后收，所以选 un。",
+        "mistake_hint": "un 和 ün 都是圆唇，ün 发音时嘴唇要噘得更紧。",
+        "skill": [
+          "pinyin:final:un",
+          "pinyin:listen"
+        ],
+        "audio_key": "audio/g1_s1_pinyin_02_q09.mp3"
+      },
+      {
+        "id": "g1_s1_pinyin_02_q10",
+        "node_id": "g1_s1_pinyin_02",
+        "speak_text": "晕",
+        "speak_lang": "zh-CN",
+        "phonetic": "ün（晕，先发 ü 再带鼻音）",
+        "audio_only": true,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "payload": {
+          "kind": "listening_choice",
+          "prompt": "听一听，选出你听到的前鼻韵母。",
+          "options": [
+            "ün",
+            "un",
+            "in",
+            "ing"
+          ],
+          "correct_index": 0
+        },
+        "explanation": "前鼻韵母 ün 的读音像“晕”，先撮圆嘴唇发 ü，再带出前鼻音 n，所以选 ün。",
+        "mistake_hint": "ün 里的 ü 要噘嘴，别和 un 混淆。",
+        "skill": [
+          "pinyin:final:ün",
+          "pinyin:listen"
+        ],
+        "audio_key": "audio/g1_s1_pinyin_02_q10.mp3"
       }
     ]
   },

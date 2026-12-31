@@ -87,7 +87,10 @@
         "mistake_hint": "回到短文找到“白云像……”那一句，把拼音再拼一遍。",
         "audio_only": true,
         "hint_after_answer": true,
-        "play_after_answer": true
+        "play_after_answer": true,
+        "skill": [
+          "pinyin:read"
+        ]
       },
       {
         "id": "g5s1_read_02",
@@ -112,7 +115,10 @@
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": true,
-        "prompt_audio_key": "audio/prompt/g5s1_read_02.mp3"
+        "prompt_audio_key": "audio/prompt/g5s1_read_02.mp3",
+        "skill": [
+          "pinyin:decode"
+        ]
       },
       {
         "id": "g5s1_read_03",
@@ -137,7 +143,10 @@
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": true,
-        "prompt_audio_key": "audio/prompt/g5s1_read_03.mp3"
+        "prompt_audio_key": "audio/prompt/g5s1_read_03.mp3",
+        "skill": [
+          "pinyin:decode"
+        ]
       },
       {
         "id": "g5s1_read_04",
@@ -162,7 +171,10 @@
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": true,
-        "prompt_audio_key": "audio/prompt/g5s1_read_04.mp3"
+        "prompt_audio_key": "audio/prompt/g5s1_read_04.mp3",
+        "skill": [
+          "pinyin:decode"
+        ]
       },
       {
         "id": "g5s1_read_05",
@@ -187,7 +199,10 @@
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": true,
-        "prompt_audio_key": "audio/prompt/g5s1_read_05.mp3"
+        "prompt_audio_key": "audio/prompt/g5s1_read_05.mp3",
+        "skill": [
+          "pinyin:decode"
+        ]
       },
       {
         "id": "g5s1_read_06",
@@ -207,7 +222,10 @@
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": true,
-        "prompt_audio_key": "audio/prompt/g5s1_read_06.mp3"
+        "prompt_audio_key": "audio/prompt/g5s1_read_06.mp3",
+        "skill": [
+          "pinyin:read"
+        ]
       },
       {
         "id": "g5s1_read_07",
@@ -227,7 +245,10 @@
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": true,
-        "prompt_audio_key": "audio/prompt/g5s1_read_07.mp3"
+        "prompt_audio_key": "audio/prompt/g5s1_read_07.mp3",
+        "skill": [
+          "pinyin:read"
+        ]
       },
       {
         "id": "g5s1_read_08",
@@ -252,7 +273,10 @@
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": true,
-        "prompt_audio_key": "audio/prompt/g5s1_read_08.mp3"
+        "prompt_audio_key": "audio/prompt/g5s1_read_08.mp3",
+        "skill": [
+          "pinyin:decode"
+        ]
       },
       {
         "id": "g5s1_read_09",
@@ -277,7 +301,10 @@
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": true,
-        "prompt_audio_key": "audio/prompt/g5s1_read_09.mp3"
+        "prompt_audio_key": "audio/prompt/g5s1_read_09.mp3",
+        "skill": [
+          "pinyin:decode"
+        ]
       },
       {
         "id": "g5s1_read_10",
@@ -302,7 +329,10 @@
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": true,
-        "prompt_audio_key": "audio/prompt/g5s1_read_10.mp3"
+        "prompt_audio_key": "audio/prompt/g5s1_read_10.mp3",
+        "skill": [
+          "pinyin:decode"
+        ]
       }
     ]
   },
@@ -311,254 +341,279 @@
     "subject": "pinyin",
     "grade": 5,
     "semester": 1,
-    "title": "易错字音与成语",
-    "subtitle": "五年级上册易读错的字音与四字词语",
+    "title": "S4 巩固 · 看拼音选词",
+    "subtitle": "十个常用两字词，看拼音认词语",
     "xp": 25,
     "questions": [
       {
-        "id": "g5s1_py_11",
+        "id": "g5_s1_pinyin_02_q01",
         "node_id": "g5_s1_pinyin_02",
-        "speak_text": "玲珑剔透",
+        "speak_text": "白云",
         "speak_lang": "zh-CN",
-        "phonetic": "提示：这个字表示把肉从骨头上刮下来，引申为挑出",
-        "audio_key": "audio/g5s1_py_11.mp3",
-        "payload": {
-          "kind": "multiple_choice",
-          "prompt": "“玲珑剔透”的“剔”读作？",
-          "options": [
-            "tǐ",
-            "tì",
-            "tī",
-            "tí"
-          ],
-          "correct_index": 2
-        },
-        "explanation": "“剔”读 tī，第一声，表示把肉从骨头上挑出、剔除。记窍门：玲珑剔透的剔读 tī，不读 tì。",
-        "mistake_hint": "容易读成 tì 或 tǐ，剔读一声 tī。",
-        "audio_only": false,
-        "hint_after_answer": true,
-        "play_after_answer": true,
-        "prompt_audio_key": "audio/prompt/g5s1_py_11.mp3"
-      },
-      {
-        "id": "g5s1_py_12",
-        "node_id": "g5_s1_pinyin_02",
-        "speak_text": "众星拱月",
-        "speak_lang": "zh-CN",
-        "phonetic": "提示：这个字表示环绕、围着",
-        "audio_key": "audio/g5s1_py_12.mp3",
-        "payload": {
-          "kind": "multiple_choice",
-          "prompt": "“众星拱月”的“拱”读作？",
-          "options": [
-            "gòng",
-            "gōng",
-            "gǒng",
-            "hǒng"
-          ],
-          "correct_index": 2
-        },
-        "explanation": "“拱”读 gǒng，第三声，表示环绕、围着。记窍门：众星拱月就是星星环绕着月亮。",
-        "mistake_hint": "容易读成 gòng 或 gōng，拱读三声 gǒng。",
-        "audio_only": false,
-        "hint_after_answer": true,
-        "play_after_answer": true,
-        "prompt_audio_key": "audio/prompt/g5s1_py_12.mp3"
-      },
-      {
-        "id": "g5s1_py_13",
-        "node_id": "g5_s1_pinyin_02",
-        "speak_text": "金碧辉煌",
-        "speak_lang": "zh-CN",
-        "phonetic": "提示：这个字表示明亮",
-        "audio_key": "audio/g5s1_py_13.mp3",
-        "payload": {
-          "kind": "multiple_choice",
-          "prompt": "“金碧辉煌”的“煌”读作？",
-          "options": [
-            "huǎng",
-            "huáng",
-            "wáng",
-            "huāng"
-          ],
-          "correct_index": 1
-        },
-        "explanation": "“辉煌”的“煌”读 huáng，第二声，表示明亮。记窍门：金碧辉煌的煌和“黄”同音，读 huáng。",
-        "mistake_hint": "容易读成 huǎng 或 wáng，煌读 huáng。",
-        "audio_only": false,
-        "hint_after_answer": true,
-        "play_after_answer": true,
-        "prompt_audio_key": "audio/prompt/g5s1_py_13.mp3"
-      },
-      {
-        "id": "g5s1_py_14",
-        "node_id": "g5_s1_pinyin_02",
-        "speak_text": "不可估量",
-        "speak_lang": "zh-CN",
-        "phonetic": "提示：这里表示估计、衡量",
-        "audio_key": "audio/g5s1_py_14.mp3",
-        "payload": {
-          "kind": "multiple_choice",
-          "prompt": "“不可估量”的“量”读作？",
-          "options": [
-            "liāng",
-            "liǎng",
-            "liàng",
-            "liáng"
-          ],
-          "correct_index": 3
-        },
-        "explanation": "“不可估量”的“量”读 liáng，表示估计、衡量；“力量”的“量”读 liàng。记窍门：估量读 liáng，力量读 liàng。",
-        "mistake_hint": "容易把“估量”读成 liàng，这里表示估计读 liáng。",
-        "audio_only": false,
-        "hint_after_answer": true,
-        "play_after_answer": true,
-        "prompt_audio_key": "audio/prompt/g5s1_py_14.mp3"
-      },
-      {
-        "id": "g5s1_py_15",
-        "node_id": "g5_s1_pinyin_02",
-        "speak_text": "举世闻名",
-        "speak_lang": "zh-CN",
-        "phonetic": "提示：这里表示全、整个",
-        "audio_key": "audio/g5s1_py_15.mp3",
-        "payload": {
-          "kind": "multiple_choice",
-          "prompt": "“举世闻名”的“举”读作？",
-          "options": [
-            "qǔ",
-            "jù",
-            "jǔ",
-            "jū"
-          ],
-          "correct_index": 2
-        },
-        "explanation": "“举”读 jǔ，第三声，这里是全、整个的意思。记窍门：举世闻名就是全世界都有名。",
-        "mistake_hint": "容易读成 jù 或 qǔ，举读三声 jǔ。",
-        "audio_only": false,
-        "hint_after_answer": true,
-        "play_after_answer": true,
-        "prompt_audio_key": "audio/prompt/g5s1_py_15.mp3"
-      },
-      {
-        "id": "g5s1_py_16",
-        "node_id": "g5_s1_pinyin_02",
-        "speak_text": "呕心沥血",
-        "speak_lang": "zh-CN",
-        "phonetic": "提示：这个字表示液体一滴一滴地落下来",
-        "audio_key": "audio/g5s1_py_16.mp3",
-        "payload": {
-          "kind": "multiple_choice",
-          "prompt": "“呕心沥血”的“沥”读作？",
-          "options": [
-            "lù",
-            "lì",
-            "lǐ",
-            "xiè"
-          ],
-          "correct_index": 1
-        },
-        "explanation": "“沥”读 lì，第四声，表示液体一滴一滴地落下。记窍门：呕心沥血形容费尽心血，沥读 lì。",
-        "mistake_hint": "容易读成 lù 或 xiè，沥的声母是 l，读 lì。",
-        "audio_only": false,
-        "hint_after_answer": true,
-        "play_after_answer": true,
-        "prompt_audio_key": "audio/prompt/g5s1_py_16.mp3"
-      },
-      {
-        "id": "g5s1_py_17",
-        "node_id": "g5_s1_pinyin_02",
-        "speak_text": "居高临下",
-        "speak_lang": "zh-CN",
-        "phonetic": "提示：这个字表示从高处往低处看",
-        "audio_key": "audio/g5s1_py_17.mp3",
-        "payload": {
-          "kind": "multiple_choice",
-          "prompt": "“居高临下”的“临”读作？",
-          "options": [
-            "lìn",
-            "líng",
-            "lín",
-            "lǐn"
-          ],
-          "correct_index": 2
-        },
-        "explanation": "“临”读 lín，第二声，前鼻音，表示从高处往低处看。记窍门：居高临下的临读 lín。",
-        "mistake_hint": "容易读成 líng，临是前鼻音 lín。",
-        "audio_only": false,
-        "hint_after_answer": true,
-        "play_after_answer": true,
-        "prompt_audio_key": "audio/prompt/g5s1_py_17.mp3"
-      },
-      {
-        "id": "g5s1_py_18",
-        "node_id": "g5_s1_pinyin_02",
-        "speak_text": "排山倒海",
-        "speak_lang": "zh-CN",
-        "phonetic": "提示：这里表示翻倒、倾倒",
-        "audio_key": "audio/g5s1_py_18.mp3",
-        "payload": {
-          "kind": "multiple_choice",
-          "prompt": "“排山倒海”的“倒”读作？",
-          "options": [
-            "dǎo",
-            "dào",
-            "dāo",
-            "tǎo"
-          ],
-          "correct_index": 0
-        },
-        "explanation": "“排山倒海”的“倒”读 dǎo，第三声，表示翻倒、倾倒；“倒水”的“倒”读 dào。记窍门：翻倒读 dǎo，倒水读 dào。",
-        "mistake_hint": "容易把“排山倒海”的“倒”读成 dào，这里读 dǎo。",
-        "audio_only": false,
-        "hint_after_answer": true,
-        "play_after_answer": true,
-        "prompt_audio_key": "audio/prompt/g5s1_py_18.mp3"
-      },
-      {
-        "id": "g5s1_py_19",
-        "node_id": "g5_s1_pinyin_02",
-        "speak_text": "金碧辉煌",
-        "speak_lang": "zh-CN",
-        "phonetic": "听力提示：金碧辉煌 jīn bì huī huáng",
-        "audio_key": "audio/g5s1_py_19.mp3",
-        "payload": {
-          "kind": "listening_choice",
-          "prompt": "听一听，选出正确的答案。",
-          "hint_emoji": "🎧",
-          "options": [
-            "jīn bì huī huáng",
-            "jīn pì huī huáng",
-            "jīn bì huí huáng",
-            "jīn bì huī hán"
-          ],
-          "correct_index": 0
-        },
-        "explanation": "听到的是 jīn bì huī huáng（金碧辉煌）：“碧”读 bì，“煌”读 huáng，都是清亮有力的音。记窍门：金碧辉煌形容建筑华丽。",
-        "mistake_hint": "容易把“碧”听成 pì，“煌”听成 huí，注意 bì 和 huáng。",
+        "phonetic": "bái yún = 白云",
         "audio_only": true,
         "hint_after_answer": true,
-        "play_after_answer": true
+        "play_after_answer": true,
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "看拼音「bái yún」，是哪个词？",
+          "options": [
+            "白云",
+            "白色",
+            "白天",
+            "白兔"
+          ],
+          "correct_index": 0
+        },
+        "explanation": "把 bái yún 里的音节一个个拼出来连起来读，就是“白云”这个词。先认准声母和韵母，再看声调。",
+        "mistake_hint": "逐个音节拼一拼，bái yún 合起来是“白云”。",
+        "skill": [
+          "pinyin:decode"
+        ],
+        "audio_key": "audio/g5_s1_pinyin_02_q01.mp3"
       },
       {
-        "id": "g5s1_py_20",
+        "id": "g5_s1_pinyin_02_q02",
         "node_id": "g5_s1_pinyin_02",
-        "speak_text": "玲珑剔透",
+        "speak_text": "大山",
         "speak_lang": "zh-CN",
-        "phonetic": "跟读提示：玲珑剔透 líng lóng tī tòu",
-        "audio_key": "audio/g5s1_py_20.mp3",
-        "payload": {
-          "kind": "read_aloud",
-          "prompt": "跟读这个词语：玲珑剔透（líng lóng tī tòu）。",
-          "target_text": "玲珑剔透",
-          "min_score": 60
-        },
-        "explanation": "跟读“玲珑剔透”读 líng lóng tī tòu：“玲珑”两个后鼻音，“剔”读 tī，“透”读 tòu。记窍门：玲珑剔透形容精致透亮。",
-        "mistake_hint": "别把“剔”读成 tì，玲珑剔透读 tī。",
-        "audio_only": false,
+        "phonetic": "dà shān = 大山",
+        "audio_only": true,
         "hint_after_answer": true,
         "play_after_answer": true,
-        "prompt_audio_key": "audio/prompt/g5s1_py_20.mp3"
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "看拼音「dà shān」，是哪个词？",
+          "options": [
+            "大山",
+            "大家",
+            "大树",
+            "大海"
+          ],
+          "correct_index": 0
+        },
+        "explanation": "把 dà shān 里的音节一个个拼出来连起来读，就是“大山”这个词。先认准声母和韵母，再看声调。",
+        "mistake_hint": "逐个音节拼一拼，dà shān 合起来是“大山”。",
+        "skill": [
+          "pinyin:decode"
+        ],
+        "audio_key": "audio/g5_s1_pinyin_02_q02.mp3"
+      },
+      {
+        "id": "g5_s1_pinyin_02_q03",
+        "node_id": "g5_s1_pinyin_02",
+        "speak_text": "小猫",
+        "speak_lang": "zh-CN",
+        "phonetic": "xiǎo māo = 小猫",
+        "audio_only": true,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "看拼音「xiǎo māo」，是哪个词？",
+          "options": [
+            "小猫",
+            "小狗",
+            "小马",
+            "小鸟"
+          ],
+          "correct_index": 0
+        },
+        "explanation": "把 xiǎo māo 里的音节一个个拼出来连起来读，就是“小猫”这个词。先认准声母和韵母，再看声调。",
+        "mistake_hint": "逐个音节拼一拼，xiǎo māo 合起来是“小猫”。",
+        "skill": [
+          "pinyin:decode"
+        ],
+        "audio_key": "audio/g5_s1_pinyin_02_q03.mp3"
+      },
+      {
+        "id": "g5_s1_pinyin_02_q04",
+        "node_id": "g5_s1_pinyin_02",
+        "speak_text": "同学",
+        "speak_lang": "zh-CN",
+        "phonetic": "tóng xué = 同学",
+        "audio_only": true,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "看拼音「tóng xué」，是哪个词？",
+          "options": [
+            "同学",
+            "同时",
+            "同桌",
+            "学校"
+          ],
+          "correct_index": 0
+        },
+        "explanation": "把 tóng xué 里的音节一个个拼出来连起来读，就是“同学”这个词。先认准声母和韵母，再看声调。",
+        "mistake_hint": "逐个音节拼一拼，tóng xué 合起来是“同学”。",
+        "skill": [
+          "pinyin:decode"
+        ],
+        "audio_key": "audio/g5_s1_pinyin_02_q04.mp3"
+      },
+      {
+        "id": "g5_s1_pinyin_02_q05",
+        "node_id": "g5_s1_pinyin_02",
+        "speak_text": "明天",
+        "speak_lang": "zh-CN",
+        "phonetic": "míng tiān = 明天",
+        "audio_only": true,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "看拼音「míng tiān」，是哪个词？",
+          "options": [
+            "明天",
+            "今天",
+            "明白",
+            "明年"
+          ],
+          "correct_index": 0
+        },
+        "explanation": "把 míng tiān 里的音节一个个拼出来连起来读，就是“明天”这个词。先认准声母和韵母，再看声调。",
+        "mistake_hint": "逐个音节拼一拼，míng tiān 合起来是“明天”。",
+        "skill": [
+          "pinyin:decode"
+        ],
+        "audio_key": "audio/g5_s1_pinyin_02_q05.mp3"
+      },
+      {
+        "id": "g5_s1_pinyin_02_q06",
+        "node_id": "g5_s1_pinyin_02",
+        "speak_text": "喝水",
+        "speak_lang": "zh-CN",
+        "phonetic": "hē shuǐ = 喝水",
+        "audio_only": true,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "看拼音「hē shuǐ」，是哪个词？",
+          "options": [
+            "喝水",
+            "喝茶",
+            "吃水",
+            "开水"
+          ],
+          "correct_index": 0
+        },
+        "explanation": "把 hē shuǐ 里的音节一个个拼出来连起来读，就是“喝水”这个词。先认准声母和韵母，再看声调。",
+        "mistake_hint": "逐个音节拼一拼，hē shuǐ 合起来是“喝水”。",
+        "skill": [
+          "pinyin:decode"
+        ],
+        "audio_key": "audio/g5_s1_pinyin_02_q06.mp3"
+      },
+      {
+        "id": "g5_s1_pinyin_02_q07",
+        "node_id": "g5_s1_pinyin_02",
+        "speak_text": "书本",
+        "speak_lang": "zh-CN",
+        "phonetic": "shū běn = 书本",
+        "audio_only": true,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "看拼音「shū běn」，是哪个词？",
+          "options": [
+            "书本",
+            "书包",
+            "读书",
+            "本子"
+          ],
+          "correct_index": 0
+        },
+        "explanation": "把 shū běn 里的音节一个个拼出来连起来读，就是“书本”这个词。先认准声母和韵母，再看声调。",
+        "mistake_hint": "逐个音节拼一拼，shū běn 合起来是“书本”。",
+        "skill": [
+          "pinyin:decode"
+        ],
+        "audio_key": "audio/g5_s1_pinyin_02_q07.mp3"
+      },
+      {
+        "id": "g5_s1_pinyin_02_q08",
+        "node_id": "g5_s1_pinyin_02",
+        "speak_text": "中国",
+        "speak_lang": "zh-CN",
+        "phonetic": "zhōng guó = 中国",
+        "audio_only": true,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "看拼音「zhōng guó」，是哪个词？",
+          "options": [
+            "中国",
+            "中间",
+            "国家",
+            "外国"
+          ],
+          "correct_index": 0
+        },
+        "explanation": "把 zhōng guó 里的音节一个个拼出来连起来读，就是“中国”这个词。先认准声母和韵母，再看声调。",
+        "mistake_hint": "逐个音节拼一拼，zhōng guó 合起来是“中国”。",
+        "skill": [
+          "pinyin:decode"
+        ],
+        "audio_key": "audio/g5_s1_pinyin_02_q08.mp3"
+      },
+      {
+        "id": "g5_s1_pinyin_02_q09",
+        "node_id": "g5_s1_pinyin_02",
+        "speak_text": "跑步",
+        "speak_lang": "zh-CN",
+        "phonetic": "pǎo bù = 跑步",
+        "audio_only": true,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "看拼音「pǎo bù」，是哪个词？",
+          "options": [
+            "跑步",
+            "走步",
+            "跑车",
+            "脚步"
+          ],
+          "correct_index": 0
+        },
+        "explanation": "把 pǎo bù 里的音节一个个拼出来连起来读，就是“跑步”这个词。先认准声母和韵母，再看声调。",
+        "mistake_hint": "逐个音节拼一拼，pǎo bù 合起来是“跑步”。",
+        "skill": [
+          "pinyin:decode"
+        ],
+        "audio_key": "audio/g5_s1_pinyin_02_q09.mp3"
+      },
+      {
+        "id": "g5_s1_pinyin_02_q10",
+        "node_id": "g5_s1_pinyin_02",
+        "speak_text": "喜欢",
+        "speak_lang": "zh-CN",
+        "phonetic": "xǐ huan = 喜欢",
+        "audio_only": true,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "看拼音「xǐ huan」，是哪个词？",
+          "options": [
+            "喜欢",
+            "欢喜",
+            "喜悦",
+            "可爱"
+          ],
+          "correct_index": 0
+        },
+        "explanation": "把 xǐ huan 里的音节一个个拼出来连起来读，就是“喜欢”这个词。先认准声母和韵母，再看声调。",
+        "mistake_hint": "逐个音节拼一拼，xǐ huan 合起来是“喜欢”。",
+        "skill": [
+          "pinyin:decode"
+        ],
+        "audio_key": "audio/g5_s1_pinyin_02_q10.mp3"
       }
     ]
   },

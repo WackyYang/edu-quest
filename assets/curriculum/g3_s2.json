@@ -4,262 +4,299 @@
     "subject": "pinyin",
     "grade": 3,
     "semester": 2,
-    "title": "多音字（下册）",
-    "subtitle": "三年级下册常见多音字的读音辨析",
+    "title": "S3 拼写规则 · j q x 去点、y w 改写、iu ui 标调",
+    "subtitle": "j q x 与 ü 相拼、y/w 改写、并列标后",
     "xp": 25,
     "questions": [
       {
-        "id": "g3s2_py_01",
+        "id": "g3_s2_pinyin_01_q01",
         "node_id": "g3_s2_pinyin_01",
-        "speak_text": "方便",
+        "speak_text": "去",
         "speak_lang": "zh-CN",
-        "phonetic": "读音提示：fāng biàn（方便）",
-        "audio_key": "audio/g3s2_py_01.mp3",
-        "payload": {
-          "kind": "multiple_choice",
-          "prompt": "“方便”的“便”读作？",
-          "options": [
-            "biàn",
-            "pián",
-            "biǎn",
-            "bàn"
-          ],
-          "correct_index": 0,
-          "hint_emoji": "✅"
-        },
-        "explanation": "“方便”的“便”读 biàn，表示便利；“便宜”的“便”读 pián，表示价钱低。记窍门：方便读 biàn，便宜读 pián。",
-        "mistake_hint": "容易把“方便”读成 pián，方便是 biàn，便宜才是 pián。",
+        "phonetic": "j、q、x 和 ü 相拼，ü 去两点",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": true,
-        "prompt_audio_key": "audio/prompt/g3s2_py_01.mp3"
-      },
-      {
-        "id": "g3s2_py_02",
-        "node_id": "g3_s2_pinyin_01",
-        "speak_text": "朝向",
-        "speak_lang": "zh-CN",
-        "phonetic": "读音提示：cháo xiàng（朝向）",
-        "audio_key": "audio/g3s2_py_02.mp3",
         "payload": {
           "kind": "multiple_choice",
-          "prompt": "“朝向”的“朝”读作？",
+          "prompt": "j、q、x 遇到韵母 ü 时，ü 上的两点要怎样？",
           "options": [
-            "cháo",
-            "zhāo",
-            "zhào",
-            "chāo"
-          ],
-          "correct_index": 0,
-          "hint_emoji": "🧭"
-        },
-        "explanation": "“朝向”的“朝”读 cháo，表示向着、面对；“朝霞”的“朝”读 zhāo，表示早晨。记窍门：早晨读 zhāo，朝向读 cháo。",
-        "mistake_hint": "容易把“朝向”读成 zhāo xiàng，朝向读 cháo。",
-        "audio_only": false,
-        "hint_after_answer": true,
-        "play_after_answer": true,
-        "prompt_audio_key": "audio/prompt/g3s2_py_02.mp3"
-      },
-      {
-        "id": "g3s2_py_03",
-        "node_id": "g3_s2_pinyin_01",
-        "speak_text": "闲散",
-        "speak_lang": "zh-CN",
-        "phonetic": "读音提示：xián sǎn（闲散）",
-        "audio_key": "audio/g3s2_py_03.mp3",
-        "payload": {
-          "kind": "multiple_choice",
-          "prompt": "“闲散”的“散”读作？",
-          "options": [
-            "sǎn",
-            "sàn",
-            "sān",
-            "shǎn"
-          ],
-          "correct_index": 0,
-          "hint_emoji": "☁️"
-        },
-        "explanation": "“闲散”的“散”读 sǎn，表示没有约束、零散；“散步”的“散”读 sàn，表示分开。记窍门：闲散读 sǎn，散步读 sàn。",
-        "mistake_hint": "容易把“闲散”读成 xián sàn，闲散读三声 sǎn。",
-        "audio_only": false,
-        "hint_after_answer": true,
-        "play_after_answer": true,
-        "prompt_audio_key": "audio/prompt/g3s2_py_03.mp3"
-      },
-      {
-        "id": "g3s2_py_04",
-        "node_id": "g3_s2_pinyin_01",
-        "speak_text": "劳累",
-        "speak_lang": "zh-CN",
-        "phonetic": "读音提示：láo lèi（劳累）",
-        "audio_key": "audio/g3s2_py_04.mp3",
-        "payload": {
-          "kind": "multiple_choice",
-          "prompt": "“劳累”的“累”读作？",
-          "options": [
-            "lèi",
-            "lěi",
-            "léi",
-            "lēi"
-          ],
-          "correct_index": 0,
-          "hint_emoji": "😪"
-        },
-        "explanation": "“劳累”的“累”读 lèi，表示疲乏；“积累”的“累”读 lěi，表示累积；“累赘”读 léi。记窍门：劳累读 lèi，积累读 lěi。",
-        "mistake_hint": "常见错误是把“劳累”读成 lěi，劳累读四声 lèi。",
-        "audio_only": false,
-        "hint_after_answer": true,
-        "play_after_answer": true,
-        "prompt_audio_key": "audio/prompt/g3s2_py_04.mp3"
-      },
-      {
-        "id": "g3s2_py_05",
-        "node_id": "g3_s2_pinyin_01",
-        "speak_text": "匀称",
-        "speak_lang": "zh-CN",
-        "phonetic": "读音提示：yún chèn（匀称）",
-        "audio_key": "audio/g3s2_py_05.mp3",
-        "payload": {
-          "kind": "multiple_choice",
-          "prompt": "“匀称”的“称”读作？",
-          "options": [
-            "chèn",
-            "chēng",
-            "chèng",
-            "chěn"
-          ],
-          "correct_index": 0,
-          "hint_emoji": "⚖️"
-        },
-        "explanation": "“匀称”的“称”读 chèn，表示相称、合适；“称赞”的“称”读 chēng，表示夸奖。记窍门：匀称读 chèn，称赞读 chēng。",
-        "mistake_hint": "容易把“匀称”读成 yún chēng，匀称读 chèn。",
-        "audio_only": false,
-        "hint_after_answer": true,
-        "play_after_answer": true,
-        "prompt_audio_key": "audio/prompt/g3s2_py_05.mp3"
-      },
-      {
-        "id": "g3s2_py_06",
-        "node_id": "g3_s2_pinyin_01",
-        "speak_text": "爪子",
-        "speak_lang": "zh-CN",
-        "phonetic": "读音提示：zhuǎ zi（爪子）",
-        "audio_key": "audio/g3s2_py_06.mp3",
-        "payload": {
-          "kind": "multiple_choice",
-          "prompt": "“爪子”的“爪”读作？",
-          "options": [
-            "zhuǎ",
-            "zhǎo",
-            "zhāo",
-            "zhuā"
-          ],
-          "correct_index": 0,
-          "hint_emoji": "🐾"
-        },
-        "explanation": "“爪子”的“爪”读 zhuǎ，口语指动物的脚；成语“张牙舞爪”读 zhǎo。记窍门：爪子在口语里读 zhuǎ，书面成语读 zhǎo。",
-        "mistake_hint": "“爪子”容易读成 zhǎo zi，口语里读 zhuǎ zi。",
-        "audio_only": false,
-        "hint_after_answer": true,
-        "play_after_answer": true,
-        "prompt_audio_key": "audio/prompt/g3s2_py_06.mp3"
-      },
-      {
-        "id": "g3s2_py_07",
-        "node_id": "g3_s2_pinyin_01",
-        "speak_text": "便宜",
-        "speak_lang": "zh-CN",
-        "phonetic": "听力提示：便宜 pián yi",
-        "audio_key": "audio/g3s2_py_07.mp3",
-        "payload": {
-          "kind": "listening_choice",
-          "prompt": "听一听，选出正确的答案。",
-          "hint_emoji": "🎧",
-          "options": [
-            "pián yi",
-            "biàn yí",
-            "biàn yi",
-            "pián yí"
+            "去掉",
+            "保留",
+            "变成 i",
+            "加一点"
           ],
           "correct_index": 0
         },
-        "explanation": "听到的是 pián yi（便宜）：“便”读 pián，“宜”读轻声 yi。表示价钱低就说 pián yi。记窍门：便宜读 pián yi，方便读 fāng biàn。",
-        "mistake_hint": "容易听成 biàn yí，便宜读 pián yi，两个字都要听清。",
-        "audio_only": true,
-        "hint_after_answer": true,
-        "play_after_answer": true
+        "explanation": "口诀说“j、q、x 小淘气，见到 ü 眼就挖去”，所以 j、q、x 后面的 ü 要去掉两点，写成 u。",
+        "mistake_hint": "只有 j、q、x 后面的 ü 才去点，n、l 后面的 ü 要保留两点。",
+        "skill": [
+          "pinyin:rule:jqx-u"
+        ],
+        "audio_key": "audio/g3_s2_pinyin_01_q01.mp3",
+        "prompt_audio_key": "audio/prompt/g3_s2_pinyin_01_q01.mp3"
       },
       {
-        "id": "g3s2_py_08",
+        "id": "g3_s2_pinyin_01_q02",
         "node_id": "g3_s2_pinyin_01",
-        "speak_text": "方便",
+        "speak_text": "居",
         "speak_lang": "zh-CN",
-        "phonetic": "跟读提示：方便 fāng biàn（“便”读第四声）",
-        "audio_key": "audio/g3s2_py_08.mp3",
-        "payload": {
-          "kind": "read_aloud",
-          "prompt": "跟读这个词语：方便（fāng biàn）。",
-          "target_text": "方便",
-          "min_score": 60
-        },
-        "explanation": "跟读“方便”读 fāng biàn：“方”读一声，“便”读第四声，表示便利。记窍门：方便读 biàn，便宜才读 pián。",
-        "mistake_hint": "别把“方便”的“便”读成 pián，方便读 biàn。",
+        "phonetic": "jū = j + ü",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": true,
-        "prompt_audio_key": "audio/prompt/g3s2_py_08.mp3"
-      },
-      {
-        "id": "g3s2_py_09",
-        "node_id": "g3_s2_pinyin_01",
-        "speak_text": "到处",
-        "speak_lang": "zh-CN",
-        "phonetic": "读音提示：dào chù（到处）",
-        "audio_key": "audio/g3s2_py_09.mp3",
         "payload": {
           "kind": "multiple_choice",
-          "prompt": "“到处”的“处”读作？",
+          "prompt": "「居 jū」的声母是 j，韵母其实是什么？",
           "options": [
-            "chù",
-            "chǔ",
-            "chū",
-            "chú"
+            "ü",
+            "u",
+            "i",
+            "ou"
           ],
-          "correct_index": 0,
-          "hint_emoji": "🌍"
+          "correct_index": 0
         },
-        "explanation": "“到处”的“处”读 chù，表示地方；“处理”的“处”读 chǔ，表示办理、对待。记窍门：名词读 chù，动词读 chǔ。",
-        "mistake_hint": "容易把“到处”读成 dào chǔ，到处是地方，读 chù。",
-        "audio_only": false,
-        "hint_after_answer": true,
-        "play_after_answer": true,
-        "prompt_audio_key": "audio/prompt/g3s2_py_09.mp3"
+        "explanation": "“居”读 jū，声母是 j，它后面本来带两点的是 ü，只是遇到 j 后两点被去掉了，所以韵母是 ü。",
+        "mistake_hint": "写成 u 但不读 u，它是去掉两点的 ü。",
+        "skill": [
+          "pinyin:rule:jqx-u"
+        ],
+        "audio_key": "audio/g3_s2_pinyin_01_q02.mp3",
+        "prompt_audio_key": "audio/prompt/g3_s2_pinyin_01_q02.mp3"
       },
       {
-        "id": "g3s2_py_10",
+        "id": "g3_s2_pinyin_01_q03",
         "node_id": "g3_s2_pinyin_01",
-        "speak_text": "教师",
+        "speak_text": "去",
         "speak_lang": "zh-CN",
-        "phonetic": "读音提示：jiào shī（教师）",
-        "audio_key": "audio/g3s2_py_10.mp3",
-        "payload": {
-          "kind": "multiple_choice",
-          "prompt": "“教师”的“教”读作？",
-          "options": [
-            "jiào",
-            "jiāo",
-            "jiáo",
-            "jiǎo"
-          ],
-          "correct_index": 0,
-          "hint_emoji": "👩‍🏫"
-        },
-        "explanation": "“教师”的“教”读 jiào，表示老师这个职业；“教书”的“教”读 jiāo，表示传授知识。记窍门：教师读 jiào，教书读 jiāo。",
-        "mistake_hint": "容易把“教师”读成 jiāo shī，教师读四声 jiào。",
+        "phonetic": "qù = q + ü",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": true,
-        "prompt_audio_key": "audio/prompt/g3s2_py_10.mp3"
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "「去 qù」的拼音里，字母 u 本来是什么韵母？",
+          "options": [
+            "ü",
+            "u",
+            "ou",
+            "i"
+          ],
+          "correct_index": 0
+        },
+        "explanation": "“去”读 qù，声母是 q，q 后面不会出现 u，这里的 u 其实是去掉两点的 ü。",
+        "mistake_hint": "q 和 ü 相拼，两点省掉，但读音还是 ü。",
+        "skill": [
+          "pinyin:rule:jqx-u"
+        ],
+        "audio_key": "audio/g3_s2_pinyin_01_q03.mp3",
+        "prompt_audio_key": "audio/prompt/g3_s2_pinyin_01_q03.mp3"
+      },
+      {
+        "id": "g3_s2_pinyin_01_q04",
+        "node_id": "g3_s2_pinyin_01",
+        "speak_text": "鱼",
+        "speak_lang": "zh-CN",
+        "phonetic": "鱼 yú（ü 去点）",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "「鱼」的正确拼音是？",
+          "options": [
+            "yú",
+            "yǘ",
+            "wú",
+            "yóu"
+          ],
+          "correct_index": 0
+        },
+        "explanation": "“鱼”读 yú，是整体认读音节；y 后面的 ü 要去掉两点，写成 yu，再加上第二声就是 yú。",
+        "mistake_hint": "y 和 ü 相拼也去点，别写成 yǘ。",
+        "skill": [
+          "pinyin:rule:u-umlaut",
+          "pinyin:whole:yu",
+          "pinyin:tone:2"
+        ],
+        "audio_key": "audio/g3_s2_pinyin_01_q04.mp3",
+        "prompt_audio_key": "audio/prompt/g3_s2_pinyin_01_q04.mp3"
+      },
+      {
+        "id": "g3_s2_pinyin_01_q05",
+        "node_id": "g3_s2_pinyin_01",
+        "speak_text": "月",
+        "speak_lang": "zh-CN",
+        "phonetic": "月 yuè（整体认读）",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "「月」的正确拼音是？",
+          "options": [
+            "yuè",
+            "yùe",
+            "yüè",
+            "yüe"
+          ],
+          "correct_index": 0
+        },
+        "explanation": "“月”是整体认读音节 yuè，ü 去掉两点写成 u，声调标在 e 上，读第四声。",
+        "mistake_hint": "yuè 里没有两点，声调标在 e 上。",
+        "skill": [
+          "pinyin:rule:u-umlaut",
+          "pinyin:whole:yue"
+        ],
+        "audio_key": "audio/g3_s2_pinyin_01_q05.mp3",
+        "prompt_audio_key": "audio/prompt/g3_s2_pinyin_01_q05.mp3"
+      },
+      {
+        "id": "g3_s2_pinyin_01_q06",
+        "node_id": "g3_s2_pinyin_01",
+        "speak_text": "衣",
+        "speak_lang": "zh-CN",
+        "phonetic": "i 前面加 y 写成 yi",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "单韵母 i 前面加 y，写成哪个整体认读音节？",
+          "options": [
+            "yi",
+            "wu",
+            "yu",
+            "ye"
+          ],
+          "correct_index": 0
+        },
+        "explanation": "单韵母 i 单独成音节时，前面要加 y，写成整体认读音节 yi，直接读“衣”。 记住声母、韵母和声调，自己拼一拼、读一读，就能记得更牢。",
+        "mistake_hint": "i 变成整体认读音节写作 yi，不要写成 y 加 i 分开拼。",
+        "skill": [
+          "pinyin:rule:y-w",
+          "pinyin:whole:yi"
+        ],
+        "audio_key": "audio/g3_s2_pinyin_01_q06.mp3",
+        "prompt_audio_key": "audio/prompt/g3_s2_pinyin_01_q06.mp3"
+      },
+      {
+        "id": "g3_s2_pinyin_01_q07",
+        "node_id": "g3_s2_pinyin_01",
+        "speak_text": "乌",
+        "speak_lang": "zh-CN",
+        "phonetic": "u 前面加 w 写成 wu",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "韵母 u 前面没有声母时，写成哪个音节？",
+          "options": [
+            "wu",
+            "yi",
+            "yu",
+            "u"
+          ],
+          "correct_index": 0
+        },
+        "explanation": "韵母 u 单独成音节时，前面加 w，写成整体认读音节 wu，读“乌”。 记住声母、韵母和声调，自己拼一拼、读一读，就能记得更牢。",
+        "mistake_hint": "u 单独作音节写作 wu，不是直接写 u。",
+        "skill": [
+          "pinyin:rule:y-w",
+          "pinyin:whole:wu"
+        ],
+        "audio_key": "audio/g3_s2_pinyin_01_q07.mp3",
+        "prompt_audio_key": "audio/prompt/g3_s2_pinyin_01_q07.mp3"
+      },
+      {
+        "id": "g3_s2_pinyin_01_q08",
+        "node_id": "g3_s2_pinyin_01",
+        "speak_text": "椰",
+        "speak_lang": "zh-CN",
+        "phonetic": "ie 前面加 y 写成 ye",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "韵母 ie 前面加 y，写成什么？",
+          "options": [
+            "ye",
+            "yie",
+            "wie",
+            "ei"
+          ],
+          "correct_index": 0
+        },
+        "explanation": "韵母 ie 单独成音节时，把 i 改写成 y，写成整体认读音节 ye，读“椰”。",
+        "mistake_hint": "ie 改写只加 y，不要写成 yie。",
+        "skill": [
+          "pinyin:rule:y-w",
+          "pinyin:whole:ye"
+        ],
+        "audio_key": "audio/g3_s2_pinyin_01_q08.mp3",
+        "prompt_audio_key": "audio/prompt/g3_s2_pinyin_01_q08.mp3"
+      },
+      {
+        "id": "g3_s2_pinyin_01_q09",
+        "node_id": "g3_s2_pinyin_01",
+        "speak_text": "六",
+        "speak_lang": "zh-CN",
+        "phonetic": "i、u 并列标在后：liù",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "「六 liù」的声调标在哪个字母上？",
+          "options": [
+            "u",
+            "i",
+            "l",
+            "都不标"
+          ],
+          "correct_index": 0
+        },
+        "explanation": "liù 的韵母是 iu，i 和 u 并列时按口诀标在后面，所以第四声标在 u 上写成 liù。",
+        "mistake_hint": "iu、ui 标调都标在后面的字母上。",
+        "skill": [
+          "pinyin:rule:mark-iu",
+          "pinyin:final:iu",
+          "pinyin:tone:4"
+        ],
+        "audio_key": "audio/g3_s2_pinyin_01_q09.mp3",
+        "prompt_audio_key": "audio/prompt/g3_s2_pinyin_01_q09.mp3"
+      },
+      {
+        "id": "g3_s2_pinyin_01_q10",
+        "node_id": "g3_s2_pinyin_01",
+        "speak_text": "水",
+        "speak_lang": "zh-CN",
+        "phonetic": "i、u 并列标在后：shuǐ",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "「水 shuǐ」的声调标在哪个字母上？",
+          "options": [
+            "i",
+            "u",
+            "sh",
+            "e"
+          ],
+          "correct_index": 0
+        },
+        "explanation": "shuǐ 的韵母是 ui，u 在前 i 在后，按并列标后的规则第三声标在 i 上写成 shuǐ。",
+        "mistake_hint": "ui 的声调标在 i 上，i 上的点也要去掉。",
+        "skill": [
+          "pinyin:rule:mark-ui",
+          "pinyin:final:ui",
+          "pinyin:tone:3"
+        ],
+        "audio_key": "audio/g3_s2_pinyin_01_q10.mp3",
+        "prompt_audio_key": "audio/prompt/g3_s2_pinyin_01_q10.mp3"
       }
     ]
   },
@@ -268,262 +305,289 @@
     "subject": "pinyin",
     "grade": 3,
     "semester": 2,
-    "title": "易错字音与轻声",
-    "subtitle": "三年级下册易读错的字音、轻声与声调",
+    "title": "S3 鼻韵母辨析 · 前鼻音和后鼻音",
+    "subtitle": "an/ang、en/eng、in/ing、un/ong/ün 听辨",
     "xp": 25,
     "questions": [
       {
-        "id": "g3s2_py_11",
+        "id": "g3_s2_pinyin_02_q01",
         "node_id": "g3_s2_pinyin_02",
-        "speak_text": "鸳鸯",
+        "speak_text": "山",
         "speak_lang": "zh-CN",
-        "phonetic": "读音提示：yuān yāng（鸳鸯）",
-        "audio_key": "audio/g3s2_py_11.mp3",
-        "payload": {
-          "kind": "multiple_choice",
-          "prompt": "“鸳鸯”的正确读音是？",
-          "options": [
-            "yuān yāng",
-            "yuán yāng",
-            "yuān yáng",
-            "yān yāng"
-          ],
-          "correct_index": 0,
-          "hint_emoji": "🦆"
-        },
-        "explanation": "“鸳鸯”读 yuān yāng，两个字都是第一声。“鸳”读 yuān，不是 yuán；“鸯”读 yāng，不是 yáng。记窍门：鸳鸯两个都是平声。",
-        "mistake_hint": "容易把“鸳”读成二声 yuán，两个字都是一声。",
-        "audio_only": false,
+        "phonetic": "shān（注意前鼻音）",
+        "audio_only": true,
         "hint_after_answer": true,
         "play_after_answer": true,
-        "prompt_audio_key": "audio/prompt/g3s2_py_11.mp3"
-      },
-      {
-        "id": "g3s2_py_12",
-        "node_id": "g3_s2_pinyin_02",
-        "speak_text": "莲蓬",
-        "speak_lang": "zh-CN",
-        "phonetic": "读音提示：lián peng（“蓬”读轻声）",
-        "audio_key": "audio/g3s2_py_12.mp3",
-        "payload": {
-          "kind": "multiple_choice",
-          "prompt": "“莲蓬”的正确读音是？",
-          "options": [
-            "lián peng",
-            "lián péng",
-            "lián pēng",
-            "lián pěng"
-          ],
-          "correct_index": 0,
-          "hint_emoji": "🪷"
-        },
-        "explanation": "“莲蓬”读 lián peng，“蓬”读轻声，又轻又短；单念“蓬松”时才读 péng。记窍门：莲蓬的蓬读轻声。",
-        "mistake_hint": "容易把“莲蓬”读成 lián péng，词语后面要轻声。",
-        "audio_only": false,
-        "hint_after_answer": true,
-        "play_after_answer": true,
-        "prompt_audio_key": "audio/prompt/g3s2_py_12.mp3"
-      },
-      {
-        "id": "g3s2_py_13",
-        "node_id": "g3_s2_pinyin_02",
-        "speak_text": "花瓣",
-        "speak_lang": "zh-CN",
-        "phonetic": "读音提示：huā bàn（花瓣）",
-        "audio_key": "audio/g3s2_py_13.mp3",
-        "payload": {
-          "kind": "multiple_choice",
-          "prompt": "“花瓣”的“瓣”读作？",
-          "options": [
-            "bàn",
-            "bán",
-            "bǎn",
-            "pàn"
-          ],
-          "correct_index": 0,
-          "hint_emoji": "🌸"
-        },
-        "explanation": "“瓣”读 bàn，第四声，声母是 b，不送气。记窍门：花瓣、豆瓣都读 bàn，别读成 pàn。",
-        "mistake_hint": "容易读成 pàn，b 和 p 要分清，花瓣读 bàn。",
-        "audio_only": false,
-        "hint_after_answer": true,
-        "play_after_answer": true,
-        "prompt_audio_key": "audio/prompt/g3s2_py_13.mp3"
-      },
-      {
-        "id": "g3s2_py_14",
-        "node_id": "g3_s2_pinyin_02",
-        "speak_text": "舞蹈",
-        "speak_lang": "zh-CN",
-        "phonetic": "读音提示：wǔ dǎo（舞蹈）",
-        "audio_key": "audio/g3s2_py_14.mp3",
-        "payload": {
-          "kind": "multiple_choice",
-          "prompt": "“舞蹈”的“蹈”读作？",
-          "options": [
-            "dǎo",
-            "dào",
-            "tǎo",
-            "dāo"
-          ],
-          "correct_index": 0,
-          "hint_emoji": "💃"
-        },
-        "explanation": "“舞蹈”读 wǔ dǎo，“蹈”是第三声，先降后升。记窍门：舞蹈的蹈读 dǎo，不是 dào。",
-        "mistake_hint": "容易把“蹈”读成四声 dào，舞蹈读 dǎo。",
-        "audio_only": false,
-        "hint_after_answer": true,
-        "play_after_answer": true,
-        "prompt_audio_key": "audio/prompt/g3s2_py_14.mp3"
-      },
-      {
-        "id": "g3s2_py_15",
-        "node_id": "g3_s2_pinyin_02",
-        "speak_text": "谦虚",
-        "speak_lang": "zh-CN",
-        "phonetic": "读音提示：qiān xū（谦虚）",
-        "audio_key": "audio/g3s2_py_15.mp3",
-        "payload": {
-          "kind": "multiple_choice",
-          "prompt": "“谦虚”的“谦”读作？",
-          "options": [
-            "qiān",
-            "qiǎn",
-            "xián",
-            "jiān"
-          ],
-          "correct_index": 0,
-          "hint_emoji": "🙇"
-        },
-        "explanation": "“谦”读 qiān，第一声，声母是 q。记窍门：谦虚的谦，一声平平，像说话轻声细语。",
-        "mistake_hint": "容易读成 jiān 或 xián，谦虚的谦读 qiān。",
-        "audio_only": false,
-        "hint_after_answer": true,
-        "play_after_answer": true,
-        "prompt_audio_key": "audio/prompt/g3s2_py_15.mp3"
-      },
-      {
-        "id": "g3s2_py_16",
-        "node_id": "g3_s2_pinyin_02",
-        "speak_text": "纤细",
-        "speak_lang": "zh-CN",
-        "phonetic": "读音提示：xiān xì（纤细）",
-        "audio_key": "audio/g3s2_py_16.mp3",
-        "payload": {
-          "kind": "multiple_choice",
-          "prompt": "“纤细”的“纤”读作？",
-          "options": [
-            "xiān",
-            "qiān",
-            "xiǎn",
-            "jiān"
-          ],
-          "correct_index": 0,
-          "hint_emoji": "🪡"
-        },
-        "explanation": "“纤细”的“纤”读 xiān，第一声，表示细小；纤维也读 xiān。记窍门：纤细读 xiān，声母是 x。",
-        "mistake_hint": "容易把“纤”读成 qiān，纤细读 xiān。",
-        "audio_only": false,
-        "hint_after_answer": true,
-        "play_after_answer": true,
-        "prompt_audio_key": "audio/prompt/g3s2_py_16.mp3"
-      },
-      {
-        "id": "g3s2_py_17",
-        "node_id": "g3_s2_pinyin_02",
-        "speak_text": "仿佛",
-        "speak_lang": "zh-CN",
-        "phonetic": "听力提示：仿佛 fǎng fú",
-        "audio_key": "audio/g3s2_py_17.mp3",
         "payload": {
           "kind": "listening_choice",
-          "prompt": "听一听，选出正确的答案。",
-          "hint_emoji": "🎧",
+          "prompt": "听一听，选出你听到的音节。",
           "options": [
-            "fǎng fú",
-            "fáng fú",
-            "fǎng fó",
-            "fāng fù"
+            "shān",
+            "shāng",
+            "sān",
+            "sāng"
           ],
           "correct_index": 0
         },
-        "explanation": "听到的是 fǎng fú（仿佛）：“仿”读三声 fǎng，“佛”读二声 fú。记窍门：仿佛意思是好像，读 fǎng fú。",
-        "mistake_hint": "容易把“佛”读成 fó，仿佛的佛读 fú。",
+        "explanation": "shān 的韵母是 an，前鼻音，舌尖顶住上牙床。 做题时先听韵尾是 n 还是 ng，再选对应的音节。",
+        "mistake_hint": "分清 an 和 ang：一个是前鼻音，一个是后鼻音。",
+        "skill": [
+          "pinyin:final:an",
+          "pinyin:listen"
+        ],
+        "audio_key": "audio/g3_s2_pinyin_02_q01.mp3"
+      },
+      {
+        "id": "g3_s2_pinyin_02_q02",
+        "node_id": "g3_s2_pinyin_02",
+        "speak_text": "商",
+        "speak_lang": "zh-CN",
+        "phonetic": "shāng（注意后鼻音）",
         "audio_only": true,
         "hint_after_answer": true,
-        "play_after_answer": true
-      },
-      {
-        "id": "g3s2_py_18",
-        "node_id": "g3_s2_pinyin_02",
-        "speak_text": "燕子",
-        "speak_lang": "zh-CN",
-        "phonetic": "跟读提示：燕子 yàn zi（“子”读轻声）",
-        "audio_key": "audio/g3s2_py_18.mp3",
-        "payload": {
-          "kind": "read_aloud",
-          "prompt": "跟读这个词语：燕子（yàn zi），注意“子”读轻声。",
-          "target_text": "燕子",
-          "min_score": 60
-        },
-        "explanation": "跟读“燕子”读 yàn zi：“燕”读第四声，“子”读轻声，又轻又短。记窍门：带“子”的词语很多都读轻声。",
-        "mistake_hint": "别把“子”读成 zǐ，燕子读 yàn zi。",
-        "audio_only": false,
-        "hint_after_answer": true,
         "play_after_answer": true,
-        "prompt_audio_key": "audio/prompt/g3s2_py_18.mp3"
-      },
-      {
-        "id": "g3s2_py_19",
-        "node_id": "g3_s2_pinyin_02",
-        "speak_text": "挨挨挤挤",
-        "speak_lang": "zh-CN",
-        "phonetic": "读音提示：āi āi jǐ jǐ（挨挨挤挤）",
-        "audio_key": "audio/g3s2_py_19.mp3",
         "payload": {
-          "kind": "multiple_choice",
-          "prompt": "“挨挨挤挤”中“挨”读作？",
+          "kind": "listening_choice",
+          "prompt": "听一听，选出你听到的音节。",
           "options": [
-            "āi",
-            "ái",
-            "ǎi",
-            "ài"
+            "shāng",
+            "shān",
+            "sāng",
+            "sān"
           ],
-          "correct_index": 0,
-          "hint_emoji": "👥"
+          "correct_index": 0
         },
-        "explanation": "“挨挨挤挤”读 āi āi jǐ jǐ，“挨”是第一声，表示紧紧地靠着。记窍门：挨挨挤挤的挨读一声 āi。",
-        "mistake_hint": "容易读成二声 ái，挨挨挤挤的挨读 āi。",
-        "audio_only": false,
-        "hint_after_answer": true,
-        "play_after_answer": true,
-        "prompt_audio_key": "audio/prompt/g3s2_py_19.mp3"
+        "explanation": "shāng 的韵母是 ang，后鼻音，舌根向后抬起。 做题时先听韵尾是 n 还是 ng，再选对应的音节。",
+        "mistake_hint": "分清 ang 和 an：一个是前鼻音，一个是后鼻音。",
+        "skill": [
+          "pinyin:final:ang",
+          "pinyin:listen"
+        ],
+        "audio_key": "audio/g3_s2_pinyin_02_q02.mp3"
       },
       {
-        "id": "g3s2_py_20",
+        "id": "g3_s2_pinyin_02_q03",
         "node_id": "g3_s2_pinyin_02",
-        "speak_text": "不禁",
+        "speak_text": "新",
         "speak_lang": "zh-CN",
-        "phonetic": "读音提示：bù jīn（不禁）",
-        "audio_key": "audio/g3s2_py_20.mp3",
+        "phonetic": "xīn（注意前鼻音）",
+        "audio_only": true,
+        "hint_after_answer": true,
+        "play_after_answer": true,
         "payload": {
-          "kind": "multiple_choice",
-          "prompt": "“不禁”的“禁”读作？",
+          "kind": "listening_choice",
+          "prompt": "听一听，选出你听到的音节。",
           "options": [
+            "xīn",
+            "xīng",
             "jīn",
-            "jìn",
-            "jǐn",
             "jīng"
           ],
-          "correct_index": 0,
-          "hint_emoji": "😮"
+          "correct_index": 0
         },
-        "explanation": "“不禁”的“禁”读 jīn，意思是忍不住；“禁止”的“禁”读 jìn，意思是不能做。记窍门：不禁读 jīn，禁止读 jìn。",
-        "mistake_hint": "容易把“不禁”读成 bù jìn，不禁的禁读一声 jīn。",
-        "audio_only": false,
+        "explanation": "xīn 的韵母是 in，前鼻音，舌尖往前顶。 做题时先听韵尾是 n 还是 ng，再选对应的音节。",
+        "mistake_hint": "分清 in 和 ing：一个是前鼻音，一个是后鼻音。",
+        "skill": [
+          "pinyin:final:in",
+          "pinyin:listen"
+        ],
+        "audio_key": "audio/g3_s2_pinyin_02_q03.mp3"
+      },
+      {
+        "id": "g3_s2_pinyin_02_q04",
+        "node_id": "g3_s2_pinyin_02",
+        "speak_text": "星",
+        "speak_lang": "zh-CN",
+        "phonetic": "xīng（注意后鼻音）",
+        "audio_only": true,
         "hint_after_answer": true,
         "play_after_answer": true,
-        "prompt_audio_key": "audio/prompt/g3s2_py_20.mp3"
+        "payload": {
+          "kind": "listening_choice",
+          "prompt": "听一听，选出你听到的音节。",
+          "options": [
+            "xīng",
+            "xīn",
+            "jīng",
+            "jīn"
+          ],
+          "correct_index": 0
+        },
+        "explanation": "xīng 的韵母是 ing，后鼻音，舌根往后收。 做题时先听韵尾是 n 还是 ng，再选对应的音节。",
+        "mistake_hint": "分清 ing 和 in：一个是前鼻音，一个是后鼻音。",
+        "skill": [
+          "pinyin:final:ing",
+          "pinyin:listen"
+        ],
+        "audio_key": "audio/g3_s2_pinyin_02_q04.mp3"
+      },
+      {
+        "id": "g3_s2_pinyin_02_q05",
+        "node_id": "g3_s2_pinyin_02",
+        "speak_text": "真",
+        "speak_lang": "zh-CN",
+        "phonetic": "zhēn（注意前鼻音）",
+        "audio_only": true,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "payload": {
+          "kind": "listening_choice",
+          "prompt": "听一听，选出你听到的音节。",
+          "options": [
+            "zhēn",
+            "zhēng",
+            "zēn",
+            "zēng"
+          ],
+          "correct_index": 0
+        },
+        "explanation": "zhēn 的韵母是 en，前鼻音，舌尖抵住上牙床。 做题时先听韵尾是 n 还是 ng，再选对应的音节。",
+        "mistake_hint": "分清 en 和 eng：一个是前鼻音，一个是后鼻音。",
+        "skill": [
+          "pinyin:final:en",
+          "pinyin:listen"
+        ],
+        "audio_key": "audio/g3_s2_pinyin_02_q05.mp3"
+      },
+      {
+        "id": "g3_s2_pinyin_02_q06",
+        "node_id": "g3_s2_pinyin_02",
+        "speak_text": "风",
+        "speak_lang": "zh-CN",
+        "phonetic": "fēng（注意后鼻音）",
+        "audio_only": true,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "payload": {
+          "kind": "listening_choice",
+          "prompt": "听一听，选出你听到的音节。",
+          "options": [
+            "fēng",
+            "fēn",
+            "hēng",
+            "hēn"
+          ],
+          "correct_index": 0
+        },
+        "explanation": "fēng 的韵母是 eng，后鼻音，舌根抬起。 做题时先听韵尾是 n 还是 ng，再选对应的音节。",
+        "mistake_hint": "分清 eng 和 en：一个是前鼻音，一个是后鼻音。",
+        "skill": [
+          "pinyin:final:eng",
+          "pinyin:listen"
+        ],
+        "audio_key": "audio/g3_s2_pinyin_02_q06.mp3"
+      },
+      {
+        "id": "g3_s2_pinyin_02_q07",
+        "node_id": "g3_s2_pinyin_02",
+        "speak_text": "温",
+        "speak_lang": "zh-CN",
+        "phonetic": "wēn（注意前鼻音）",
+        "audio_only": true,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "payload": {
+          "kind": "listening_choice",
+          "prompt": "听一听，选出你听到的音节。",
+          "options": [
+            "wēn",
+            "wēng",
+            "fēn",
+            "fēng"
+          ],
+          "correct_index": 0
+        },
+        "explanation": "wēn 的韵母是 en（uen 省写），是前鼻音。 做题时先听韵尾是 n 还是 ng，再选对应的音节。",
+        "mistake_hint": "分清 en 和 eng：一个是前鼻音，一个是后鼻音。",
+        "skill": [
+          "pinyin:final:en",
+          "pinyin:listen"
+        ],
+        "audio_key": "audio/g3_s2_pinyin_02_q07.mp3"
+      },
+      {
+        "id": "g3_s2_pinyin_02_q08",
+        "node_id": "g3_s2_pinyin_02",
+        "speak_text": "翁",
+        "speak_lang": "zh-CN",
+        "phonetic": "wēng（注意后鼻音）",
+        "audio_only": true,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "payload": {
+          "kind": "listening_choice",
+          "prompt": "听一听，选出你听到的音节。",
+          "options": [
+            "wēng",
+            "wēn",
+            "dēng",
+            "dēn"
+          ],
+          "correct_index": 0
+        },
+        "explanation": "wēng 的韵母是 eng，后鼻音，声音在鼻腔后部震动。 做题时先听韵尾是 n 还是 ng，再选对应的音节。",
+        "mistake_hint": "分清 eng 和 en：一个是前鼻音，一个是后鼻音。",
+        "skill": [
+          "pinyin:final:eng",
+          "pinyin:listen"
+        ],
+        "audio_key": "audio/g3_s2_pinyin_02_q08.mp3"
+      },
+      {
+        "id": "g3_s2_pinyin_02_q09",
+        "node_id": "g3_s2_pinyin_02",
+        "speak_text": "同",
+        "speak_lang": "zh-CN",
+        "phonetic": "tóng（注意后鼻音）",
+        "audio_only": true,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "payload": {
+          "kind": "listening_choice",
+          "prompt": "听一听，选出你听到的音节。",
+          "options": [
+            "tóng",
+            "tún",
+            "dóng",
+            "dún"
+          ],
+          "correct_index": 0
+        },
+        "explanation": "tóng 的韵母是 ong，后鼻音，双唇先圆后开。 做题时先听韵尾是 n 还是 ng，再选对应的音节。",
+        "mistake_hint": "分清 ong 和 eng：一个是前鼻音，一个是后鼻音。",
+        "skill": [
+          "pinyin:final:ong",
+          "pinyin:listen"
+        ],
+        "audio_key": "audio/g3_s2_pinyin_02_q09.mp3"
+      },
+      {
+        "id": "g3_s2_pinyin_02_q10",
+        "node_id": "g3_s2_pinyin_02",
+        "speak_text": "群",
+        "speak_lang": "zh-CN",
+        "phonetic": "qún（注意前鼻音）",
+        "audio_only": true,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "payload": {
+          "kind": "listening_choice",
+          "prompt": "听一听，选出你听到的音节。",
+          "options": [
+            "qún",
+            "qióng",
+            "cún",
+            "chún"
+          ],
+          "correct_index": 0
+        },
+        "explanation": "qún 的韵母是 ün（写成 un），是前鼻音，嘴唇要噘圆。 做题时先听韵尾是 n 还是 ng，再选对应的音节。",
+        "mistake_hint": "分清 ün 和 ong：一个是前鼻音，一个是后鼻音。",
+        "skill": [
+          "pinyin:final:ün",
+          "pinyin:listen"
+        ],
+        "audio_key": "audio/g3_s2_pinyin_02_q10.mp3"
       }
     ]
   },

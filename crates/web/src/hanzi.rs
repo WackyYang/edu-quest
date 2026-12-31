@@ -286,6 +286,7 @@ fn listening_question(
         mistake_hint: Some(format!("注意“{c}”读 {py}，别和同音字或形近字弄混。")),
         hanzi: Some(vec![c.clone()]),
         trace_char: None,
+        skill: Vec::new(),
     }
 }
 
@@ -327,6 +328,7 @@ fn pinyin_question(
         mistake_hint: Some(format!("“{c}”读 {py}，想一想它在哪个词语里出现过。")),
         hanzi: Some(vec![c.clone()]),
         trace_char: Some(c),
+        skill: Vec::new(),
     }
 }
 

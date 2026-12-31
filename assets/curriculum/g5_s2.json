@@ -4,254 +4,279 @@
     "subject": "pinyin",
     "grade": 5,
     "semester": 2,
-    "title": "多音字辨析（下册）",
-    "subtitle": "五年级下册常见多音字：燕、擂、绰、哗、载等",
+    "title": "S4 巩固 · 读拼音句子",
+    "subtitle": "先读拼音句子，再选出句子的意思",
     "xp": 25,
     "questions": [
       {
-        "id": "g5s2_py_01",
+        "id": "g5_s2_pinyin_01_q01",
         "node_id": "g5_s2_pinyin_01",
-        "speak_text": "燕山",
+        "speak_text": "天上有白云",
         "speak_lang": "zh-CN",
-        "phonetic": "提示：这里是一个地名，在河北北部",
-        "audio_key": "audio/g5s2_py_01.mp3",
-        "payload": {
-          "kind": "multiple_choice",
-          "prompt": "“燕山”的“燕”读作？",
-          "options": [
-            "yǎn",
-            "yàn",
-            "yān",
-            "yuān"
-          ],
-          "correct_index": 2
-        },
-        "explanation": "“燕山”的“燕”读 yān，第一声，是地名；“燕子”的“燕”读 yàn。记窍门：地名燕山读 yān，燕子读 yàn。",
-        "mistake_hint": "容易把“燕山”读成 yàn shān，燕山读一声 yān。",
-        "audio_only": false,
-        "hint_after_answer": true,
-        "play_after_answer": true,
-        "prompt_audio_key": "audio/prompt/g5s2_py_01.mp3"
-      },
-      {
-        "id": "g5s2_py_02",
-        "node_id": "g5_s2_pinyin_01",
-        "speak_text": "擂鼓",
-        "speak_lang": "zh-CN",
-        "phonetic": "提示：这里表示敲击",
-        "audio_key": "audio/g5s2_py_02.mp3",
-        "payload": {
-          "kind": "multiple_choice",
-          "prompt": "“擂鼓”的“擂”读作？",
-          "options": [
-            "lèi",
-            "lěi",
-            "lēi",
-            "léi"
-          ],
-          "correct_index": 3
-        },
-        "explanation": "“擂鼓”的“擂”读 léi，第二声，表示敲击；“擂台”的“擂”读 lèi。记窍门：敲鼓读 léi，擂台读 lèi。",
-        "mistake_hint": "容易把“擂鼓”读成 lèi gǔ，擂鼓读 léi gǔ。",
-        "audio_only": false,
-        "hint_after_answer": true,
-        "play_after_answer": true,
-        "prompt_audio_key": "audio/prompt/g5s2_py_02.mp3"
-      },
-      {
-        "id": "g5s2_py_03",
-        "node_id": "g5_s2_pinyin_01",
-        "speak_text": "绰起",
-        "speak_lang": "zh-CN",
-        "phonetic": "提示：这里表示抓起、提起",
-        "audio_key": "audio/g5s2_py_03.mp3",
-        "payload": {
-          "kind": "multiple_choice",
-          "prompt": "“绰起”的“绰”读作？",
-          "options": [
-            "chāo",
-            "chuō",
-            "zhuō",
-            "chuò"
-          ],
-          "correct_index": 0
-        },
-        "explanation": "“绰起”的“绰”读 chāo，第一声，表示抓起、提起；“绰约”的“绰”读 chuò。记窍门：绰起读 chāo，绰约读 chuò。",
-        "mistake_hint": "容易把“绰起”读成 chuò，绰起读 chāo。",
-        "audio_only": false,
-        "hint_after_answer": true,
-        "play_after_answer": true,
-        "prompt_audio_key": "audio/prompt/g5s2_py_03.mp3"
-      },
-      {
-        "id": "g5s2_py_04",
-        "node_id": "g5_s2_pinyin_01",
-        "speak_text": "哗啦啦",
-        "speak_lang": "zh-CN",
-        "phonetic": "提示：这里模拟水流的声音",
-        "audio_key": "audio/g5s2_py_04.mp3",
-        "payload": {
-          "kind": "multiple_choice",
-          "prompt": "“哗啦啦”的“哗”读作？",
-          "options": [
-            "huà",
-            "huā",
-            "huǎ",
-            "huá"
-          ],
-          "correct_index": 1
-        },
-        "explanation": "“哗啦啦”的“哗”读 huā，第一声，模拟流水声；“喧哗”的“哗”读 huá。记窍门：拟声词读 huā，喧哗读 huá。",
-        "mistake_hint": "容易把“哗啦啦”读成 huá，拟声词里的哗读 huā。",
-        "audio_only": false,
-        "hint_after_answer": true,
-        "play_after_answer": true,
-        "prompt_audio_key": "audio/prompt/g5s2_py_04.mp3"
-      },
-      {
-        "id": "g5s2_py_05",
-        "node_id": "g5_s2_pinyin_01",
-        "speak_text": "载重",
-        "speak_lang": "zh-CN",
-        "phonetic": "提示：这里表示装载",
-        "audio_key": "audio/g5s2_py_05.mp3",
-        "payload": {
-          "kind": "multiple_choice",
-          "prompt": "“载重”的“载”读作？",
-          "options": [
-            "zài",
-            "zǎi",
-            "zāi",
-            "zhài"
-          ],
-          "correct_index": 0
-        },
-        "explanation": "“载重”的“载”读 zài，表示装载；“记载”的“载”读 zǎi。记窍门：装载读 zài，记载读 zǎi。",
-        "mistake_hint": "容易把“载重”读成 zǎi zhòng，载重读 zài。",
-        "audio_only": false,
-        "hint_after_answer": true,
-        "play_after_answer": true,
-        "prompt_audio_key": "audio/prompt/g5s2_py_05.mp3"
-      },
-      {
-        "id": "g5s2_py_06",
-        "node_id": "g5_s2_pinyin_01",
-        "speak_text": "晃眼",
-        "speak_lang": "zh-CN",
-        "phonetic": "提示：这里表示光线刺眼",
-        "audio_key": "audio/g5s2_py_06.mp3",
-        "payload": {
-          "kind": "multiple_choice",
-          "prompt": "“晃眼”的“晃”读作？",
-          "options": [
-            "huāng",
-            "huàng",
-            "huáng",
-            "huǎng"
-          ],
-          "correct_index": 3
-        },
-        "explanation": "“晃眼”的“晃”读 huǎng，第三声，表示光线刺眼；“摇晃”的“晃”读 huàng。记窍门：晃眼读 huǎng，摇晃读 huàng。",
-        "mistake_hint": "容易把“晃眼”读成 huàng yǎn，晃眼读三声 huǎng。",
-        "audio_only": false,
-        "hint_after_answer": true,
-        "play_after_answer": true,
-        "prompt_audio_key": "audio/prompt/g5s2_py_06.mp3"
-      },
-      {
-        "id": "g5s2_py_07",
-        "node_id": "g5_s2_pinyin_01",
-        "speak_text": "血泊",
-        "speak_lang": "zh-CN",
-        "phonetic": "提示：这里指一大滩血",
-        "audio_key": "audio/g5s2_py_07.mp3",
-        "payload": {
-          "kind": "multiple_choice",
-          "prompt": "“血泊”的“泊”读作？",
-          "options": [
-            "pò",
-            "bō",
-            "bó",
-            "pō"
-          ],
-          "correct_index": 3
-        },
-        "explanation": "“血泊”的“泊”读 pō，指一大滩血；“停泊”的“泊”读 bó。记窍门：血泊读 pō，停泊读 bó。",
-        "mistake_hint": "容易把“血泊”读成 xuè bó，血泊的泊读 pō。",
-        "audio_only": false,
-        "hint_after_answer": true,
-        "play_after_answer": true,
-        "prompt_audio_key": "audio/prompt/g5s2_py_07.mp3"
-      },
-      {
-        "id": "g5s2_py_08",
-        "node_id": "g5_s2_pinyin_01",
-        "speak_text": "监考",
-        "speak_lang": "zh-CN",
-        "phonetic": "提示：这里表示监督、监视",
-        "audio_key": "audio/g5s2_py_08.mp3",
-        "payload": {
-          "kind": "multiple_choice",
-          "prompt": "“监考”的“监”读作？",
-          "options": [
-            "jiàn",
-            "jiàng",
-            "jiān",
-            "jiǎn"
-          ],
-          "correct_index": 2
-        },
-        "explanation": "“监考”的“监”读 jiān，第一声，表示监督、监视；“监生”读 jiàn。记窍门：监考读 jiān，监生读 jiàn。",
-        "mistake_hint": "容易把“监考”读成 jiàn kǎo，监考的监读一声 jiān。",
-        "audio_only": false,
-        "hint_after_answer": true,
-        "play_after_answer": true,
-        "prompt_audio_key": "audio/prompt/g5s2_py_08.mp3"
-      },
-      {
-        "id": "g5s2_py_09",
-        "node_id": "g5_s2_pinyin_01",
-        "speak_text": "擂鼓",
-        "speak_lang": "zh-CN",
-        "phonetic": "听力提示：擂鼓 léi gǔ",
-        "audio_key": "audio/g5s2_py_09.mp3",
-        "payload": {
-          "kind": "listening_choice",
-          "prompt": "听一听，选出正确的答案。",
-          "hint_emoji": "🎧",
-          "options": [
-            "lěi gǔ",
-            "lèi gǔ",
-            "léi gū",
-            "léi gǔ"
-          ],
-          "correct_index": 3
-        },
-        "explanation": "听到的是 léi gǔ（擂鼓）：“擂”读 léi，二声，表示敲击。记窍门：擂鼓读 léi，擂台读 lèi。",
-        "mistake_hint": "容易听成 lèi gǔ，擂鼓的擂读二声 léi。",
+        "phonetic": "tiān shàng yǒu bái yún：天上有白云",
         "audio_only": true,
         "hint_after_answer": true,
-        "play_after_answer": true
+        "play_after_answer": true,
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "看拼音「tiān shàng yǒu bái yún」，这句话说天上有什么？",
+          "options": [
+            "白云",
+            "小鸟",
+            "太阳",
+            "月亮"
+          ],
+          "correct_index": 0
+        },
+        "explanation": "逐词拼读这段拼音：tiān shàng yǒu bái yún，连起来的意思是“天上有白云”，再根据问题选出答案。",
+        "mistake_hint": "把每个音节拼出来连成一句，再回看问题问的是什么。",
+        "skill": [
+          "pinyin:decode"
+        ],
+        "audio_key": "audio/g5_s2_pinyin_01_q01.mp3"
       },
       {
-        "id": "g5s2_py_10",
+        "id": "g5_s2_pinyin_01_q02",
         "node_id": "g5_s2_pinyin_01",
-        "speak_text": "燕山",
+        "speak_text": "小鱼在水里游",
         "speak_lang": "zh-CN",
-        "phonetic": "跟读提示：燕山 yān shān（“燕”读第一声）",
-        "audio_key": "audio/g5s2_py_10.mp3",
-        "payload": {
-          "kind": "read_aloud",
-          "prompt": "跟读这个词语：燕山（yān shān）。",
-          "target_text": "燕山",
-          "min_score": 60
-        },
-        "explanation": "跟读“燕山”读 yān shān：“燕”读第一声 yān，“山”读一声。记窍门：燕山是地名，燕读 yān。",
-        "mistake_hint": "别把“燕山”读成 yàn shān，地名燕山读 yān。",
-        "audio_only": false,
+        "phonetic": "xiǎo yú zài shuǐ lǐ yóu：小鱼在水里游",
+        "audio_only": true,
         "hint_after_answer": true,
         "play_after_answer": true,
-        "prompt_audio_key": "audio/prompt/g5s2_py_10.mp3"
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "看拼音「xiǎo yú zài shuǐ lǐ yóu」，小鱼在哪里？",
+          "options": [
+            "水里",
+            "树上",
+            "天上",
+            "岸边"
+          ],
+          "correct_index": 0
+        },
+        "explanation": "逐词拼读这段拼音：xiǎo yú zài shuǐ lǐ yóu，连起来的意思是“小鱼在水里游”，再根据问题选出答案。",
+        "mistake_hint": "把每个音节拼出来连成一句，再回看问题问的是什么。",
+        "skill": [
+          "pinyin:decode"
+        ],
+        "audio_key": "audio/g5_s2_pinyin_01_q02.mp3"
+      },
+      {
+        "id": "g5_s2_pinyin_01_q03",
+        "node_id": "g5_s2_pinyin_01",
+        "speak_text": "妈妈在做饭",
+        "speak_lang": "zh-CN",
+        "phonetic": "mā ma zài zuò fàn：妈妈在做饭",
+        "audio_only": true,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "看拼音「mā ma zài zuò fàn」，谁在做饭？",
+          "options": [
+            "妈妈",
+            "爸爸",
+            "奶奶",
+            "姐姐"
+          ],
+          "correct_index": 0
+        },
+        "explanation": "逐词拼读这段拼音：mā ma zài zuò fàn，连起来的意思是“妈妈在做饭”，再根据问题选出答案。",
+        "mistake_hint": "把每个音节拼出来连成一句，再回看问题问的是什么。",
+        "skill": [
+          "pinyin:decode"
+        ],
+        "audio_key": "audio/g5_s2_pinyin_01_q03.mp3"
+      },
+      {
+        "id": "g5_s2_pinyin_01_q04",
+        "node_id": "g5_s2_pinyin_01",
+        "speak_text": "我爱读书",
+        "speak_lang": "zh-CN",
+        "phonetic": "wǒ ài dú shū：我爱读书",
+        "audio_only": true,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "看拼音「wǒ ài dú shū」，这句话说的是什么？",
+          "options": [
+            "我爱读书",
+            "我爱写字",
+            "我爱画画",
+            "我爱唱歌"
+          ],
+          "correct_index": 0
+        },
+        "explanation": "逐词拼读这段拼音：wǒ ài dú shū，连起来的意思是“我爱读书”，再根据问题选出答案。",
+        "mistake_hint": "把每个音节拼出来连成一句，再回看问题问的是什么。",
+        "skill": [
+          "pinyin:decode"
+        ],
+        "audio_key": "audio/g5_s2_pinyin_01_q04.mp3"
+      },
+      {
+        "id": "g5_s2_pinyin_01_q05",
+        "node_id": "g5_s2_pinyin_01",
+        "speak_text": "天气很好",
+        "speak_lang": "zh-CN",
+        "phonetic": "tiān qì hěn hǎo：天气很好",
+        "audio_only": true,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "看拼音「tiān qì hěn hǎo」，今天天气怎么样？",
+          "options": [
+            "很好",
+            "很冷",
+            "下雨",
+            "很热"
+          ],
+          "correct_index": 0
+        },
+        "explanation": "逐词拼读这段拼音：tiān qì hěn hǎo，连起来的意思是“天气很好”，再根据问题选出答案。",
+        "mistake_hint": "把每个音节拼出来连成一句，再回看问题问的是什么。",
+        "skill": [
+          "pinyin:decode"
+        ],
+        "audio_key": "audio/g5_s2_pinyin_01_q05.mp3"
+      },
+      {
+        "id": "g5_s2_pinyin_01_q06",
+        "node_id": "g5_s2_pinyin_01",
+        "speak_text": "弟弟在睡觉",
+        "speak_lang": "zh-CN",
+        "phonetic": "dì di zài shuì jiào：弟弟在睡觉",
+        "audio_only": true,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "看拼音「dì di zài shuì jiào」，弟弟在做什么？",
+          "options": [
+            "睡觉",
+            "吃饭",
+            "写字",
+            "跑步"
+          ],
+          "correct_index": 0
+        },
+        "explanation": "逐词拼读这段拼音：dì di zài shuì jiào，连起来的意思是“弟弟在睡觉”，再根据问题选出答案。",
+        "mistake_hint": "把每个音节拼出来连成一句，再回看问题问的是什么。",
+        "skill": [
+          "pinyin:decode"
+        ],
+        "audio_key": "audio/g5_s2_pinyin_01_q06.mp3"
+      },
+      {
+        "id": "g5_s2_pinyin_01_q07",
+        "node_id": "g5_s2_pinyin_01",
+        "speak_text": "花儿红了",
+        "speak_lang": "zh-CN",
+        "phonetic": "huā er hóng le：花儿红了",
+        "audio_only": true,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "看拼音「huā er hóng le」，花怎么样了？",
+          "options": [
+            "红了",
+            "谢了",
+            "开了",
+            "香了"
+          ],
+          "correct_index": 0
+        },
+        "explanation": "逐词拼读这段拼音：huā er hóng le，连起来的意思是“花儿红了”，再根据问题选出答案。",
+        "mistake_hint": "把每个音节拼出来连成一句，再回看问题问的是什么。",
+        "skill": [
+          "pinyin:decode"
+        ],
+        "audio_key": "audio/g5_s2_pinyin_01_q07.mp3"
+      },
+      {
+        "id": "g5_s2_pinyin_01_q08",
+        "node_id": "g5_s2_pinyin_01",
+        "speak_text": "我们一起唱歌",
+        "speak_lang": "zh-CN",
+        "phonetic": "wǒ men yì qǐ chàng gē：我们一起唱歌",
+        "audio_only": true,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "看拼音「wǒ men yì qǐ chàng gē」，我们在做什么？",
+          "options": [
+            "唱歌",
+            "跳舞",
+            "画画",
+            "读书"
+          ],
+          "correct_index": 0
+        },
+        "explanation": "逐词拼读这段拼音：wǒ men yì qǐ chàng gē，连起来的意思是“我们一起唱歌”，再根据问题选出答案。",
+        "mistake_hint": "把每个音节拼出来连成一句，再回看问题问的是什么。",
+        "skill": [
+          "pinyin:decode"
+        ],
+        "audio_key": "audio/g5_s2_pinyin_01_q08.mp3"
+      },
+      {
+        "id": "g5_s2_pinyin_01_q09",
+        "node_id": "g5_s2_pinyin_01",
+        "speak_text": "雨停了，太阳出来了",
+        "speak_lang": "zh-CN",
+        "phonetic": "yǔ tíng le, tài yáng chū lái le：雨停了，太阳出来了",
+        "audio_only": true,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "看拼音「yǔ tíng le, tài yáng chū lái le」，现在是什么天气？",
+          "options": [
+            "雨停了，出太阳了",
+            "下雨了",
+            "刮风了",
+            "下雪了"
+          ],
+          "correct_index": 0
+        },
+        "explanation": "逐词拼读这段拼音：yǔ tíng le, tài yáng chū lái le，连起来的意思是“雨停了，太阳出来了”，再根据问题选出答案。",
+        "mistake_hint": "把每个音节拼出来连成一句，再回看问题问的是什么。",
+        "skill": [
+          "pinyin:decode"
+        ],
+        "audio_key": "audio/g5_s2_pinyin_01_q09.mp3"
+      },
+      {
+        "id": "g5_s2_pinyin_01_q10",
+        "node_id": "g5_s2_pinyin_01",
+        "speak_text": "鸟儿在树上唱歌",
+        "speak_lang": "zh-CN",
+        "phonetic": "niǎo er zài shù shàng chàng gē：鸟儿在树上唱歌",
+        "audio_only": true,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "看拼音「niǎo er zài shù shàng chàng gē」，谁在树上唱歌？",
+          "options": [
+            "小鸟",
+            "小猫",
+            "小马",
+            "小朋友"
+          ],
+          "correct_index": 0
+        },
+        "explanation": "逐词拼读这段拼音：niǎo er zài shù shàng chàng gē，连起来的意思是“鸟儿在树上唱歌”，再根据问题选出答案。",
+        "mistake_hint": "把每个音节拼出来连成一句，再回看问题问的是什么。",
+        "skill": [
+          "pinyin:decode"
+        ],
+        "audio_key": "audio/g5_s2_pinyin_01_q10.mp3"
       }
     ]
   },
@@ -260,254 +285,477 @@
     "subject": "pinyin",
     "grade": 5,
     "semester": 2,
-    "title": "易错字音",
-    "subtitle": "五年级下册易读错的字音",
+    "title": "S6 听音拼音节 · 听写小练习",
+    "subtitle": "纯音节听写：听清楚声母、韵母、声调再拼",
     "xp": 25,
     "questions": [
       {
-        "id": "g5s2_py_11",
+        "id": "g5_s2_pinyin_02_q01",
         "node_id": "g5_s2_pinyin_02",
-        "speak_text": "徘徊",
+        "speak_text": "听",
         "speak_lang": "zh-CN",
-        "phonetic": "提示：这个词表示在一个地方走来走去",
-        "audio_key": "audio/g5s2_py_11.mp3",
-        "payload": {
-          "kind": "multiple_choice",
-          "prompt": "“徘徊”的“徊”读作？",
-          "options": [
-            "huái",
-            "wěi",
-            "huí",
-            "huán"
-          ],
-          "correct_index": 0
-        },
-        "explanation": "“徘徊”读 pái huái：“徊”读 huái，第二声，表示在一个地方走来走去。记窍门：徘徊和“怀”同音。",
-        "mistake_hint": "容易读成 huí 或 wěi，徊读 huái。",
-        "audio_only": false,
-        "hint_after_answer": true,
-        "play_after_answer": true,
-        "prompt_audio_key": "audio/prompt/g5s2_py_11.mp3"
-      },
-      {
-        "id": "g5s2_py_12",
-        "node_id": "g5_s2_pinyin_02",
-        "speak_text": "涟漪",
-        "speak_lang": "zh-CN",
-        "phonetic": "提示：这个词指水面上细小的波纹",
-        "audio_key": "audio/g5s2_py_12.mp3",
-        "payload": {
-          "kind": "multiple_choice",
-          "prompt": "“涟漪”的“漪”读作？",
-          "options": [
-            "yǐ",
-            "qí",
-            "yì",
-            "yī"
-          ],
-          "correct_index": 3
-        },
-        "explanation": "“涟漪”读 lián yī：“漪”读 yī，第一声，指水面上细小的波纹。记窍门：涟漪的漪和“衣”同音。",
-        "mistake_hint": "容易读成 yǐ 或 yì，漪读一声 yī。",
-        "audio_only": false,
-        "hint_after_answer": true,
-        "play_after_answer": true,
-        "prompt_audio_key": "audio/prompt/g5s2_py_12.mp3"
-      },
-      {
-        "id": "g5s2_py_13",
-        "node_id": "g5_s2_pinyin_02",
-        "speak_text": "妒忌",
-        "speak_lang": "zh-CN",
-        "phonetic": "提示：这个词表示心里嫉妒别人",
-        "audio_key": "audio/g5s2_py_13.mp3",
-        "payload": {
-          "kind": "multiple_choice",
-          "prompt": "“妒忌”的“忌”读作？",
-          "options": [
-            "jǐ",
-            "jí",
-            "qì",
-            "jì"
-          ],
-          "correct_index": 3
-        },
-        "explanation": "“妒忌”读 dù jì：“忌”读 jì，第四声，表示心里嫉妒别人。记窍门：妒忌的忌和“记”同音。",
-        "mistake_hint": "容易读成 jǐ 或 jí，忌读四声 jì。",
-        "audio_only": false,
-        "hint_after_answer": true,
-        "play_after_answer": true,
-        "prompt_audio_key": "audio/prompt/g5s2_py_13.mp3"
-      },
-      {
-        "id": "g5s2_py_14",
-        "node_id": "g5_s2_pinyin_02",
-        "speak_text": "踉跄",
-        "speak_lang": "zh-CN",
-        "phonetic": "提示：这个词形容走路不稳",
-        "audio_key": "audio/g5s2_py_14.mp3",
-        "payload": {
-          "kind": "multiple_choice",
-          "prompt": "“踉跄”的“跄”读作？",
-          "options": [
-            "qiāng",
-            "qiàng",
-            "qiáng",
-            "cāng"
-          ],
-          "correct_index": 1
-        },
-        "explanation": "“踉跄”读 liàng qiàng：“跄”读 qiàng，第四声，形容走路不稳。记窍门：踉跄形容脚步歪斜。",
-        "mistake_hint": "容易读成 qiāng 或 qiáng，跄读四声 qiàng。",
-        "audio_only": false,
-        "hint_after_answer": true,
-        "play_after_answer": true,
-        "prompt_audio_key": "audio/prompt/g5s2_py_14.mp3"
-      },
-      {
-        "id": "g5s2_py_15",
-        "node_id": "g5_s2_pinyin_02",
-        "speak_text": "镌刻",
-        "speak_lang": "zh-CN",
-        "phonetic": "提示：这个词表示雕刻",
-        "audio_key": "audio/g5s2_py_15.mp3",
-        "payload": {
-          "kind": "multiple_choice",
-          "prompt": "“镌刻”的“镌”读作？",
-          "options": [
-            "juān",
-            "juàn",
-            "jùn",
-            "zhuān"
-          ],
-          "correct_index": 0
-        },
-        "explanation": "“镌刻”读 juān kè：“镌”读 juān，第一声，表示雕刻。记窍门：镌刻就是把字刻上去。",
-        "mistake_hint": "容易读成 juàn 或 zhuān，镌读一声 juān。",
-        "audio_only": false,
-        "hint_after_answer": true,
-        "play_after_answer": true,
-        "prompt_audio_key": "audio/prompt/g5s2_py_15.mp3"
-      },
-      {
-        "id": "g5s2_py_16",
-        "node_id": "g5_s2_pinyin_02",
-        "speak_text": "玷污",
-        "speak_lang": "zh-CN",
-        "phonetic": "提示：这个词表示弄脏、使有污点",
-        "audio_key": "audio/g5s2_py_16.mp3",
-        "payload": {
-          "kind": "multiple_choice",
-          "prompt": "“玷污”的“玷”读作？",
-          "options": [
-            "zhān",
-            "diǎn",
-            "zhàn",
-            "diàn"
-          ],
-          "correct_index": 3
-        },
-        "explanation": "“玷污”读 diàn wū：“玷”读 diàn，第四声，表示弄脏、使有污点。记窍门：玷污的玷和“店”同音。",
-        "mistake_hint": "容易读成 zhān 或 diǎn，玷读四声 diàn。",
-        "audio_only": false,
-        "hint_after_answer": true,
-        "play_after_answer": true,
-        "prompt_audio_key": "audio/prompt/g5s2_py_16.mp3"
-      },
-      {
-        "id": "g5s2_py_17",
-        "node_id": "g5_s2_pinyin_02",
-        "speak_text": "秉性",
-        "speak_lang": "zh-CN",
-        "phonetic": "提示：这个词指本性、性格",
-        "audio_key": "audio/g5s2_py_17.mp3",
-        "payload": {
-          "kind": "multiple_choice",
-          "prompt": "“秉性”的“秉”读作？",
-          "options": [
-            "bǐng",
-            "bǐn",
-            "bìng",
-            "píng"
-          ],
-          "correct_index": 0
-        },
-        "explanation": "“秉性”读 bǐng xìng：“秉”读 bǐng，第三声，后鼻音，指本性、性格。记窍门：秉性就是天生的性格。",
-        "mistake_hint": "容易读成 bìn 或 bìng，秉是后鼻音 bǐng。",
-        "audio_only": false,
-        "hint_after_answer": true,
-        "play_after_answer": true,
-        "prompt_audio_key": "audio/prompt/g5s2_py_17.mp3"
-      },
-      {
-        "id": "g5s2_py_18",
-        "node_id": "g5_s2_pinyin_02",
-        "speak_text": "咆哮",
-        "speak_lang": "zh-CN",
-        "phonetic": "提示：这个词形容猛兽怒吼或水流轰鸣",
-        "audio_key": "audio/g5s2_py_18.mp3",
-        "payload": {
-          "kind": "multiple_choice",
-          "prompt": "“咆哮”的“咆”读作？",
-          "options": [
-            "pǎo",
-            "pào",
-            "páo",
-            "bāo"
-          ],
-          "correct_index": 2
-        },
-        "explanation": "“咆哮”读 páo xiào：“咆”读 páo，第二声，形容猛兽怒吼或水流轰鸣。记窍门：咆哮的咆和“袍”同音。",
-        "mistake_hint": "容易读成 pào 或 bāo，咆读二声 páo。",
-        "audio_only": false,
-        "hint_after_answer": true,
-        "play_after_answer": true,
-        "prompt_audio_key": "audio/prompt/g5s2_py_18.mp3"
-      },
-      {
-        "id": "g5s2_py_19",
-        "node_id": "g5_s2_pinyin_02",
-        "speak_text": "涟漪",
-        "speak_lang": "zh-CN",
-        "phonetic": "听力提示：涟漪 lián yī",
-        "audio_key": "audio/g5s2_py_19.mp3",
-        "payload": {
-          "kind": "listening_choice",
-          "prompt": "听一听，选出正确的答案。",
-          "hint_emoji": "🎧",
-          "options": [
-            "lián yī",
-            "lián yì",
-            "liáng yī",
-            "lián yí"
-          ],
-          "correct_index": 0
-        },
-        "explanation": "听到的是 lián yī（涟漪）：“漪”读一声 yī，表示水面细小的波纹。记窍门：涟漪读 lián yī，都是平声。",
-        "mistake_hint": "容易听成 lián yí 或 lián yì，漪读一声 yī。",
+        "phonetic": "t +  + ing → tīng（第1声）",
         "audio_only": true,
         "hint_after_answer": true,
-        "play_after_answer": true
+        "play_after_answer": true,
+        "payload": {
+          "kind": "pinyin_build",
+          "prompt": "听一听，拼出你听到的音节。",
+          "target_syllable": "tīng",
+          "initials": [
+            "t",
+            "d",
+            "l",
+            "n"
+          ],
+          "finals": [
+            "ing",
+            "in",
+            "eng",
+            "an"
+          ],
+          "tones": [
+            1,
+            2,
+            3,
+            4
+          ],
+          "answer_initial": "t",
+          "answer_final": "ing",
+          "answer_tone": 1
+        },
+        "explanation": "听写音节“听”读 tīng：声母是 t，韵母是 ing，声调是第1声。 记住声母、韵母和声调，自己拼一拼、读一读，就能记得更牢。",
+        "mistake_hint": "听清声母、韵母和声调三部分，再分别点出来。",
+        "skill": [
+          "pinyin:initial:t",
+          "pinyin:final:ing",
+          "pinyin:tone:1",
+          "pinyin:build"
+        ],
+        "audio_key": "audio/g5_s2_pinyin_02_q01.mp3"
       },
       {
-        "id": "g5s2_py_20",
+        "id": "g5_s2_pinyin_02_q02",
         "node_id": "g5_s2_pinyin_02",
-        "speak_text": "徘徊",
+        "speak_text": "船",
         "speak_lang": "zh-CN",
-        "phonetic": "跟读提示：徘徊 pái huái",
-        "audio_key": "audio/g5s2_py_20.mp3",
-        "payload": {
-          "kind": "read_aloud",
-          "prompt": "跟读这个词语：徘徊（pái huái）。",
-          "target_text": "徘徊",
-          "min_score": 60
-        },
-        "explanation": "跟读“徘徊”读 pái huái：“徘”读二声，“徊”读二声，表示来回走动。记窍门：徘徊的徊和“怀”同音。",
-        "mistake_hint": "别把“徊”读成 huí，徘徊读 pái huái。",
-        "audio_only": false,
+        "phonetic": "ch + u + an → chuán（第2声）",
+        "audio_only": true,
         "hint_after_answer": true,
         "play_after_answer": true,
-        "prompt_audio_key": "audio/prompt/g5s2_py_20.mp3"
+        "payload": {
+          "kind": "pinyin_build",
+          "prompt": "听一听，拼出你听到的音节。",
+          "target_syllable": "chuán",
+          "initials": [
+            "ch",
+            "c",
+            "zh",
+            "sh"
+          ],
+          "finals": [
+            "an",
+            "ang",
+            "en",
+            "in"
+          ],
+          "tones": [
+            1,
+            2,
+            3,
+            4
+          ],
+          "answer_initial": "ch",
+          "answer_final": "an",
+          "answer_tone": 2,
+          "medial": [
+            "i",
+            "u",
+            "ü"
+          ],
+          "answer_medial": "u"
+        },
+        "explanation": "听写音节“船”读 chuán：声母是 ch，介母是 u，韵母是 an，声调是第2声。",
+        "mistake_hint": "听清声母、韵母和声调三部分，再分别点出来。",
+        "skill": [
+          "pinyin:initial:ch",
+          "pinyin:final:an",
+          "pinyin:tone:2",
+          "pinyin:build"
+        ],
+        "audio_key": "audio/g5_s2_pinyin_02_q02.mp3"
+      },
+      {
+        "id": "g5_s2_pinyin_02_q03",
+        "node_id": "g5_s2_pinyin_02",
+        "speak_text": "绿",
+        "speak_lang": "zh-CN",
+        "phonetic": "l +  + ü → lǜ（第4声）",
+        "audio_only": true,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "payload": {
+          "kind": "pinyin_build",
+          "prompt": "听一听，拼出你听到的音节。",
+          "target_syllable": "lǜ",
+          "initials": [
+            "n",
+            "l",
+            "m",
+            "r"
+          ],
+          "finals": [
+            "ü",
+            "u",
+            "i",
+            "o"
+          ],
+          "tones": [
+            1,
+            2,
+            3,
+            4
+          ],
+          "answer_initial": "l",
+          "answer_final": "ü",
+          "answer_tone": 4
+        },
+        "explanation": "听写音节“绿”读 lǜ：声母是 l，韵母是 ü，声调是第4声。 记住声母、韵母和声调，自己拼一拼、读一读，就能记得更牢。",
+        "mistake_hint": "听清声母、韵母和声调三部分，再分别点出来。",
+        "skill": [
+          "pinyin:initial:l",
+          "pinyin:final:ü",
+          "pinyin:tone:4",
+          "pinyin:build"
+        ],
+        "audio_key": "audio/g5_s2_pinyin_02_q03.mp3"
+      },
+      {
+        "id": "g5_s2_pinyin_02_q04",
+        "node_id": "g5_s2_pinyin_02",
+        "speak_text": "小",
+        "speak_lang": "zh-CN",
+        "phonetic": "x + i + ao → xiǎo（第3声）",
+        "audio_only": true,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "payload": {
+          "kind": "pinyin_build",
+          "prompt": "听一听，拼出你听到的音节。",
+          "target_syllable": "xiǎo",
+          "initials": [
+            "j",
+            "q",
+            "x",
+            "s"
+          ],
+          "finals": [
+            "ao",
+            "ai",
+            "an",
+            "ou"
+          ],
+          "tones": [
+            1,
+            2,
+            3,
+            4
+          ],
+          "answer_initial": "x",
+          "answer_final": "ao",
+          "answer_tone": 3,
+          "medial": [
+            "i",
+            "u",
+            "ü"
+          ],
+          "answer_medial": "i"
+        },
+        "explanation": "听写音节“小”读 xiǎo：声母是 x，介母是 i，韵母是 ao，声调是第3声。",
+        "mistake_hint": "听清声母、韵母和声调三部分，再分别点出来。",
+        "skill": [
+          "pinyin:initial:x",
+          "pinyin:final:ao",
+          "pinyin:tone:3",
+          "pinyin:build"
+        ],
+        "audio_key": "audio/g5_s2_pinyin_02_q04.mp3"
+      },
+      {
+        "id": "g5_s2_pinyin_02_q05",
+        "node_id": "g5_s2_pinyin_02",
+        "speak_text": "抓",
+        "speak_lang": "zh-CN",
+        "phonetic": "zh + u + a → zhuā（第1声）",
+        "audio_only": true,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "payload": {
+          "kind": "pinyin_build",
+          "prompt": "听一听，拼出你听到的音节。",
+          "target_syllable": "zhuā",
+          "initials": [
+            "zh",
+            "z",
+            "ch",
+            "sh"
+          ],
+          "finals": [
+            "a",
+            "o",
+            "e",
+            "ai"
+          ],
+          "tones": [
+            1,
+            2,
+            3,
+            4
+          ],
+          "answer_initial": "zh",
+          "answer_final": "a",
+          "answer_tone": 1,
+          "medial": [
+            "i",
+            "u",
+            "ü"
+          ],
+          "answer_medial": "u"
+        },
+        "explanation": "听写音节“抓”读 zhuā：声母是 zh，介母是 u，韵母是 a，声调是第1声。",
+        "mistake_hint": "听清声母、韵母和声调三部分，再分别点出来。",
+        "skill": [
+          "pinyin:initial:zh",
+          "pinyin:final:a",
+          "pinyin:tone:1",
+          "pinyin:build"
+        ],
+        "audio_key": "audio/g5_s2_pinyin_02_q05.mp3"
+      },
+      {
+        "id": "g5_s2_pinyin_02_q06",
+        "node_id": "g5_s2_pinyin_02",
+        "speak_text": "牛",
+        "speak_lang": "zh-CN",
+        "phonetic": "n +  + iu → niú（第2声）",
+        "audio_only": true,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "payload": {
+          "kind": "pinyin_build",
+          "prompt": "听一听，拼出你听到的音节。",
+          "target_syllable": "niú",
+          "initials": [
+            "n",
+            "l",
+            "m",
+            "d"
+          ],
+          "finals": [
+            "iu",
+            "ui",
+            "ou",
+            "ie"
+          ],
+          "tones": [
+            1,
+            2,
+            3,
+            4
+          ],
+          "answer_initial": "n",
+          "answer_final": "iu",
+          "answer_tone": 2
+        },
+        "explanation": "听写音节“牛”读 niú：声母是 n，韵母是 iu，声调是第2声。 记住声母、韵母和声调，自己拼一拼、读一读，就能记得更牢。",
+        "mistake_hint": "听清声母、韵母和声调三部分，再分别点出来。",
+        "skill": [
+          "pinyin:initial:n",
+          "pinyin:final:iu",
+          "pinyin:tone:2",
+          "pinyin:build"
+        ],
+        "audio_key": "audio/g5_s2_pinyin_02_q06.mp3"
+      },
+      {
+        "id": "g5_s2_pinyin_02_q07",
+        "node_id": "g5_s2_pinyin_02",
+        "speak_text": "狗",
+        "speak_lang": "zh-CN",
+        "phonetic": "g +  + ou → gǒu（第3声）",
+        "audio_only": true,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "payload": {
+          "kind": "pinyin_build",
+          "prompt": "听一听，拼出你听到的音节。",
+          "target_syllable": "gǒu",
+          "initials": [
+            "g",
+            "k",
+            "h",
+            "d"
+          ],
+          "finals": [
+            "ou",
+            "ao",
+            "iu",
+            "uo"
+          ],
+          "tones": [
+            1,
+            2,
+            3,
+            4
+          ],
+          "answer_initial": "g",
+          "answer_final": "ou",
+          "answer_tone": 3
+        },
+        "explanation": "听写音节“狗”读 gǒu：声母是 g，韵母是 ou，声调是第3声。 记住声母、韵母和声调，自己拼一拼、读一读，就能记得更牢。",
+        "mistake_hint": "听清声母、韵母和声调三部分，再分别点出来。",
+        "skill": [
+          "pinyin:initial:g",
+          "pinyin:final:ou",
+          "pinyin:tone:3",
+          "pinyin:build"
+        ],
+        "audio_key": "audio/g5_s2_pinyin_02_q07.mp3"
+      },
+      {
+        "id": "g5_s2_pinyin_02_q08",
+        "node_id": "g5_s2_pinyin_02",
+        "speak_text": "菜",
+        "speak_lang": "zh-CN",
+        "phonetic": "c +  + ai → cài（第4声）",
+        "audio_only": true,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "payload": {
+          "kind": "pinyin_build",
+          "prompt": "听一听，拼出你听到的音节。",
+          "target_syllable": "cài",
+          "initials": [
+            "c",
+            "ch",
+            "z",
+            "s"
+          ],
+          "finals": [
+            "ai",
+            "ei",
+            "an",
+            "ui"
+          ],
+          "tones": [
+            1,
+            2,
+            3,
+            4
+          ],
+          "answer_initial": "c",
+          "answer_final": "ai",
+          "answer_tone": 4
+        },
+        "explanation": "听写音节“菜”读 cài：声母是 c，韵母是 ai，声调是第4声。 记住声母、韵母和声调，自己拼一拼、读一读，就能记得更牢。",
+        "mistake_hint": "听清声母、韵母和声调三部分，再分别点出来。",
+        "skill": [
+          "pinyin:initial:c",
+          "pinyin:final:ai",
+          "pinyin:tone:4",
+          "pinyin:build"
+        ],
+        "audio_key": "audio/g5_s2_pinyin_02_q08.mp3"
+      },
+      {
+        "id": "g5_s2_pinyin_02_q09",
+        "node_id": "g5_s2_pinyin_02",
+        "speak_text": "看",
+        "speak_lang": "zh-CN",
+        "phonetic": "k +  + an → kàn（第4声）",
+        "audio_only": true,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "payload": {
+          "kind": "pinyin_build",
+          "prompt": "听一听，拼出你听到的音节。",
+          "target_syllable": "kàn",
+          "initials": [
+            "k",
+            "g",
+            "h",
+            "q"
+          ],
+          "finals": [
+            "an",
+            "ang",
+            "en",
+            "in"
+          ],
+          "tones": [
+            1,
+            2,
+            3,
+            4
+          ],
+          "answer_initial": "k",
+          "answer_final": "an",
+          "answer_tone": 4
+        },
+        "explanation": "听写音节“看”读 kàn：声母是 k，韵母是 an，声调是第4声。 记住声母、韵母和声调，自己拼一拼、读一读，就能记得更牢。",
+        "mistake_hint": "听清声母、韵母和声调三部分，再分别点出来。",
+        "skill": [
+          "pinyin:initial:k",
+          "pinyin:final:an",
+          "pinyin:tone:4",
+          "pinyin:build"
+        ],
+        "audio_key": "audio/g5_s2_pinyin_02_q09.mp3"
+      },
+      {
+        "id": "g5_s2_pinyin_02_q10",
+        "node_id": "g5_s2_pinyin_02",
+        "speak_text": "生",
+        "speak_lang": "zh-CN",
+        "phonetic": "sh +  + eng → shēng（第1声）",
+        "audio_only": true,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "payload": {
+          "kind": "pinyin_build",
+          "prompt": "听一听，拼出你听到的音节。",
+          "target_syllable": "shēng",
+          "initials": [
+            "sh",
+            "s",
+            "zh",
+            "ch"
+          ],
+          "finals": [
+            "eng",
+            "en",
+            "ing",
+            "ong"
+          ],
+          "tones": [
+            1,
+            2,
+            3,
+            4
+          ],
+          "answer_initial": "sh",
+          "answer_final": "eng",
+          "answer_tone": 1
+        },
+        "explanation": "听写音节“生”读 shēng：声母是 sh，韵母是 eng，声调是第1声。 记住声母、韵母和声调，自己拼一拼、读一读，就能记得更牢。",
+        "mistake_hint": "听清声母、韵母和声调三部分，再分别点出来。",
+        "skill": [
+          "pinyin:initial:sh",
+          "pinyin:final:eng",
+          "pinyin:tone:1",
+          "pinyin:build"
+        ],
+        "audio_key": "audio/g5_s2_pinyin_02_q10.mp3"
       }
     ]
   },
