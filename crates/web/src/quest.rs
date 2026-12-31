@@ -201,10 +201,20 @@ pub fn build_boss_lesson(
     subject: Subject,
     segment: usize,
     lessons: &[Lesson],
-    mut rng: impl FnMut(usize) -> usize,
+    rng: impl FnMut(usize) -> usize,
 ) -> Option<Lesson> {
     let (start, end) = segment_range_total(segment, lessons.len());
     let seg = lessons.get(start..end)?;
+    build_boss_lesson_from_segment(subject, segment, seg, rng)
+}
+
+/// 由本段关卡切片生成 Boss 综合挑战（地图节点用渲染时的快照抽题，避免异步字表导致列表变化）。
+pub fn build_boss_lesson_from_segment(
+    subject: Subject,
+    segment: usize,
+    seg: &[Lesson],
+    mut rng: impl FnMut(usize) -> usize,
+) -> Option<Lesson> {
     if seg.is_empty() {
         return None;
     }
@@ -255,15 +265,15 @@ pub fn build_boss_lesson(
     }
 
     let first = &seg[0];
-    let last_in_segment = end;
-    let subtitle = if end - start >= NODES_PER_SEGMENT {
+    let segment_len = seg.len();
+    let subtitle = if segment_len >= NODES_PER_SEGMENT {
         format!(
             "从本段 8 关各抽 1–2 题，共 {BOSS_QUESTIONS} 题，正确率 ≥{PASS_ACCURACY}% 击败 Boss"
         )
     } else {
         format!(
             "从本段 {} 关抽题，共 {BOSS_QUESTIONS} 题，正确率 ≥{PASS_ACCURACY}% 击败 Boss",
-            last_in_segment - start
+            segment_len
         )
     };
     Some(Lesson {
@@ -645,6 +655,56 @@ mod tests {
         assert!(world[0].id.starts_with("hanzi_s1_u1_"));
         assert!(world[9].id.starts_with("hanzi_s1_u1_"));
         assert!(!world[10].id.starts_with("hanzi_s1_u1_"));
+    }
+
+    #[test]
+    fn hanzi_unit_nodes_unlock_in_order_and_boss_covers_them() {
+        let sample = sample_lessons();
+        let base = sample
+            .iter()
+            .find(|lesson| lesson.subject == Subject::Chinese)
+            .unwrap()
+            .clone();
+        let hanzi: Vec<Lesson> = (0..10)
+            .map(|i| {
+                let mut lesson = base.clone();
+                lesson.id = format!("hanzi_s1_u1_l{}", i + 1);
+                for (qi, q) in lesson.questions.iter_mut().enumerate() {
+                    q.id = format!("{}_q{:02}", lesson.id, qi + 1);
+                    q.node_id = lesson.id.clone();
+                }
+                lesson
+            })
+            .collect();
+        let world = world_lessons_with(
+            &synthetic_world(Subject::Chinese, 24),
+            Subject::Chinese,
+            &hanzi,
+        );
+        assert_eq!(world.len(), 34);
+        assert_eq!(world[0].id, "hanzi_s1_u1_l1");
+        assert_eq!(world[9].id, "hanzi_s1_u1_l10");
+
+        let mut progress = WorldProgress::default();
+        assert!(progress.is_unlocked(Subject::Chinese, &world, 0));
+        assert!(!progress.is_unlocked(Subject::Chinese, &world, 1));
+        for i in 0..7 {
+            let node_id = world_node_id(Subject::Chinese, &world, i).unwrap();
+            assert!(node_id.starts_with("hanzi_s1_u1_"));
+            assert!(progress.record_result(&node_id, 85));
+            assert!(progress.is_unlocked(Subject::Chinese, &world, i + 1));
+        }
+        let boss_node = world_node_id(Subject::Chinese, &world, 7).unwrap();
+        assert_eq!(boss_node, boss_id(Subject::Chinese, 0));
+
+        let (start, end) = segment_range_total(0, world.len());
+        let seg = world[start..end].to_vec();
+        let boss = build_boss_lesson_from_segment(Subject::Chinese, 0, &seg, |n| n % 7).unwrap();
+        assert_eq!(boss.questions.len(), BOSS_QUESTIONS);
+
+        assert!(progress.record_result(&boss_node, 80));
+        assert!(progress.is_unlocked(Subject::Chinese, &world, 8));
+        assert_eq!(progress.revealed_segments(Subject::Chinese, &world), 2);
     }
 
     #[test]
