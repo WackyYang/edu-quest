@@ -227,6 +227,15 @@ fn option_indexes(seed: usize) -> usize {
     seed % 4
 }
 
+fn shares_reading(a: &HanziEntry, b: &HanziEntry) -> bool {
+    let mut readings: Vec<&str> = Vec::new();
+    readings.push(a.py.as_str());
+    readings.extend(a.py_all.iter().map(|s| s.as_str()));
+    readings.iter().any(|r| {
+        !r.is_empty() && (b.py == *r || b.py_all.iter().any(|p| p == r))
+    })
+}
+
 fn pick_distractors(entry: &HanziEntry, pool: &[HanziEntry], seed: usize) -> Vec<String> {
     let initial = entry.py.chars().next();
     let mut others: Vec<(u8, usize, &HanziEntry)> = pool
@@ -240,7 +249,14 @@ fn pick_distractors(entry: &HanziEntry, pool: &[HanziEntry], seed: usize) -> Vec
         })
         .collect();
     others.sort_by_key(|(same, spread, _)| (*same, *spread));
-    others
+    // 同音字不能作干扰项，否则「听音选字 / 看拼音选字」会有两个正确答案。
+    let distinct: Vec<(u8, usize, &HanziEntry)> = others
+        .iter()
+        .filter(|(_, _, e)| !shares_reading(entry, e))
+        .cloned()
+        .collect();
+    let chosen = if distinct.len() >= 3 { distinct } else { others };
+    chosen
         .into_iter()
         .take(3)
         .map(|(_, _, e)| e.c.clone())
@@ -551,5 +567,45 @@ mod tests {
         }
         assert_eq!(chars.len(), 1600);
         assert_eq!(write_chars.len(), 800);
+    }
+
+    #[test]
+    fn generated_options_never_share_target_reading() {
+        let entries = stage1();
+        let lessons = build_stage1_lessons(&entries);
+        let mut checked = 0;
+        for lesson in &lessons {
+            for q in &lesson.questions {
+                if let QuestionPayload::MultipleChoice {
+                    options,
+                    correct_index,
+                    ..
+                }
+                | QuestionPayload::ListeningChoice {
+                    options,
+                    correct_index,
+                    ..
+                } = &q.payload
+                {
+                    let answer = &options[*correct_index];
+                    let answer_entry = entries.iter().find(|e| &e.c == answer).unwrap();
+                    for (i, option) in options.iter().enumerate() {
+                        if i == *correct_index {
+                            continue;
+                        }
+                        let entry = entries.iter().find(|e| &e.c == option).unwrap();
+                        assert!(
+                            !shares_reading(answer_entry, entry),
+                            "题目 {} 的选项 {} 与答案 {} 同音",
+                            q.id,
+                            option,
+                            answer
+                        );
+                    }
+                    checked += 1;
+                }
+            }
+        }
+        assert!(checked > 0);
     }
 }
