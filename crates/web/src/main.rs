@@ -1165,6 +1165,9 @@ fn App() -> Element {
                         let pct = sess.progress_percent().max(8);
                         let fb = feedback.read().clone();
                         let combo_now = *combo.read();
+                        let trace_target = tracing::target_char(q_subject, &q);
+                        let trace_enabled = q.hanzi.is_some();
+                        let trace_char_for_cb = trace_target.clone().unwrap_or_default();
 
                         // 判断是否可以提交
                         let can_check = match &q.payload {
@@ -1547,27 +1550,23 @@ fn App() -> Element {
                                 }
 
                                 // 语文/拼音题目：汉字描红与笔顺练习
-                                if let Some(ch) = tracing::target_char(q_subject, &q) {
-                                    {
-                                        let trace_enabled = q.hanzi.is_some();
-                                        let trace_ch = ch.clone();
-                                        tracing::TracingPanel {
-                                            key: "{q.id}",
-                                            character: ch,
-                                            dom_key: format!("q_{}", q.id),
-                                            on_score: move |score: u32| {
-                                                if trace_enabled && score >= hanzi::TRACE_PASS_SCORE {
-                                                    let day = current_day(&today);
-                                                    let entries = hanzi_stage1.read().clone();
-                                                    let (sr, sw) = entries
-                                                        .iter()
-                                                        .find(|e| e.c == trace_ch)
-                                                        .map(|e| (e.stage_r, e.stage_w))
-                                                        .unwrap_or((1, 1));
-                                                    let mut hstore = hanzi_store.write();
-                                                    hstore.record_trace(&trace_ch, sr, sw, score, &day);
-                                                    hstore.save();
-                                                }
+                                if let Some(ch) = trace_target.clone() {
+                                    tracing::TracingPanel {
+                                        key: "{q.id}",
+                                        character: ch,
+                                        dom_key: format!("q_{}", q.id),
+                                        on_score: move |score: u32| {
+                                            if trace_enabled && score >= hanzi::TRACE_PASS_SCORE {
+                                                let day = current_day(&today);
+                                                let entries = hanzi_stage1.read().clone();
+                                                let (sr, sw) = entries
+                                                    .iter()
+                                                    .find(|e| e.c == trace_char_for_cb)
+                                                    .map(|e| (e.stage_r, e.stage_w))
+                                                    .unwrap_or((1, 1));
+                                                let mut hstore = hanzi_store.write();
+                                                hstore.record_trace(&trace_char_for_cb, sr, sw, score, &day);
+                                                hstore.save();
                                             }
                                         }
                                     }
