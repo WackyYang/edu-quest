@@ -767,7 +767,7 @@ fn App() -> Element {
                                     "rounded-3xl bg-gradient-to-r {} p-6 text-white shadow-sm",
                                     meta.card_class
                                 );
-                                return rsx! {
+                                rsx! {
                                     div { class: "space-y-5",
                                         div { class: "flex items-center justify-between gap-2 flex-wrap",
                                             button {
@@ -878,8 +878,8 @@ fn App() -> Element {
                                             }
                                         }
                                     }
-                                };
-                            }
+                                }
+                            } else {
                             let meta = quest::world_meta(subject);
                             let prog = quest_store.read().world(subject);
                             let lessons = quest::world_lessons(&all_courses, subject);
@@ -1048,6 +1048,7 @@ fn App() -> Element {
                                         }
                                     }
                                 }
+                            }
                             }
                         } else {
                             rsx! {

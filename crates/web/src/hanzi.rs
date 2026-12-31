@@ -9,8 +9,6 @@ use serde::{Deserialize, Serialize};
 pub const HANZI_KEY: &str = "starsprout_hanzi_v1";
 /// 描红得分达到此分数记为「会写」。
 pub const TRACE_PASS_SCORE: u32 = 80;
-/// 每个学段的累计目标：（认识，会写）。
-pub const STAGE_TOTALS: [(u32, u32); 3] = [(1600, 800), (2500, 1600), (3000, 2500)];
 /// 第一学段第 1 单元：10 关 × 10 字 = 100 字。
 pub const UNIT1_LEVEL_COUNT: usize = 10;
 pub const UNIT1_CHARS: usize = 100;
