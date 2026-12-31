@@ -4,254 +4,305 @@
     "subject": "pinyin",
     "grade": 5,
     "semester": 1,
-    "title": "多音字辨析（上册）",
-    "subtitle": "五年级上册常见多音字：喷、冠、削、强、参等",
+    "title": "注音小故事 · 自己读短文",
+    "subtitle": "读两篇全注音短文，读懂再答题",
     "xp": 25,
     "questions": [
       {
-        "id": "g5s1_py_01",
+        "id": "g5s1_read_01",
         "node_id": "g5_s1_pinyin_01",
-        "speak_text": "喷香",
+        "speak_text": "小鸟在天上飞。白云像小船。风来了云走了。小鸟也回家了。小猫爱吃小鱼。它在河边坐。小鱼游走了。小猫只好回家。",
         "speak_lang": "zh-CN",
-        "phonetic": "提示：这里形容香气很浓",
-        "audio_key": "audio/g5s1_py_01.mp3",
+        "phonetic": "先读两篇注音短文，再回答问题",
+        "audio_key": "audio/g5s1_read_01.mp3",
         "payload": {
-          "kind": "multiple_choice",
-          "prompt": "“喷香”的“喷”读作？",
-          "options": [
-            "pèn",
-            "pèng",
-            "pēn",
-            "fèn"
+          "kind": "pinyin_reading",
+          "prompt": "读一读两篇注音小故事，再回答下面的问题。",
+          "passages": [
+            {
+              "title": "小鸟",
+              "audio_key": "audio/read_p1.mp3",
+              "lines": [
+                {
+                  "hanzi": "小鸟在天上飞。",
+                  "pinyin": "xiǎo niǎo zài tiān shàng fēi",
+                  "audio_key": "audio/read_p1_1.mp3"
+                },
+                {
+                  "hanzi": "白云像小船。",
+                  "pinyin": "bái yún xiàng xiǎo chuán",
+                  "audio_key": "audio/read_p1_2.mp3"
+                },
+                {
+                  "hanzi": "风来了云走了。",
+                  "pinyin": "fēng lái le yún zǒu le",
+                  "audio_key": "audio/read_p1_3.mp3"
+                },
+                {
+                  "hanzi": "小鸟也回家了。",
+                  "pinyin": "xiǎo niǎo yě huí jiā le",
+                  "audio_key": "audio/read_p1_4.mp3"
+                }
+              ]
+            },
+            {
+              "title": "小猫",
+              "audio_key": "audio/read_p2.mp3",
+              "lines": [
+                {
+                  "hanzi": "小猫爱吃小鱼。",
+                  "pinyin": "xiǎo māo ài chī xiǎo yú",
+                  "audio_key": "audio/read_p2_1.mp3"
+                },
+                {
+                  "hanzi": "它在河边坐。",
+                  "pinyin": "tā zài hé biān zuò",
+                  "audio_key": "audio/read_p2_2.mp3"
+                },
+                {
+                  "hanzi": "小鱼游走了。",
+                  "pinyin": "xiǎo yú yóu zǒu le",
+                  "audio_key": "audio/read_p2_3.mp3"
+                },
+                {
+                  "hanzi": "小猫只好回家。",
+                  "pinyin": "xiǎo māo zhǐ hǎo huí jiā",
+                  "audio_key": "audio/read_p2_4.mp3"
+                }
+              ]
+            }
           ],
-          "correct_index": 0
+          "question": {
+            "prompt": "《小鸟》里，白云像什么？",
+            "options": [
+              "小船",
+              "小鱼",
+              "小猫",
+              "小鸟"
+            ],
+            "correct_index": 0
+          }
         },
-        "explanation": "“喷香”的“喷”读 pèn，表示香气很浓；“喷水”的“喷”读 pēn。记窍门：香气喷香读 pèn，喷水读 pēn。",
-        "mistake_hint": "容易把“喷香”读成 pēn xiāng，喷香读四声 pèn。",
-        "audio_only": false,
-        "hint_after_answer": true,
-        "play_after_answer": true,
-        "prompt_audio_key": "audio/prompt/g5s1_py_01.mp3"
-      },
-      {
-        "id": "g5s1_py_02",
-        "node_id": "g5_s1_pinyin_01",
-        "speak_text": "冠军",
-        "speak_lang": "zh-CN",
-        "phonetic": "提示：这里表示比赛的第一名",
-        "audio_key": "audio/g5s1_py_02.mp3",
-        "payload": {
-          "kind": "multiple_choice",
-          "prompt": "“冠军”的“冠”读作？",
-          "options": [
-            "guàn",
-            "kuān",
-            "guǎn",
-            "guān"
-          ],
-          "correct_index": 0
-        },
-        "explanation": "“冠军”的“冠”读 guàn，表示比赛第一名；“衣冠、树冠”的“冠”读 guān。记窍门：冠军读 guàn，帽子读 guān。",
-        "mistake_hint": "容易把“冠军”读成 guān jūn，冠军的冠读四声 guàn。",
-        "audio_only": false,
-        "hint_after_answer": true,
-        "play_after_answer": true,
-        "prompt_audio_key": "audio/prompt/g5s1_py_02.mp3"
-      },
-      {
-        "id": "g5s1_py_03",
-        "node_id": "g5_s1_pinyin_01",
-        "speak_text": "削弱",
-        "speak_lang": "zh-CN",
-        "phonetic": "提示：这里表示力量减弱，是书面语读音",
-        "audio_key": "audio/g5s1_py_03.mp3",
-        "payload": {
-          "kind": "multiple_choice",
-          "prompt": "“削弱”的“削”读作？",
-          "options": [
-            "xiāo",
-            "xuē",
-            "xuě",
-            "xuè"
-          ],
-          "correct_index": 1
-        },
-        "explanation": "“削弱”的“削”读 xuē，是书面语；“削铅笔”的“削”读 xiāo，是口语。记窍门：书面读 xuē，口语读 xiāo。",
-        "mistake_hint": "容易把“削弱”读成 xiāo ruò，削弱的削读 xuē。",
-        "audio_only": false,
-        "hint_after_answer": true,
-        "play_after_answer": true,
-        "prompt_audio_key": "audio/prompt/g5s1_py_03.mp3"
-      },
-      {
-        "id": "g5s1_py_04",
-        "node_id": "g5_s1_pinyin_01",
-        "speak_text": "勉强",
-        "speak_lang": "zh-CN",
-        "phonetic": "提示：这个词表示不是心甘情愿的",
-        "audio_key": "audio/g5s1_py_04.mp3",
-        "payload": {
-          "kind": "multiple_choice",
-          "prompt": "“勉强”的“强”读作？",
-          "options": [
-            "qiǎng",
-            "qiáng",
-            "jiàng",
-            "qiāng"
-          ],
-          "correct_index": 0
-        },
-        "explanation": "“勉强”的“强”读 qiǎng，表示不是心甘情愿的；“坚强”的“强”读 qiáng。记窍门：勉强读 qiǎng，坚强读 qiáng。",
-        "mistake_hint": "容易把“勉强”读成 miǎn qiáng，勉强读三声 qiǎng。",
-        "audio_only": false,
-        "hint_after_answer": true,
-        "play_after_answer": true,
-        "prompt_audio_key": "audio/prompt/g5s1_py_04.mp3"
-      },
-      {
-        "id": "g5s1_py_05",
-        "node_id": "g5_s1_pinyin_01",
-        "speak_text": "召集",
-        "speak_lang": "zh-CN",
-        "phonetic": "提示：这个字表示招呼、叫来",
-        "audio_key": "audio/g5s1_py_05.mp3",
-        "payload": {
-          "kind": "multiple_choice",
-          "prompt": "“召集”的“召”读作？",
-          "options": [
-            "zháo",
-            "zhào",
-            "shào",
-            "zhāo"
-          ],
-          "correct_index": 1
-        },
-        "explanation": "“召集”的“召”读 zhào，第四声，表示叫来、招呼；“召唤”也读 zhào。记窍门：召集、召开都读 zhào。",
-        "mistake_hint": "容易读成 zhāo 或 shào，召读 zhào。",
-        "audio_only": false,
-        "hint_after_answer": true,
-        "play_after_answer": true,
-        "prompt_audio_key": "audio/prompt/g5s1_py_05.mp3"
-      },
-      {
-        "id": "g5s1_py_06",
-        "node_id": "g5_s1_pinyin_01",
-        "speak_text": "参差不齐",
-        "speak_lang": "zh-CN",
-        "phonetic": "提示：这个词形容长短、高低不一样",
-        "audio_key": "audio/g5s1_py_06.mp3",
-        "payload": {
-          "kind": "multiple_choice",
-          "prompt": "“参差不齐”的“参差”读作？",
-          "options": [
-            "cēn cī",
-            "cēn chā",
-            "cān chā",
-            "cān cī"
-          ],
-          "correct_index": 0
-        },
-        "explanation": "“参差不齐”读 cēn cī bù qí：“参”不读 cān，“差”不读 chā，两个字都是第一声。记窍门：参差读 cēn cī，表示长短高低不一样。",
-        "mistake_hint": "容易把“参差”读成 cān chā，它应读 cēn cī。",
-        "audio_only": false,
-        "hint_after_answer": true,
-        "play_after_answer": true,
-        "prompt_audio_key": "audio/prompt/g5s1_py_06.mp3"
-      },
-      {
-        "id": "g5s1_py_07",
-        "node_id": "g5_s1_pinyin_01",
-        "speak_text": "划归",
-        "speak_lang": "zh-CN",
-        "phonetic": "提示：这里表示分出来、归入",
-        "audio_key": "audio/g5s1_py_07.mp3",
-        "payload": {
-          "kind": "multiple_choice",
-          "prompt": "“划归”的“划”读作？",
-          "options": [
-            "huà",
-            "huǎ",
-            "huá",
-            "huā"
-          ],
-          "correct_index": 0
-        },
-        "explanation": "“划归”的“划”读 huà，表示分出来、归入；“划船”的“划”读 huá。记窍门：划分读 huà，划船读 huá。",
-        "mistake_hint": "容易把“划归”读成 huá guī，划归读四声 huà。",
-        "audio_only": false,
-        "hint_after_answer": true,
-        "play_after_answer": true,
-        "prompt_audio_key": "audio/prompt/g5s1_py_07.mp3"
-      },
-      {
-        "id": "g5s1_py_08",
-        "node_id": "g5_s1_pinyin_01",
-        "speak_text": "泊船",
-        "speak_lang": "zh-CN",
-        "phonetic": "提示：这里表示船停靠在岸边",
-        "audio_key": "audio/g5s1_py_08.mp3",
-        "payload": {
-          "kind": "multiple_choice",
-          "prompt": "“泊船”的“泊”读作？",
-          "options": [
-            "bó",
-            "pō",
-            "pò",
-            "bò"
-          ],
-          "correct_index": 0
-        },
-        "explanation": "“泊船”的“泊”读 bó，表示船停靠在岸边；“湖泊”的“泊”读 pō。记窍门：停泊读 bó，湖泊读 pō。",
-        "mistake_hint": "容易把“泊船”读成 pō，停泊读 bó。",
-        "audio_only": false,
-        "hint_after_answer": true,
-        "play_after_answer": true,
-        "prompt_audio_key": "audio/prompt/g5s1_py_08.mp3"
-      },
-      {
-        "id": "g5s1_py_09",
-        "node_id": "g5_s1_pinyin_01",
-        "speak_text": "喷香",
-        "speak_lang": "zh-CN",
-        "phonetic": "听力提示：喷香 pèn xiāng",
-        "audio_key": "audio/g5s1_py_09.mp3",
-        "payload": {
-          "kind": "listening_choice",
-          "prompt": "听一听，选出正确的答案。",
-          "hint_emoji": "🎧",
-          "options": [
-            "pèn xiāng",
-            "pēn xiāng",
-            "bèn xiāng",
-            "pèng xiāng"
-          ],
-          "correct_index": 0
-        },
-        "explanation": "听到的是 pèn xiāng（喷香）：“喷”读 pèn，四声，表示香气很浓。记窍门：喷香的喷读 pèn，喷水才读 pēn。",
-        "mistake_hint": "容易听成 pēn xiāng，喷香读 pèn xiāng。",
+        "explanation": "短文第二句写“白云像小船”，所以白云像小船。读注音短文时，先把每个字的音节拼出来，再连成句子想一想画面，意思就明白啦。",
+        "mistake_hint": "回到短文找到“白云像……”那一句，把拼音再拼一遍。",
         "audio_only": true,
         "hint_after_answer": true,
         "play_after_answer": true
       },
       {
-        "id": "g5s1_py_10",
+        "id": "g5s1_read_02",
         "node_id": "g5_s1_pinyin_01",
-        "speak_text": "参差不齐",
+        "speak_text": "小鸟",
         "speak_lang": "zh-CN",
-        "phonetic": "跟读提示：参差不齐 cēn cī bù qí",
-        "audio_key": "audio/g5s1_py_10.mp3",
+        "phonetic": "拼一拼：x-iǎo n-iǎo",
+        "audio_key": "audio/g5s1_read_02.mp3",
         "payload": {
-          "kind": "read_aloud",
-          "prompt": "跟读这个词语：参差不齐（cēn cī bù qí）。",
-          "target_text": "参差不齐",
-          "min_score": 60
+          "kind": "multiple_choice",
+          "prompt": "看拼音选汉字：xiǎo niǎo",
+          "options": [
+            "小鸟",
+            "小马",
+            "云朵",
+            "回家"
+          ],
+          "correct_index": 0
         },
-        "explanation": "跟读“参差不齐”读 cēn cī bù qí：“参”读 cēn，“差”读 cī，都是第一声。记窍门：参差不齐指长短高低不一。",
-        "mistake_hint": "别把“参差”读成 cān chā，参差读 cēn cī。",
+        "explanation": "xiǎo 是“小”，niǎo 是“鸟”，两个音节合起来就是“小鸟”。看到拼音先分出声母和韵母，再连起来读，就能找到对应的汉字。",
+        "mistake_hint": "注意 niǎo 是第三声，不要和“马 mǎ”弄混。",
         "audio_only": false,
         "hint_after_answer": true,
         "play_after_answer": true,
-        "prompt_audio_key": "audio/prompt/g5s1_py_10.mp3"
+        "prompt_audio_key": "audio/prompt/g5s1_read_02.mp3"
+      },
+      {
+        "id": "g5s1_read_03",
+        "node_id": "g5_s1_pinyin_01",
+        "speak_text": "小船",
+        "speak_lang": "zh-CN",
+        "phonetic": "拼一拼：x-iǎo ch-u-án",
+        "audio_key": "audio/g5s1_read_03.mp3",
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "看拼音选汉字：xiǎo chuán",
+          "options": [
+            "小船",
+            "小猫",
+            "小河",
+            "小鱼"
+          ],
+          "correct_index": 0
+        },
+        "explanation": "xiǎo 是“小”，chuán 是“船”，合起来就是“小船”。chuán 是三拼音节，声母 ch、介母 u、韵母 an 连起来读，声调标在 a 上。",
+        "mistake_hint": "chuán 里的 u 是介母，别漏掉它只读 chán。",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "prompt_audio_key": "audio/prompt/g5s1_read_03.mp3"
+      },
+      {
+        "id": "g5s1_read_04",
+        "node_id": "g5_s1_pinyin_01",
+        "speak_text": "云走了",
+        "speak_lang": "zh-CN",
+        "phonetic": "回忆短文第三句",
+        "audio_key": "audio/g5s1_read_04.mp3",
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "《小鸟》里，风来了以后，白云怎么样了？",
+          "options": [
+            "云走了",
+            "飞得更高",
+            "变成小鱼",
+            "唱起歌来"
+          ],
+          "correct_index": 0
+        },
+        "explanation": "短文第三句说“风来了，云走了”，所以风一来白云就被吹走了。读懂短文要一句一句对照着拼音读，记住每句话说了什么。",
+        "mistake_hint": "再读一遍“风来了云走了”这句的拼音，看清“走”字。",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "prompt_audio_key": "audio/prompt/g5s1_read_04.mp3"
+      },
+      {
+        "id": "g5s1_read_05",
+        "node_id": "g5_s1_pinyin_01",
+        "speak_text": "小鱼游走了",
+        "speak_lang": "zh-CN",
+        "phonetic": "回忆短文第三句",
+        "audio_key": "audio/g5s1_read_05.mp3",
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "《小猫》里，小鱼为什么没有被小猫吃到？",
+          "options": [
+            "小鱼游走了",
+            "小猫睡着了",
+            "小鱼跳到树上",
+            "小猫不想吃鱼"
+          ],
+          "correct_index": 0
+        },
+        "explanation": "《小猫》第三句写“小鱼游走了”，小鱼游走后小猫只好回家。读故事时要按顺序读每一句，前因后果就能连起来。",
+        "mistake_hint": "把《小猫》四句话连起来读一遍，注意“游走了”三个字。",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "prompt_audio_key": "audio/prompt/g5s1_read_05.mp3"
+      },
+      {
+        "id": "g5s1_read_06",
+        "node_id": "g5_s1_pinyin_01",
+        "speak_text": "小鸟在天上飞",
+        "speak_lang": "zh-CN",
+        "phonetic": "先拼一拼，再大声读出来",
+        "audio_key": "audio/g5s1_read_06.mp3",
+        "payload": {
+          "kind": "read_aloud",
+          "prompt": "看拼音读句子：xiǎo niǎo zài tiān shàng fēi",
+          "target_text": "小鸟在天上飞",
+          "min_score": 60
+        },
+        "explanation": "这句拼音读作“小鸟在天上飞”。zài 是“在”，tiān 是“天”，shàng 是“上”，fēi 是“飞”，连起来读就是一个完整的句子。",
+        "mistake_hint": "tiān shàng 里 tiān 是第一声，shàng 是第四声，读准声调。",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "prompt_audio_key": "audio/prompt/g5s1_read_06.mp3"
+      },
+      {
+        "id": "g5s1_read_07",
+        "node_id": "g5_s1_pinyin_01",
+        "speak_text": "小猫爱吃小鱼",
+        "speak_lang": "zh-CN",
+        "phonetic": "先拼一拼，再大声读出来",
+        "audio_key": "audio/g5s1_read_07.mp3",
+        "payload": {
+          "kind": "read_aloud",
+          "prompt": "看拼音读句子：xiǎo māo ài chī xiǎo yú",
+          "target_text": "小猫爱吃小鱼",
+          "min_score": 60
+        },
+        "explanation": "这句拼音读作“小猫爱吃小鱼”。ài 是“爱”，chī 是“吃”，yú 是“鱼”，拼读时把声母和韵母连起来，一口气读顺。",
+        "mistake_hint": "yú 是第二声，别读成 yǔ；chī 是翘舌音。",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "prompt_audio_key": "audio/prompt/g5s1_read_07.mp3"
+      },
+      {
+        "id": "g5s1_read_08",
+        "node_id": "g5_s1_pinyin_01",
+        "speak_text": "回家",
+        "speak_lang": "zh-CN",
+        "phonetic": "拼一拼：h-u-í j-i-ā",
+        "audio_key": "audio/g5s1_read_08.mp3",
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "看拼音选汉字：huí jiā",
+          "options": [
+            "回家",
+            "画画",
+            "河边",
+            "看见"
+          ],
+          "correct_index": 0
+        },
+        "explanation": "huí 是“回”，jiā 是“家”，合起来就是“回家”。ui 并列标调时声调标在后面的 i 上，所以写 huí；jiā 的声调标在 a 上。",
+        "mistake_hint": "huí 的声调要标在 i 上，不要写成 húi。",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "prompt_audio_key": "audio/prompt/g5s1_read_08.mp3"
+      },
+      {
+        "id": "g5s1_read_09",
+        "node_id": "g5_s1_pinyin_01",
+        "speak_text": "只好，只能这样",
+        "speak_lang": "zh-CN",
+        "phonetic": "想一想小猫为什么回家",
+        "audio_key": "audio/g5s1_read_09.mp3",
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "《小猫》里，“只好”是什么意思？",
+          "options": [
+            "没有办法，只能这样",
+            "非常高兴",
+            "特别想吃鱼",
+            "马上回家"
+          ],
+          "correct_index": 0
+        },
+        "explanation": "“只好”是说小鱼游走了，小猫没有办法，只能回家。读短文遇到不熟悉的词，可以联系前面的话猜一猜它的意思。",
+        "mistake_hint": "联系上一句“小鱼游走了”，想想小猫还有别的办法吗。",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "prompt_audio_key": "audio/prompt/g5s1_read_09.mp3"
+      },
+      {
+        "id": "g5s1_read_10",
+        "node_id": "g5_s1_pinyin_01",
+        "speak_text": "像，好像的像",
+        "speak_lang": "zh-CN",
+        "phonetic": "注意声调",
+        "audio_key": "audio/g5s1_read_10.mp3",
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "“白云像小船”中“像”的拼音是？",
+          "options": [
+            "xiàng",
+            "xiǎng",
+            "xiāng",
+            "xiáng"
+          ],
+          "correct_index": 0
+        },
+        "explanation": "“像”读 xiàng，是第四声，和“方向”的“向”读音相同。iang 标调时有 a 标 a，所以声调符号标在字母 a 上，读作 xiàng。",
+        "mistake_hint": "“像”和“想 xiǎng”长得像，但“像”是第四声。",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "prompt_audio_key": "audio/prompt/g5s1_read_10.mp3"
       }
     ]
   },
