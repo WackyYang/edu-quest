@@ -55,6 +55,33 @@ impl MathVisual {
     }
 }
 
+/// 注音短文中的一句：汉字与逐字对齐的拼音。
+#[derive(Debug, Clone, PartialEq, Eq, Serialize, Deserialize)]
+pub struct PassageLine {
+    pub hanzi: String,
+    pub pinyin: String,
+    #[serde(default)]
+    pub audio_key: Option<String>,
+}
+
+/// 一篇全注音短文：标题 + 若干句。
+#[derive(Debug, Clone, PartialEq, Eq, Serialize, Deserialize)]
+pub struct ReadingPassage {
+    #[serde(default)]
+    pub title: String,
+    #[serde(default)]
+    pub audio_key: Option<String>,
+    pub lines: Vec<PassageLine>,
+}
+
+/// 读完短文后作答的小题（选择题结构）。
+#[derive(Debug, Clone, PartialEq, Eq, Serialize, Deserialize)]
+pub struct ReadingQuestion {
+    pub prompt: String,
+    pub options: Vec<String>,
+    pub correct_index: usize,
+}
+
 #[derive(Debug, Clone, PartialEq, Eq, Serialize, Deserialize)]
 #[serde(tag = "kind", rename_all = "snake_case")]
 pub enum QuestionPayload {
@@ -64,6 +91,15 @@ pub enum QuestionPayload {
         hint_emoji: Option<String>,
         #[serde(default)]
         hint_visual: Option<MathVisual>,
+        /// 选项图标：听音选图用 emoji，听音选字母用大字母卡。
+        #[serde(default)]
+        option_icons: Option<Vec<String>>,
+        /// 高频词闪卡：作答前先闪现这个词，再让小朋友从 4 选 1 里找出它。
+        #[serde(default)]
+        sight_word: Option<String>,
+        /// 闪卡停留毫秒数（默认 1500ms）。
+        #[serde(default)]
+        flash_ms: Option<u32>,
         options: Vec<String>,
         correct_index: usize,
     },
@@ -96,8 +132,19 @@ pub enum QuestionPayload {
         prompt: String,
         #[serde(default)]
         hint_emoji: Option<String>,
+        #[serde(default)]
+        option_icons: Option<Vec<String>>,
         options: Vec<String>,
         correct_index: usize,
+    },
+    /// 拼词题：听目标词，把字母磁贴按顺序放进空格拼出单词（也兼容听写模式）。
+    WordBuild {
+        prompt: String,
+        audio_word: String,
+        tiles: Vec<String>,
+        answer: Vec<String>,
+        #[serde(default)]
+        picture_emoji: Option<String>,
     },
     /// 跟读题：朗读 target_text，用语音识别评分。
     ReadAloud {
@@ -105,6 +152,12 @@ pub enum QuestionPayload {
         target_text: String,
         #[serde(default = "default_min_score")]
         min_score: u8,
+    },
+    /// 注音短文阅读：汉字在上、拼音在下的逐句短文，读完作答 question。
+    PinyinReading {
+        prompt: String,
+        passages: Vec<ReadingPassage>,
+        question: ReadingQuestion,
     },
 }
 
@@ -116,7 +169,9 @@ impl QuestionPayload {
             | QuestionPayload::WordOrder { prompt, .. }
             | QuestionPayload::MathInput { prompt, .. }
             | QuestionPayload::ListeningChoice { prompt, .. }
-            | QuestionPayload::ReadAloud { prompt, .. } => prompt,
+            | QuestionPayload::WordBuild { prompt, .. }
+            | QuestionPayload::ReadAloud { prompt, .. }
+            | QuestionPayload::PinyinReading { prompt, .. } => prompt,
         }
     }
 }
@@ -190,15 +245,62 @@ pub fn compose_pinyin(initial: Option<&str>, final_vowel: Option<&str>, tone: Op
     format!("{}{}", initial.unwrap_or("_"), marked)
 }
 
-fn apply_tone(vowel: &str, tone: u8) -> String {
-    let idx = tone as usize;
-    let table = match vowel {
-        "a" => ["a", "ā", "á", "ǎ", "à"],
-        "o" => ["o", "ō", "ó", "ǒ", "ò"],
-        "e" => ["e", "ē", "é", "ě", "è"],
-        "i" => ["i", "ī", "í", "ǐ", "ì"],
-        "u" => ["u", "ū", "ú", "ǔ", "ù"],
-        other => return other.to_string(),
+fn tone_char(base: char, tone: u8) -> Option<char> {
+    let table: [char; 5] = match base {
+        'a' => ['a', 'ā', 'á', 'ǎ', 'à'],
+        'o' => ['o', 'ō', 'ó', 'ǒ', 'ò'],
+        'e' => ['e', 'ē', 'é', 'ě', 'è'],
+        'i' => ['i', 'ī', 'í', 'ǐ', 'ì'],
+        'u' => ['u', 'ū', 'ú', 'ǔ', 'ù'],
+        'ü' => ['ü', 'ǖ', 'ǘ', 'ǚ', 'ǜ'],
+        _ => return None,
     };
-    table.get(idx).copied().unwrap_or(vowel).to_string()
+    table.get(tone as usize).copied()
+}
+
+/// 按《汉语拼音方案》标调规则给韵母标调：
+/// 有 a 标 a；无 a 找 o、e；i u 并列标在后；i 标调去点；ü 也支持。
+fn apply_tone(vowel: &str, tone: u8) -> String {
+    if !(1..=4).contains(&tone) {
+        return vowel.to_string();
+    }
+    let chars: Vec<char> = vowel.chars().collect();
+    let lower: String = chars.iter().flat_map(|c| c.to_lowercase()).collect();
+    let find = |target: char| chars.iter().position(|&c| c == target);
+
+    let position = if let Some(pos) = find('a') {
+        Some(pos)
+    } else if let Some(pos) = find('o') {
+        Some(pos)
+    } else if let Some(pos) = find('e') {
+        Some(pos)
+    } else if let Some(pos) = lower.find("iu") {
+        Some(pos + 1)
+    } else if let Some(pos) = lower.find("ui") {
+        Some(pos + 1)
+    } else if let Some(pos) = find('i') {
+        Some(pos)
+    } else if let Some(pos) = find('u') {
+        Some(pos)
+    } else {
+        find('ü')
+    };
+
+    let Some(pos) = position else {
+        return vowel.to_string();
+    };
+    let marked = tone_char(chars[pos].to_ascii_lowercase(), tone)
+        .or_else(|| tone_char(chars[pos], tone));
+    let Some(marked) = marked else {
+        return vowel.to_string();
+    };
+    let mut out = String::with_capacity(vowel.len() + 2);
+    for (i, c) in chars.iter().enumerate() {
+        if i == pos {
+            out.push(marked);
+        } else {
+            out.push(*c);
+        }
+    }
+    out
 }
