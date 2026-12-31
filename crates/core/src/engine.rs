@@ -17,6 +17,7 @@ pub enum Answer {
     WordBuild(Vec<String>),
     Math(i32),
     ReadAloud { transcript: String },
+    Trace { score: u32 },
 }
 
 #[derive(Debug, Clone, Serialize, Deserialize)]
@@ -187,6 +188,9 @@ impl LessonSession {
             (QuestionPayload::WordBuild { answer, .. }, Answer::WordBuild(built)) => built == answer,
             (QuestionPayload::MathInput { answer: expected, .. }, Answer::Math(val)) => {
                 val == expected
+            }
+            (QuestionPayload::TraceWrite { min_score, .. }, Answer::Trace { score }) => {
+                *score >= u32::from(*min_score)
             }
             _ => false,
         };

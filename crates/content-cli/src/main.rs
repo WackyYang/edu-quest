@@ -712,6 +712,31 @@ impl Validator {
                     }
                 }
             }
+            QuestionPayload::TraceWrite {
+                prompt,
+                min_score,
+                ..
+            } => {
+                if prompt.trim().is_empty() {
+                    self.errors
+                        .push(format!("描红题 `{}` 缺少 prompt", q.id));
+                }
+                if q.trace_char
+                    .as_deref()
+                    .map(str::trim)
+                    .unwrap_or("")
+                    .is_empty()
+                {
+                    self.errors
+                        .push(format!("描红题 `{}` 缺少 trace_char", q.id));
+                }
+                if !(1..=100).contains(min_score) {
+                    self.errors.push(format!(
+                        "描红题 `{}` 的 min_score ({}) 必须在 1–100 之间",
+                        q.id, min_score
+                    ));
+                }
+            }
         }
     }
 }
@@ -867,6 +892,7 @@ fn answer_texts(q: &edu_quest_core::Question) -> Vec<String> {
             }
             texts
         }
+        QuestionPayload::TraceWrite { .. } => q.trace_char.clone().into_iter().collect(),
     }
 }
 
