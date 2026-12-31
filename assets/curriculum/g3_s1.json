@@ -1930,7 +1930,7 @@
           "hint_visual": {
             "leftEmoji": "⭐",
             "leftCount": 23,
-            "op": "+",
+            "op": "?",
             "rightEmoji": "⭐",
             "rightCount": 3
           },
@@ -1943,7 +1943,7 @@
           "answer": 69
         },
         "explanation": "23 × 3：个位 3 × 3 = 9，十位 2 × 3 = 6，合起来是 69。也可以把 23 看成 20 + 3 分别乘再相加。",
-        "mistake_hint": "23 × 3 等于 69，别算成 6 和 9 的直接拼接错误。",
+        "mistake_hint": "23 × 3 等于 69，别只乘个位或漏算十位。",
         "prompt_audio_key": "audio/prompt/g3_s1_math_01_q01.mp3"
       },
       {

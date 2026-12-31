@@ -1778,13 +1778,13 @@
           "options": [
             "85 - 42",
             "72 - 35",
-            "64 - 26",
+            "64 - 22",
             "90 - 46"
           ],
           "correct_index": 1
         },
-        "explanation": "85 − 42 = 43，72 − 35 = 37，64 − 26 = 38，90 − 46 = 44，只有 72 − 35 的得数 37 小于 40。",
-        "mistake_hint": "64 − 26 = 38 小于 40？再算一算，72 − 35 = 37 也小于 40。",
+        "explanation": "85 − 42 = 43，72 − 35 = 37，64 − 22 = 42，90 − 46 = 44，只有 72 − 35 的得数 37 小于 40。",
+        "mistake_hint": "逐个算清楚：72 − 35 = 37 小于 40，其余三个都大于 40。",
         "prompt_audio_key": "audio/prompt/math_path_07_q06.mp3"
       },
       {
@@ -2384,7 +2384,7 @@
       {
         "id": "math_path_09_q09",
         "node_id": "math_path_09",
-        "speak_text": "在数轴上点出 65 向左 15 格的位置。",
+        "speak_text": "数轴上每格 5，从 65 向左跳 3 格，落在哪里？",
         "speak_lang": "zh-CN",
         "phonetic": "小提示：65 - 15",
         "audio_key": "audio/math_path_09_q09.mp3",
@@ -2393,15 +2393,15 @@
         "play_after_answer": false,
         "payload": {
           "kind": "number_line",
-          "prompt": "在数轴上点出 65 向左 15 格的位置。",
+          "prompt": "数轴上每格 5，从 65 向左跳 3 格，落在哪里？",
           "min": 40,
           "max": 100,
           "step": 5,
           "answer": 50,
           "start": 65
         },
-        "explanation": "从 65 向左数 15 格就是 65 − 15 = 50，所以落在 50。记窍门：向左跳就是减。",
-        "mistake_hint": "向左跳 15 格等于减 15，结果是 50。",
+        "explanation": "每格 5，向左跳 3 格就是减去 15：65 − 15 = 50，所以落在 50。记窍门：向左跳就是减。",
+        "mistake_hint": "向左跳 3 格是减去 3 个 5，也就是 15，65 − 15 = 50。",
         "prompt_audio_key": "audio/prompt/math_path_09_q09.mp3"
       },
       {
@@ -2494,7 +2494,7 @@
       {
         "id": "math_path_10_q03",
         "node_id": "math_path_10",
-        "speak_text": "在数轴上从 25 向右跳 40 格，落在哪里？",
+        "speak_text": "数轴上每格 5，从 25 向右跳 8 格，落在哪里？",
         "speak_lang": "zh-CN",
         "phonetic": "小提示：25 + 40",
         "audio_key": "audio/math_path_10_q03.mp3",
@@ -2503,15 +2503,15 @@
         "play_after_answer": false,
         "payload": {
           "kind": "number_line",
-          "prompt": "在数轴上从 25 向右跳 40 格，落在哪里？",
+          "prompt": "数轴上每格 5，从 25 向右跳 8 格，落在哪里？",
           "min": 0,
           "max": 100,
           "step": 5,
           "answer": 65,
           "start": 25
         },
-        "explanation": "从 25 向右跳 40 格就是加 40：25 + 40 = 65，所以落在 65。记窍门：向右跳就是加。",
-        "mistake_hint": "25 + 40 = 65，别跳过头或跳少了。",
+        "explanation": "每格 5，向右跳 8 格就是加 40：25 + 40 = 65，所以落在 65。记窍门：向右跳就是加。",
+        "mistake_hint": "向右跳 8 格是加 8 个 5，也就是 40，25 + 40 = 65。",
         "prompt_audio_key": "audio/prompt/math_path_10_q03.mp3"
       },
       {
@@ -2717,7 +2717,7 @@
           "hint_visual": {
             "leftEmoji": "⭐",
             "leftCount": 6,
-            "op": "+",
+            "op": "?",
             "rightEmoji": "⭐",
             "rightCount": 7
           },
@@ -2749,7 +2749,7 @@
           "hint_visual": {
             "leftEmoji": "⭐",
             "leftCount": 8,
-            "op": "+",
+            "op": "?",
             "rightEmoji": "⭐",
             "rightCount": 9
           },
@@ -2806,7 +2806,7 @@
           "hint_visual": {
             "leftEmoji": "⭐",
             "leftCount": 6,
-            "op": "+",
+            "op": "?",
             "rightEmoji": "⭐",
             "rightCount": 9
           },
@@ -2838,7 +2838,7 @@
           "hint_visual": {
             "leftEmoji": "⭐",
             "leftCount": 7,
-            "op": "+",
+            "op": "?",
             "rightEmoji": "⭐",
             "rightCount": 7
           },
@@ -2945,7 +2945,7 @@
           "hint_visual": {
             "leftEmoji": "🍫",
             "leftCount": 8,
-            "op": "+",
+            "op": "?",
             "rightEmoji": "🍫",
             "rightCount": 7
           },
@@ -2977,7 +2977,7 @@
           "hint_visual": {
             "leftEmoji": "⭐",
             "leftCount": 9,
-            "op": "+",
+            "op": "?",
             "rightEmoji": "⭐",
             "rightCount": 7
           },
@@ -3021,7 +3021,7 @@
           "hint_visual": {
             "leftEmoji": "⭐",
             "leftCount": 3,
-            "op": "+",
+            "op": "?",
             "rightEmoji": "⭐",
             "rightCount": 6
           },
@@ -3053,7 +3053,7 @@
           "hint_visual": {
             "leftEmoji": "⭐",
             "leftCount": 6,
-            "op": "+",
+            "op": "?",
             "rightEmoji": "⭐",
             "rightCount": 7
           },
@@ -3110,7 +3110,7 @@
           "hint_visual": {
             "leftEmoji": "⭐",
             "leftCount": 7,
-            "op": "+",
+            "op": "?",
             "rightEmoji": "⭐",
             "rightCount": 8
           },
@@ -3167,7 +3167,7 @@
           "hint_visual": {
             "leftEmoji": "⭐",
             "leftCount": 3,
-            "op": "+",
+            "op": "?",
             "rightEmoji": "⭐",
             "rightCount": 9
           },
@@ -3224,7 +3224,7 @@
           "hint_visual": {
             "leftEmoji": "⭐",
             "leftCount": 7,
-            "op": "+",
+            "op": "?",
             "rightEmoji": "⭐",
             "rightCount": 9
           },
@@ -3368,7 +3368,7 @@
           "hint_visual": {
             "leftEmoji": "⭐",
             "leftCount": 5,
-            "op": "+",
+            "op": "?",
             "rightEmoji": "⭐",
             "rightCount": 7
           },

@@ -1709,7 +1709,7 @@
           "hint_visual": {
             "leftEmoji": "⭐",
             "leftCount": 25,
-            "op": "+",
+            "op": "?",
             "rightEmoji": "⭐",
             "rightCount": 4
           },

@@ -2046,7 +2046,7 @@
           "hint_visual": {
             "leftEmoji": "⭐",
             "leftCount": 10,
-            "op": "+",
+            "op": "?",
             "rightEmoji": "⭐",
             "rightCount": 10
           },
@@ -2357,9 +2357,9 @@
           "hint_visual": {
             "leftEmoji": "⭐",
             "leftCount": 2,
-            "op": "+",
+            "op": "?",
             "rightEmoji": "⭐",
-            "rightCount": 2
+            "rightCount": 4
           },
           "choices": [
             6,
@@ -2389,7 +2389,7 @@
           "hint_visual": {
             "leftEmoji": "⭐",
             "leftCount": 3,
-            "op": "+",
+            "op": "?",
             "rightEmoji": "⭐",
             "rightCount": 5
           },
@@ -2421,7 +2421,7 @@
           "hint_visual": {
             "leftEmoji": "⭐",
             "leftCount": 4,
-            "op": "+",
+            "op": "?",
             "rightEmoji": "⭐",
             "rightCount": 5
           },
@@ -2434,7 +2434,7 @@
           "correct_index": 0
         },
         "explanation": "4 × 5 可以表示 5 个 4 相加，也可以表示 4 个 5 相加，结果都是 20。这里选项中正确的是 5 个 4 相加。",
-        "mistake_hint": "4 × 5 是 4 和 5 相乘，不是 4 个 4 相加，也不是相加。",
+        "mistake_hint": "4 × 5 是 4 和 5 相乘，不是 4 个 4 相加。",
         "prompt_audio_key": "audio/prompt/g2_s1_math_02_q04.mp3"
       },
       {
@@ -2453,7 +2453,7 @@
           "hint_visual": {
             "leftEmoji": "⭐",
             "leftCount": 4,
-            "op": "+",
+            "op": "?",
             "rightEmoji": "⭐",
             "rightCount": 5
           },
@@ -2485,7 +2485,7 @@
           "hint_visual": {
             "leftEmoji": "⭐",
             "leftCount": 3,
-            "op": "+",
+            "op": "?",
             "rightEmoji": "⭐",
             "rightCount": 5
           },
@@ -2542,9 +2542,9 @@
           "hint_visual": {
             "leftEmoji": "🍎",
             "leftCount": 4,
-            "op": "+",
+            "op": "?",
             "rightEmoji": "🍎",
-            "rightCount": 4
+            "rightCount": 3
           },
           "choices": [
             7,
@@ -2574,7 +2574,7 @@
           "hint_visual": {
             "leftEmoji": "⭐",
             "leftCount": 5,
-            "op": "+",
+            "op": "?",
             "rightEmoji": "⭐",
             "rightCount": 5
           },

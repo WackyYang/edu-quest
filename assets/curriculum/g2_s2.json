@@ -1992,7 +1992,7 @@
           "hint_visual": {
             "leftEmoji": "⭐",
             "leftCount": 5,
-            "op": "+",
+            "op": "?",
             "rightEmoji": "⭐",
             "rightCount": 4
           },
@@ -2049,7 +2049,7 @@
           "hint_visual": {
             "leftEmoji": "⭐",
             "leftCount": 4,
-            "op": "+",
+            "op": "?",
             "rightEmoji": "⭐",
             "rightCount": 6
           },
@@ -2131,7 +2131,7 @@
           "hint_visual": {
             "leftEmoji": "⭐",
             "leftCount": 4,
-            "op": "+",
+            "op": "?",
             "rightEmoji": "⭐",
             "rightCount": 8
           },
