@@ -467,11 +467,18 @@ fn App() -> Element {
     let mut hanzi_error = use_signal(|| Option::<String>::None);
     let mut reset_target = use_signal(|| Option::<ResetTarget>::None);
     let mut toast = use_signal(|| Option::<String>::None);
+    let mut chinese_world_cache = use_signal(|| quest::world_lessons_with(&initial_courses, Subject::Chinese, &[]));
 
     use_future(move || async move {
         match hanzi::load_stage(1).await {
             Ok(entries) => {
-                hanzi_lessons.set(hanzi::build_stage1_lessons(&entries));
+                let built = hanzi::build_stage1_lessons(&entries);
+                {
+                    let courses = all_courses_signal.read();
+                    chinese_world_cache
+                        .set(quest::world_lessons_with(&courses[..], Subject::Chinese, &built));
+                }
+                hanzi_lessons.set(built);
                 hanzi_stage1.set(entries);
             }
             Err(err) => hanzi_error.set(Some(err)),
@@ -797,9 +804,11 @@ fn App() -> Element {
                                         for world in quest::WORLDS.iter() {
                                             {
                                                 let world_subject = world.subject;
-                                                let lessons = {
-                                                    let hanzi = hanzi_lessons.read();
-                                                    quest::world_lessons_with(&all_courses, world_subject, &hanzi[..])
+                                                let cached_chinese = chinese_world_cache.read();
+                                                let lessons: &[Lesson] = if world_subject == Subject::Chinese {
+                                                    &cached_chinese[..]
+                                                } else {
+                                                    &[]
                                                 };
                                                 let total = lessons.len();
                                                 let prog = quest_store.read().world(world_subject);
@@ -940,9 +949,11 @@ fn App() -> Element {
                             };
                         };
                         let meta = quest::world_meta(subject);
-                        let lessons = {
-                            let hanzi = hanzi_lessons.read();
-                            quest::world_lessons_with(&all_courses, subject, &hanzi[..])
+                        let cached_chinese = chinese_world_cache.read();
+                        let lessons: &[Lesson] = if subject == Subject::Chinese {
+                            &cached_chinese[..]
+                        } else {
+                            &[]
                         };
                         let total = lessons.len();
                         let prog = quest_store.read().world(subject);

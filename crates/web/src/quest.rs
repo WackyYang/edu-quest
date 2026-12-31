@@ -868,3 +868,20 @@ pub fn active_segment(
     }
     selected.unwrap_or(default_segment).min(revealed_segments - 1)
 }
+
+#[cfg(test)]
+mod segment_tests {
+    use super::active_segment;
+
+    #[test]
+    fn active_segment_defaults_and_clamps_to_revealed() {
+        // 新地图：默认第 1 段。
+        assert_eq!(active_segment(None, 0, 1), 0);
+        // 旧进度落在最后一段：revealed 很大，默认仍显示下一关所在段；手动翻段不超过已揭示范围。
+        assert_eq!(active_segment(None, 0, 33), 0);
+        assert_eq!(active_segment(Some(4), 0, 33), 4);
+        assert_eq!(active_segment(Some(40), 0, 33), 32);
+        assert_eq!(active_segment(None, 100, 3), 2);
+        assert_eq!(active_segment(Some(1), 0, 0), 0);
+    }
+}
