@@ -1,0 +1,366 @@
+[
+  {
+    "id": "english_path_story_01",
+    "subject": "english",
+    "grade": 1,
+    "semester": 1,
+    "title": "绘本 1 · Mia and the Red Hen",
+    "subtitle": "Level A · 5 句 · 24 词 · 读后 2 题",
+    "xp": 30,
+    "questions": [
+      {
+        "id": "english_path_story_01_01",
+        "node_id": "english_path_story_01",
+        "speak_text": "Mia has a hen. The hen is red. The hen sits in a pen. Mia gives the hen a bun. The hen is happy!",
+        "speak_lang": "en-US",
+        "phonetic": "Mia and the Red Hen（Level A 分级绘本）",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "payload": {
+          "kind": "story_read",
+          "prompt": "读一读这个故事，点句子听老师读，读完回答下面的问题",
+          "title": "绘本 1 · Mia and the Red Hen",
+          "pages": [
+            {
+              "text": "Mia has a hen.",
+              "emoji": "🐔",
+              "audio_key": "audio/english_path_story_01_01_p1.mp3"
+            },
+            {
+              "text": "The hen is red.",
+              "emoji": "🔴",
+              "audio_key": "audio/english_path_story_01_01_p2.mp3"
+            },
+            {
+              "text": "The hen sits in a pen.",
+              "emoji": "🏡",
+              "audio_key": "audio/english_path_story_01_01_p3.mp3"
+            },
+            {
+              "text": "Mia gives the hen a bun.",
+              "emoji": "🍞",
+              "audio_key": "audio/english_path_story_01_01_p4.mp3"
+            },
+            {
+              "text": "The hen is happy!",
+              "emoji": "😊",
+              "audio_key": "audio/english_path_story_01_01_p5.mp3"
+            }
+          ],
+          "question": {
+            "prompt": "What color is the hen?",
+            "options": [
+              "red",
+              "blue",
+              "green"
+            ],
+            "correct_index": 0
+          },
+          "audio_key": "audio/english_path_story_01_01_all.mp3"
+        },
+        "explanation": "故事里写着 “The hen is red.”，所以母鸡是红色的。回到那一句点一下，再听老师读一遍就记住啦。",
+        "mistake_hint": "小提示：回到故事里找一找讲到 hen 的那一句。",
+        "audio_key": "audio/english_path_story_01_01.mp3",
+        "prompt_audio_key": "audio/prompt/english_path_story_01_01.mp3"
+      },
+      {
+        "id": "english_path_story_01_02",
+        "node_id": "english_path_story_01",
+        "speak_text": "How does the hen feel at the end?",
+        "speak_lang": "en-US",
+        "phonetic": "happy /ˈhæpi/（开心的）",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "How does the hen feel at the end?",
+          "options": [
+            "sad",
+            "happy",
+            "angry"
+          ],
+          "correct_index": 1
+        },
+        "explanation": "故事的结尾是 “The hen is happy!”，母鸡吃到了 Mia 给的 bun，所以它的心情是开心的 happy。",
+        "mistake_hint": "小提示：看最后一页的表情，再读一读最后一句。",
+        "audio_key": "audio/english_path_story_01_02.mp3",
+        "prompt_audio_key": "audio/prompt/english_path_story_01_02.mp3"
+      }
+    ]
+  },
+  {
+    "id": "english_path_story_02",
+    "subject": "english",
+    "grade": 1,
+    "semester": 1,
+    "title": "绘本 2 · Pip and the Ship",
+    "subtitle": "Level A · 5 句 · 20 词 · 读后 2 题",
+    "xp": 30,
+    "questions": [
+      {
+        "id": "english_path_story_02_01",
+        "node_id": "english_path_story_02",
+        "speak_text": "Pip is a fish. Pip can swim. Pip sees a ship. The ship is big. Pip is on the ship!",
+        "speak_lang": "en-US",
+        "phonetic": "Pip and the Ship（Level A 分级绘本）",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "payload": {
+          "kind": "story_read",
+          "prompt": "读一读这个故事，点句子听老师读，读完回答下面的问题",
+          "title": "绘本 2 · Pip and the Ship",
+          "pages": [
+            {
+              "text": "Pip is a fish.",
+              "emoji": "🐟",
+              "audio_key": "audio/english_path_story_02_01_p1.mp3"
+            },
+            {
+              "text": "Pip can swim.",
+              "emoji": "🏊",
+              "audio_key": "audio/english_path_story_02_01_p2.mp3"
+            },
+            {
+              "text": "Pip sees a ship.",
+              "emoji": "🛳️",
+              "audio_key": "audio/english_path_story_02_01_p3.mp3"
+            },
+            {
+              "text": "The ship is big.",
+              "emoji": "🚢",
+              "audio_key": "audio/english_path_story_02_01_p4.mp3"
+            },
+            {
+              "text": "Pip is on the ship!",
+              "emoji": "😮",
+              "audio_key": "audio/english_path_story_02_01_p5.mp3"
+            }
+          ],
+          "question": {
+            "prompt": "What is Pip?",
+            "options": [
+              "a fish",
+              "a hen",
+              "a dog"
+            ],
+            "correct_index": 0
+          },
+          "audio_key": "audio/english_path_story_02_01_all.mp3"
+        },
+        "explanation": "故事的第一句就是 “Pip is a fish.”，Pip 是一条小鱼，所以选 a fish。读故事时要留意第一句介绍的是谁。",
+        "mistake_hint": "小提示：回到第一页，看看 Pip 是什么小动物。",
+        "audio_key": "audio/english_path_story_02_01.mp3",
+        "prompt_audio_key": "audio/prompt/english_path_story_02_01.mp3"
+      },
+      {
+        "id": "english_path_story_02_02",
+        "node_id": "english_path_story_02",
+        "speak_text": "Where is Pip at the end?",
+        "speak_lang": "en-US",
+        "phonetic": "ship /ʃɪp/（轮船）",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "Where is Pip at the end?",
+          "options": [
+            "in a pen",
+            "in a box",
+            "on the ship"
+          ],
+          "correct_index": 2
+        },
+        "explanation": "最后一句是 “Pip is on the ship!”，所以故事结束时 Pip 在大轮船上，选 on the ship。",
+        "mistake_hint": "小提示：看看最后一页的图和句子。",
+        "audio_key": "audio/english_path_story_02_02.mp3",
+        "prompt_audio_key": "audio/prompt/english_path_story_02_02.mp3"
+      }
+    ]
+  },
+  {
+    "id": "english_path_story_03",
+    "subject": "english",
+    "grade": 1,
+    "semester": 1,
+    "title": "绘本 3 · King Ben's Ring",
+    "subtitle": "Level A · 5 句 · 27 词 · 读后 2 题",
+    "xp": 30,
+    "questions": [
+      {
+        "id": "english_path_story_03_01",
+        "node_id": "english_path_story_03",
+        "speak_text": "King Ben has a ring. The ring is in a box. King Ben looks in the box. He sees the ring! \"I can sing!\" says King Ben.",
+        "speak_lang": "en-US",
+        "phonetic": "King Ben's Ring（Level A 分级绘本）",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "payload": {
+          "kind": "story_read",
+          "prompt": "读一读这个故事，点句子听老师读，读完回答下面的问题",
+          "title": "绘本 3 · King Ben's Ring",
+          "pages": [
+            {
+              "text": "King Ben has a ring.",
+              "emoji": "💍",
+              "audio_key": "audio/english_path_story_03_01_p1.mp3"
+            },
+            {
+              "text": "The ring is in a box.",
+              "emoji": "📦",
+              "audio_key": "audio/english_path_story_03_01_p2.mp3"
+            },
+            {
+              "text": "King Ben looks in the box.",
+              "emoji": "👀",
+              "audio_key": "audio/english_path_story_03_01_p3.mp3"
+            },
+            {
+              "text": "He sees the ring!",
+              "emoji": "😊",
+              "audio_key": "audio/english_path_story_03_01_p4.mp3"
+            },
+            {
+              "text": "\"I can sing!\" says King Ben.",
+              "emoji": "🎵",
+              "audio_key": "audio/english_path_story_03_01_p5.mp3"
+            }
+          ],
+          "question": {
+            "prompt": "What does King Ben have?",
+            "options": [
+              "a box",
+              "a ring",
+              "a bun"
+            ],
+            "correct_index": 1
+          },
+          "audio_key": "audio/english_path_story_03_01_all.mp3"
+        },
+        "explanation": "故事开头 “King Ben has a ring.” 告诉我们，本国王有一枚戒指 ring，所以选 a ring。",
+        "mistake_hint": "小提示：回到第一页，找一找 King Ben has 后面是什么。",
+        "audio_key": "audio/english_path_story_03_01.mp3",
+        "prompt_audio_key": "audio/prompt/english_path_story_03_01.mp3"
+      },
+      {
+        "id": "english_path_story_03_02",
+        "node_id": "english_path_story_03",
+        "speak_text": "Where is the ring?",
+        "speak_lang": "en-US",
+        "phonetic": "box /bɒks/（盒子）",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "Where is the ring?",
+          "options": [
+            "in a box",
+            "in a pen",
+            "on a ship"
+          ],
+          "correct_index": 0
+        },
+        "explanation": "第二句写着 “The ring is in a box.”，戒指在盒子里，所以选 in a box。后面的句子也一直说到 box。",
+        "mistake_hint": "小提示：找一找故事里 box 这个词出现了几次。",
+        "audio_key": "audio/english_path_story_03_02.mp3",
+        "prompt_audio_key": "audio/prompt/english_path_story_03_02.mp3"
+      }
+    ]
+  },
+  {
+    "id": "english_path_story_04",
+    "subject": "english",
+    "grade": 1,
+    "semester": 1,
+    "title": "绘本 4 · The Green Tree",
+    "subtitle": "Level A · 5 句 · 29 词 · 读后 2 题",
+    "xp": 30,
+    "questions": [
+      {
+        "id": "english_path_story_04_01",
+        "node_id": "english_path_story_04",
+        "speak_text": "Pam has a green tree. A bee is in the tree. The bee sees a red flower. The flower is in the sun. Pam is happy in the sun.",
+        "speak_lang": "en-US",
+        "phonetic": "The Green Tree（Level A 分级绘本）",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "payload": {
+          "kind": "story_read",
+          "prompt": "读一读这个故事，点句子听老师读，读完回答下面的问题",
+          "title": "绘本 4 · The Green Tree",
+          "pages": [
+            {
+              "text": "Pam has a green tree.",
+              "emoji": "🌳",
+              "audio_key": "audio/english_path_story_04_01_p1.mp3"
+            },
+            {
+              "text": "A bee is in the tree.",
+              "emoji": "🐝",
+              "audio_key": "audio/english_path_story_04_01_p2.mp3"
+            },
+            {
+              "text": "The bee sees a red flower.",
+              "emoji": "🌺",
+              "audio_key": "audio/english_path_story_04_01_p3.mp3"
+            },
+            {
+              "text": "The flower is in the sun.",
+              "emoji": "☀️",
+              "audio_key": "audio/english_path_story_04_01_p4.mp3"
+            },
+            {
+              "text": "Pam is happy in the sun.",
+              "emoji": "😊",
+              "audio_key": "audio/english_path_story_04_01_p5.mp3"
+            }
+          ],
+          "question": {
+            "prompt": "What is in the tree?",
+            "options": [
+              "a hen",
+              "a bee",
+              "a fish"
+            ],
+            "correct_index": 1
+          },
+          "audio_key": "audio/english_path_story_04_01_all.mp3"
+        },
+        "explanation": "第二句写着 “A bee is in the tree.”，树里面是一只蜜蜂 bee，所以选 a bee。",
+        "mistake_hint": "小提示：看第二页的图和句子，找 in the tree 前面的词。",
+        "audio_key": "audio/english_path_story_04_01.mp3",
+        "prompt_audio_key": "audio/prompt/english_path_story_04_01.mp3"
+      },
+      {
+        "id": "english_path_story_04_02",
+        "node_id": "english_path_story_04",
+        "speak_text": "Where is the flower?",
+        "speak_lang": "en-US",
+        "phonetic": "flower /ˈflaʊə/（花）",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "Where is the flower?",
+          "options": [
+            "in a box",
+            "in a pen",
+            "in the sun"
+          ],
+          "correct_index": 2
+        },
+        "explanation": "第四句是 “The flower is in the sun.”，花在太阳下面，所以选 in the sun。顺着句子顺序读就不会错。",
+        "mistake_hint": "小提示：故事先写蜜蜂，再写花，最后写 Pam 和太阳。",
+        "audio_key": "audio/english_path_story_04_02.mp3",
+        "prompt_audio_key": "audio/prompt/english_path_story_04_02.mp3"
+      }
+    ]
+  }
+]

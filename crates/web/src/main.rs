@@ -112,6 +112,11 @@ fn load_bank_index() -> usize {
 
 /// 英语城堡新学习路径（P2 CVC 拼读 + P4 高频词），不进入选册模式题库。
 const ENGLISH_PATH_JSON: &str = include_str!("../../../assets/curriculum/english_path.json");
+/// 拼读进阶（P3 二合辅音/元音/魔法 e）。
+const ENGLISH_PATH_P3_JSON: &str = include_str!("../../../assets/curriculum/english_path_p3.json");
+/// 分级绘本 Level A（story_read 读者 + 读后理解题）。
+const ENGLISH_PATH_STORY_JSON: &str =
+    include_str!("../../../assets/curriculum/english_path_story.json");
 
 fn load_all_lessons() -> Vec<Lesson> {
     let mut lessons: Vec<Lesson> = BANKS
@@ -120,6 +125,12 @@ fn load_all_lessons() -> Vec<Lesson> {
         .collect();
     lessons.extend(
         load_lessons_from_json(ENGLISH_PATH_JSON).expect("英语学习路径题库 JSON 必须合法"),
+    );
+    lessons.extend(
+        load_lessons_from_json(ENGLISH_PATH_P3_JSON).expect("英语拼读进阶题库 JSON 必须合法"),
+    );
+    lessons.extend(
+        load_lessons_from_json(ENGLISH_PATH_STORY_JSON).expect("英语分级绘本题库 JSON 必须合法"),
     );
     lessons
 }
@@ -1058,7 +1069,8 @@ fn App() -> Element {
                             }
                             QuestionPayload::MathInput { .. } => math_choice.read().is_some(),
                             QuestionPayload::ReadAloud { .. } => speech_transcript.read().is_some(),
-                            QuestionPayload::PinyinReading { .. } => selected_choice.read().is_some(),
+                            QuestionPayload::PinyinReading { .. }
+                            | QuestionPayload::StoryRead { .. } => selected_choice.read().is_some(),
                         };
 
                         rsx! {
@@ -1374,6 +1386,30 @@ fn App() -> Element {
                                                             }
                                                         }
                                                     }
+                                                }
+                                            }
+                                        },
+                                        QuestionPayload::StoryRead { title, audio_key, pages, question, .. } => {
+                                            let story_text = pages
+                                                .iter()
+                                                .map(|page| page.text.as_str())
+                                                .collect::<Vec<_>>()
+                                                .join(" ");
+                                            rsx! {
+                                                reading::StoryReadView {
+                                                    key: "{q.id}",
+                                                    title: title.clone(),
+                                                    story_audio_key: audio_key.clone(),
+                                                    story_text,
+                                                    pages: pages.clone(),
+                                                    question: question.clone(),
+                                                    selected: *selected_choice.read(),
+                                                    answered: feedback.read().is_some(),
+                                                    on_select: move |idx: usize| {
+                                                        if feedback.read().is_none() {
+                                                            selected_choice.set(Some(idx));
+                                                        }
+                                                    },
                                                 }
                                             }
                                         },
@@ -1729,7 +1765,8 @@ fn App() -> Element {
                                                 let answer = match &q.payload {
                                                     QuestionPayload::MultipleChoice { .. }
                                                     | QuestionPayload::ListeningChoice { .. }
-                                                    | QuestionPayload::PinyinReading { .. } => {
+                                                    | QuestionPayload::PinyinReading { .. }
+                                                    | QuestionPayload::StoryRead { .. } => {
                                                         Answer::Choice(selected_choice.read().unwrap_or(0))
                                                     }
                                                     QuestionPayload::ReadAloud { .. } => Answer::ReadAloud {

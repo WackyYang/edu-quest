@@ -74,6 +74,16 @@ pub struct ReadingPassage {
     pub lines: Vec<PassageLine>,
 }
 
+/// 分级绘本的一页：一句英文 + 配图 emoji + 这一句的朗读音频。
+#[derive(Debug, Clone, PartialEq, Eq, Serialize, Deserialize)]
+pub struct StoryPage {
+    pub text: String,
+    #[serde(default)]
+    pub emoji: Option<String>,
+    #[serde(default)]
+    pub audio_key: Option<String>,
+}
+
 /// 读完短文后作答的小题（选择题结构）。
 #[derive(Debug, Clone, PartialEq, Eq, Serialize, Deserialize)]
 pub struct ReadingQuestion {
@@ -153,6 +163,15 @@ pub enum QuestionPayload {
         #[serde(default = "default_min_score")]
         min_score: u8,
     },
+    /// 分级绘本阅读：逐句图文 + 逐句点读 + 整篇播放，读完后作答 question。
+    StoryRead {
+        prompt: String,
+        title: String,
+        #[serde(default)]
+        audio_key: Option<String>,
+        pages: Vec<StoryPage>,
+        question: ReadingQuestion,
+    },
     /// 注音短文阅读：汉字在上、拼音在下的逐句短文，读完作答 question。
     PinyinReading {
         prompt: String,
@@ -171,6 +190,7 @@ impl QuestionPayload {
             | QuestionPayload::ListeningChoice { prompt, .. }
             | QuestionPayload::WordBuild { prompt, .. }
             | QuestionPayload::ReadAloud { prompt, .. }
+            | QuestionPayload::StoryRead { prompt, .. }
             | QuestionPayload::PinyinReading { prompt, .. } => prompt,
         }
     }

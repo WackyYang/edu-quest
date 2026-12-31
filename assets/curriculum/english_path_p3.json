@@ -1,0 +1,2394 @@
+[
+  {
+    "id": "english_path_p3_01",
+    "subject": "english",
+    "grade": 1,
+    "semester": 1,
+    "title": "拼读 7 · 二合辅音 ch / sh",
+    "subtitle": "听音拼词：chip · chin · chat · ship",
+    "xp": 25,
+    "questions": [
+      {
+        "id": "english_path_p3_01_01",
+        "node_id": "english_path_p3_01",
+        "speak_text": "chip",
+        "speak_lang": "en-US",
+        "phonetic": "chip ch/ch/i/ɪ/p/p/（炸薯条）",
+        "audio_only": true,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "payload": {
+          "kind": "word_build",
+          "prompt": "听一听，拼出这个单词",
+          "audio_word": "chip",
+          "tiles": [
+            "ch",
+            "i",
+            "p",
+            "sh",
+            "th",
+            "ng"
+          ],
+          "answer": [
+            "ch",
+            "i",
+            "p"
+          ],
+          "picture_emoji": "🍟"
+        },
+        "explanation": "ch 两个字母合起来发 /tʃ/，像轻轻说「吃」。ch-i-p 连起来就是 chip，意思是炸薯条。听完先找 ch 这张磁贴。",
+        "mistake_hint": "小提示：ch 是一张磁贴，要一起放进空格里。",
+        "audio_key": "audio/english_path_p3_01_01.mp3"
+      },
+      {
+        "id": "english_path_p3_01_02",
+        "node_id": "english_path_p3_01",
+        "speak_text": "chin",
+        "speak_lang": "en-US",
+        "phonetic": "chin ch/ch/i/ɪ/n/n/（下巴）",
+        "audio_only": true,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "payload": {
+          "kind": "word_build",
+          "prompt": "听一听，拼出这个单词",
+          "audio_word": "chin",
+          "tiles": [
+            "sh",
+            "ch",
+            "n",
+            "i",
+            "ng"
+          ],
+          "answer": [
+            "ch",
+            "i",
+            "n"
+          ],
+          "picture_emoji": "🧒"
+        },
+        "explanation": "ch 发 /tʃ/，i 发 /ɪ/，n 发 /n/，三个音连起来就是 chin，意思是下巴。注意别把开头的 ch 拆成两个字母。",
+        "mistake_hint": "小提示：先听开头 /tʃ/，再找对应的磁贴 ch。",
+        "audio_key": "audio/english_path_p3_01_02.mp3"
+      },
+      {
+        "id": "english_path_p3_01_03",
+        "node_id": "english_path_p3_01",
+        "speak_text": "chat",
+        "speak_lang": "en-US",
+        "phonetic": "chat ch/tʃ/a/æ/t/t/（聊天）",
+        "audio_only": true,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "payload": {
+          "kind": "listening_choice",
+          "prompt": "听一听，选出你听到的单词",
+          "options": [
+            "chip",
+            "chin",
+            "chat",
+            "ship"
+          ],
+          "correct_index": 2,
+          "option_icons": [
+            "🍟",
+            "🧒",
+            "💬",
+            "🚢"
+          ]
+        },
+        "explanation": "听到的单词是 chat，意思是聊天。chat 以 ch 开头，中间是 a，结尾是 t，和 chip、chin 的开头一样都是 /tʃ/。",
+        "mistake_hint": "小提示：听清中间是 /æ/ 还是 /ɪ/，再点答案。",
+        "audio_key": "audio/english_path_p3_01_03.mp3"
+      },
+      {
+        "id": "english_path_p3_01_04",
+        "node_id": "english_path_p3_01",
+        "speak_text": "chin",
+        "speak_lang": "en-US",
+        "phonetic": "chin ch/tʃ/i/ɪ/n/n/（下巴）",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "补全单词：__in = 下巴 🧒",
+          "options": [
+            "ch",
+            "sh",
+            "th",
+            "ng"
+          ],
+          "correct_index": 0
+        },
+        "explanation": "下巴 chin 读 /tʃɪn/，开头的声音是 /tʃ/，由字母组合 ch 写出来。sh 发 /ʃ/，th 咬舌，ng 在词尾，都不一样。",
+        "mistake_hint": "小提示：把手放在嘴边，/tʃ/ 会有一股小小的气。",
+        "audio_key": "audio/english_path_p3_01_04.mp3",
+        "prompt_audio_key": "audio/prompt/english_path_p3_01_04.mp3"
+      },
+      {
+        "id": "english_path_p3_01_05",
+        "node_id": "english_path_p3_01",
+        "speak_text": "ship",
+        "speak_lang": "en-US",
+        "phonetic": "ship sh/ʃ/i/ɪ/p/p/（轮船）",
+        "audio_only": true,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "payload": {
+          "kind": "word_build",
+          "prompt": "听一听，拼出这个单词",
+          "audio_word": "ship",
+          "tiles": [
+            "sh",
+            "ch",
+            "i",
+            "p",
+            "th"
+          ],
+          "answer": [
+            "sh",
+            "i",
+            "p"
+          ],
+          "picture_emoji": "🚢"
+        },
+        "explanation": "sh 两个字母合起来发 /ʃ/，像让别人安静的声音。sh-i-p 就是 ship（轮船），和 chip 只差开头的音。",
+        "mistake_hint": "小提示：sh 发 /ʃ/，舌头不碰牙齿。",
+        "audio_key": "audio/english_path_p3_01_05.mp3"
+      },
+      {
+        "id": "english_path_p3_01_06",
+        "node_id": "english_path_p3_01",
+        "speak_text": "ship",
+        "speak_lang": "en-US",
+        "phonetic": "ship sh/ʃ/i/ɪ/p/p/（轮船）",
+        "audio_only": true,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "payload": {
+          "kind": "listening_choice",
+          "prompt": "听一听，选出单词开头的字母组合",
+          "options": [
+            "ch",
+            "sh",
+            "th",
+            "ng"
+          ],
+          "correct_index": 1
+        },
+        "explanation": "ship 的开头声音是 /ʃ/，对应字母组合 sh，意思是轮船。ch 发 /tʃ/，th 要咬舌头，ng 在词尾，听清楚再选。",
+        "mistake_hint": "小提示：/ʃ/ 是轻轻吹气的声音，不震嗓子。",
+        "audio_key": "audio/english_path_p3_01_06.mp3"
+      },
+      {
+        "id": "english_path_p3_01_07",
+        "node_id": "english_path_p3_01",
+        "speak_text": "chip",
+        "speak_lang": "en-US",
+        "phonetic": "chip ch/tʃ/i/ɪ/p/p/（炸薯条）",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "补全单词：__ip = 炸薯条 🍟",
+          "options": [
+            "sh",
+            "ch",
+            "th",
+            "ng"
+          ],
+          "correct_index": 1
+        },
+        "explanation": "炸薯条 chip 读 /tʃɪp/，开头 /tʃ/ 写成 ch，所以是 ch-ip。ch 和 sh 都很快读成一个音，但 ch 会送气更强。",
+        "mistake_hint": "小提示：把 ch 当成一张卡片，别只写一个 c。",
+        "audio_key": "audio/english_path_p3_01_07.mp3",
+        "prompt_audio_key": "audio/prompt/english_path_p3_01_07.mp3"
+      },
+      {
+        "id": "english_path_p3_01_08",
+        "node_id": "english_path_p3_01",
+        "speak_text": "chat",
+        "speak_lang": "en-US",
+        "phonetic": "chat ch/tʃ/a/æ/t/t/（聊天）",
+        "audio_only": true,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "payload": {
+          "kind": "word_build",
+          "prompt": "听一听，拼出这个单词",
+          "audio_word": "chat",
+          "tiles": [
+            "ch",
+            "a",
+            "t",
+            "sh",
+            "th"
+          ],
+          "answer": [
+            "ch",
+            "a",
+            "t"
+          ],
+          "picture_emoji": "💬"
+        },
+        "explanation": "ch 发 /tʃ/，a 发 /æ/，t 发 /t/，三个音连起来就是 chat，表示聊天、闲聊。和 chin 一样用 ch 开头。",
+        "mistake_hint": "小提示：先读 /tʃ/，再读 /æ/，最后轻轻收 /t/。",
+        "audio_key": "audio/english_path_p3_01_08.mp3"
+      }
+    ]
+  },
+  {
+    "id": "english_path_p3_02",
+    "subject": "english",
+    "grade": 1,
+    "semester": 1,
+    "title": "拼读 8 · 二合辅音 th / ng",
+    "subtitle": "听音拼词：thin · bath · ring · song",
+    "xp": 25,
+    "questions": [
+      {
+        "id": "english_path_p3_02_01",
+        "node_id": "english_path_p3_02",
+        "speak_text": "thin",
+        "speak_lang": "en-US",
+        "phonetic": "thin th/θ/i/ɪ/n/n/（瘦的）",
+        "audio_only": true,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "payload": {
+          "kind": "word_build",
+          "prompt": "听一听，拼出这个单词",
+          "audio_word": "thin",
+          "tiles": [
+            "th",
+            "i",
+            "n",
+            "ng",
+            "sh"
+          ],
+          "answer": [
+            "th",
+            "i",
+            "n"
+          ],
+          "picture_emoji": "📏"
+        },
+        "explanation": "th 两个字母合起来要咬住舌尖轻轻送气，发 /θ/。th-i-n 连起来就是 thin，意思是瘦瘦的。",
+        "mistake_hint": "小提示：读 th 时舌尖要轻轻伸到牙齿中间。",
+        "audio_key": "audio/english_path_p3_02_01.mp3"
+      },
+      {
+        "id": "english_path_p3_02_02",
+        "node_id": "english_path_p3_02",
+        "speak_text": "ring",
+        "speak_lang": "en-US",
+        "phonetic": "ring r/r/i/ɪ/ng/ŋ/（戒指；铃响）",
+        "audio_only": true,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "payload": {
+          "kind": "word_build",
+          "prompt": "听一听，拼出这个单词",
+          "audio_word": "ring",
+          "tiles": [
+            "r",
+            "i",
+            "ng",
+            "th",
+            "s"
+          ],
+          "answer": [
+            "r",
+            "i",
+            "ng"
+          ],
+          "picture_emoji": "💍"
+        },
+        "explanation": "r 发 /r/，i 发 /ɪ/，词尾的 ng 合起来发鼻音 /ŋ/。三个音连起来是 ring，意思是戒指。",
+        "mistake_hint": "小提示：ng 是一张磁贴，要放在最后两个空格里。",
+        "audio_key": "audio/english_path_p3_02_02.mp3"
+      },
+      {
+        "id": "english_path_p3_02_03",
+        "node_id": "english_path_p3_02",
+        "speak_text": "bath",
+        "speak_lang": "en-US",
+        "phonetic": "bath b/b/a/ɑː/th/θ/（洗澡）",
+        "audio_only": true,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "payload": {
+          "kind": "listening_choice",
+          "prompt": "听一听，选出你听到的单词",
+          "options": [
+            "bath",
+            "thin",
+            "ring",
+            "song"
+          ],
+          "correct_index": 0,
+          "option_icons": [
+            "🛁",
+            "📏",
+            "💍",
+            "🎵"
+          ]
+        },
+        "explanation": "听到的单词是 bath，意思是洗澡。bath 以 th 结尾，要咬着舌尖轻轻送气，和 thin 的开头一样是 /θ/。",
+        "mistake_hint": "小提示：听结尾有没有 /θ/ 的送气声。",
+        "audio_key": "audio/english_path_p3_02_03.mp3"
+      },
+      {
+        "id": "english_path_p3_02_04",
+        "node_id": "english_path_p3_02",
+        "speak_text": "thin",
+        "speak_lang": "en-US",
+        "phonetic": "thin th/θ/i/ɪ/n/n/（瘦的）",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "补全单词：__in = 瘦的 📏",
+          "options": [
+            "th",
+            "ng",
+            "sh",
+            "ch"
+          ],
+          "correct_index": 0
+        },
+        "explanation": "瘦的 thin 读 /θɪn/，开头是咬舌音 /θ/，写成 th。sh 是 /ʃ/ 不咬舌，ng 是鼻音，ch 是 /tʃ/，要分清楚。",
+        "mistake_hint": "小提示：发 th 时，舌尖要露在上下牙齿之间。",
+        "audio_key": "audio/english_path_p3_02_04.mp3",
+        "prompt_audio_key": "audio/prompt/english_path_p3_02_04.mp3"
+      },
+      {
+        "id": "english_path_p3_02_05",
+        "node_id": "english_path_p3_02",
+        "speak_text": "song",
+        "speak_lang": "en-US",
+        "phonetic": "song s/s/o/ɒ/ng/ŋ/（歌曲）",
+        "audio_only": true,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "payload": {
+          "kind": "word_build",
+          "prompt": "听一听，拼出这个单词",
+          "audio_word": "song",
+          "tiles": [
+            "s",
+            "o",
+            "ng",
+            "th",
+            "ch"
+          ],
+          "answer": [
+            "s",
+            "o",
+            "ng"
+          ],
+          "picture_emoji": "🎵"
+        },
+        "explanation": "s 发 /s/，o 发短音 /ɒ/，词尾的 ng 发鼻音 /ŋ/。连起来就是 song，意思是歌曲。",
+        "mistake_hint": "小提示：ng 不要拆成 n 和 g 两张磁贴。",
+        "audio_key": "audio/english_path_p3_02_05.mp3"
+      },
+      {
+        "id": "english_path_p3_02_06",
+        "node_id": "english_path_p3_02",
+        "speak_text": "ring",
+        "speak_lang": "en-US",
+        "phonetic": "ring r/r/i/ɪ/ng/ŋ/（戒指；铃响）",
+        "audio_only": true,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "payload": {
+          "kind": "listening_choice",
+          "prompt": "听一听，选出这个单词里的字母组合",
+          "options": [
+            "th",
+            "ng",
+            "sh",
+            "ch"
+          ],
+          "correct_index": 1
+        },
+        "explanation": "ring 里的字母组合是 ng，发鼻音 /ŋ/，意思是戒指。它不是 /n/ 加 /g/ 两个音，而是合成的鼻音。",
+        "mistake_hint": "小提示：听听词尾是不是从鼻子里出来的声音。",
+        "audio_key": "audio/english_path_p3_02_06.mp3"
+      },
+      {
+        "id": "english_path_p3_02_07",
+        "node_id": "english_path_p3_02",
+        "speak_text": "bath",
+        "speak_lang": "en-US",
+        "phonetic": "bath b/b/a/ɑː/th/θ/（洗澡）",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "补全单词：ba__ = 洗澡 🛁",
+          "options": [
+            "th",
+            "ng",
+            "sh",
+            "ch"
+          ],
+          "correct_index": 0
+        },
+        "explanation": "洗澡 bath 读 /bɑːθ/，结尾的声音是咬舌音 /θ/，写成 th。sh 发 /ʃ/ 不咬舌，ng、ch 在词尾都不合适。",
+        "mistake_hint": "小提示：说到最后一个音时，记得轻轻咬一下舌尖。",
+        "audio_key": "audio/english_path_p3_02_07.mp3",
+        "prompt_audio_key": "audio/prompt/english_path_p3_02_07.mp3"
+      },
+      {
+        "id": "english_path_p3_02_08",
+        "node_id": "english_path_p3_02",
+        "speak_text": "bath",
+        "speak_lang": "en-US",
+        "phonetic": "bath b/b/a/ɑː/th/θ/（洗澡）",
+        "audio_only": true,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "payload": {
+          "kind": "word_build",
+          "prompt": "听一听，拼出这个单词",
+          "audio_word": "bath",
+          "tiles": [
+            "b",
+            "a",
+            "th",
+            "ng",
+            "sh"
+          ],
+          "answer": [
+            "b",
+            "a",
+            "th"
+          ],
+          "picture_emoji": "🛁"
+        },
+        "explanation": "b 发 /b/，a 发长一点的 /ɑː/，结尾的 th 发咬舌音 /θ/。连起来就是 bath，意思是洗澡、浴盆。",
+        "mistake_hint": "小提示：th 这张磁贴放最后，读的时候咬一下舌尖。",
+        "audio_key": "audio/english_path_p3_02_08.mp3"
+      }
+    ]
+  },
+  {
+    "id": "english_path_p3_03",
+    "subject": "english",
+    "grade": 1,
+    "semester": 1,
+    "title": "拼读 9 · 同音异拼 ai / ay",
+    "subtitle": "长音 /eɪ/ 在中间写 ai，在词尾写 ay",
+    "xp": 25,
+    "questions": [
+      {
+        "id": "english_path_p3_03_01",
+        "node_id": "english_path_p3_03",
+        "speak_text": "rain",
+        "speak_lang": "en-US",
+        "phonetic": "rain r/r/ai/eɪ/n/n/（下雨）",
+        "audio_only": true,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "payload": {
+          "kind": "word_build",
+          "prompt": "听一听，拼出这个单词",
+          "audio_word": "rain",
+          "tiles": [
+            "ai",
+            "r",
+            "n",
+            "ay",
+            "ee"
+          ],
+          "answer": [
+            "r",
+            "ai",
+            "n"
+          ],
+          "picture_emoji": "🌧️"
+        },
+        "explanation": "ai 两个字母合起来发长音 /eɪ/，就像字母 a 的名字。r-ai-n 连起来就是 rain，意思是下雨。",
+        "mistake_hint": "小提示：ai 是一张磁贴，放在中间的空格里。",
+        "audio_key": "audio/english_path_p3_03_01.mp3"
+      },
+      {
+        "id": "english_path_p3_03_02",
+        "node_id": "english_path_p3_03",
+        "speak_text": "play",
+        "speak_lang": "en-US",
+        "phonetic": "play p/p/l/l/ay/eɪ/（玩）",
+        "audio_only": true,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "payload": {
+          "kind": "word_build",
+          "prompt": "听一听，拼出这个单词",
+          "audio_word": "play",
+          "tiles": [
+            "ay",
+            "p",
+            "l",
+            "ai",
+            "ow"
+          ],
+          "answer": [
+            "p",
+            "l",
+            "ay"
+          ],
+          "picture_emoji": "⚽"
+        },
+        "explanation": "p 发 /p/，l 发 /l/，词尾的 ay 发 /eɪ/。三个音连起来就是 play，意思是玩。ay 通常出现在词尾。",
+        "mistake_hint": "小提示：ay 放在单词最后，读起来像字母 a 的名字。",
+        "audio_key": "audio/english_path_p3_03_02.mp3"
+      },
+      {
+        "id": "english_path_p3_03_03",
+        "node_id": "english_path_p3_03",
+        "speak_text": "rain",
+        "speak_lang": "en-US",
+        "phonetic": "rain r/r/ai/eɪ/n/n/（下雨）",
+        "audio_only": true,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "payload": {
+          "kind": "listening_choice",
+          "prompt": "听一听，选出正确的拼法",
+          "options": [
+            "rain",
+            "rayn",
+            "rein",
+            "ran"
+          ],
+          "correct_index": 0
+        },
+        "explanation": "听清楚的单词是 rain，意思下雨。中间的长音 /eɪ/ 在这里写成 ai，不是 ay，因为 ay 一般放在词尾。",
+        "mistake_hint": "小提示：/eɪ/ 在单词中间常用 ai，在词尾常用 ay。",
+        "audio_key": "audio/english_path_p3_03_03.mp3"
+      },
+      {
+        "id": "english_path_p3_03_04",
+        "node_id": "english_path_p3_03",
+        "speak_text": "day",
+        "speak_lang": "en-US",
+        "phonetic": "day d/d/ay/eɪ/（白天）",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "补全单词：d__ = 白天 ☀️",
+          "options": [
+            "ai",
+            "ay",
+            "ee",
+            "oa"
+          ],
+          "correct_index": 1
+        },
+        "explanation": "白天 day 读 /deɪ/，结尾的长音 /eɪ/ 写成 ay，因为它在单词最末尾。ai 一般不出现在词尾，记住这一点就不会错。",
+        "mistake_hint": "小提示：长音 /eɪ/ 在词尾，就选 ay。",
+        "audio_key": "audio/english_path_p3_03_04.mp3",
+        "prompt_audio_key": "audio/prompt/english_path_p3_03_04.mp3"
+      },
+      {
+        "id": "english_path_p3_03_05",
+        "node_id": "english_path_p3_03",
+        "speak_text": "tail",
+        "speak_lang": "en-US",
+        "phonetic": "tail t/t/ai/eɪ/l/l/（尾巴）",
+        "audio_only": true,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "payload": {
+          "kind": "word_build",
+          "prompt": "听一听，拼出这个单词",
+          "audio_word": "tail",
+          "tiles": [
+            "t",
+            "ai",
+            "l",
+            "ay",
+            "ee"
+          ],
+          "answer": [
+            "t",
+            "ai",
+            "l"
+          ],
+          "picture_emoji": "🐕"
+        },
+        "explanation": "t 发 /t/，中间的 ai 发长音 /eɪ/，l 发 /l/。t-ai-l 就是 tail，意思是尾巴。",
+        "mistake_hint": "小提示：听清中间的长音 /eɪ/，找 ai 磁贴。",
+        "audio_key": "audio/english_path_p3_03_05.mp3"
+      },
+      {
+        "id": "english_path_p3_03_06",
+        "node_id": "english_path_p3_03",
+        "speak_text": "play",
+        "speak_lang": "en-US",
+        "phonetic": "play p/p/l/l/ay/eɪ/（玩）",
+        "audio_only": true,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "payload": {
+          "kind": "listening_choice",
+          "prompt": "听一听，选出你听到的单词",
+          "options": [
+            "rain",
+            "tail",
+            "day",
+            "play"
+          ],
+          "correct_index": 3,
+          "option_icons": [
+            "🌧️",
+            "🐕",
+            "☀️",
+            "⚽"
+          ]
+        },
+        "explanation": "听到的单词是 play，意思是玩。它由 p、l 和词尾的 ay 组成，ay 发长音 /eɪ/，和 day 的结尾一样。",
+        "mistake_hint": "小提示：听开头两个音 /p/ /l/，就能找到 play。",
+        "audio_key": "audio/english_path_p3_03_06.mp3"
+      },
+      {
+        "id": "english_path_p3_03_07",
+        "node_id": "english_path_p3_03",
+        "speak_text": "rain",
+        "speak_lang": "en-US",
+        "phonetic": "rain r/r/ai/eɪ/n/n/（下雨）",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "补全单词：r__n = 下雨 🌧️",
+          "options": [
+            "ay",
+            "ai",
+            "ee",
+            "oa"
+          ],
+          "correct_index": 1
+        },
+        "explanation": "下雨 rain 读 /reɪn/，中间的 /eɪ/ 写 ai，因为它在辅音字母 n 前面，不在词尾。对比 day 用 ay 收尾。",
+        "mistake_hint": "小提示：/eɪ/ 夹在单词中间，通常写 ai。",
+        "audio_key": "audio/english_path_p3_03_07.mp3",
+        "prompt_audio_key": "audio/prompt/english_path_p3_03_07.mp3"
+      },
+      {
+        "id": "english_path_p3_03_08",
+        "node_id": "english_path_p3_03",
+        "speak_text": "day",
+        "speak_lang": "en-US",
+        "phonetic": "day d/d/ay/eɪ/（白天）",
+        "audio_only": true,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "payload": {
+          "kind": "word_build",
+          "prompt": "听一听，拼出这个单词",
+          "audio_word": "day",
+          "tiles": [
+            "d",
+            "ay",
+            "ai",
+            "r",
+            "n"
+          ],
+          "answer": [
+            "d",
+            "ay"
+          ],
+          "picture_emoji": "☀️"
+        },
+        "explanation": "d 发 /d/，词尾 ay 发 /eɪ/，合起来就是 day，意思是白天、一天。ay 靠词尾时总是读 /eɪ/。",
+        "mistake_hint": "小提示：这个单词只有两张磁贴，d 和 ay。",
+        "audio_key": "audio/english_path_p3_03_08.mp3"
+      }
+    ]
+  },
+  {
+    "id": "english_path_p3_04",
+    "subject": "english",
+    "grade": 1,
+    "semester": 1,
+    "title": "拼读 10 · 同音异拼 ee / ea",
+    "subtitle": "长音 /iː/：ee 和 ea 两个拼法",
+    "xp": 25,
+    "questions": [
+      {
+        "id": "english_path_p3_04_01",
+        "node_id": "english_path_p3_04",
+        "speak_text": "bee",
+        "speak_lang": "en-US",
+        "phonetic": "bee b/b/ee/iː/（蜜蜂）",
+        "audio_only": true,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "payload": {
+          "kind": "word_build",
+          "prompt": "听一听，拼出这个单词",
+          "audio_word": "bee",
+          "tiles": [
+            "ee",
+            "b",
+            "ea",
+            "e",
+            "a"
+          ],
+          "answer": [
+            "b",
+            "ee"
+          ],
+          "picture_emoji": "🐝"
+        },
+        "explanation": "b 发 /b/，ee 两个字母合起来发长长的 /iː/。两张磁贴连起来就是 bee，意思是蜜蜂。",
+        "mistake_hint": "小提示：ee 是一张磁贴，要一起放进去。",
+        "audio_key": "audio/english_path_p3_04_01.mp3"
+      },
+      {
+        "id": "english_path_p3_04_02",
+        "node_id": "english_path_p3_04",
+        "speak_text": "tree",
+        "speak_lang": "en-US",
+        "phonetic": "tree t/t/r/r/ee/iː/（树）",
+        "audio_only": true,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "payload": {
+          "kind": "word_build",
+          "prompt": "听一听，拼出这个单词",
+          "audio_word": "tree",
+          "tiles": [
+            "t",
+            "r",
+            "ee",
+            "ea",
+            "ai"
+          ],
+          "answer": [
+            "t",
+            "r",
+            "ee"
+          ],
+          "picture_emoji": "🌳"
+        },
+        "explanation": "t 发 /t/，r 发 /r/，ee 发长音 /iː/。三张磁贴拼成 tree，意思是树。ee 和 ea 都可以发 /iː/。",
+        "mistake_hint": "小提示：先读 /t/ /r/，再接长长的 /iː/。",
+        "audio_key": "audio/english_path_p3_04_02.mp3"
+      },
+      {
+        "id": "english_path_p3_04_03",
+        "node_id": "english_path_p3_04",
+        "speak_text": "sea",
+        "speak_lang": "en-US",
+        "phonetic": "sea s/s/ea/iː/（大海）",
+        "audio_only": true,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "payload": {
+          "kind": "listening_choice",
+          "prompt": "听一听，选出「大海」的拼法 🌊",
+          "options": [
+            "sea",
+            "see",
+            "se",
+            "cee"
+          ],
+          "correct_index": 0
+        },
+        "explanation": "「大海」的拼法是 sea，读 /siː/，用 ea 表示长音 /iː/。see 也读 /siː/，但意思是看见，同一个音可以有两种拼法。",
+        "mistake_hint": "小提示：表示大海的 sea 里是 ea，不是 ee。",
+        "audio_key": "audio/english_path_p3_04_03.mp3"
+      },
+      {
+        "id": "english_path_p3_04_04",
+        "node_id": "english_path_p3_04",
+        "speak_text": "tree",
+        "speak_lang": "en-US",
+        "phonetic": "tree t/t/r/r/ee/iː/（树）",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "补全单词：tr__ = 树 🌳",
+          "options": [
+            "ee",
+            "ea",
+            "ai",
+            "ay"
+          ],
+          "correct_index": 0
+        },
+        "explanation": "树 tree 读 /triː/，这个词用 ee 表示 /iː/。ee 和 ea 读音相同，但具体用哪一个要整个单词一起记牢。",
+        "mistake_hint": "小提示：tree 的结尾是两个 e，不是 ea。",
+        "audio_key": "audio/english_path_p3_04_04.mp3",
+        "prompt_audio_key": "audio/prompt/english_path_p3_04_04.mp3"
+      },
+      {
+        "id": "english_path_p3_04_05",
+        "node_id": "english_path_p3_04",
+        "speak_text": "sea",
+        "speak_lang": "en-US",
+        "phonetic": "sea s/s/ea/iː/（大海）",
+        "audio_only": true,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "payload": {
+          "kind": "word_build",
+          "prompt": "听一听，拼出这个单词",
+          "audio_word": "sea",
+          "tiles": [
+            "s",
+            "ea",
+            "ee",
+            "a",
+            "e"
+          ],
+          "answer": [
+            "s",
+            "ea"
+          ],
+          "picture_emoji": "🌊"
+        },
+        "explanation": "s 发 /s/，ea 合起来发长音 /iː/，两张磁贴就是 sea，意思是大海。它和 see 读音相同，但拼写不同。",
+        "mistake_hint": "小提示：sea 用 ea 这张磁贴。",
+        "audio_key": "audio/english_path_p3_04_05.mp3"
+      },
+      {
+        "id": "english_path_p3_04_06",
+        "node_id": "english_path_p3_04",
+        "speak_text": "leaf",
+        "speak_lang": "en-US",
+        "phonetic": "leaf l/l/ea/iː/f/f/（树叶）",
+        "audio_only": true,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "payload": {
+          "kind": "listening_choice",
+          "prompt": "听一听，选出你听到的单词",
+          "options": [
+            "bee",
+            "tree",
+            "sea",
+            "leaf"
+          ],
+          "correct_index": 3,
+          "option_icons": [
+            "🐝",
+            "🌳",
+            "🌊",
+            "🍃"
+          ]
+        },
+        "explanation": "听到的单词是 leaf，意思是树叶。leaf 用 ea 发 /iː/，和 sea 的 ea 一样，结尾的 f 发 /f/。",
+        "mistake_hint": "小提示：听结尾的 /f/，就能锁定 leaf。",
+        "audio_key": "audio/english_path_p3_04_06.mp3"
+      },
+      {
+        "id": "english_path_p3_04_07",
+        "node_id": "english_path_p3_04",
+        "speak_text": "leaf",
+        "speak_lang": "en-US",
+        "phonetic": "leaf l/l/ea/iː/f/f/（树叶）",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "补全单词：l__f = 树叶 🍃",
+          "options": [
+            "ee",
+            "ea",
+            "oa",
+            "ai"
+          ],
+          "correct_index": 1
+        },
+        "explanation": "树叶 leaf 读 /liːf/，中间的长音 /iː/ 在这个词里写 ea。ee 也读 /iː/，但 leaf 习惯写 ea，要整体记住。",
+        "mistake_hint": "小提示：leaf 和 sea 都用 ea。",
+        "audio_key": "audio/english_path_p3_04_07.mp3",
+        "prompt_audio_key": "audio/prompt/english_path_p3_04_07.mp3"
+      },
+      {
+        "id": "english_path_p3_04_08",
+        "node_id": "english_path_p3_04",
+        "speak_text": "leaf",
+        "speak_lang": "en-US",
+        "phonetic": "leaf l/l/ea/iː/f/f/（树叶）",
+        "audio_only": true,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "payload": {
+          "kind": "word_build",
+          "prompt": "听一听，拼出这个单词",
+          "audio_word": "leaf",
+          "tiles": [
+            "l",
+            "ea",
+            "ee",
+            "f",
+            "e"
+          ],
+          "answer": [
+            "l",
+            "ea",
+            "f"
+          ],
+          "picture_emoji": "🍃"
+        },
+        "explanation": "l 发 /l/，ea 发 /iː/，f 发 /f/，三个音连起来就是 leaf，意思是树叶。注意结尾是 f 的声音。",
+        "mistake_hint": "小提示：先找 l，再找 ea，最后放 f。",
+        "audio_key": "audio/english_path_p3_04_08.mp3"
+      }
+    ]
+  },
+  {
+    "id": "english_path_p3_05",
+    "subject": "english",
+    "grade": 1,
+    "semester": 1,
+    "title": "拼读 11 · 长音 igh",
+    "subtitle": "igh 发 /aɪ/：light · night · right · high",
+    "xp": 25,
+    "questions": [
+      {
+        "id": "english_path_p3_05_01",
+        "node_id": "english_path_p3_05",
+        "speak_text": "light",
+        "speak_lang": "en-US",
+        "phonetic": "light l/l/igh/aɪ/t/t/（灯光）",
+        "audio_only": true,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "payload": {
+          "kind": "word_build",
+          "prompt": "听一听，拼出这个单词",
+          "audio_word": "light",
+          "tiles": [
+            "l",
+            "igh",
+            "t",
+            "ee",
+            "ai"
+          ],
+          "answer": [
+            "l",
+            "igh",
+            "t"
+          ],
+          "picture_emoji": "💡"
+        },
+        "explanation": "l 发 /l/，igh 三个字母合起来发长音 /aɪ/，t 发 /t/。连起来就是 light，意思是灯光、光线。",
+        "mistake_hint": "小提示：igh 是一张磁贴，读起来像字母 i 的名字。",
+        "audio_key": "audio/english_path_p3_05_01.mp3"
+      },
+      {
+        "id": "english_path_p3_05_02",
+        "node_id": "english_path_p3_05",
+        "speak_text": "night",
+        "speak_lang": "en-US",
+        "phonetic": "night n/n/igh/aɪ/t/t/（夜晚）",
+        "audio_only": true,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "payload": {
+          "kind": "word_build",
+          "prompt": "听一听，拼出这个单词",
+          "audio_word": "night",
+          "tiles": [
+            "n",
+            "igh",
+            "t",
+            "oa",
+            "ee"
+          ],
+          "answer": [
+            "n",
+            "igh",
+            "t"
+          ],
+          "picture_emoji": "🌙"
+        },
+        "explanation": "n 发 /n/，中间的 igh 发 /aɪ/，t 发 /t/。n-igh-t 就是 night，意思是夜晚，和 light 押韵。",
+        "mistake_hint": "小提示：igh 里的 gh 不发音，只读前面的 /aɪ/。",
+        "audio_key": "audio/english_path_p3_05_02.mp3"
+      },
+      {
+        "id": "english_path_p3_05_03",
+        "node_id": "english_path_p3_05",
+        "speak_text": "right",
+        "speak_lang": "en-US",
+        "phonetic": "right r/r/igh/aɪ/t/t/（右边；正确的）",
+        "audio_only": true,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "payload": {
+          "kind": "listening_choice",
+          "prompt": "听一听，选出你听到的单词",
+          "options": [
+            "light",
+            "night",
+            "right",
+            "high"
+          ],
+          "correct_index": 2,
+          "option_icons": [
+            "💡",
+            "🌙",
+            "👉",
+            "⬆️"
+          ]
+        },
+        "explanation": "听到的是 right，意思是右边、正确的。right 用 igh 发 /aɪ/，开头是 r，和 light、night 押同一个韵。",
+        "mistake_hint": "小提示：听开头是 /r/ 还是 /l/，再点答案。",
+        "audio_key": "audio/english_path_p3_05_03.mp3"
+      },
+      {
+        "id": "english_path_p3_05_04",
+        "node_id": "english_path_p3_05",
+        "speak_text": "light",
+        "speak_lang": "en-US",
+        "phonetic": "light l/l/igh/aɪ/t/t/（灯光）",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "补全单词：l__t = 灯光 💡",
+          "options": [
+            "igh",
+            "ee",
+            "ai",
+            "oa"
+          ],
+          "correct_index": 0
+        },
+        "explanation": "灯光 light 读 /laɪt/，中间的长音 /aɪ/ 用 igh 来写，gh 不发音。ee 和 oa 都是长元音，但读法不一样。",
+        "mistake_hint": "小提示：/aɪ/ 这个音在这里写成三个字母 igh。",
+        "audio_key": "audio/english_path_p3_05_04.mp3",
+        "prompt_audio_key": "audio/prompt/english_path_p3_05_04.mp3"
+      },
+      {
+        "id": "english_path_p3_05_05",
+        "node_id": "english_path_p3_05",
+        "speak_text": "high",
+        "speak_lang": "en-US",
+        "phonetic": "high h/h/igh/aɪ/（高的）",
+        "audio_only": true,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "payload": {
+          "kind": "word_build",
+          "prompt": "听一听，拼出这个单词",
+          "audio_word": "high",
+          "tiles": [
+            "h",
+            "igh",
+            "ee",
+            "ai",
+            "g"
+          ],
+          "answer": [
+            "h",
+            "igh"
+          ],
+          "picture_emoji": "⬆️"
+        },
+        "explanation": "h 发 /h/，igh 发 /aɪ/，两张磁贴就是 high，意思是高的。别看它有两个 h，中间只读一次 /aɪ/。",
+        "mistake_hint": "小提示：high 只要 h 和 igh 两张磁贴。",
+        "audio_key": "audio/english_path_p3_05_05.mp3"
+      },
+      {
+        "id": "english_path_p3_05_06",
+        "node_id": "english_path_p3_05",
+        "speak_text": "night",
+        "speak_lang": "en-US",
+        "phonetic": "night n/n/igh/aɪ/t/t/（夜晚）",
+        "audio_only": true,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "payload": {
+          "kind": "listening_choice",
+          "prompt": "听一听，选出正确的拼法",
+          "options": [
+            "night",
+            "nite",
+            "nigth",
+            "naight"
+          ],
+          "correct_index": 0
+        },
+        "explanation": "夜晚写作 night，中间的 /aɪ/ 用 igh 来表示，gh 不发音。不要偷懒写成 nite，那是不对的拼法。",
+        "mistake_hint": "小提示：长音 /aɪ/ 后面跟着 t，中间要写 igh。",
+        "audio_key": "audio/english_path_p3_05_06.mp3"
+      },
+      {
+        "id": "english_path_p3_05_07",
+        "node_id": "english_path_p3_05",
+        "speak_text": "right",
+        "speak_lang": "en-US",
+        "phonetic": "right r/r/igh/aɪ/t/t/（右边）",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "补全单词：r__t = 右边 👉",
+          "options": [
+            "igh",
+            "ee",
+            "oa",
+            "ai"
+          ],
+          "correct_index": 0
+        },
+        "explanation": "右边 right 读 /raɪt/，开头 r 发 /r/，中间 igh 发 /aɪ/，结尾 t 发 /t/。它和 write 读音相同但拼法不同。",
+        "mistake_hint": "小提示：right 的 gh 不发音，别漏写。",
+        "audio_key": "audio/english_path_p3_05_07.mp3",
+        "prompt_audio_key": "audio/prompt/english_path_p3_05_07.mp3"
+      },
+      {
+        "id": "english_path_p3_05_08",
+        "node_id": "english_path_p3_05",
+        "speak_text": "right",
+        "speak_lang": "en-US",
+        "phonetic": "right r/r/igh/aɪ/t/t/（右边；正确的）",
+        "audio_only": true,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "payload": {
+          "kind": "word_build",
+          "prompt": "听一听，拼出这个单词",
+          "audio_word": "right",
+          "tiles": [
+            "r",
+            "igh",
+            "t",
+            "ee",
+            "ai"
+          ],
+          "answer": [
+            "r",
+            "igh",
+            "t"
+          ],
+          "picture_emoji": "👉"
+        },
+        "explanation": "r 发 /r/，igh 发 /aɪ/，t 发 /t/，三张磁贴拼成 right，意思是右边或者正确的。",
+        "mistake_hint": "小提示：先找 r，再找 igh，最后放 t。",
+        "audio_key": "audio/english_path_p3_05_08.mp3"
+      }
+    ]
+  },
+  {
+    "id": "english_path_p3_06",
+    "subject": "english",
+    "grade": 1,
+    "semester": 1,
+    "title": "拼读 12 · 长音 oa / oo",
+    "subtitle": "oa 发 /əʊ/，oo 发 /uː/ 或 /ʊ/",
+    "xp": 25,
+    "questions": [
+      {
+        "id": "english_path_p3_06_01",
+        "node_id": "english_path_p3_06",
+        "speak_text": "boat",
+        "speak_lang": "en-US",
+        "phonetic": "boat b/b/oa/əʊ/t/t/（小船）",
+        "audio_only": true,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "payload": {
+          "kind": "word_build",
+          "prompt": "听一听，拼出这个单词",
+          "audio_word": "boat",
+          "tiles": [
+            "b",
+            "oa",
+            "t",
+            "oo",
+            "ee"
+          ],
+          "answer": [
+            "b",
+            "oa",
+            "t"
+          ],
+          "picture_emoji": "⛵"
+        },
+        "explanation": "b 发 /b/，oa 两个字母合起来发长音 /əʊ/，t 发 /t/。连起来就是 boat，意思是小船。",
+        "mistake_hint": "小提示：oa 是一张磁贴，读起来像字母 o 的名字。",
+        "audio_key": "audio/english_path_p3_06_01.mp3"
+      },
+      {
+        "id": "english_path_p3_06_02",
+        "node_id": "english_path_p3_06",
+        "speak_text": "coat",
+        "speak_lang": "en-US",
+        "phonetic": "coat c/k/oa/əʊ/t/t/（外套）",
+        "audio_only": true,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "payload": {
+          "kind": "word_build",
+          "prompt": "听一听，拼出这个单词",
+          "audio_word": "coat",
+          "tiles": [
+            "c",
+            "oa",
+            "t",
+            "oo",
+            "ee"
+          ],
+          "answer": [
+            "c",
+            "oa",
+            "t"
+          ],
+          "picture_emoji": "🧥"
+        },
+        "explanation": "c 发 /k/，oa 发 /əʊ/，t 发 /t/。c-oa-t 就是 coat，意思是外套，和 boat 押韵，只差开头的音。",
+        "mistake_hint": "小提示：coat 和 boat 只差第一个字母。",
+        "audio_key": "audio/english_path_p3_06_02.mp3"
+      },
+      {
+        "id": "english_path_p3_06_03",
+        "node_id": "english_path_p3_06",
+        "speak_text": "moon",
+        "speak_lang": "en-US",
+        "phonetic": "moon m/m/oo/uː/n/n/（月亮）",
+        "audio_only": true,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "payload": {
+          "kind": "listening_choice",
+          "prompt": "听一听，选出你听到的单词",
+          "options": [
+            "boat",
+            "coat",
+            "moon",
+            "book"
+          ],
+          "correct_index": 2,
+          "option_icons": [
+            "⛵",
+            "🧥",
+            "🌙",
+            "📖"
+          ]
+        },
+        "explanation": "听到的单词是 moon，意思是月亮。moon 里的 oo 发长长的 /uː/，结尾是鼻音 /n/，和 book 里的 oo 短音不一样。",
+        "mistake_hint": "小提示：听中间是不是长长的 /uː/。",
+        "audio_key": "audio/english_path_p3_06_03.mp3"
+      },
+      {
+        "id": "english_path_p3_06_04",
+        "node_id": "english_path_p3_06",
+        "speak_text": "moon",
+        "speak_lang": "en-US",
+        "phonetic": "moon m/m/oo/uː/n/n/（月亮）",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "补全单词：m__n = 月亮 🌙",
+          "options": [
+            "oo",
+            "oa",
+            "ee",
+            "ai"
+          ],
+          "correct_index": 0
+        },
+        "explanation": "月亮 moon 读 /muːn/，中间的长音 /uː/ 写成 oo。oa 发 /əʊ/ 像 boat，ee 发 /iː/，ai 发 /eɪ/，各不相同。",
+        "mistake_hint": "小提示：嘴圆圆的、声音长长的 /uː/ 常写 oo。",
+        "audio_key": "audio/english_path_p3_06_04.mp3",
+        "prompt_audio_key": "audio/prompt/english_path_p3_06_04.mp3"
+      },
+      {
+        "id": "english_path_p3_06_05",
+        "node_id": "english_path_p3_06",
+        "speak_text": "moon",
+        "speak_lang": "en-US",
+        "phonetic": "moon m/m/oo/uː/n/n/（月亮）",
+        "audio_only": true,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "payload": {
+          "kind": "word_build",
+          "prompt": "听一听，拼出这个单词",
+          "audio_word": "moon",
+          "tiles": [
+            "m",
+            "oo",
+            "n",
+            "oa",
+            "ee"
+          ],
+          "answer": [
+            "m",
+            "oo",
+            "n"
+          ],
+          "picture_emoji": "🌙"
+        },
+        "explanation": "m 发 /m/，oo 发 /uː/，n 发 /n/。三张磁贴拼成 moon，意思是月亮。oo 在这类单词里常常读长音。",
+        "mistake_hint": "小提示：先找 m，再找 oo，最后放 n。",
+        "audio_key": "audio/english_path_p3_06_05.mp3"
+      },
+      {
+        "id": "english_path_p3_06_06",
+        "node_id": "english_path_p3_06",
+        "speak_text": "boat",
+        "speak_lang": "en-US",
+        "phonetic": "boat b/b/oa/əʊ/t/t/（小船）",
+        "audio_only": true,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "payload": {
+          "kind": "listening_choice",
+          "prompt": "听一听，选出正确的拼法",
+          "options": [
+            "boat",
+            "bote",
+            "bowt",
+            "bot"
+          ],
+          "correct_index": 0
+        },
+        "explanation": "小船写作 boat，中间的 /əʊ/ 用 oa 来拼，结尾是 t。记住 oa 这个组合，boat 和 coat 都这样拼。",
+        "mistake_hint": "小提示：长音 /əʊ/ 在单词中间常写 oa。",
+        "audio_key": "audio/english_path_p3_06_06.mp3"
+      },
+      {
+        "id": "english_path_p3_06_07",
+        "node_id": "english_path_p3_06",
+        "speak_text": "coat",
+        "speak_lang": "en-US",
+        "phonetic": "coat c/k/oa/əʊ/t/t/（外套）",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "补全单词：c__t = 外套 🧥",
+          "options": [
+            "oo",
+            "oa",
+            "ee",
+            "ay"
+          ],
+          "correct_index": 1
+        },
+        "explanation": "外套 coat 读 /kəʊt/，开头 c 发 /k/，中间 oa 发 /əʊ/，结尾 t 发 /t/。它和 boat 只差开头，一起记更轻松。",
+        "mistake_hint": "小提示：coat 和 boat 用同一个 oa。",
+        "audio_key": "audio/english_path_p3_06_07.mp3",
+        "prompt_audio_key": "audio/prompt/english_path_p3_06_07.mp3"
+      },
+      {
+        "id": "english_path_p3_06_08",
+        "node_id": "english_path_p3_06",
+        "speak_text": "book",
+        "speak_lang": "en-US",
+        "phonetic": "book b/b/oo/ʊ/k/k/（书）",
+        "audio_only": true,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "payload": {
+          "kind": "word_build",
+          "prompt": "听一听，拼出这个单词",
+          "audio_word": "book",
+          "tiles": [
+            "b",
+            "oo",
+            "k",
+            "oa",
+            "ee"
+          ],
+          "answer": [
+            "b",
+            "oo",
+            "k"
+          ],
+          "picture_emoji": "📖"
+        },
+        "explanation": "b 发 /b/，这里的 oo 发短音 /ʊ/，k 发 /k/。三张磁贴拼成 book，意思是书。oo 有时长音有时短音，要听清楚。",
+        "mistake_hint": "小提示：book 的 oo 读短短的 /ʊ/，像「乌」又短又快。",
+        "audio_key": "audio/english_path_p3_06_08.mp3"
+      }
+    ]
+  },
+  {
+    "id": "english_path_p3_07",
+    "subject": "english",
+    "grade": 1,
+    "semester": 1,
+    "title": "拼读 13 · ar / or",
+    "subtitle": "ar 发 /ɑː/，or 发 /ɔː/：car · star · fork · corn",
+    "xp": 25,
+    "questions": [
+      {
+        "id": "english_path_p3_07_01",
+        "node_id": "english_path_p3_07",
+        "speak_text": "car",
+        "speak_lang": "en-US",
+        "phonetic": "car c/k/ar/ɑː/（小汽车）",
+        "audio_only": true,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "payload": {
+          "kind": "word_build",
+          "prompt": "听一听，拼出这个单词",
+          "audio_word": "car",
+          "tiles": [
+            "c",
+            "ar",
+            "a",
+            "or",
+            "r"
+          ],
+          "answer": [
+            "c",
+            "ar"
+          ],
+          "picture_emoji": "🚗"
+        },
+        "explanation": "c 发 /k/，ar 两个字母合起来发 /ɑː/，嘴巴张大。两张磁贴就是 car，意思是小汽车。",
+        "mistake_hint": "小提示：ar 是一张磁贴，读的时候把嘴巴张大。",
+        "audio_key": "audio/english_path_p3_07_01.mp3"
+      },
+      {
+        "id": "english_path_p3_07_02",
+        "node_id": "english_path_p3_07",
+        "speak_text": "star",
+        "speak_lang": "en-US",
+        "phonetic": "star s/s/t/t/ar/ɑː/（星星）",
+        "audio_only": true,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "payload": {
+          "kind": "word_build",
+          "prompt": "听一听，拼出这个单词",
+          "audio_word": "star",
+          "tiles": [
+            "s",
+            "t",
+            "ar",
+            "or",
+            "a"
+          ],
+          "answer": [
+            "s",
+            "t",
+            "ar"
+          ],
+          "picture_emoji": "⭐"
+        },
+        "explanation": "s 发 /s/，t 发 /t/，ar 发 /ɑː/。三张磁贴拼成 star，意思是星星，和 car 押韵。",
+        "mistake_hint": "小提示：star 的最后一张磁贴是 ar。",
+        "audio_key": "audio/english_path_p3_07_02.mp3"
+      },
+      {
+        "id": "english_path_p3_07_03",
+        "node_id": "english_path_p3_07",
+        "speak_text": "fork",
+        "speak_lang": "en-US",
+        "phonetic": "fork f/f/or/ɔː/k/k/（叉子）",
+        "audio_only": true,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "payload": {
+          "kind": "listening_choice",
+          "prompt": "听一听，选出你听到的单词",
+          "options": [
+            "car",
+            "star",
+            "fork",
+            "corn"
+          ],
+          "correct_index": 2,
+          "option_icons": [
+            "🚗",
+            "⭐",
+            "🍴",
+            "🌽"
+          ]
+        },
+        "explanation": "听到的单词是 fork，意思是叉子。fork 的 or 发 /ɔː/，嘴唇圆圆的，和 car 的 ar 不一样。",
+        "mistake_hint": "小提示：听中间是圆唇的 /ɔː/ 还是大嘴的 /ɑː/。",
+        "audio_key": "audio/english_path_p3_07_03.mp3"
+      },
+      {
+        "id": "english_path_p3_07_04",
+        "node_id": "english_path_p3_07",
+        "speak_text": "car",
+        "speak_lang": "en-US",
+        "phonetic": "car c/k/ar/ɑː/（小汽车）",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "补全单词：c__ = 小汽车 🚗",
+          "options": [
+            "ar",
+            "or",
+            "ur",
+            "er"
+          ],
+          "correct_index": 0
+        },
+        "explanation": "小汽车 car 读 /kɑː/，中间的 /ɑː/ 写成 ar，嘴巴张得大大的。or 和 ur 都要圆嘴唇，声音不一样。",
+        "mistake_hint": "小提示：/ɑː/ 的嘴巴张得像打哈欠。",
+        "audio_key": "audio/english_path_p3_07_04.mp3",
+        "prompt_audio_key": "audio/prompt/english_path_p3_07_04.mp3"
+      },
+      {
+        "id": "english_path_p3_07_05",
+        "node_id": "english_path_p3_07",
+        "speak_text": "fork",
+        "speak_lang": "en-US",
+        "phonetic": "fork f/f/or/ɔː/k/k/（叉子）",
+        "audio_only": true,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "payload": {
+          "kind": "word_build",
+          "prompt": "听一听，拼出这个单词",
+          "audio_word": "fork",
+          "tiles": [
+            "f",
+            "or",
+            "k",
+            "ar",
+            "ur"
+          ],
+          "answer": [
+            "f",
+            "or",
+            "k"
+          ],
+          "picture_emoji": "🍴"
+        },
+        "explanation": "f 发 /f/，or 发 /ɔː/，k 发 /k/。三张磁贴拼成 fork，意思是叉子。or 在这里的读法和 for、corn 一样。",
+        "mistake_hint": "小提示：or 的嘴唇要圆起来。",
+        "audio_key": "audio/english_path_p3_07_05.mp3"
+      },
+      {
+        "id": "english_path_p3_07_06",
+        "node_id": "english_path_p3_07",
+        "speak_text": "star",
+        "speak_lang": "en-US",
+        "phonetic": "star s/s/t/t/ar/ɑː/（星星）",
+        "audio_only": true,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "payload": {
+          "kind": "listening_choice",
+          "prompt": "听一听，选出正确的拼法",
+          "options": [
+            "star",
+            "ster",
+            "stor",
+            "sta"
+          ],
+          "correct_index": 0
+        },
+        "explanation": "星星写作 star，结尾的 /ɑː/ 用 ar 来拼。记住 ar 这个组合，car、star 都用它。",
+        "mistake_hint": "小提示：/ɑː/ 这个音在这里写成 ar。",
+        "audio_key": "audio/english_path_p3_07_06.mp3"
+      },
+      {
+        "id": "english_path_p3_07_07",
+        "node_id": "english_path_p3_07",
+        "speak_text": "fork",
+        "speak_lang": "en-US",
+        "phonetic": "fork f/f/or/ɔː/k/k/（叉子）",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "补全单词：f__k = 叉子 🍴",
+          "options": [
+            "ar",
+            "or",
+            "ur",
+            "ow"
+          ],
+          "correct_index": 1
+        },
+        "explanation": "叉子 fork 读 /fɔːk/，中间的 /ɔː/ 写成 or。ar 是张大嘴的 /ɑː/，ur 是 /ɜː/，ow 是双元音，都不一样。",
+        "mistake_hint": "小提示：圆嘴唇的 /ɔː/ 常写 or。",
+        "audio_key": "audio/english_path_p3_07_07.mp3",
+        "prompt_audio_key": "audio/prompt/english_path_p3_07_07.mp3"
+      },
+      {
+        "id": "english_path_p3_07_08",
+        "node_id": "english_path_p3_07",
+        "speak_text": "corn",
+        "speak_lang": "en-US",
+        "phonetic": "corn c/k/or/ɔː/n/n/（玉米）",
+        "audio_only": true,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "payload": {
+          "kind": "word_build",
+          "prompt": "听一听，拼出这个单词",
+          "audio_word": "corn",
+          "tiles": [
+            "c",
+            "or",
+            "n",
+            "ar",
+            "ur"
+          ],
+          "answer": [
+            "c",
+            "or",
+            "n"
+          ],
+          "picture_emoji": "🌽"
+        },
+        "explanation": "c 发 /k/，or 发 /ɔː/，n 发鼻音 /n/。三张磁贴拼成 corn，意思是玉米。它和 fork 用同一个 or。",
+        "mistake_hint": "小提示：先找 c，再找 or，最后放 n。",
+        "audio_key": "audio/english_path_p3_07_08.mp3"
+      }
+    ]
+  },
+  {
+    "id": "english_path_p3_08",
+    "subject": "english",
+    "grade": 1,
+    "semester": 1,
+    "title": "拼读 14 · ur / ow",
+    "subtitle": "ur 发 /ɜː/，ow 发 /aʊ/：fur · turn · cow · down",
+    "xp": 25,
+    "questions": [
+      {
+        "id": "english_path_p3_08_01",
+        "node_id": "english_path_p3_08",
+        "speak_text": "fur",
+        "speak_lang": "en-US",
+        "phonetic": "fur f/f/ur/ɜː/（皮毛）",
+        "audio_only": true,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "payload": {
+          "kind": "word_build",
+          "prompt": "听一听，拼出这个单词",
+          "audio_word": "fur",
+          "tiles": [
+            "f",
+            "ur",
+            "ar",
+            "or",
+            "u"
+          ],
+          "answer": [
+            "f",
+            "ur"
+          ],
+          "picture_emoji": "🐾"
+        },
+        "explanation": "f 发 /f/，ur 两个字母合起来发 /ɜː/，像把嘴巴放松轻轻拖长。两张磁贴就是 fur，意思是皮毛。",
+        "mistake_hint": "小提示：ur 是一张磁贴，读成拖长的 /ɜː/。",
+        "audio_key": "audio/english_path_p3_08_01.mp3"
+      },
+      {
+        "id": "english_path_p3_08_02",
+        "node_id": "english_path_p3_08",
+        "speak_text": "turn",
+        "speak_lang": "en-US",
+        "phonetic": "turn t/t/ur/ɜː/n/n/（转弯）",
+        "audio_only": true,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "payload": {
+          "kind": "word_build",
+          "prompt": "听一听，拼出这个单词",
+          "audio_word": "turn",
+          "tiles": [
+            "t",
+            "ur",
+            "n",
+            "ar",
+            "or"
+          ],
+          "answer": [
+            "t",
+            "ur",
+            "n"
+          ],
+          "picture_emoji": "↩️"
+        },
+        "explanation": "t 发 /t/，ur 发 /ɜː/，n 发 /n/。三张磁贴拼成 turn，意思是转弯、转动。ur 和 or 的读法别混。",
+        "mistake_hint": "小提示：turn 的中间是 ur，不是 or。",
+        "audio_key": "audio/english_path_p3_08_02.mp3"
+      },
+      {
+        "id": "english_path_p3_08_03",
+        "node_id": "english_path_p3_08",
+        "speak_text": "cow",
+        "speak_lang": "en-US",
+        "phonetic": "cow c/k/ow/aʊ/（奶牛）",
+        "audio_only": true,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "payload": {
+          "kind": "listening_choice",
+          "prompt": "听一听，选出你听到的单词",
+          "options": [
+            "fur",
+            "turn",
+            "cow",
+            "down"
+          ],
+          "correct_index": 2,
+          "option_icons": [
+            "🐾",
+            "↩️",
+            "🐄",
+            "⬇️"
+          ]
+        },
+        "explanation": "听到的单词是 cow，意思是奶牛。cow 里的 ow 发 /aʊ/，嘴巴从大到小合起来，像说「奥」。",
+        "mistake_hint": "小提示：听中间是不是滑动的 /aʊ/。",
+        "audio_key": "audio/english_path_p3_08_03.mp3"
+      },
+      {
+        "id": "english_path_p3_08_04",
+        "node_id": "english_path_p3_08",
+        "speak_text": "turn",
+        "speak_lang": "en-US",
+        "phonetic": "turn t/t/ur/ɜː/n/n/（转弯）",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "补全单词：t__n = 转一转 ↩️",
+          "options": [
+            "ur",
+            "ar",
+            "or",
+            "ow"
+          ],
+          "correct_index": 0
+        },
+        "explanation": "转一转 turn 读 /tɜːn/，中间的 /ɜː/ 写成 ur。ar 发 /ɑː/，or 发 /ɔː/，ow 发 /aʊ/，声音完全不同。",
+        "mistake_hint": "小提示：ur、ir、er 都能发 /ɜː/，这里是 ur。",
+        "audio_key": "audio/english_path_p3_08_04.mp3",
+        "prompt_audio_key": "audio/prompt/english_path_p3_08_04.mp3"
+      },
+      {
+        "id": "english_path_p3_08_05",
+        "node_id": "english_path_p3_08",
+        "speak_text": "cow",
+        "speak_lang": "en-US",
+        "phonetic": "cow c/k/ow/aʊ/（奶牛）",
+        "audio_only": true,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "payload": {
+          "kind": "word_build",
+          "prompt": "听一听，拼出这个单词",
+          "audio_word": "cow",
+          "tiles": [
+            "c",
+            "ow",
+            "oa",
+            "oo",
+            "u"
+          ],
+          "answer": [
+            "c",
+            "ow"
+          ],
+          "picture_emoji": "🐄"
+        },
+        "explanation": "c 发 /k/，ow 发 /aʊ/，两张磁贴就是 cow，意思是奶牛。ow 和 ou 都可以发 /aʊ/，要听整个词再选拼法。",
+        "mistake_hint": "小提示：cow 只要 c 和 ow 两张磁贴。",
+        "audio_key": "audio/english_path_p3_08_05.mp3"
+      },
+      {
+        "id": "english_path_p3_08_06",
+        "node_id": "english_path_p3_08",
+        "speak_text": "down",
+        "speak_lang": "en-US",
+        "phonetic": "down d/d/ow/aʊ/n/n/（向下）",
+        "audio_only": true,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "payload": {
+          "kind": "listening_choice",
+          "prompt": "听一听，选出正确的拼法",
+          "options": [
+            "down",
+            "doun",
+            "dawn",
+            "dow"
+          ],
+          "correct_index": 0
+        },
+        "explanation": "向下写作 down，中间的 /aʊ/ 用 ow 来拼，结尾是 n。down 和 cow 押韵，都用 ow。",
+        "mistake_hint": "小提示：/aʊ/ 在这一组单词里写成 ow。",
+        "audio_key": "audio/english_path_p3_08_06.mp3"
+      },
+      {
+        "id": "english_path_p3_08_07",
+        "node_id": "english_path_p3_08",
+        "speak_text": "cow",
+        "speak_lang": "en-US",
+        "phonetic": "cow c/k/ow/aʊ/（奶牛）",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "补全单词：c__ = 奶牛 🐄",
+          "options": [
+            "ow",
+            "oa",
+            "oo",
+            "ur"
+          ],
+          "correct_index": 0
+        },
+        "explanation": "奶牛 cow 读 /kaʊ/，结尾的 /aʊ/ 写成 ow。oa 是 /əʊ/，oo 是 /uː/ 或 /ʊ/，ur 是 /ɜː/，听清楚再选。",
+        "mistake_hint": "小提示：嘴型滑动的 /aʊ/ 常写 ow。",
+        "audio_key": "audio/english_path_p3_08_07.mp3",
+        "prompt_audio_key": "audio/prompt/english_path_p3_08_07.mp3"
+      },
+      {
+        "id": "english_path_p3_08_08",
+        "node_id": "english_path_p3_08",
+        "speak_text": "down",
+        "speak_lang": "en-US",
+        "phonetic": "down d/d/ow/aʊ/n/n/（向下）",
+        "audio_only": true,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "payload": {
+          "kind": "word_build",
+          "prompt": "听一听，拼出这个单词",
+          "audio_word": "down",
+          "tiles": [
+            "d",
+            "ow",
+            "oa",
+            "oo",
+            "n"
+          ],
+          "answer": [
+            "d",
+            "ow",
+            "n"
+          ],
+          "picture_emoji": "⬇️"
+        },
+        "explanation": "d 发 /d/，ow 发 /aʊ/，n 发 /n/。三张磁贴拼成 down，意思是向下。它和 up 是一对反义词。",
+        "mistake_hint": "小提示：先找 d，再找 ow，最后放 n。",
+        "audio_key": "audio/english_path_p3_08_08.mp3"
+      }
+    ]
+  },
+  {
+    "id": "english_path_p3_09",
+    "subject": "english",
+    "grade": 1,
+    "semester": 1,
+    "title": "拼读 15 · 辅音连缀 bl / tr / st",
+    "subtitle": "两个辅音连读：black · block · trip · stop",
+    "xp": 25,
+    "questions": [
+      {
+        "id": "english_path_p3_09_01",
+        "node_id": "english_path_p3_09",
+        "speak_text": "black",
+        "speak_lang": "en-US",
+        "phonetic": "black bl/bl/a/æ/ck/k/（黑色）",
+        "audio_only": true,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "payload": {
+          "kind": "word_build",
+          "prompt": "听一听，拼出这个单词",
+          "audio_word": "black",
+          "tiles": [
+            "bl",
+            "a",
+            "ck",
+            "tr",
+            "st"
+          ],
+          "answer": [
+            "bl",
+            "a",
+            "ck"
+          ],
+          "picture_emoji": "⬛"
+        },
+        "explanation": "bl 两个辅音连在一起发 /bl/，a 发 /æ/，ck 发 /k/。三张磁贴拼成 black，意思是黑色。",
+        "mistake_hint": "小提示：bl 是一张辅音连缀磁贴，两个音都要读出来。",
+        "audio_key": "audio/english_path_p3_09_01.mp3"
+      },
+      {
+        "id": "english_path_p3_09_02",
+        "node_id": "english_path_p3_09",
+        "speak_text": "block",
+        "speak_lang": "en-US",
+        "phonetic": "block bl/bl/o/ɒ/ck/k/（积木）",
+        "audio_only": true,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "payload": {
+          "kind": "word_build",
+          "prompt": "听一听，拼出这个单词",
+          "audio_word": "block",
+          "tiles": [
+            "bl",
+            "o",
+            "ck",
+            "tr",
+            "st"
+          ],
+          "answer": [
+            "bl",
+            "o",
+            "ck"
+          ],
+          "picture_emoji": "🧱"
+        },
+        "explanation": "bl 发 /bl/，o 发短音 /ɒ/，ck 发 /k/。三张磁贴拼成 block，意思是积木、方块。",
+        "mistake_hint": "小提示：block 和 black 只差中间的元音。",
+        "audio_key": "audio/english_path_p3_09_02.mp3"
+      },
+      {
+        "id": "english_path_p3_09_03",
+        "node_id": "english_path_p3_09",
+        "speak_text": "trip",
+        "speak_lang": "en-US",
+        "phonetic": "trip tr/tr/i/ɪ/p/p/（旅行）",
+        "audio_only": true,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "payload": {
+          "kind": "listening_choice",
+          "prompt": "听一听，选出你听到的单词",
+          "options": [
+            "black",
+            "block",
+            "trip",
+            "stop"
+          ],
+          "correct_index": 2,
+          "option_icons": [
+            "⬛",
+            "🧱",
+            "🧳",
+            "🛑"
+          ]
+        },
+        "explanation": "听到的单词是 trip，意思是旅行。trip 以 tr 开头，t 和 r 两个音连在一起读，不要加元音。",
+        "mistake_hint": "小提示：听开头是不是 /tr/，再看哪个图是旅行。",
+        "audio_key": "audio/english_path_p3_09_03.mp3"
+      },
+      {
+        "id": "english_path_p3_09_04",
+        "node_id": "english_path_p3_09",
+        "speak_text": "black",
+        "speak_lang": "en-US",
+        "phonetic": "black bl/bl/a/æ/ck/k/（黑色）",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "补全单词：__ack = 黑色 ⬛",
+          "options": [
+            "bl",
+            "tr",
+            "st",
+            "ck"
+          ],
+          "correct_index": 0
+        },
+        "explanation": "黑色 black 读 /blæk/，开头是 /bl/，写成 bl。tr 是 /tr/，st 是 /st/，ck 在词尾，位置和读音都不同。",
+        "mistake_hint": "小提示：开头听到 /bl/ 就选 bl。",
+        "audio_key": "audio/english_path_p3_09_04.mp3",
+        "prompt_audio_key": "audio/prompt/english_path_p3_09_04.mp3"
+      },
+      {
+        "id": "english_path_p3_09_05",
+        "node_id": "english_path_p3_09",
+        "speak_text": "trip",
+        "speak_lang": "en-US",
+        "phonetic": "trip tr/tr/i/ɪ/p/p/（旅行）",
+        "audio_only": true,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "payload": {
+          "kind": "word_build",
+          "prompt": "听一听，拼出这个单词",
+          "audio_word": "trip",
+          "tiles": [
+            "tr",
+            "i",
+            "p",
+            "bl",
+            "st"
+          ],
+          "answer": [
+            "tr",
+            "i",
+            "p"
+          ],
+          "picture_emoji": "🧳"
+        },
+        "explanation": "tr 发 /tr/，i 发 /ɪ/，p 发 /p/，三张磁贴拼成 trip，意思是旅行。tr 要连读，不要在中间加音。",
+        "mistake_hint": "小提示：tr 是一张磁贴，拼成后一口气读出来。",
+        "audio_key": "audio/english_path_p3_09_05.mp3"
+      },
+      {
+        "id": "english_path_p3_09_06",
+        "node_id": "english_path_p3_09",
+        "speak_text": "stop",
+        "speak_lang": "en-US",
+        "phonetic": "stop st/st/o/ɒ/p/p/（停下）",
+        "audio_only": true,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "payload": {
+          "kind": "listening_choice",
+          "prompt": "听一听，选出单词开头的辅音连缀",
+          "options": [
+            "bl",
+            "tr",
+            "st",
+            "ck"
+          ],
+          "correct_index": 2
+        },
+        "explanation": "stop 开头的两个音是 /st/，写成 st，意思是停下。bl 是 /bl/，tr 是 /tr/，ck 发 /k/，听准了再选。",
+        "mistake_hint": "小提示：/st/ 是 s 和 t 连在一起读出来的。",
+        "audio_key": "audio/english_path_p3_09_06.mp3"
+      },
+      {
+        "id": "english_path_p3_09_07",
+        "node_id": "english_path_p3_09",
+        "speak_text": "stop",
+        "speak_lang": "en-US",
+        "phonetic": "stop st/st/o/ɒ/p/p/（停下）",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "补全单词：__op = 停下 🛑",
+          "options": [
+            "tr",
+            "st",
+            "bl",
+            "ck"
+          ],
+          "correct_index": 1
+        },
+        "explanation": "停下 stop 读 /stɒp/，开头 /st/ 写成 st。bl 是 /bl/，tr 是 /tr/，ck 在词尾发 /k/，位置不同。",
+        "mistake_hint": "小提示：听开头两个音 /s/ /t/，选 st。",
+        "audio_key": "audio/english_path_p3_09_07.mp3",
+        "prompt_audio_key": "audio/prompt/english_path_p3_09_07.mp3"
+      },
+      {
+        "id": "english_path_p3_09_08",
+        "node_id": "english_path_p3_09",
+        "speak_text": "stop",
+        "speak_lang": "en-US",
+        "phonetic": "stop st/st/o/ɒ/p/p/（停下）",
+        "audio_only": true,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "payload": {
+          "kind": "word_build",
+          "prompt": "听一听，拼出这个单词",
+          "audio_word": "stop",
+          "tiles": [
+            "st",
+            "o",
+            "p",
+            "bl",
+            "tr"
+          ],
+          "answer": [
+            "st",
+            "o",
+            "p"
+          ],
+          "picture_emoji": "🛑"
+        },
+        "explanation": "st 发 /st/，o 发 /ɒ/，p 发 /p/，三张磁贴拼成 stop，意思是停下。s 和 t 要连在一起读，不能分开加音。",
+        "mistake_hint": "小提示：st 是一张磁贴，要放在最前面。",
+        "audio_key": "audio/english_path_p3_09_08.mp3"
+      }
+    ]
+  },
+  {
+    "id": "english_path_p3_10",
+    "subject": "english",
+    "grade": 1,
+    "semester": 1,
+    "title": "拼读 16 · 魔法 e（a-e / i-e / o-e）",
+    "subtitle": "词尾 e 不说话，让元音读字母名：cake · bike · nose · home",
+    "xp": 30,
+    "questions": [
+      {
+        "id": "english_path_p3_10_01",
+        "node_id": "english_path_p3_10",
+        "speak_text": "cake",
+        "speak_lang": "en-US",
+        "phonetic": "cake c/k/a/eɪ/k/k/e/（蛋糕）",
+        "audio_only": true,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "payload": {
+          "kind": "word_build",
+          "prompt": "听一听，拼出这个单词",
+          "audio_word": "cake",
+          "tiles": [
+            "c",
+            "a",
+            "k",
+            "e",
+            "i",
+            "o"
+          ],
+          "answer": [
+            "c",
+            "a",
+            "k",
+            "e"
+          ],
+          "picture_emoji": "🎂"
+        },
+        "explanation": "结尾的 e 不发音，但它会让中间的 a 读自己的名字 /eɪ/。c-a-k-e 拼出来是 cake，意思是蛋糕。",
+        "mistake_hint": "小提示：魔法 e 是一张磁贴，放在最后，自己不出声。",
+        "audio_key": "audio/english_path_p3_10_01.mp3"
+      },
+      {
+        "id": "english_path_p3_10_02",
+        "node_id": "english_path_p3_10",
+        "speak_text": "bike",
+        "speak_lang": "en-US",
+        "phonetic": "bike b/b/i/aɪ/k/k/e/（自行车）",
+        "audio_only": true,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "payload": {
+          "kind": "word_build",
+          "prompt": "听一听，拼出这个单词",
+          "audio_word": "bike",
+          "tiles": [
+            "b",
+            "i",
+            "k",
+            "e",
+            "a",
+            "o"
+          ],
+          "answer": [
+            "b",
+            "i",
+            "k",
+            "e"
+          ],
+          "picture_emoji": "🚲"
+        },
+        "explanation": "结尾的魔法 e 让中间的 i 读自己的名字 /aɪ/。b-i-k-e 拼出来是 bike，意思是自行车。",
+        "mistake_hint": "小提示：中间的 i 加上词尾的 e，就读 /aɪ/。",
+        "audio_key": "audio/english_path_p3_10_02.mp3"
+      },
+      {
+        "id": "english_path_p3_10_03",
+        "node_id": "english_path_p3_10",
+        "speak_text": "nose",
+        "speak_lang": "en-US",
+        "phonetic": "nose n/n/o/əʊ/s/s/e/（鼻子）",
+        "audio_only": true,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "payload": {
+          "kind": "listening_choice",
+          "prompt": "听一听，选出你听到的单词",
+          "options": [
+            "cake",
+            "bike",
+            "nose",
+            "home"
+          ],
+          "correct_index": 2,
+          "option_icons": [
+            "🎂",
+            "🚲",
+            "👃",
+            "🏠"
+          ]
+        },
+        "explanation": "听到的单词是 nose，意思是鼻子。词尾的 e 不发音，它让中间的 o 读自己的名字 /əʊ/。",
+        "mistake_hint": "小提示：听开头是 /n/ 还是 /h/、/k/、/b/。",
+        "audio_key": "audio/english_path_p3_10_03.mp3"
+      },
+      {
+        "id": "english_path_p3_10_04",
+        "node_id": "english_path_p3_10",
+        "speak_text": "cake",
+        "speak_lang": "en-US",
+        "phonetic": "cake c/k/a/eɪ/k/k/e/（蛋糕）",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "补全单词：cak_ = 蛋糕 🎂",
+          "options": [
+            "e",
+            "a",
+            "i",
+            "o"
+          ],
+          "correct_index": 0
+        },
+        "explanation": "蛋糕 cake 读 /keɪk/，中间的 a 读字母名 /eɪ/，是因为词尾有一个不发音的魔法 e。少了它就只能读成短音。",
+        "mistake_hint": "小提示：词尾的 e 不说话，却让前面的元音读长音。",
+        "audio_key": "audio/english_path_p3_10_04.mp3",
+        "prompt_audio_key": "audio/prompt/english_path_p3_10_04.mp3"
+      },
+      {
+        "id": "english_path_p3_10_05",
+        "node_id": "english_path_p3_10",
+        "speak_text": "home",
+        "speak_lang": "en-US",
+        "phonetic": "home h/h/o/əʊ/m/m/e/（家）",
+        "audio_only": true,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "payload": {
+          "kind": "word_build",
+          "prompt": "听一听，拼出这个单词",
+          "audio_word": "home",
+          "tiles": [
+            "h",
+            "o",
+            "m",
+            "e",
+            "a",
+            "u"
+          ],
+          "answer": [
+            "h",
+            "o",
+            "m",
+            "e"
+          ],
+          "picture_emoji": "🏠"
+        },
+        "explanation": "h 发 /h/，词尾的魔法 e 让 o 读 /əʊ/，m 发 /m/。h-o-m-e 拼出来是 home，意思是家。",
+        "mistake_hint": "小提示：o 加上词尾 e，就读成 /əʊ/。",
+        "audio_key": "audio/english_path_p3_10_05.mp3"
+      },
+      {
+        "id": "english_path_p3_10_06",
+        "node_id": "english_path_p3_10",
+        "speak_text": "cake",
+        "speak_lang": "en-US",
+        "phonetic": "cake c/k/a/eɪ/k/k/e/（蛋糕）",
+        "audio_only": true,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "payload": {
+          "kind": "listening_choice",
+          "prompt": "听一听，选出正确的拼法",
+          "options": [
+            "cake",
+            "caik",
+            "cak",
+            "kake"
+          ],
+          "correct_index": 0
+        },
+        "explanation": "蛋糕写作 cake，中间的 /eɪ/ 是字母 a 的本音，词尾还要加上一个不发音的 e 来表示魔法 e 规则。",
+        "mistake_hint": "小提示：a 读本音时，词尾要加一个不发音的 e。",
+        "audio_key": "audio/english_path_p3_10_06.mp3"
+      },
+      {
+        "id": "english_path_p3_10_07",
+        "node_id": "english_path_p3_10",
+        "speak_text": "bike",
+        "speak_lang": "en-US",
+        "phonetic": "bike b/b/i/aɪ/k/k/e/（自行车）",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "补全单词：bik_ = 自行车 🚲",
+          "options": [
+            "a",
+            "e",
+            "o",
+            "u"
+          ],
+          "correct_index": 1
+        },
+        "explanation": "自行车 bike 读 /baɪk/，中间的 i 读本音 /aɪ/，因为词尾有魔法 e。选 e 放进空格，它自己不发音。",
+        "mistake_hint": "小提示：魔法 e 永远是字母 e。",
+        "audio_key": "audio/english_path_p3_10_07.mp3",
+        "prompt_audio_key": "audio/prompt/english_path_p3_10_07.mp3"
+      },
+      {
+        "id": "english_path_p3_10_08",
+        "node_id": "english_path_p3_10",
+        "speak_text": "nose",
+        "speak_lang": "en-US",
+        "phonetic": "nose n/n/o/əʊ/s/s/e/（鼻子）",
+        "audio_only": true,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "payload": {
+          "kind": "word_build",
+          "prompt": "听一听，拼出这个单词",
+          "audio_word": "nose",
+          "tiles": [
+            "n",
+            "o",
+            "s",
+            "e",
+            "a",
+            "i"
+          ],
+          "answer": [
+            "n",
+            "o",
+            "s",
+            "e"
+          ],
+          "picture_emoji": "👃"
+        },
+        "explanation": "n 发 /n/，词尾魔法 e 让 o 读 /əʊ/，s 发 /s/。n-o-s-e 拼出来是 nose，意思是鼻子。",
+        "mistake_hint": "小提示：先找 n、o、s，最后放魔法 e。",
+        "audio_key": "audio/english_path_p3_10_08.mp3"
+      }
+    ]
+  }
+]

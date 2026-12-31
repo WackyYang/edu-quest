@@ -74,6 +74,21 @@ pub fn subject_key(subject: Subject) -> &'static str {
 /// 英语新学习路径（P2 CVC 拼读 + P4 高频词）的关卡 ID 前缀，源文件 english_path.json。
 pub const ENGLISH_PATH_PREFIX: &str = "english_path_";
 
+/// 英语学习路径的关卡顺序：P2 CVC → P3 拼读进阶 → P4 高频词 → 分级绘本。
+fn english_path_rank(id: &str) -> u8 {
+    if id.starts_with("english_path_p2_") {
+        0
+    } else if id.starts_with("english_path_p3_") {
+        1
+    } else if id.starts_with("english_path_p4_") {
+        2
+    } else if id.starts_with("english_path_story_") {
+        3
+    } else {
+        4
+    }
+}
+
 /// 按 g1_s1 → g6_s2 的顺序取出某学科 12 册题库里的全部旧关卡。
 fn base_lessons(all: &[Lesson], subject: Subject) -> Vec<Lesson> {
     let mut out: Vec<Lesson> = all
@@ -90,7 +105,7 @@ fn base_lessons(all: &[Lesson], subject: Subject) -> Vec<Lesson> {
 }
 
 /// 动态生成一张世界地图的全部关卡：
-/// - 英语城堡：新学习路径 10 关在前，12 册英语关 24 关在后；
+/// - 英语城堡：新学习路径（P2/P3/P4/绘本）在前，12 册英语关 24 关在后；
 /// - 汉字森林：学段一第 1 单元 10 关在前，12 册语文关 24 关在后；
 /// - 拼音岛 / 数学王国：12 册对应学科关卡全部列入。
 pub fn world_lessons_with(
@@ -106,6 +121,7 @@ pub fn world_lessons_with(
                 .filter(|lesson| lesson.id.starts_with(ENGLISH_PATH_PREFIX))
                 .cloned()
                 .collect();
+            path.sort_by_key(|lesson| english_path_rank(&lesson.id));
             path.extend(old);
             path
         }

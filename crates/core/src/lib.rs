@@ -4,7 +4,7 @@ pub mod schema;
 pub use engine::{speech_score, Answer, LessonSession, LessonSummary, QueuedQuestion, UserProgress};
 pub use schema::{
     compose_pinyin, Lesson, MathVisual, PassageLine, Question, QuestionPayload, ReadingPassage,
-    ReadingQuestion, Subject,
+    ReadingQuestion, StoryPage, Subject,
 };
 
 /// 从 JSON 字符串解析课程列表

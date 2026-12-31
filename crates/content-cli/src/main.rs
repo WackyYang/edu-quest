@@ -502,6 +502,65 @@ impl Validator {
                     ));
                 }
             }
+            QuestionPayload::StoryRead {
+                title,
+                audio_key,
+                pages,
+                question,
+                ..
+            } => {
+                if title.trim().is_empty() {
+                    self.errors
+                        .push(format!("绘本题 `{}` 缺少 title", q.id));
+                }
+                if let Some(key) = audio_key.as_deref() {
+                    self.check_extra_audio_key(&q.id, key, audio_dir, missing_audio);
+                }
+                if pages.is_empty() {
+                    self.errors
+                        .push(format!("绘本题 `{}` 至少需要一页", q.id));
+                }
+                for (pi, page) in pages.iter().enumerate() {
+                    if page.text.trim().is_empty() {
+                        self.errors.push(format!(
+                            "绘本题 `{}` 的第 {} 页缺少 text",
+                            q.id,
+                            pi + 1
+                        ));
+                    }
+                    if let Some(key) = page.audio_key.as_deref() {
+                        self.check_extra_audio_key(&q.id, key, audio_dir, missing_audio);
+                    }
+                }
+                if question.prompt.trim().is_empty() {
+                    self.errors
+                        .push(format!("绘本题 `{}` 缺少读后问题题干", q.id));
+                }
+                if question.options.len() < 2 {
+                    self.errors.push(format!(
+                        "绘本题 `{}` 的读后问题至少需要 2 个选项",
+                        q.id
+                    ));
+                }
+                if question.correct_index >= question.options.len() {
+                    self.errors.push(format!(
+                        "绘本题 `{}` 的读后问题答案越界",
+                        q.id
+                    ));
+                }
+                if has_duplicates(&question.options) {
+                    self.errors.push(format!(
+                        "绘本题 `{}` 的读后问题选项有重复",
+                        q.id
+                    ));
+                }
+                if question.options.iter().any(|o| o.trim().is_empty()) {
+                    self.errors.push(format!(
+                        "绘本题 `{}` 的读后问题存在空选项",
+                        q.id
+                    ));
+                }
+            }
             QuestionPayload::PinyinReading {
                 passages,
                 question,
@@ -704,7 +763,8 @@ fn answer_texts(q: &edu_quest_core::Question) -> Vec<String> {
             texts
         }
         QuestionPayload::ReadAloud { target_text, .. } => vec![target_text.clone()],
-        QuestionPayload::PinyinReading { question, .. } => {
+        QuestionPayload::PinyinReading { question, .. }
+        | QuestionPayload::StoryRead { question, .. } => {
             let mut texts = question.options.clone();
             if let Some(answer) = question.options.get(question.correct_index) {
                 texts.push(answer.clone());

@@ -23,6 +23,13 @@ VOICE_MAP = {
 }
 
 
+def prompt_voice(prompt_text):
+    """题干含中文用中文声音，纯英文题干（绘本理解题等）用英文声音。"""
+    if any('\u4e00' <= ch <= '\u9fff' for ch in prompt_text):
+        return VOICE_MAP["zh-CN"]
+    return VOICE_MAP["en-US"]
+
+
 def resolve_banks(argv):
     if argv:
         return argv
@@ -63,13 +70,30 @@ async def generate_bank(edge_tts, curriculum):
                 q.pop("prompt_audio_key", None)
                 continue
 
-            prompt_text = (q.get("payload") or {}).get("prompt", "").strip()
+            payload = q.get("payload") or {}
+            if payload.get("kind") == "story_read":
+                pages = payload.get("pages") or []
+                story_parts = []
+                for idx, page in enumerate(pages, start=1):
+                    text = (page.get("text") or "").strip()
+                    if not text:
+                        continue
+                    story_parts.append(text)
+                    page["audio_key"] = f"audio/{q['id']}_p{idx}.mp3"
+                    jobs.append((text, VOICE_MAP["en-US"],
+                                 os.path.join(OUT_DIR, f"{q['id']}_p{idx}.mp3"), curriculum))
+                if story_parts:
+                    payload["audio_key"] = f"audio/{q['id']}_all.mp3"
+                    jobs.append((" ".join(story_parts), VOICE_MAP["en-US"],
+                                 os.path.join(OUT_DIR, f"{q['id']}_all.mp3"), curriculum))
+
+            prompt_text = payload.get("prompt", "").strip()
             if not prompt_text:
                 continue
             prompt_rel = f"audio/prompt/{q['id']}.mp3"
             prompt_path = os.path.join(PROMPT_DIR, f"{q['id']}.mp3")
             q["prompt_audio_key"] = prompt_rel
-            jobs.append((prompt_text, VOICE_MAP["zh-CN"], prompt_path, curriculum))
+            jobs.append((prompt_text, prompt_voice(prompt_text), prompt_path, curriculum))
 
     sem = asyncio.Semaphore(MAX_CONCURRENCY)
     stats = {"generated": 0, "failed": 0}
