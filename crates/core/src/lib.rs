@@ -159,7 +159,7 @@ mod tests {
                     QuestionPayload::NumberLine {
                         min, max, answer, ..
                     } => {
-                        assert!(min < max && (min..=max).contains(answer));
+                        assert!(*min < *max && *min <= *answer && *answer <= *max);
                     }
                     QuestionPayload::MakeTen { left, right, .. } => {
                         assert!((5..=9).contains(left) && (2..=9).contains(right));
@@ -340,7 +340,7 @@ mod tests {
                 match &q.payload {
                     QuestionPayload::NumberLine { answer, min, max, .. } => {
                         number_line += 1;
-                        assert!(min < max && (min..=max).contains(answer));
+                        assert!(*min < *max && *min <= *answer && *answer <= *max);
                     }
                     QuestionPayload::MakeTen { left, right, .. } => {
                         make_ten += 1;
