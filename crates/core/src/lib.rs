@@ -523,8 +523,8 @@ mod tests {
     fn english_path_bank_parses_with_new_interactions() {
         let raw = include_str!("../../../assets/curriculum/english_path.json");
         let lessons = load_lessons_from_json(raw).expect("english_path.json should parse cleanly");
-        assert_eq!(lessons.len(), 10);
-        assert_eq!(lessons.iter().map(|l| l.questions.len()).sum::<usize>(), 80);
+        assert_eq!(lessons.len(), 16);
+        assert_eq!(lessons.iter().map(|l| l.questions.len()).sum::<usize>(), 128);
         assert!(lessons.iter().all(|l| l.subject == Subject::English));
         let mut word_build = 0;
         let mut letter_cards = 0;
@@ -610,10 +610,78 @@ mod tests {
             }
         }
         assert_eq!(word_build, 24);
-        assert_eq!(letter_cards, 12);
-        assert_eq!(listen_picture, 12);
+        assert_eq!(letter_cards, 24);
+        assert_eq!(listen_picture, 20);
         assert_eq!(listen_word, 8);
         assert_eq!(sight_flash, 16);
+    }
+
+    #[test]
+    fn english_letter_lessons_cover_all_26_letters() {
+        let raw = include_str!("../../../assets/curriculum/english_path.json");
+        let lessons = load_lessons_from_json(raw).unwrap();
+        let p1: Vec<&Lesson> = lessons
+            .iter()
+            .filter(|l| l.id.starts_with("english_path_p1_"))
+            .collect();
+        assert_eq!(p1.len(), 6);
+        assert!(p1.iter().all(|l| l.questions.len() == 8));
+        assert!(p1.iter().enumerate().all(|(i, l)| l
+            .id
+            .starts_with(&format!("english_path_p1_{:02}", i + 1))));
+        let mut covered = std::collections::BTreeSet::new();
+        for lesson in &p1 {
+            for q in &lesson.questions {
+                match &q.payload {
+                    QuestionPayload::ListeningChoice {
+                        options,
+                        correct_index,
+                        option_icons,
+                        ..
+                    } => {
+                        let answer = options[*correct_index].clone();
+                        if option_icons.as_deref() == Some(options.as_slice())
+                            && answer.chars().count() == 1
+                        {
+                            covered.insert(answer.to_ascii_uppercase());
+                        } else {
+                            covered.insert(
+                                answer
+                                    .chars()
+                                    .next()
+                                    .unwrap()
+                                    .to_ascii_uppercase()
+                                    .to_string(),
+                            );
+                        }
+                    }
+                    QuestionPayload::MultipleChoice {
+                        options,
+                        correct_index,
+                        option_icons,
+                        ..
+                    } => {
+                        let answer = options[*correct_index].clone();
+                        if option_icons.as_deref() == Some(options.as_slice()) {
+                            covered.insert(answer.to_ascii_uppercase());
+                        } else {
+                            covered.insert(
+                                answer
+                                    .chars()
+                                    .next()
+                                    .unwrap()
+                                    .to_ascii_uppercase()
+                                    .to_string(),
+                            );
+                        }
+                    }
+                    other => panic!("字母启蒙关出现未预期题型: {:?}", other),
+                }
+            }
+        }
+        let expected: std::collections::BTreeSet<String> =
+            ('A'..='Z').map(|c| c.to_string()).collect();
+        assert_eq!(covered, expected, "字母启蒙关未覆盖全部 26 个字母");
     }
 
     #[test]
