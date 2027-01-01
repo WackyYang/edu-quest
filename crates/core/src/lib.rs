@@ -523,8 +523,8 @@ mod tests {
     fn english_path_bank_parses_with_new_interactions() {
         let raw = include_str!("../../../assets/curriculum/english_path.json");
         let lessons = load_lessons_from_json(raw).expect("english_path.json should parse cleanly");
-        assert_eq!(lessons.len(), 16);
-        assert_eq!(lessons.iter().map(|l| l.questions.len()).sum::<usize>(), 128);
+        assert_eq!(lessons.len(), 26);
+        assert_eq!(lessons.iter().map(|l| l.questions.len()).sum::<usize>(), 210);
         assert!(lessons.iter().all(|l| l.subject == Subject::English));
         let mut word_build = 0;
         let mut letter_cards = 0;
@@ -611,9 +611,9 @@ mod tests {
         }
         assert_eq!(word_build, 24);
         assert_eq!(letter_cards, 24);
-        assert_eq!(listen_picture, 20);
-        assert_eq!(listen_word, 8);
-        assert_eq!(sight_flash, 16);
+        assert_eq!(listen_picture, 38);
+        assert_eq!(listen_word, 24);
+        assert_eq!(sight_flash, 48);
     }
 
     #[test]
@@ -624,8 +624,9 @@ mod tests {
             .iter()
             .filter(|l| l.id.starts_with("english_path_p1_"))
             .collect();
-        assert_eq!(p1.len(), 6);
-        assert!(p1.iter().all(|l| l.questions.len() == 8));
+        assert_eq!(p1.len(), 8);
+        assert!(p1.iter().all(|l| (8..=10).contains(&l.questions.len())));
+        assert_eq!(p1.iter().map(|l| l.questions.len()).sum::<usize>(), 66);
         assert!(p1.iter().enumerate().all(|(i, l)| l
             .id
             .starts_with(&format!("english_path_p1_{:02}", i + 1))));
@@ -682,6 +683,42 @@ mod tests {
         let expected: std::collections::BTreeSet<String> =
             ('A'..='Z').map(|c| c.to_string()).collect();
         assert_eq!(covered, expected, "字母启蒙关未覆盖全部 26 个字母");
+    }
+
+    #[test]
+    fn english_story_level_b_lessons_have_three_questions() {
+        let raw = include_str!("../../../assets/curriculum/english_path_story.json");
+        let lessons = load_lessons_from_json(raw).unwrap();
+        let level_b: Vec<&Lesson> = lessons
+            .iter()
+            .filter(|l| l.id.as_str() >= "english_path_story_05")
+            .collect();
+        assert_eq!(level_b.len(), 4);
+        for lesson in level_b {
+            assert_eq!(lesson.questions.len(), 3);
+            match &lesson.questions[0].payload {
+                QuestionPayload::StoryRead {
+                    pages, question, ..
+                } => {
+                    assert!((8..=12).contains(&pages.len()), "{} 句数", lesson.id);
+                    let words: usize = pages
+                        .iter()
+                        .map(|p| p.text.split_whitespace().count())
+                        .sum();
+                    assert!(
+                        (60..=100).contains(&words),
+                        "{} 词数 {} 应在 60–100",
+                        lesson.id,
+                        words
+                    );
+                    assert!(question.options.len() >= 3);
+                }
+                other => panic!("Level B 绘本首题应为 story_read: {:?}", other),
+            }
+            assert!(lesson.questions[1..]
+                .iter()
+                .all(|q| matches!(&q.payload, QuestionPayload::MultipleChoice { .. })));
+        }
     }
 
     #[test]
