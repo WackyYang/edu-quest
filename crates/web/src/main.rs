@@ -723,7 +723,7 @@ fn App() -> Element {
                         view.set(View::Map)
                     },
                     span { class: "w-9 h-9 rounded-xl bg-[#58cc02] text-white flex items-center justify-center border-b-4 border-[#46a302]", "蓁" }
-                    span { "蓁宝学堂" }
+                    span { class: "hidden min-[380px]:inline", "蓁宝学堂" }
                 }
                 div { class: "flex items-center gap-1 sm:gap-2 text-xs sm:text-sm font-extrabold min-w-0",
                     button {
