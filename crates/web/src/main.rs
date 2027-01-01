@@ -15,6 +15,7 @@ mod mistakes;
 mod motivation;
 mod quest;
 mod reading;
+mod report;
 mod reset;
 mod speech;
 mod srs;
@@ -388,6 +389,7 @@ enum View {
     Summary,
     Book,
     Quest,
+    Report,
 }
 
 /// 当前正在进行的「世界地图闯关」上下文：结算时据此判定是否通关并解锁下一关。
@@ -727,6 +729,13 @@ fn App() -> Element {
                 }
                 div { class: "flex items-center gap-1 sm:gap-2 text-xs sm:text-sm font-extrabold min-w-0",
                     button {
+                        class: "px-1.5 sm:px-2.5 py-1 rounded-xl bg-sky-50 text-[#0284c7] cursor-pointer whitespace-nowrap",
+                        title: "学习报告",
+                        onclick: move |_| view.set(View::Report),
+                        "📊"
+                        span { class: "hidden sm:inline", " 学习报告" }
+                    }
+                    button {
                         class: "px-1.5 sm:px-2.5 py-1 rounded-xl bg-rose-50 text-rose-500 cursor-pointer whitespace-nowrap",
                         title: "错题本",
                         onclick: move |_| view.set(View::Book),
@@ -905,6 +914,17 @@ fn App() -> Element {
                                                     }
                                                 }
                                             }
+                                        }
+                                    }
+                                    div { class: "rounded-3xl border-2 border-sky-200 bg-gradient-to-r from-sky-50 to-white p-5 flex items-center justify-between gap-3 flex-wrap",
+                                        div {
+                                            div { class: "text-sm font-extrabold text-slate-700", "📊 家长学习周报" }
+                                            div { class: "text-xs font-bold text-slate-400 mt-0.5", "按周查看做题数、正确率、新学会的字和错题 Top，给家长的一句建议" }
+                                        }
+                                        button {
+                                            class: "px-4 py-2 rounded-2xl bg-[#1cb0f6] text-white text-sm font-extrabold border-b-4 border-[#0284c7] cursor-pointer",
+                                            onclick: move |_| view.set(View::Report),
+                                            "查看学习报告 →"
                                         }
                                     }
                                     div { class: "rounded-3xl border-2 border-slate-200 bg-white p-5 flex items-center justify-between gap-3 flex-wrap",
@@ -2308,7 +2328,7 @@ fn App() -> Element {
                                                         }
                                                         hstore.save();
                                                     }
-                                                    let mut newly = stats.write().record_answer(&day, ok);
+                                                    let mut newly = stats.write().record_answer_with(&day, q_subject, ok);
                                                     if combo_bonus > 0 {
                                                         newly.extend(stats.write().record_combo_bonus(&day, combo_bonus));
                                                     }
@@ -2442,6 +2462,25 @@ fn App() -> Element {
                                     }
                                 },
                                 on_back: move |_| view.set(View::Map),
+                            }
+                        }
+                    }
+
+                    View::Report => {
+                        let mut catalog = all_courses.clone();
+                        catalog.extend(hanzi_lessons.read().iter().cloned());
+                        rsx! {
+                            report::ReportView {
+                                today: day_key.clone(),
+                                stats: stats_snapshot.clone(),
+                                mastery: mastery_snapshot.clone(),
+                                book: mistake_book.read().clone(),
+                                hanzi: hanzi_store.read().clone(),
+                                lessons: catalog,
+                                on_back: move |_| {
+                                    audio::stop();
+                                    view.set(View::Map);
+                                },
                             }
                         }
                     }

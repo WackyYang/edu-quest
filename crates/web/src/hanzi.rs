@@ -126,7 +126,7 @@ pub async fn load_world() -> Result<(Vec<HanziEntry>, Vec<Lesson>), String> {
     Ok((entries, lessons))
 }
 
-#[derive(Debug, Clone, Default, Serialize, Deserialize)]
+#[derive(Debug, Clone, Default, PartialEq, Eq, Serialize, Deserialize)]
 pub struct HanziState {
     #[serde(default)]
     pub stage_r: u8,
@@ -136,6 +136,12 @@ pub struct HanziState {
     pub recognized: bool,
     #[serde(default)]
     pub written: bool,
+    /// 第一次认识这个字的日期（家长周报统计「本周新认识」用）。
+    #[serde(default)]
+    pub recognized_on: String,
+    /// 第一次会写这个字的日期（家长周报统计「本周新学写」用）。
+    #[serde(default)]
+    pub written_on: String,
     #[serde(default)]
     pub rec_right: u16,
     #[serde(default)]
@@ -154,7 +160,7 @@ pub struct HanziState {
     pub next_due: String,
 }
 
-#[derive(Debug, Clone, Default, Serialize, Deserialize)]
+#[derive(Debug, Clone, Default, PartialEq, Eq, Serialize, Deserialize)]
 pub struct HanziStore {
     #[serde(default)]
     pub chars: BTreeMap<String, HanziState>,
@@ -191,7 +197,10 @@ impl HanziStore {
         state.last_correct = ok;
         if ok {
             state.rec_right = state.rec_right.saturating_add(1);
-            state.recognized = true;
+            if !state.recognized {
+                state.recognized = true;
+                state.recognized_on = day.to_string();
+            }
             let next = crate::srs::next_stage(state.srs_stage).unwrap_or(state.srs_stage);
             state.srs_stage = next;
             state.next_due = crate::srs::add_days(day, crate::srs::interval_for_stage(next));
@@ -214,7 +223,10 @@ impl HanziStore {
         let state = self.entry(c, stage_r, stage_w);
         state.trace_score = score.min(100) as u8;
         if score >= TRACE_PASS_SCORE {
-            state.written = true;
+            if !state.written {
+                state.written = true;
+                state.written_on = day.to_string();
+            }
             state.write_right = state.write_right.saturating_add(1);
             let next = crate::srs::next_stage(state.srs_stage).unwrap_or(state.srs_stage);
             state.srs_stage = next;

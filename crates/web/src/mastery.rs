@@ -6,7 +6,7 @@ use serde::{Deserialize, Serialize};
 
 pub const MASTERY_KEY: &str = "starsprout_mastery_v1";
 
-#[derive(Debug, Clone, Default, Serialize, Deserialize)]
+#[derive(Debug, Clone, Default, PartialEq, Eq, Serialize, Deserialize)]
 pub struct QuestionMastery {
     pub correct: u32,
     pub wrong: u32,
@@ -14,7 +14,7 @@ pub struct QuestionMastery {
     pub last_correct: bool,
 }
 
-#[derive(Debug, Clone, Default, Serialize, Deserialize)]
+#[derive(Debug, Clone, Default, PartialEq, Eq, Serialize, Deserialize)]
 pub struct MasteryStore {
     #[serde(default)]
     pub lessons: BTreeMap<String, BTreeMap<String, QuestionMastery>>,
