@@ -1,0 +1,33 @@
+{
+  "id": "./",
+  "name": "蓁宝学堂",
+  "short_name": "蓁宝学堂",
+  "description": "小学四科闯关学堂：拼音、英语、汉字、数学，每天进步一点点。",
+  "lang": "zh-CN",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "theme_color": "#58cc02",
+  "background_color": "#f7f9fc",
+  "icons": [
+    {
+      "src": "./icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./icons/icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}

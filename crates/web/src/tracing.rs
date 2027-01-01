@@ -388,7 +388,7 @@ pub fn TracingPanel(character: String, dom_key: String, on_score: EventHandler<u
     };
 
     rsx! {
-        div { class: "bg-white rounded-3xl border-2 border-amber-200 p-5 space-y-4",
+        div { class: "bg-white rounded-3xl border-2 border-amber-200 p-4 sm:p-5 space-y-4",
             div { class: "flex flex-wrap items-center justify-between gap-2",
                 div {
                     div { class: "text-xs font-extrabold text-amber-500", "✍️ 汉字描红 · 笔顺练习" }

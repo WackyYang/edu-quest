@@ -69,6 +69,14 @@ dx bundle --release
 
 产物为纯静态 HTML/JS/Wasm，可直接托管到 GitHub Pages 或 Cloudflare Pages。
 
+### 4. 手机 PWA（添加到主屏幕 / 离线打开）
+
+`crates/web/pwa/` 存放 `manifest.webmanifest`、`service-worker.js` 和图标（图标由 `scripts/generate_pwa_icons.py` 生成）。`.github/workflows/pages.yml` 在打包后把 PWA 文件复制进站点目录，并由 `scripts/prepare_pwa.py` 注入 `<link rel="manifest">`、`theme-color`、`apple-touch-icon` 和 Service Worker 注册脚本，同时生成 `precache-manifest.json` 供 Service Worker 预缓存应用壳（wasm / js / 图标 / CDN 脚本）。
+
+- 应用壳（HTML / wasm / js）走缓存优先，断网仍能打开并进入地图；
+- 音频和汉字字表按需下载并缓存，断网时已听过的题仍可播放；
+- 手机浏览器菜单里选「添加到主屏幕」，从桌面图标打开即为全屏 App 体验（带 safe-area 适配）。
+
 ## 批量生成标准发音音频（推荐）
 
 浏览器自带的 TTS 在不同系统上音色和声调差异较大。运行以下脚本可将题库的 `speak_text` 与题干预生成为清晰的 MP3 音频并回写 `audio_key` / `prompt_audio_key`：
