@@ -462,7 +462,7 @@ fn App() -> Element {
     let mut quest_segment = use_signal(|| Option::<usize>::None);
     let mut quest_notice = use_signal(|| Option::<String>::None);
     let mut hanzi_store = use_signal(hanzi::HanziStore::load);
-    let mut hanzi_stage1 = use_signal(Vec::<hanzi::HanziEntry>::new);
+    let mut hanzi_entries = use_signal(Vec::<hanzi::HanziEntry>::new);
     let mut hanzi_lessons = use_signal(Vec::<Lesson>::new);
     let mut hanzi_error = use_signal(|| Option::<String>::None);
     let mut reset_target = use_signal(|| Option::<ResetTarget>::None);
@@ -470,16 +470,15 @@ fn App() -> Element {
     let mut chinese_world_cache = use_signal(|| quest::world_lessons_with(&initial_courses, Subject::Chinese, &[]));
 
     use_future(move || async move {
-        match hanzi::load_stage(1).await {
-            Ok(entries) => {
-                let built = hanzi::build_stage1_lessons(&entries);
+        match hanzi::load_world().await {
+            Ok((entries, built)) => {
                 {
                     let courses = all_courses_signal.read();
                     chinese_world_cache
                         .set(quest::world_lessons_with(&courses[..], Subject::Chinese, &built));
                 }
                 hanzi_lessons.set(built);
-                hanzi_stage1.set(entries);
+                hanzi_entries.set(entries);
             }
             Err(err) => hanzi_error.set(Some(err)),
         }
@@ -841,7 +840,7 @@ fn App() -> Element {
                                                 };
                                                 let content_note = match world_subject {
                                                     Subject::English => "拼读 · 高频词 + 12 册英语",
-                                                    Subject::Chinese => "汉字森林第一学段 240 关 + 12 册语文",
+                                                    Subject::Chinese => "汉字森林 学段一 240 关 + 语文 24 关 + 学段二 170 关",
                                                     Subject::Math => "课标新路径 5 段 · 40 关 · 400 题",
                                                     _ => "12 册全部题目",
                                                 };
@@ -980,9 +979,55 @@ fn App() -> Element {
                             .unwrap_or(0);
                         let active_segment =
                             quest::active_segment(*quest_segment.read(), default_segment, revealed);
-                        let (recognized, written) = hanzi_store.read().counts(1);
-                        let r_pct = ((recognized as u32 * 100) / 1600).min(100);
-                        let w_pct = ((written as u32 * 100) / 800).min(100);
+                        let (rec1, writ1) = hanzi_store.read().counts(1);
+                        let (rec2, writ2) = hanzi_store.read().counts(2);
+                        let rec_stage2 =
+                            rec1 >= hanzi::STAGE1_RECOGNITION_CHARS;
+                        let writ_stage2 = writ1 >= hanzi::STAGE1_WRITING_CHARS;
+                        let (recognized, rec_pct, rec_label, rec_goal, rec_note) = if rec_stage2 {
+                            let done = rec2.saturating_sub(hanzi::STAGE1_RECOGNITION_CHARS);
+                            (
+                                rec2,
+                                ((done as u32 * 100) / 900).min(100),
+                                "第二学段",
+                                2500usize,
+                                "第一学段已达标（1600 字）· 第二学段目标 2500 字（新增 900 字）",
+                            )
+                        } else {
+                            (
+                                rec1,
+                                ((rec1 as u32 * 100) / 1600).min(100),
+                                "第一学段",
+                                1600usize,
+                                "第一学段（1–2 年级）：认识 1600 字 · 会写 800 字",
+                            )
+                        };
+                        let (written, writ_pct, writ_label, writ_goal) = if writ_stage2 {
+                            let done = writ2.saturating_sub(hanzi::STAGE1_WRITING_CHARS);
+                            (
+                                writ2,
+                                ((done as u32 * 100) / 800).min(100),
+                                "第二学段",
+                                1600usize,
+                            )
+                        } else {
+                            (
+                                writ1,
+                                ((writ1 as u32 * 100) / 800).min(100),
+                                "第一学段",
+                                800usize,
+                            )
+                        };
+                        let rec_done_note = if rec_stage2 && rec2 >= 2500 {
+                            "已达标：认识 2500 字"
+                        } else {
+                            rec_note
+                        };
+                        let writ_done_note = if writ_stage2 && writ2 >= 1600 {
+                            "已达标：会写 1600 字"
+                        } else {
+                            ""
+                        };
                         let header_class = format!(
                             "rounded-3xl bg-gradient-to-r {} p-6 text-white shadow-sm",
                             meta.card_class
@@ -1015,24 +1060,27 @@ fn App() -> Element {
                                     }
                                     if subject == Subject::Chinese {
                                         div { class: "mt-4 space-y-2",
-                                            div { class: "text-xs font-extrabold text-white/85", "第一学段（1–2 年级）：认识 1600 字 · 会写 800 字" }
+                                            div { class: "text-xs font-extrabold text-white/85", "{rec_done_note}" }
                                             div {
                                                 div { class: "flex items-center justify-between text-xs font-extrabold",
-                                                    span { "🌱 已认识 {recognized} / 1600（第一学段）" }
-                                                    span { "{r_pct}%" }
+                                                    span { "🌱 已认识 {recognized} / {rec_goal}（{rec_label}）" }
+                                                    span { "{rec_pct}%" }
                                                 }
                                                 div { class: "mt-1 h-2.5 rounded-full bg-white/30 overflow-hidden",
-                                                    div { class: "h-full rounded-full bg-lime-200", style: "width: {r_pct}%" }
+                                                    div { class: "h-full rounded-full bg-lime-200", style: "width: {rec_pct}%" }
                                                 }
                                             }
                                             div {
                                                 div { class: "flex items-center justify-between text-xs font-extrabold",
-                                                    span { "✏️ 会写 {written} / 800（第一学段）" }
-                                                    span { "{w_pct}%" }
+                                                    span { "✏️ 会写 {written} / {writ_goal}（{writ_label}）" }
+                                                    span { "{writ_pct}%" }
                                                 }
                                                 div { class: "mt-1 h-2.5 rounded-full bg-white/30 overflow-hidden",
-                                                    div { class: "h-full rounded-full bg-amber-200", style: "width: {w_pct}%" }
+                                                    div { class: "h-full rounded-full bg-amber-200", style: "width: {writ_pct}%" }
                                                 }
+                                            }
+                                            if !writ_done_note.is_empty() {
+                                                div { class: "text-xs font-extrabold text-white/85", "{writ_done_note}" }
                                             }
                                         }
                                     }
@@ -1050,22 +1098,21 @@ fn App() -> Element {
                                 if subject == Subject::Chinese {
                                     if let Some(err) = hanzi_error.read().clone() {
                                         div { class: "rounded-2xl bg-rose-50 border-2 border-rose-200 p-4 text-sm font-extrabold text-rose-600 flex items-center justify-between gap-3 flex-wrap",
-                                            span { "第一学段字表加载失败：{err}（暂时只能玩下面 12 册语文关卡，可重试加载）" }
+                                            span { "汉字森林字表加载失败：{err}（暂时只能玩下面 12 册语文关卡，可重试加载）" }
                                             button {
                                                 class: "px-3 py-1.5 rounded-xl bg-white border-2 border-rose-300 text-rose-600 text-xs font-extrabold",
                                                 onclick: move |_| {
                                                     hanzi_error.set(None);
                                                     spawn(async move {
-                                                        match hanzi::load_stage(1).await {
-                                                            Ok(entries) => {
-                                                                let built = hanzi::build_stage1_lessons(&entries);
+                                                        match hanzi::load_world().await {
+                                                            Ok((entries, built)) => {
                                                                 {
                                                                     let courses = all_courses_signal.read();
                                                                     chinese_world_cache
                                                                         .set(quest::world_lessons_with(&courses[..], Subject::Chinese, &built));
                                                                 }
                                                                 hanzi_lessons.set(built);
-                                                                hanzi_stage1.set(entries);
+                                                                hanzi_entries.set(entries);
                                                             }
                                                             Err(err) => hanzi_error.set(Some(err)),
                                                         }
@@ -1075,7 +1122,7 @@ fn App() -> Element {
                                             }
                                         }
                                     } else if hanzi_lessons.read().is_empty() {
-                                        div { class: "rounded-2xl bg-white border-2 border-slate-200 p-4 text-sm font-extrabold text-slate-500", "正在加载汉字森林第一学段 1600 字字表，暂时先显示 12 册语文关卡…" }
+                                        div { class: "rounded-2xl bg-white border-2 border-slate-200 p-4 text-sm font-extrabold text-slate-500", "正在加载汉字森林字表（第一学段 1600 字 + 第二学段 900 字），暂时先显示 12 册语文关卡…" }
                                     }
                                 }
                                 if all_clear {
@@ -1150,7 +1197,7 @@ fn App() -> Element {
                                                                     .unwrap_or_default()
                                                             };
                                                             let hanzi_preview = if subject == Subject::Chinese && !boss {
-                                                                lesson.as_ref().filter(|l| hanzi::is_stage1_lesson(&l.id)).map(|l| hanzi::level_chars(l).join(" "))
+                                                                lesson.as_ref().filter(|l| hanzi::is_hanzi_lesson(&l.id)).map(|l| hanzi::level_chars(l).join(" "))
                                                             } else {
                                                                 None
                                                             };
@@ -1211,7 +1258,7 @@ fn App() -> Element {
                                                                 .unwrap_or(0);
                                                             let hanzi_touched = lesson
                                                                 .as_ref()
-                                                                .filter(|l| hanzi::is_stage1_lesson(&l.id))
+                                                                .filter(|l| hanzi::is_hanzi_lesson(&l.id))
                                                                 .is_some_and(|l| {
                                                                     let (r, w) = hanzi_store.read().progress_of(&hanzi::level_chars(l));
                                                                     r > 0 || w > 0
@@ -1225,7 +1272,7 @@ fn App() -> Element {
                                                                 .unwrap_or_default();
                                                             let reset_hanzi_chars: Vec<String> = lesson
                                                                 .as_ref()
-                                                                .filter(|l| hanzi::is_stage1_lesson(&l.id))
+                                                                .filter(|l| hanzi::is_hanzi_lesson(&l.id))
                                                                 .map(hanzi::level_chars)
                                                                 .unwrap_or_default();
                                                             rsx! {
@@ -1989,7 +2036,7 @@ fn App() -> Element {
                                             }
                                             if trace_enabled && score >= hanzi::TRACE_PASS_SCORE {
                                                 let day = current_day(&today);
-                                                let entries = hanzi_stage1.read().clone();
+                                                let entries = hanzi_entries.read().clone();
                                                 let (sr, sw) = entries
                                                     .iter()
                                                     .find(|e| e.c == trace_char_for_cb)
@@ -2225,7 +2272,7 @@ fn App() -> Element {
                                                     }
                                                     let day = current_day(&today);
                                                     if let Some(chars) = q.hanzi.clone() {
-                                                        let entries = hanzi_stage1.read().clone();
+                                                        let entries = hanzi_entries.read().clone();
                                                         let mut hstore = hanzi_store.write();
                                                         for ch in chars {
                                                             let (sr, sw) = entries
