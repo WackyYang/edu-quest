@@ -13,6 +13,8 @@ jobs:
       - uses: dtolnay/rust-toolchain@stable
         with:
           targets: wasm32-unknown-unknown
+      - name: Validate PWA assets
+        run: python3 scripts/prepare_pwa.py --check
       - name: Run core unit tests
         run: cargo test -p edu-quest-core
       - name: Run content-cli unit tests
@@ -42,6 +44,17 @@ jobs:
         run: dx bundle --platform web --release
       - name: Prepare static audio assets
         run: cp -r assets/audio target/dx/edu-quest-web/release/web/public/audio
+      - name: Prepare PWA assets
+        run: |
+          set -euo pipefail
+          PUB=target/dx/edu-quest-web/release/web/public
+          cp -r crates/web/pwa/. "$PUB/"
+          sed -i "s/__CACHE_VERSION__/${GITHUB_SHA}/g" "$PUB/service-worker.js"
+          python3 scripts/prepare_pwa.py "$PUB"
+          test -f "$PUB/manifest.webmanifest"
+          test -f "$PUB/service-worker.js"
+          test -f "$PUB/precache-manifest.json"
+          grep -q '\.wasm' "$PUB/precache-manifest.json"
       - name: Report bundle size
         run: |
           set -euo pipefail

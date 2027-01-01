@@ -163,6 +163,22 @@ fn prefetch_question_audio(q: &Question) {
 }
 
 const CUSTOM_CSS: &str = r#"
+html { -webkit-text-size-adjust: 100%; }
+body { background: #f7f9fc; -webkit-tap-highlight-color: transparent; overscroll-behavior-y: none; }
+button, a { touch-action: manipulation; }
+.eq-app {
+  min-height: 100vh;
+  min-height: 100dvh;
+  padding-left: env(safe-area-inset-left);
+  padding-right: env(safe-area-inset-right);
+  padding-bottom: env(safe-area-inset-bottom);
+}
+.eq-header { padding-top: env(safe-area-inset-top); }
+.eq-toast { bottom: calc(1.5rem + env(safe-area-inset-bottom)); }
+.eq-badge-toast { top: calc(5rem + env(safe-area-inset-top)); }
+@media (pointer: coarse) {
+  button { min-height: 2.5rem; }
+}
 @keyframes eq-pop {
   0% { transform: scale(.55); opacity: 0; }
   60% { transform: scale(1.12); }
@@ -696,33 +712,36 @@ fn App() -> Element {
     rsx! {
         style { dangerous_inner_html: CUSTOM_CSS }
         div {
-            class: "min-h-screen bg-[#f7f9fc] text-[#3c3c3c] font-sans flex flex-col",
+            class: "eq-app min-h-screen bg-[#f7f9fc] text-[#3c3c3c] font-sans flex flex-col",
             onpointerdown: move |_| audio::retry_pending(),
             // 顶部状态栏
-            header { class: "sticky top-0 z-20 bg-white border-b-2 border-slate-200 px-4 h-16 flex items-center justify-between",
+            header { class: "eq-header sticky top-0 z-20 bg-white border-b-2 border-slate-200 px-3 sm:px-4 min-h-16 flex items-center justify-between gap-2",
                 button {
-                    class: "flex items-center gap-2 font-extrabold text-lg text-slate-800 cursor-pointer",
+                    class: "flex items-center gap-1.5 sm:gap-2 font-extrabold text-base sm:text-lg text-slate-800 cursor-pointer shrink-0",
                     onclick: move |_| {
                         audio::stop();
                         view.set(View::Map)
                     },
                     span { class: "w-9 h-9 rounded-xl bg-[#58cc02] text-white flex items-center justify-center border-b-4 border-[#46a302]", "蓁" }
-                    span { "蓁宝学堂" }
+                    span { class: "hidden min-[380px]:inline", "蓁宝学堂" }
                 }
-                div { class: "flex items-center gap-3 text-sm font-extrabold",
+                div { class: "flex items-center gap-1 sm:gap-2 text-xs sm:text-sm font-extrabold min-w-0",
                     button {
-                        class: "px-2.5 py-1 rounded-xl bg-rose-50 text-rose-500 cursor-pointer",
+                        class: "px-1.5 sm:px-2.5 py-1 rounded-xl bg-rose-50 text-rose-500 cursor-pointer whitespace-nowrap",
+                        title: "错题本",
                         onclick: move |_| view.set(View::Book),
-                        "📕 错题本 {mistake_count}"
+                        "📕"
+                        span { class: "hidden sm:inline", " 错题本" }
+                        " {mistake_count}"
                     }
-                    span { class: "px-2.5 py-1 rounded-xl bg-orange-50 text-[#ff9600]", "🔥 {header_streak}" }
-                    span { class: "px-2.5 py-1 rounded-xl bg-amber-50 text-amber-500", "⚡ {header_xp}" }
-                    span { class: "px-2.5 py-1 rounded-xl bg-sky-50 text-[#1cb0f6]", "🛡️ {cur_progress.shields}" }
+                    span { class: "px-1.5 sm:px-2.5 py-1 rounded-xl bg-orange-50 text-[#ff9600]", "🔥 {header_streak}" }
+                    span { class: "px-1.5 sm:px-2.5 py-1 rounded-xl bg-amber-50 text-amber-500", "⚡ {header_xp}" }
+                    span { class: "px-1.5 sm:px-2.5 py-1 rounded-xl bg-sky-50 text-[#1cb0f6]", "🛡️ {cur_progress.shields}" }
                 }
             }
 
             if let Some(badge) = new_badge.read().clone() {
-                div { class: "fixed top-20 left-1/2 -translate-x-1/2 z-30 eq-pop bg-amber-100 border-2 border-amber-300 text-amber-800 rounded-2xl px-5 py-3 shadow-md flex items-center gap-3 font-extrabold",
+                div { class: "eq-badge-toast fixed top-20 left-1/2 -translate-x-1/2 z-30 eq-pop bg-amber-100 border-2 border-amber-300 text-amber-800 rounded-2xl px-5 py-3 shadow-md flex items-center gap-3 font-extrabold w-max max-w-[calc(100vw-2rem)]",
                     span { "🏅 解锁新成就：{badge}" }
                     button { class: "text-amber-500 font-bold", onclick: move |_| new_badge.set(None), "✕" }
                 }
@@ -790,12 +809,12 @@ fn App() -> Element {
             }
 
             if let Some(msg) = toast.read().clone() {
-                div { class: "fixed bottom-6 left-1/2 -translate-x-1/2 z-50 eq-pop bg-slate-800 text-white text-sm font-extrabold px-5 py-3 rounded-2xl shadow-lg",
+                div { class: "eq-toast fixed bottom-6 left-1/2 -translate-x-1/2 z-50 eq-pop bg-slate-800 text-white text-sm font-extrabold px-5 py-3 rounded-2xl shadow-lg w-max max-w-[calc(100vw-2rem)] text-center",
                     "{msg}"
                 }
             }
 
-            main { class: "flex-1 w-full max-w-3xl lg:max-w-6xl mx-auto px-4 py-6",
+            main { class: "flex-1 w-full max-w-3xl lg:max-w-6xl mx-auto px-3 sm:px-4 py-5 sm:py-6",
                 match *view.read() {
                     View::Map => {
                         rsx! {
@@ -1313,7 +1332,7 @@ fn App() -> Element {
                                                                             }
                                                                             if has_progress {
                                                                                 button {
-                                                                                    class: "w-6 h-6 rounded-lg bg-white/90 border border-slate-200 text-slate-400 text-xs font-extrabold hover:text-rose-500 hover:border-rose-300 cursor-pointer shrink-0",
+                                                                                    class: "w-8 h-8 rounded-lg bg-white/90 border border-slate-200 text-slate-400 text-xs font-extrabold hover:text-rose-500 hover:border-rose-300 cursor-pointer shrink-0 flex items-center justify-center",
                                                                                     title: "重置这一关",
                                                                                     onclick: move |evt: MouseEvent| {
                                                                                         evt.stop_propagation();
@@ -1469,7 +1488,7 @@ fn App() -> Element {
                                 }
 
                                 // 题目卡
-                                div { class: "bg-white rounded-3xl border-2 border-slate-200 p-6 space-y-4",
+                                div { class: "bg-white rounded-3xl border-2 border-slate-200 p-4 sm:p-6 space-y-4",
                                     div { class: "flex items-center justify-between gap-2",
                                         span { class: "text-xs font-extrabold px-3 py-1 rounded-xl bg-sky-50 text-[#0284c7]",
                                             "{sess.lesson.subject.icon()} {sess.lesson.subject.display_name()} · {sess.lesson.title}"
