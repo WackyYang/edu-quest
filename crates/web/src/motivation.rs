@@ -1,8 +1,11 @@
 use std::collections::BTreeMap;
 
 use dioxus::prelude::*;
+use edu_quest_core::Subject;
 use gloo_storage::{LocalStorage, Storage};
 use serde::{Deserialize, Serialize};
+
+use crate::quest::subject_key;
 
 pub const MOTIVATION_KEY: &str = "starsprout_motivation_v1";
 pub const XP_PER_CORRECT: u32 = 10;
@@ -90,10 +93,33 @@ impl Achievement {
     }
 }
 
+/// 某学科在某一天的答题数（家长周报按学科统计正确率用）。
+#[derive(Debug, Clone, Default, PartialEq, Eq, Serialize, Deserialize)]
+pub struct SubjectCounts {
+    #[serde(default)]
+    pub answered: u32,
+    #[serde(default)]
+    pub correct: u32,
+}
+
+/// 某一天的答题记录：总答题数 / 答对数 + 按学科拆分。老数据缺省为空。
+#[derive(Debug, Clone, Default, PartialEq, Eq, Serialize, Deserialize)]
+pub struct DayLog {
+    #[serde(default)]
+    pub answered: u32,
+    #[serde(default)]
+    pub correct: u32,
+    #[serde(default)]
+    pub by_subject: BTreeMap<String, SubjectCounts>,
+}
+
 #[derive(Debug, Clone, PartialEq, Eq, Serialize, Deserialize)]
 pub struct LearningStats {
     #[serde(default)]
     pub daily_xp: BTreeMap<String, u32>,
+    /// 按天记录答题数与正确数（含分学科），供家长周报使用。
+    #[serde(default)]
+    pub daily_log: BTreeMap<String, DayLog>,
     #[serde(default)]
     pub streak: u32,
     #[serde(default)]
@@ -118,6 +144,7 @@ impl Default for LearningStats {
     fn default() -> Self {
         Self {
             daily_xp: BTreeMap::new(),
+            daily_log: BTreeMap::new(),
             streak: 0,
             longest_streak: 0,
             last_active_date: String::new(),
@@ -238,6 +265,29 @@ impl LearningStats {
         newly
     }
 
+    /// 提交一次答案（带学科）：在 `record_answer` 的基础上按天、按学科记录答题数，
+    /// 供家长周报统计做题数与正确率。
+    pub fn record_answer_with(
+        &mut self,
+        today: &str,
+        subject: Subject,
+        correct: bool,
+    ) -> Vec<Achievement> {
+        let today = ensure_day(today);
+        let log = self.daily_log.entry(today.clone()).or_default();
+        log.answered = log.answered.saturating_add(1);
+        let sc = log
+            .by_subject
+            .entry(subject_key(subject).to_string())
+            .or_default();
+        sc.answered = sc.answered.saturating_add(1);
+        if correct {
+            log.correct = log.correct.saturating_add(1);
+            sc.correct = sc.correct.saturating_add(1);
+        }
+        self.record_answer(&today, correct)
+    }
+
     /// 连击加成 XP：额外计入当天 XP 并检查每日目标与成就。
     pub fn record_combo_bonus(&mut self, today: &str, bonus_xp: u32) -> Vec<Achievement> {
         if bonus_xp == 0 {
@@ -340,7 +390,7 @@ pub fn local_today() -> String {
     format!("{y:04}-{m:02}-{d:02}")
 }
 
-fn parse_date(s: &str) -> Option<(i32, u32, u32)> {
+pub(crate) fn parse_date(s: &str) -> Option<(i32, u32, u32)> {
     let mut parts = s.split('-');
     let y = parts.next()?.parse::<i32>().ok()?;
     let m = parts.next()?.parse::<u32>().ok()?;
@@ -351,7 +401,7 @@ fn parse_date(s: &str) -> Option<(i32, u32, u32)> {
     Some((y, m, d))
 }
 
-fn days_from_civil(y: i32, m: u32, d: u32) -> i64 {
+pub(crate) fn days_from_civil(y: i32, m: u32, d: u32) -> i64 {
     let y = if m <= 2 { y - 1 } else { y } as i64;
     let era = if y >= 0 { y } else { y - 399 } / 400;
     let yoe = y - era * 400;
@@ -361,7 +411,7 @@ fn days_from_civil(y: i32, m: u32, d: u32) -> i64 {
     era * 146097 + doe - 719468
 }
 
-fn civil_from_days(z: i64) -> String {
+pub(crate) fn civil_from_days(z: i64) -> String {
     let z = z + 719468;
     let era = if z >= 0 { z } else { z - 146096 } / 146097;
     let doe = z - era * 146097;

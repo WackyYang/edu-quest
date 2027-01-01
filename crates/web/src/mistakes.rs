@@ -1,3 +1,5 @@
+use std::collections::BTreeMap;
+
 use dioxus::prelude::*;
 use edu_quest_core::{Lesson, Question, Subject};
 use gloo_storage::{LocalStorage, Storage};
@@ -22,6 +24,9 @@ pub struct MistakeEntry {
     /// 下一次到期复习日期（YYYY-MM-DD）。
     #[serde(default)]
     pub due_date: String,
+    /// 按天记录的答错次数（家长周报统计「本周错得最多」用）。
+    #[serde(default)]
+    pub daily_wrongs: BTreeMap<String, u32>,
 }
 
 impl MistakeEntry {
@@ -50,7 +55,7 @@ impl MistakeEntry {
     }
 }
 
-#[derive(Debug, Clone, Default, Serialize, Deserialize)]
+#[derive(Debug, Clone, Default, PartialEq, Eq, Serialize, Deserialize)]
 pub struct MistakeBook {
     #[serde(default)]
     pub entries: Vec<MistakeEntry>,
@@ -89,7 +94,10 @@ impl MistakeBook {
             entry.consecutive_correct = 0;
             entry.stage = 0;
             entry.due_date = due;
+            *entry.daily_wrongs.entry(today.to_string()).or_insert(0) += 1;
         } else {
+            let mut daily_wrongs = BTreeMap::new();
+            daily_wrongs.insert(today.to_string(), 1);
             self.entries.push(MistakeEntry {
                 question_id: question_id.to_string(),
                 subject,
@@ -100,6 +108,7 @@ impl MistakeBook {
                 consecutive_correct: 0,
                 stage: 0,
                 due_date: due,
+                daily_wrongs,
             });
         }
     }
@@ -195,7 +204,10 @@ pub fn due_entries_sorted(entries: &[MistakeEntry], today: &str) -> Vec<MistakeE
     due
 }
 
-fn find_question<'a>(lessons: &'a [Lesson], question_id: &str) -> Option<(Subject, &'a Question)> {
+pub(crate) fn find_question<'a>(
+    lessons: &'a [Lesson],
+    question_id: &str,
+) -> Option<(Subject, &'a Question)> {
     lessons.iter().find_map(|lesson| {
         lesson
             .questions
