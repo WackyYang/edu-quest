@@ -362,5 +362,565 @@
         "prompt_audio_key": "audio/prompt/english_path_story_04_02.mp3"
       }
     ]
+  },
+  {
+    "id": "english_path_story_05",
+    "subject": "english",
+    "grade": 1,
+    "semester": 1,
+    "title": "绘本 5 · Max and the Little Cat",
+    "subtitle": "Level B · 10 句 · 2 段 · 73 词 · 读后 3 题",
+    "xp": 35,
+    "questions": [
+      {
+        "id": "english_path_story_05_01",
+        "node_id": "english_path_story_05",
+        "speak_text": "Max has a little gray cat. The cat likes to play in the yard. One day, Max could not find the cat. He looked under the bed and in the box. The cat was not there. Max went to the garden to look for his cat. He saw a small hole in the fence. Then he heard a soft sound. The cat was sleeping on a big red swing! Max was happy again.",
+        "speak_lang": "en-US",
+        "phonetic": "Max and the Little Cat（Level B 分级绘本）",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "payload": {
+          "kind": "story_read",
+          "prompt": "读一读这个故事，点句子听老师读，读完回答下面的问题",
+          "title": "绘本 5 · Max and the Little Cat",
+          "pages": [
+            {
+              "text": "Max has a little gray cat.",
+              "emoji": "🐱",
+              "audio_key": "audio/english_path_story_05_01_p1.mp3"
+            },
+            {
+              "text": "The cat likes to play in the yard.",
+              "emoji": "🌳",
+              "audio_key": "audio/english_path_story_05_01_p2.mp3"
+            },
+            {
+              "text": "One day, Max could not find the cat.",
+              "emoji": "😟",
+              "audio_key": "audio/english_path_story_05_01_p3.mp3"
+            },
+            {
+              "text": "He looked under the bed and in the box.",
+              "emoji": "🛏️",
+              "audio_key": "audio/english_path_story_05_01_p4.mp3"
+            },
+            {
+              "text": "The cat was not there.",
+              "emoji": "❌",
+              "audio_key": "audio/english_path_story_05_01_p5.mp3"
+            },
+            {
+              "text": "Max went to the garden to look for his cat.",
+              "emoji": "🌷",
+              "audio_key": "audio/english_path_story_05_01_p6.mp3"
+            },
+            {
+              "text": "He saw a small hole in the fence.",
+              "emoji": "🕳️",
+              "audio_key": "audio/english_path_story_05_01_p7.mp3"
+            },
+            {
+              "text": "Then he heard a soft sound.",
+              "emoji": "👂",
+              "audio_key": "audio/english_path_story_05_01_p8.mp3"
+            },
+            {
+              "text": "The cat was sleeping on a big red swing!",
+              "emoji": "🛝",
+              "audio_key": "audio/english_path_story_05_01_p9.mp3"
+            },
+            {
+              "text": "Max was happy again.",
+              "emoji": "😊",
+              "audio_key": "audio/english_path_story_05_01_p10.mp3"
+            }
+          ],
+          "question": {
+            "prompt": "What color is Max's cat?",
+            "options": [
+              "gray",
+              "black",
+              "white"
+            ],
+            "correct_index": 0
+          },
+          "audio_key": "audio/english_path_story_05_01_all.mp3"
+        },
+        "explanation": "故事第一句写着 “Max has a little gray cat.”，所以小猫是灰色的 gray。回到那一句点一下再听老师读一遍，就记得更牢啦。",
+        "mistake_hint": "小提示：回到故事第一句，找一找表示颜色的词。",
+        "audio_key": "audio/english_path_story_05_01.mp3",
+        "prompt_audio_key": "audio/prompt/english_path_story_05_01.mp3"
+      },
+      {
+        "id": "english_path_story_05_02",
+        "node_id": "english_path_story_05",
+        "speak_text": "What did Max do first?",
+        "speak_lang": "en-US",
+        "phonetic": "first /fɜːrst/（第一、最先）",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "What did Max do first?",
+          "options": [
+            "He looked under the bed.",
+            "He went to the garden.",
+            "He heard a soft sound."
+          ],
+          "correct_index": 0
+        },
+        "explanation": "故事先写 Max 在床下和盒子里找猫，后来才去花园，再后来才听到声音。所以最先做的是 looking under the bed。",
+        "mistake_hint": "小提示：按故事顺序想一想，哪件事在第二段之前发生。",
+        "audio_key": "audio/english_path_story_05_02.mp3",
+        "prompt_audio_key": "audio/prompt/english_path_story_05_02.mp3"
+      },
+      {
+        "id": "english_path_story_05_03",
+        "node_id": "english_path_story_05",
+        "speak_text": "How did Max feel at the end?",
+        "speak_lang": "en-US",
+        "phonetic": "happy /ˈhæpi/（开心的）",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "How did Max feel at the end?",
+          "options": [
+            "happy",
+            "angry",
+            "sad"
+          ],
+          "correct_index": 0
+        },
+        "explanation": "最后一句是 “Max was happy again.”，找到猫的 Max 又开心起来了，所以选 happy。单词 again 表示「又、再一次」。",
+        "mistake_hint": "小提示：读一读故事的最后一句话，看看 Max 的心情。",
+        "audio_key": "audio/english_path_story_05_03.mp3",
+        "prompt_audio_key": "audio/prompt/english_path_story_05_03.mp3"
+      }
+    ]
+  },
+  {
+    "id": "english_path_story_06",
+    "subject": "english",
+    "grade": 1,
+    "semester": 1,
+    "title": "绘本 6 · A Day at the Pond",
+    "subtitle": "Level B · 10 句 · 2 段 · 67 词 · 读后 3 题",
+    "xp": 35,
+    "questions": [
+      {
+        "id": "english_path_story_06_01",
+        "node_id": "english_path_story_06",
+        "speak_text": "Anna and her dad went to the pond. The sun was warm and the sky was blue. They saw three ducks on the water. Anna gave the ducks some bread. The ducks came close to eat. Then Anna saw a small green frog. The frog jumped into the pond. It swam under a big leaf. Anna laughed and clapped her hands. \"I like the pond!\" she said.",
+        "speak_lang": "en-US",
+        "phonetic": "A Day at the Pond（Level B 分级绘本）",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "payload": {
+          "kind": "story_read",
+          "prompt": "读一读这个故事，点句子听老师读，读完回答下面的问题",
+          "title": "绘本 6 · A Day at the Pond",
+          "pages": [
+            {
+              "text": "Anna and her dad went to the pond.",
+              "emoji": "🪷",
+              "audio_key": "audio/english_path_story_06_01_p1.mp3"
+            },
+            {
+              "text": "The sun was warm and the sky was blue.",
+              "emoji": "☀️",
+              "audio_key": "audio/english_path_story_06_01_p2.mp3"
+            },
+            {
+              "text": "They saw three ducks on the water.",
+              "emoji": "🦆",
+              "audio_key": "audio/english_path_story_06_01_p3.mp3"
+            },
+            {
+              "text": "Anna gave the ducks some bread.",
+              "emoji": "🍞",
+              "audio_key": "audio/english_path_story_06_01_p4.mp3"
+            },
+            {
+              "text": "The ducks came close to eat.",
+              "emoji": "🍽️",
+              "audio_key": "audio/english_path_story_06_01_p5.mp3"
+            },
+            {
+              "text": "Then Anna saw a small green frog.",
+              "emoji": "🐸",
+              "audio_key": "audio/english_path_story_06_01_p6.mp3"
+            },
+            {
+              "text": "The frog jumped into the pond.",
+              "emoji": "💦",
+              "audio_key": "audio/english_path_story_06_01_p7.mp3"
+            },
+            {
+              "text": "It swam under a big leaf.",
+              "emoji": "🍃",
+              "audio_key": "audio/english_path_story_06_01_p8.mp3"
+            },
+            {
+              "text": "Anna laughed and clapped her hands.",
+              "emoji": "👏",
+              "audio_key": "audio/english_path_story_06_01_p9.mp3"
+            },
+            {
+              "text": "\"I like the pond!\" she said.",
+              "emoji": "💬",
+              "audio_key": "audio/english_path_story_06_01_p10.mp3"
+            }
+          ],
+          "question": {
+            "prompt": "How many ducks did they see?",
+            "options": [
+              "three",
+              "two",
+              "four"
+            ],
+            "correct_index": 0
+          },
+          "audio_key": "audio/english_path_story_06_01_all.mp3"
+        },
+        "explanation": "故事第三句写着 “They saw three ducks on the water.”，水上有三只鸭子，所以答案是 three。数字词 three 要整体记住。",
+        "mistake_hint": "小提示：回到故事里找一找写着 ducks 的那一句。",
+        "audio_key": "audio/english_path_story_06_01.mp3",
+        "prompt_audio_key": "audio/prompt/english_path_story_06_01.mp3"
+      },
+      {
+        "id": "english_path_story_06_02",
+        "node_id": "english_path_story_06",
+        "speak_text": "What did Anna do before she saw the frog?",
+        "speak_lang": "en-US",
+        "phonetic": "before /bɪˈfɔːr/（在……之前）",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "What did Anna do before she saw the frog?",
+          "options": [
+            "She gave the ducks some bread.",
+            "She jumped into the pond.",
+            "She went home with her dad."
+          ],
+          "correct_index": 0
+        },
+        "explanation": "故事先写 Anna 把面包给鸭子吃，然后才看到绿色的青蛙。所以她先做的事是 gave the ducks some bread。",
+        "mistake_hint": "小提示：青蛙出现在故事的后半段，想想它之前发生了什么。",
+        "audio_key": "audio/english_path_story_06_02.mp3",
+        "prompt_audio_key": "audio/prompt/english_path_story_06_02.mp3"
+      },
+      {
+        "id": "english_path_story_06_03",
+        "node_id": "english_path_story_06",
+        "speak_text": "How did Anna feel at the pond?",
+        "speak_lang": "en-US",
+        "phonetic": "happy /ˈhæpi/（开心的）",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "How did Anna feel at the pond?",
+          "options": [
+            "happy",
+            "afraid",
+            "tired"
+          ],
+          "correct_index": 0
+        },
+        "explanation": "故事里 Anna 笑了还拍手，最后说 “I like the pond!”，说明她在池塘边很开心，所以选 happy 而不是 afraid 或 tired。",
+        "mistake_hint": "小提示：看看 Anna 笑了吗？她喜欢池塘吗？",
+        "audio_key": "audio/english_path_story_06_03.mp3",
+        "prompt_audio_key": "audio/prompt/english_path_story_06_03.mp3"
+      }
+    ]
+  },
+  {
+    "id": "english_path_story_07",
+    "subject": "english",
+    "grade": 1,
+    "semester": 1,
+    "title": "绘本 7 · The Big Kite",
+    "subtitle": "Level B · 10 句 · 2 段 · 73 词 · 读后 3 题",
+    "xp": 35,
+    "questions": [
+      {
+        "id": "english_path_story_07_01",
+        "node_id": "english_path_story_07",
+        "speak_text": "Sam got a new red kite. He took it to the hill with his mom. The wind was strong and the kite went up. It flew over the trees and the houses. Sam held the string and smiled. Then the kite went down into a tree. Sam was sad. Mom helped him get the kite out. Soon the kite was up in the sky again. They went home and had a good lunch.",
+        "speak_lang": "en-US",
+        "phonetic": "The Big Kite（Level B 分级绘本）",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "payload": {
+          "kind": "story_read",
+          "prompt": "读一读这个故事，点句子听老师读，读完回答下面的问题",
+          "title": "绘本 7 · The Big Kite",
+          "pages": [
+            {
+              "text": "Sam got a new red kite.",
+              "emoji": "🪁",
+              "audio_key": "audio/english_path_story_07_01_p1.mp3"
+            },
+            {
+              "text": "He took it to the hill with his mom.",
+              "emoji": "🏞️",
+              "audio_key": "audio/english_path_story_07_01_p2.mp3"
+            },
+            {
+              "text": "The wind was strong and the kite went up.",
+              "emoji": "💨",
+              "audio_key": "audio/english_path_story_07_01_p3.mp3"
+            },
+            {
+              "text": "It flew over the trees and the houses.",
+              "emoji": "🏘️",
+              "audio_key": "audio/english_path_story_07_01_p4.mp3"
+            },
+            {
+              "text": "Sam held the string and smiled.",
+              "emoji": "😄",
+              "audio_key": "audio/english_path_story_07_01_p5.mp3"
+            },
+            {
+              "text": "Then the kite went down into a tree.",
+              "emoji": "🌳",
+              "audio_key": "audio/english_path_story_07_01_p6.mp3"
+            },
+            {
+              "text": "Sam was sad.",
+              "emoji": "😢",
+              "audio_key": "audio/english_path_story_07_01_p7.mp3"
+            },
+            {
+              "text": "Mom helped him get the kite out.",
+              "emoji": "🤝",
+              "audio_key": "audio/english_path_story_07_01_p8.mp3"
+            },
+            {
+              "text": "Soon the kite was up in the sky again.",
+              "emoji": "☁️",
+              "audio_key": "audio/english_path_story_07_01_p9.mp3"
+            },
+            {
+              "text": "They went home and had a good lunch.",
+              "emoji": "🥪",
+              "audio_key": "audio/english_path_story_07_01_p10.mp3"
+            }
+          ],
+          "question": {
+            "prompt": "What color is Sam's kite?",
+            "options": [
+              "red",
+              "blue",
+              "green"
+            ],
+            "correct_index": 0
+          },
+          "audio_key": "audio/english_path_story_07_01_all.mp3"
+        },
+        "explanation": "故事第一句写着 “Sam got a new red kite.”，Sam 的新风筝是红色的 red。读的时候把颜色词和物品一起记。",
+        "mistake_hint": "小提示：回到第一句，找出表示颜色的词。",
+        "audio_key": "audio/english_path_story_07_01.mp3",
+        "prompt_audio_key": "audio/prompt/english_path_story_07_01.mp3"
+      },
+      {
+        "id": "english_path_story_07_02",
+        "node_id": "english_path_story_07",
+        "speak_text": "What happened after the kite went into the tree?",
+        "speak_lang": "en-US",
+        "phonetic": "after /ˈæftər/（在……之后）",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "What happened after the kite went into the tree?",
+          "options": [
+            "Mom helped Sam get it out.",
+            "Sam flew the kite on the hill.",
+            "They had lunch at home."
+          ],
+          "correct_index": 0
+        },
+        "explanation": "风筝掉进树里以后，紧接着的一句是 “Mom helped him get the kite out.”，妈妈先帮他把风筝取出来，然后才重新飞起来。",
+        "mistake_hint": "小提示：找到写 kite went down into a tree 的那一句，看下一句。",
+        "audio_key": "audio/english_path_story_07_02.mp3",
+        "prompt_audio_key": "audio/prompt/english_path_story_07_02.mp3"
+      },
+      {
+        "id": "english_path_story_07_03",
+        "node_id": "english_path_story_07",
+        "speak_text": "How did Sam feel when the kite went into the tree?",
+        "speak_lang": "en-US",
+        "phonetic": "sad /sæd/（难过的）",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "How did Sam feel when the kite went into the tree?",
+          "options": [
+            "sad",
+            "happy",
+            "proud"
+          ],
+          "correct_index": 0
+        },
+        "explanation": "故事里写着 “Sam was sad.”，风筝掉进树里时 Sam 很难过，所以选 sad。后来妈妈帮忙取出来，他才又笑了。",
+        "mistake_hint": "小提示：找一找 Sam 看到风筝掉进树里时的那句话。",
+        "audio_key": "audio/english_path_story_07_03.mp3",
+        "prompt_audio_key": "audio/prompt/english_path_story_07_03.mp3"
+      }
+    ]
+  },
+  {
+    "id": "english_path_story_08",
+    "subject": "english",
+    "grade": 1,
+    "semester": 1,
+    "title": "绘本 8 · The Snowman's Hat",
+    "subtitle": "Level B · 10 句 · 2 段 · 77 词 · 读后 3 题",
+    "xp": 35,
+    "questions": [
+      {
+        "id": "english_path_story_08_01",
+        "node_id": "english_path_story_08",
+        "speak_text": "It was a cold white day. Ben and his sister went out to play. They made a big snowman in the yard. Ben put a black hat on its head. His sister gave it a long orange nose. Then a strong wind came. The hat flew up into the air. Ben ran after the hat, but he could not get it. His sister laughed and gave the snowman a new hat. Now the snowman was happy again.",
+        "speak_lang": "en-US",
+        "phonetic": "The Snowman's Hat（Level B 分级绘本）",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "payload": {
+          "kind": "story_read",
+          "prompt": "读一读这个故事，点句子听老师读，读完回答下面的问题",
+          "title": "绘本 8 · The Snowman's Hat",
+          "pages": [
+            {
+              "text": "It was a cold white day.",
+              "emoji": "❄️",
+              "audio_key": "audio/english_path_story_08_01_p1.mp3"
+            },
+            {
+              "text": "Ben and his sister went out to play.",
+              "emoji": "🧤",
+              "audio_key": "audio/english_path_story_08_01_p2.mp3"
+            },
+            {
+              "text": "They made a big snowman in the yard.",
+              "emoji": "⛄",
+              "audio_key": "audio/english_path_story_08_01_p3.mp3"
+            },
+            {
+              "text": "Ben put a black hat on its head.",
+              "emoji": "🎩",
+              "audio_key": "audio/english_path_story_08_01_p4.mp3"
+            },
+            {
+              "text": "His sister gave it a long orange nose.",
+              "emoji": "🥕",
+              "audio_key": "audio/english_path_story_08_01_p5.mp3"
+            },
+            {
+              "text": "Then a strong wind came.",
+              "emoji": "🌬️",
+              "audio_key": "audio/english_path_story_08_01_p6.mp3"
+            },
+            {
+              "text": "The hat flew up into the air.",
+              "emoji": "💨",
+              "audio_key": "audio/english_path_story_08_01_p7.mp3"
+            },
+            {
+              "text": "Ben ran after the hat, but he could not get it.",
+              "emoji": "🏃",
+              "audio_key": "audio/english_path_story_08_01_p8.mp3"
+            },
+            {
+              "text": "His sister laughed and gave the snowman a new hat.",
+              "emoji": "😄",
+              "audio_key": "audio/english_path_story_08_01_p9.mp3"
+            },
+            {
+              "text": "Now the snowman was happy again.",
+              "emoji": "😊",
+              "audio_key": "audio/english_path_story_08_01_p10.mp3"
+            }
+          ],
+          "question": {
+            "prompt": "What color is the snowman's nose?",
+            "options": [
+              "orange",
+              "red",
+              "green"
+            ],
+            "correct_index": 0
+          },
+          "audio_key": "audio/english_path_story_08_01_all.mp3"
+        },
+        "explanation": "故事第五句写着 “His sister gave it a long orange nose.”，雪人的鼻子是用胡萝卜做的，颜色是橙色 orange。",
+        "mistake_hint": "小提示：找一找故事里写 nose 的那一句，看看颜色词。",
+        "audio_key": "audio/english_path_story_08_01.mp3",
+        "prompt_audio_key": "audio/prompt/english_path_story_08_01.mp3"
+      },
+      {
+        "id": "english_path_story_08_02",
+        "node_id": "english_path_story_08",
+        "speak_text": "What happened after the wind came?",
+        "speak_lang": "en-US",
+        "phonetic": "wind /wɪnd/（风）",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "What happened after the wind came?",
+          "options": [
+            "The hat flew up into the air.",
+            "They made a big snowman.",
+            "Ben went inside the house."
+          ],
+          "correct_index": 0
+        },
+        "explanation": "风来了以后，下一句就是 “The hat flew up into the air.”，帽子被风吹上了天。做雪人是在刮风之前发生的事。",
+        "mistake_hint": "小提示：找到写 wind came 的那一句，读它的下一句。",
+        "audio_key": "audio/english_path_story_08_02.mp3",
+        "prompt_audio_key": "audio/prompt/english_path_story_08_02.mp3"
+      },
+      {
+        "id": "english_path_story_08_03",
+        "node_id": "english_path_story_08",
+        "speak_text": "Why did the sister give the snowman a new hat?",
+        "speak_lang": "en-US",
+        "phonetic": "why /waɪ/（为什么）",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "Why did the sister give the snowman a new hat?",
+          "options": [
+            "Because the old hat flew away.",
+            "Because it was hot outside.",
+            "Because the snowman was hungry."
+          ],
+          "correct_index": 0
+        },
+        "explanation": "风把旧帽子吹跑了，Ben 没追回来，所以姐姐笑着给雪人换了一顶新帽子。理解前因后果，选 because the old hat flew away。",
+        "mistake_hint": "小提示：先想想原来那顶帽子去哪儿了，再选答案。",
+        "audio_key": "audio/english_path_story_08_03.mp3",
+        "prompt_audio_key": "audio/prompt/english_path_story_08_03.mp3"
+      }
+    ]
   }
 ]

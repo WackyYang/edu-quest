@@ -3842,5 +3842,2303 @@
         "audio_key": "audio/english_path_p4_04_08.mp3"
       }
     ]
+  },
+  {
+    "id": "english_path_p1_07",
+    "subject": "english",
+    "grade": 1,
+    "semester": 1,
+    "title": "字母 7 · 字母音 I–P",
+    "subtitle": "听 I is for insect，找出以字母音开头的单词",
+    "xp": 25,
+    "questions": [
+      {
+        "id": "english_path_p1_07_01",
+        "node_id": "english_path_p1_07",
+        "speak_text": "I is for insect",
+        "speak_lang": "en-US",
+        "phonetic": "字母 I 的字母音 /ɪ/：insect（昆虫）",
+        "audio_only": true,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "payload": {
+          "kind": "listening_choice",
+          "prompt": "听一听：字母 I 开头的单词是哪一个？",
+          "options": [
+            "insect",
+            "zebra",
+            "goat",
+            "orange"
+          ],
+          "option_icons": [
+            "🐞",
+            "🦓",
+            "🐐",
+            "🍊"
+          ],
+          "correct_index": 0
+        },
+        "explanation": "听到的是 I is for insect：字母 I 的字母音是 /ɪ/，insect（昆虫）正是以这个音开头的词。边听边跟读「I—/ɪ/—insect」，记得最牢。",
+        "mistake_hint": "小提示：跟着音频读一遍 I 的字母音，再找出这个单词。",
+        "audio_key": "audio/english_path_p1_07_01.mp3"
+      },
+      {
+        "id": "english_path_p1_07_02",
+        "node_id": "english_path_p1_07",
+        "speak_text": "J is for juice",
+        "speak_lang": "en-US",
+        "phonetic": "字母 J 的字母音 /dʒ/：juice（果汁）",
+        "audio_only": true,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "payload": {
+          "kind": "listening_choice",
+          "prompt": "听一听：字母 J 开头的单词是哪一个？",
+          "options": [
+            "cat",
+            "kite",
+            "juice",
+            "rabbit"
+          ],
+          "option_icons": [
+            "🐱",
+            "🪁",
+            "🧃",
+            "🐰"
+          ],
+          "correct_index": 2
+        },
+        "explanation": "听到的是 J is for juice：字母 J 的字母音是 /dʒ/，juice（果汁）正是以这个音开头的词。边听边跟读「J—/dʒ/—juice」，记得最牢。",
+        "mistake_hint": "小提示：跟着音频读一遍 J 的字母音，再找出这个单词。",
+        "audio_key": "audio/english_path_p1_07_02.mp3"
+      },
+      {
+        "id": "english_path_p1_07_03",
+        "node_id": "english_path_p1_07",
+        "speak_text": "K is for kite",
+        "speak_lang": "en-US",
+        "phonetic": "字母 K 的字母音 /k/：kite（风筝）",
+        "audio_only": true,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "payload": {
+          "kind": "listening_choice",
+          "prompt": "听一听：字母 K 开头的单词是哪一个？",
+          "options": [
+            "kite",
+            "fish",
+            "nose",
+            "umbrella"
+          ],
+          "option_icons": [
+            "🪁",
+            "🐟",
+            "👃",
+            "☂️"
+          ],
+          "correct_index": 0
+        },
+        "explanation": "听到的是 K is for kite：字母 K 的字母音是 /k/，kite（风筝）正是以这个音开头的词。边听边跟读「K—/k/—kite」，记得最牢。",
+        "mistake_hint": "小提示：跟着音频读一遍 K 的字母音，再找出这个单词。",
+        "audio_key": "audio/english_path_p1_07_03.mp3"
+      },
+      {
+        "id": "english_path_p1_07_04",
+        "node_id": "english_path_p1_07",
+        "speak_text": "L is for lion",
+        "speak_lang": "en-US",
+        "phonetic": "字母 L 的字母音 /l/：lion（狮子）",
+        "audio_only": true,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "payload": {
+          "kind": "listening_choice",
+          "prompt": "听一听：字母 L 开头的单词是哪一个？",
+          "options": [
+            "insect",
+            "queen",
+            "lion",
+            "xylophone"
+          ],
+          "option_icons": [
+            "🐞",
+            "👑",
+            "🦁",
+            "🎶"
+          ],
+          "correct_index": 2
+        },
+        "explanation": "听到的是 L is for lion：字母 L 的字母音是 /l/，lion（狮子）正是以这个音开头的词。边听边跟读「L—/l/—lion」，记得最牢。",
+        "mistake_hint": "小提示：跟着音频读一遍 L 的字母音，再找出这个单词。",
+        "audio_key": "audio/english_path_p1_07_04.mp3"
+      },
+      {
+        "id": "english_path_p1_07_05",
+        "node_id": "english_path_p1_07",
+        "speak_text": "M is for monkey",
+        "speak_lang": "en-US",
+        "phonetic": "字母 M 的字母音 /m/：monkey（猴子）",
+        "audio_only": true,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "payload": {
+          "kind": "listening_choice",
+          "prompt": "听一听：字母 M 开头的单词是哪一个？",
+          "options": [
+            "monkey",
+            "lion",
+            "tiger",
+            "apple"
+          ],
+          "option_icons": [
+            "🐵",
+            "🦁",
+            "🐯",
+            "🍎"
+          ],
+          "correct_index": 0
+        },
+        "explanation": "听到的是 M is for monkey：字母 M 的字母音是 /m/，monkey（猴子）正是以这个音开头的词。边听边跟读「M—/m/—monkey」，记得最牢。",
+        "mistake_hint": "小提示：跟着音频读一遍 M 的字母音，再找出这个单词。",
+        "audio_key": "audio/english_path_p1_07_05.mp3"
+      },
+      {
+        "id": "english_path_p1_07_06",
+        "node_id": "english_path_p1_07",
+        "speak_text": "N is for nose",
+        "speak_lang": "en-US",
+        "phonetic": "字母 N 的字母音 /n/：nose（鼻子）",
+        "audio_only": true,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "payload": {
+          "kind": "listening_choice",
+          "prompt": "听一听：字母 N 开头的单词是哪一个？",
+          "options": [
+            "pig",
+            "watermelon",
+            "nose",
+            "dog"
+          ],
+          "option_icons": [
+            "🐷",
+            "🍉",
+            "👃",
+            "🐶"
+          ],
+          "correct_index": 2
+        },
+        "explanation": "听到的是 N is for nose：字母 N 的字母音是 /n/，nose（鼻子）正是以这个音开头的词。边听边跟读「N—/n/—nose」，记得最牢。",
+        "mistake_hint": "小提示：跟着音频读一遍 N 的字母音，再找出这个单词。",
+        "audio_key": "audio/english_path_p1_07_06.mp3"
+      },
+      {
+        "id": "english_path_p1_07_07",
+        "node_id": "english_path_p1_07",
+        "speak_text": "O is for orange",
+        "speak_lang": "en-US",
+        "phonetic": "字母 O 的字母音 /ɒ/：orange（橙子）",
+        "audio_only": true,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "payload": {
+          "kind": "listening_choice",
+          "prompt": "听一听：字母 O 开头的单词是哪一个？",
+          "options": [
+            "orange",
+            "sun",
+            "zebra",
+            "goat"
+          ],
+          "option_icons": [
+            "🍊",
+            "☀️",
+            "🦓",
+            "🐐"
+          ],
+          "correct_index": 0
+        },
+        "explanation": "听到的是 O is for orange：字母 O 的字母音是 /ɒ/，orange（橙子）正是以这个音开头的词。边听边跟读「O—/ɒ/—orange」，记得最牢。",
+        "mistake_hint": "小提示：跟着音频读一遍 O 的字母音，再找出这个单词。",
+        "audio_key": "audio/english_path_p1_07_07.mp3"
+      },
+      {
+        "id": "english_path_p1_07_08",
+        "node_id": "english_path_p1_07",
+        "speak_text": "P is for pig",
+        "speak_lang": "en-US",
+        "phonetic": "字母 P 的字母音 /p/：pig（猪）",
+        "audio_only": true,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "payload": {
+          "kind": "listening_choice",
+          "prompt": "听一听：字母 P 开头的单词是哪一个？",
+          "options": [
+            "violin",
+            "cat",
+            "pig",
+            "juice"
+          ],
+          "option_icons": [
+            "🎻",
+            "🐱",
+            "🐷",
+            "🧃"
+          ],
+          "correct_index": 2
+        },
+        "explanation": "听到的是 P is for pig：字母 P 的字母音是 /p/，pig（猪）正是以这个音开头的词。边听边跟读「P—/p/—pig」，记得最牢。",
+        "mistake_hint": "小提示：跟着音频读一遍 P 的字母音，再找出这个单词。",
+        "audio_key": "audio/english_path_p1_07_08.mp3"
+      }
+    ]
+  },
+  {
+    "id": "english_path_p1_08",
+    "subject": "english",
+    "grade": 1,
+    "semester": 1,
+    "title": "字母 8 · 字母音 Q–Z",
+    "subtitle": "听 Q is for queen，找出以字母音开头的单词",
+    "xp": 25,
+    "questions": [
+      {
+        "id": "english_path_p1_08_01",
+        "node_id": "english_path_p1_08",
+        "speak_text": "Q is for queen",
+        "speak_lang": "en-US",
+        "phonetic": "字母 Q 的字母音 /kw/：queen（女王）",
+        "audio_only": true,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "payload": {
+          "kind": "listening_choice",
+          "prompt": "听一听：字母 Q 开头的单词是哪一个？",
+          "options": [
+            "queen",
+            "yo-yo",
+            "fish",
+            "monkey"
+          ],
+          "option_icons": [
+            "👑",
+            "🪀",
+            "🐟",
+            "🐵"
+          ],
+          "correct_index": 0
+        },
+        "explanation": "听到的是 Q is for queen：字母 Q 的字母音是 /kw/，queen（女王）正是以这个音开头的词。边听边跟读「Q—/kw/—queen」，记得最牢。",
+        "mistake_hint": "小提示：跟着音频读一遍 Q 的字母音，再找出这个单词。",
+        "audio_key": "audio/english_path_p1_08_01.mp3"
+      },
+      {
+        "id": "english_path_p1_08_02",
+        "node_id": "english_path_p1_08",
+        "speak_text": "R is for rabbit",
+        "speak_lang": "en-US",
+        "phonetic": "字母 R 的字母音 /r/：rabbit（兔子）",
+        "audio_only": true,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "payload": {
+          "kind": "listening_choice",
+          "prompt": "听一听：字母 R 开头的单词是哪一个？",
+          "options": [
+            "ball",
+            "insect",
+            "rabbit",
+            "pig"
+          ],
+          "option_icons": [
+            "⚽",
+            "🐞",
+            "🐰",
+            "🐷"
+          ],
+          "correct_index": 2
+        },
+        "explanation": "听到的是 R is for rabbit：字母 R 的字母音是 /r/，rabbit（兔子）正是以这个音开头的词。边听边跟读「R—/r/—rabbit」，记得最牢。",
+        "mistake_hint": "小提示：跟着音频读一遍 R 的字母音，再找出这个单词。",
+        "audio_key": "audio/english_path_p1_08_02.mp3"
+      },
+      {
+        "id": "english_path_p1_08_03",
+        "node_id": "english_path_p1_08",
+        "speak_text": "S is for sun",
+        "speak_lang": "en-US",
+        "phonetic": "字母 S 的字母音 /s/：sun（太阳）",
+        "audio_only": true,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "payload": {
+          "kind": "listening_choice",
+          "prompt": "听一听：字母 S 开头的单词是哪一个？",
+          "options": [
+            "sun",
+            "egg",
+            "lion",
+            "tiger"
+          ],
+          "option_icons": [
+            "☀️",
+            "🥚",
+            "🦁",
+            "🐯"
+          ],
+          "correct_index": 0
+        },
+        "explanation": "听到的是 S is for sun：字母 S 的字母音是 /s/，sun（太阳）正是以这个音开头的词。边听边跟读「S—/s/—sun」，记得最牢。",
+        "mistake_hint": "小提示：跟着音频读一遍 S 的字母音，再找出这个单词。",
+        "audio_key": "audio/english_path_p1_08_03.mp3"
+      },
+      {
+        "id": "english_path_p1_08_04",
+        "node_id": "english_path_p1_08",
+        "speak_text": "T is for tiger",
+        "speak_lang": "en-US",
+        "phonetic": "字母 T 的字母音 /t/：tiger（老虎）",
+        "audio_only": true,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "payload": {
+          "kind": "listening_choice",
+          "prompt": "听一听：字母 T 开头的单词是哪一个？",
+          "options": [
+            "hat",
+            "orange",
+            "tiger",
+            "watermelon"
+          ],
+          "option_icons": [
+            "🎩",
+            "🍊",
+            "🐯",
+            "🍉"
+          ],
+          "correct_index": 2
+        },
+        "explanation": "听到的是 T is for tiger：字母 T 的字母音是 /t/，tiger（老虎）正是以这个音开头的词。边听边跟读「T—/t/—tiger」，记得最牢。",
+        "mistake_hint": "小提示：跟着音频读一遍 T 的字母音，再找出这个单词。",
+        "audio_key": "audio/english_path_p1_08_04.mp3"
+      },
+      {
+        "id": "english_path_p1_08_05",
+        "node_id": "english_path_p1_08",
+        "speak_text": "U is for umbrella",
+        "speak_lang": "en-US",
+        "phonetic": "字母 U 的字母音 /ʌ/：umbrella（雨伞）",
+        "audio_only": true,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "payload": {
+          "kind": "listening_choice",
+          "prompt": "听一听：字母 U 开头的单词是哪一个？",
+          "options": [
+            "umbrella",
+            "kite",
+            "rabbit",
+            "zebra"
+          ],
+          "option_icons": [
+            "☂️",
+            "🪁",
+            "🐰",
+            "🦓"
+          ],
+          "correct_index": 0
+        },
+        "explanation": "听到的是 U is for umbrella：字母 U 的字母音是 /ʌ/，umbrella（雨伞）正是以这个音开头的词。边听边跟读「U—/ʌ/—umbrella」，记得最牢。",
+        "mistake_hint": "小提示：跟着音频读一遍 U 的字母音，再找出这个单词。",
+        "audio_key": "audio/english_path_p1_08_05.mp3"
+      },
+      {
+        "id": "english_path_p1_08_06",
+        "node_id": "english_path_p1_08",
+        "speak_text": "V is for violin",
+        "speak_lang": "en-US",
+        "phonetic": "字母 V 的字母音 /v/：violin（小提琴）",
+        "audio_only": true,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "payload": {
+          "kind": "listening_choice",
+          "prompt": "听一听：字母 V 开头的单词是哪一个？",
+          "options": [
+            "nose",
+            "umbrella",
+            "violin",
+            "cat"
+          ],
+          "option_icons": [
+            "👃",
+            "☂️",
+            "🎻",
+            "🐱"
+          ],
+          "correct_index": 2
+        },
+        "explanation": "听到的是 V is for violin：字母 V 的字母音是 /v/，violin（小提琴）正是以这个音开头的词。边听边跟读「V—/v/—violin」，记得最牢。",
+        "mistake_hint": "小提示：跟着音频读一遍 V 的字母音，再找出这个单词。",
+        "audio_key": "audio/english_path_p1_08_06.mp3"
+      },
+      {
+        "id": "english_path_p1_08_07",
+        "node_id": "english_path_p1_08",
+        "speak_text": "W is for watermelon",
+        "speak_lang": "en-US",
+        "phonetic": "字母 W 的字母音 /w/：watermelon（西瓜）",
+        "audio_only": true,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "payload": {
+          "kind": "listening_choice",
+          "prompt": "听一听：字母 W 开头的单词是哪一个？",
+          "options": [
+            "watermelon",
+            "queen",
+            "yo-yo",
+            "fish"
+          ],
+          "option_icons": [
+            "🍉",
+            "👑",
+            "🪀",
+            "🐟"
+          ],
+          "correct_index": 0
+        },
+        "explanation": "听到的是 W is for watermelon：字母 W 的字母音是 /w/，watermelon（西瓜）正是以这个音开头的词。边听边跟读「W—/w/—watermelon」，记得最牢。",
+        "mistake_hint": "小提示：跟着音频读一遍 W 的字母音，再找出这个单词。",
+        "audio_key": "audio/english_path_p1_08_07.mp3"
+      },
+      {
+        "id": "english_path_p1_08_08",
+        "node_id": "english_path_p1_08",
+        "speak_text": "X is for xylophone",
+        "speak_lang": "en-US",
+        "phonetic": "字母 X 的字母音 /z/：xylophone（木琴）",
+        "audio_only": true,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "payload": {
+          "kind": "listening_choice",
+          "prompt": "听一听：字母 X 开头的单词是哪一个？",
+          "options": [
+            "tiger",
+            "ball",
+            "xylophone",
+            "insect"
+          ],
+          "option_icons": [
+            "🐯",
+            "⚽",
+            "🎶",
+            "🐞"
+          ],
+          "correct_index": 2
+        },
+        "explanation": "听到的是 X is for xylophone：字母 X 常读 /ks/，在 xylophone（木琴）里读 /z/。边听边跟读「X—/z/—xylophone」，记得最牢。",
+        "mistake_hint": "小提示：跟着音频读一遍 X 的字母音，再找出这个单词。",
+        "audio_key": "audio/english_path_p1_08_08.mp3"
+      },
+      {
+        "id": "english_path_p1_08_09",
+        "node_id": "english_path_p1_08",
+        "speak_text": "Y is for yo-yo",
+        "speak_lang": "en-US",
+        "phonetic": "字母 Y 的字母音 /j/：yo-yo（溜溜球）",
+        "audio_only": true,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "payload": {
+          "kind": "listening_choice",
+          "prompt": "听一听：字母 Y 开头的单词是哪一个？",
+          "options": [
+            "yo-yo",
+            "watermelon",
+            "egg",
+            "lion"
+          ],
+          "option_icons": [
+            "🪀",
+            "🍉",
+            "🥚",
+            "🦁"
+          ],
+          "correct_index": 0
+        },
+        "explanation": "听到的是 Y is for yo-yo：字母 Y 的字母音是 /j/，yo-yo（溜溜球）正是以这个音开头的词。边听边跟读「Y—/j/—yo-yo」，记得最牢。",
+        "mistake_hint": "小提示：跟着音频读一遍 Y 的字母音，再找出这个单词。",
+        "audio_key": "audio/english_path_p1_08_09.mp3"
+      },
+      {
+        "id": "english_path_p1_08_10",
+        "node_id": "english_path_p1_08",
+        "speak_text": "Z is for zebra",
+        "speak_lang": "en-US",
+        "phonetic": "字母 Z 的字母音 /z/：zebra（斑马）",
+        "audio_only": true,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "payload": {
+          "kind": "listening_choice",
+          "prompt": "听一听：字母 Z 开头的单词是哪一个？",
+          "options": [
+            "apple",
+            "hat",
+            "zebra",
+            "orange"
+          ],
+          "option_icons": [
+            "🍎",
+            "🎩",
+            "🦓",
+            "🍊"
+          ],
+          "correct_index": 2
+        },
+        "explanation": "听到的是 Z is for zebra：字母 Z 的字母音是 /z/，zebra（斑马）正是以这个音开头的词。边听边跟读「Z—/z/—zebra」，记得最牢。",
+        "mistake_hint": "小提示：跟着音频读一遍 Z 的字母音，再找出这个单词。",
+        "audio_key": "audio/english_path_p1_08_10.mp3"
+      }
+    ]
+  },
+  {
+    "id": "english_path_p4_05",
+    "subject": "english",
+    "grade": 1,
+    "semester": 1,
+    "title": "高频词 5 · all / am / are / at",
+    "subtitle": "闪卡 4 选 1 · 听音选词 · 句子填空",
+    "xp": 30,
+    "questions": [
+      {
+        "id": "english_path_p4_05_01",
+        "node_id": "english_path_p4_05",
+        "speak_text": "all",
+        "speak_lang": "en-US",
+        "phonetic": "all /ɔːl/（全部、所有）",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "看单词，选出你刚才看到的词",
+          "sight_word": "all",
+          "flash_ms": 1500,
+          "options": [
+            "all",
+            "black",
+            "brown",
+            "but"
+          ],
+          "correct_index": 0
+        },
+        "explanation": "刚才闪现的词是 all，读 /ɔːl/，意思是「全部、所有」。all 常和 the 连用：all the kids。 一眼认住整个词更快哦。",
+        "mistake_hint": "小提示：想一想刚才闪过的词开头和结尾的字母。",
+        "audio_key": "audio/english_path_p4_05_01.mp3",
+        "prompt_audio_key": "audio/prompt/english_path_p4_05_01.mp3"
+      },
+      {
+        "id": "english_path_p4_05_02",
+        "node_id": "english_path_p4_05",
+        "speak_text": "am",
+        "speak_lang": "en-US",
+        "phonetic": "am /æm/（是（我））",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "看单词，选出你刚才看到的词",
+          "sight_word": "am",
+          "flash_ms": 1500,
+          "options": [
+            "am",
+            "came",
+            "did",
+            "do"
+          ],
+          "correct_index": 0
+        },
+        "explanation": "刚才闪现的词是 am，读 /æm/，意思是「是（我）」。am 只和 I 搭配：I am happy。 一眼认住整个词更快哦。",
+        "mistake_hint": "小提示：想一想刚才闪过的词开头和结尾的字母。",
+        "audio_key": "audio/english_path_p4_05_02.mp3",
+        "prompt_audio_key": "audio/prompt/english_path_p4_05_02.mp3"
+      },
+      {
+        "id": "english_path_p4_05_03",
+        "node_id": "english_path_p4_05",
+        "speak_text": "are",
+        "speak_lang": "en-US",
+        "phonetic": "are /ɑːr/（是（你/他们））",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "看单词，选出你刚才看到的词",
+          "sight_word": "are",
+          "flash_ms": 1500,
+          "options": [
+            "eat",
+            "there",
+            "are",
+            "they"
+          ],
+          "correct_index": 2
+        },
+        "explanation": "刚才闪现的词是 are，读 /ɑːr/，意思是「是（你/他们）」。are 和 you、we、they 搭配。 一眼认住整个词更快哦。",
+        "mistake_hint": "小提示：想一想刚才闪过的词开头和结尾的字母。",
+        "audio_key": "audio/english_path_p4_05_03.mp3",
+        "prompt_audio_key": "audio/prompt/english_path_p4_05_03.mp3"
+      },
+      {
+        "id": "english_path_p4_05_04",
+        "node_id": "english_path_p4_05",
+        "speak_text": "at",
+        "speak_lang": "en-US",
+        "phonetic": "at /æt/（在）",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "看单词，选出你刚才看到的词",
+          "sight_word": "at",
+          "flash_ms": 1500,
+          "options": [
+            "ride",
+            "saw",
+            "at",
+            "say"
+          ],
+          "correct_index": 2
+        },
+        "explanation": "刚才闪现的词是 at，读 /æt/，意思是「在」。at 后面跟地点：at home、at school。 一眼认住整个词更快哦。",
+        "mistake_hint": "小提示：想一想刚才闪过的词开头和结尾的字母。",
+        "audio_key": "audio/english_path_p4_05_04.mp3",
+        "prompt_audio_key": "audio/prompt/english_path_p4_05_04.mp3"
+      },
+      {
+        "id": "english_path_p4_05_05",
+        "node_id": "english_path_p4_05",
+        "speak_text": "ate",
+        "speak_lang": "en-US",
+        "phonetic": "ate /eɪt/（吃了）",
+        "audio_only": true,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "payload": {
+          "kind": "listening_choice",
+          "prompt": "听一听，选出你听到的单词",
+          "options": [
+            "ate",
+            "this",
+            "too",
+            "under"
+          ],
+          "correct_index": 0
+        },
+        "explanation": "听到的单词是 ate，读 /eɪt/，意思是「吃了」。ate 是 eat 的过去式，词尾 e 不发音。",
+        "mistake_hint": "小提示：再点一次喇叭，注意听单词的第一个音。",
+        "audio_key": "audio/english_path_p4_05_05.mp3"
+      },
+      {
+        "id": "english_path_p4_05_06",
+        "node_id": "english_path_p4_05",
+        "speak_text": "be",
+        "speak_lang": "en-US",
+        "phonetic": "be /biː/（是、成为）",
+        "audio_only": true,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "payload": {
+          "kind": "listening_choice",
+          "prompt": "听一听，选出你听到的单词",
+          "options": [
+            "be",
+            "have",
+            "he",
+            "into"
+          ],
+          "correct_index": 0
+        },
+        "explanation": "听到的单词是 be，读 /biː/，意思是「是、成为」。am、is、are 都来自 be 这个词。",
+        "mistake_hint": "小提示：再点一次喇叭，注意听单词的第一个音。",
+        "audio_key": "audio/english_path_p4_05_06.mp3"
+      },
+      {
+        "id": "english_path_p4_05_07",
+        "node_id": "english_path_p4_05",
+        "speak_text": "The cat is black.",
+        "speak_lang": "en-US",
+        "phonetic": "black /blæk/（黑色）",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "The cat is ___.",
+          "options": [
+            "black",
+            "came",
+            "please",
+            "four"
+          ],
+          "correct_index": 0
+        },
+        "explanation": "句子里缺少的是 black，读 /blæk/，意思是「黑色」。完整句子是 “The cat is black.”，读一读记住它。",
+        "mistake_hint": "小提示：把每个选项代进句子里读一读，看哪个最通顺。",
+        "audio_key": "audio/english_path_p4_05_07.mp3",
+        "prompt_audio_key": "audio/prompt/english_path_p4_05_07.mp3"
+      },
+      {
+        "id": "english_path_p4_05_08",
+        "node_id": "english_path_p4_05",
+        "speak_text": "The little bear is brown.",
+        "speak_lang": "en-US",
+        "phonetic": "brown /braʊn/（棕色）",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "The little bear is ___.",
+          "options": [
+            "pretty",
+            "brown",
+            "did",
+            "get"
+          ],
+          "correct_index": 1
+        },
+        "explanation": "句子里缺少的是 brown，读 /braʊn/，意思是「棕色」。完整句子是 “The little bear is brown.”，读一读记住它。",
+        "mistake_hint": "小提示：把每个选项代进句子里读一读，看哪个最通顺。",
+        "audio_key": "audio/english_path_p4_05_08.mp3",
+        "prompt_audio_key": "audio/prompt/english_path_p4_05_08.mp3"
+      }
+    ]
+  },
+  {
+    "id": "english_path_p4_06",
+    "subject": "english",
+    "grade": 1,
+    "semester": 1,
+    "title": "高频词 6 · four / get / good / have",
+    "subtitle": "闪卡 4 选 1 · 听音选词 · 句子填空",
+    "xp": 30,
+    "questions": [
+      {
+        "id": "english_path_p4_06_01",
+        "node_id": "english_path_p4_06",
+        "speak_text": "four",
+        "speak_lang": "en-US",
+        "phonetic": "four /fɔːr/（四）",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "看单词，选出你刚才看到的词",
+          "sight_word": "four",
+          "flash_ms": 1500,
+          "options": [
+            "like",
+            "four",
+            "must",
+            "new"
+          ],
+          "correct_index": 1
+        },
+        "explanation": "刚才闪现的词是 four，读 /fɔːr/，意思是「四」。four 里 ou 读 /ɔːr/，和 for 同音。 一眼认住整个词更快哦。",
+        "mistake_hint": "小提示：想一想刚才闪过的词开头和结尾的字母。",
+        "audio_key": "audio/english_path_p4_06_01.mp3",
+        "prompt_audio_key": "audio/prompt/english_path_p4_06_01.mp3"
+      },
+      {
+        "id": "english_path_p4_06_02",
+        "node_id": "english_path_p4_06",
+        "speak_text": "get",
+        "speak_lang": "en-US",
+        "phonetic": "get /ɡet/（得到、拿到）",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "看单词，选出你刚才看到的词",
+          "sight_word": "get",
+          "flash_ms": 1500,
+          "options": [
+            "no",
+            "get",
+            "now",
+            "on"
+          ],
+          "correct_index": 1
+        },
+        "explanation": "刚才闪现的词是 get，读 /ɡet/，意思是「得到、拿到」。get 的 e 发短音，和 let 押韵。 一眼认住整个词更快哦。",
+        "mistake_hint": "小提示：想一想刚才闪过的词开头和结尾的字母。",
+        "audio_key": "audio/english_path_p4_06_02.mp3",
+        "prompt_audio_key": "audio/prompt/english_path_p4_06_02.mp3"
+      },
+      {
+        "id": "english_path_p4_06_03",
+        "node_id": "english_path_p4_06",
+        "speak_text": "good",
+        "speak_lang": "en-US",
+        "phonetic": "good /ɡʊd/（好的）",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "看单词，选出你刚才看到的词",
+          "sight_word": "good",
+          "flash_ms": 1500,
+          "options": [
+            "our",
+            "by",
+            "could",
+            "good"
+          ],
+          "correct_index": 3
+        },
+        "explanation": "刚才闪现的词是 good，读 /ɡʊd/，意思是「好的」。good 的 oo 发短音 /ʊ/，像 book。 一眼认住整个词更快哦。",
+        "mistake_hint": "小提示：想一想刚才闪过的词开头和结尾的字母。",
+        "audio_key": "audio/english_path_p4_06_03.mp3",
+        "prompt_audio_key": "audio/prompt/english_path_p4_06_03.mp3"
+      },
+      {
+        "id": "english_path_p4_06_04",
+        "node_id": "english_path_p4_06",
+        "speak_text": "have",
+        "speak_lang": "en-US",
+        "phonetic": "have /hæv/（有）",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "看单词，选出你刚才看到的词",
+          "sight_word": "have",
+          "flash_ms": 1500,
+          "options": [
+            "have",
+            "again",
+            "an",
+            "any"
+          ],
+          "correct_index": 0
+        },
+        "explanation": "刚才闪现的词是 have，读 /hæv/，意思是「有」。have 的 a 发 /æ/，词尾 e 不发音。 一眼认住整个词更快哦。",
+        "mistake_hint": "小提示：想一想刚才闪过的词开头和结尾的字母。",
+        "audio_key": "audio/english_path_p4_06_04.mp3",
+        "prompt_audio_key": "audio/prompt/english_path_p4_06_04.mp3"
+      },
+      {
+        "id": "english_path_p4_06_05",
+        "node_id": "english_path_p4_06",
+        "speak_text": "he",
+        "speak_lang": "en-US",
+        "phonetic": "he /hiː/（他）",
+        "audio_only": true,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "payload": {
+          "kind": "listening_choice",
+          "prompt": "听一听，选出你听到的单词",
+          "options": [
+            "no",
+            "now",
+            "on",
+            "he"
+          ],
+          "correct_index": 3
+        },
+        "explanation": "听到的单词是 he，读 /hiː/，意思是「他」。he 的 e 发长音 /iː/，后面常跟 is。",
+        "mistake_hint": "小提示：再点一次喇叭，注意听单词的第一个音。",
+        "audio_key": "audio/english_path_p4_06_05.mp3"
+      },
+      {
+        "id": "english_path_p4_06_06",
+        "node_id": "english_path_p4_06",
+        "speak_text": "into",
+        "speak_lang": "en-US",
+        "phonetic": "into /ˈɪntuː/（进入到）",
+        "audio_only": true,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "payload": {
+          "kind": "listening_choice",
+          "prompt": "听一听，选出你听到的单词",
+          "options": [
+            "may",
+            "of",
+            "into",
+            "old"
+          ],
+          "correct_index": 2
+        },
+        "explanation": "听到的单词是 into，读 /ˈɪntuː/，意思是「进入到」。into 就是 in + to，表示进到里面。",
+        "mistake_hint": "小提示：再点一次喇叭，注意听单词的第一个音。",
+        "audio_key": "audio/english_path_p4_06_06.mp3"
+      },
+      {
+        "id": "english_path_p4_06_07",
+        "node_id": "english_path_p4_06",
+        "speak_text": "I like red apples.",
+        "speak_lang": "en-US",
+        "phonetic": "like /laɪk/（喜欢、像）",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "I ___ red apples.",
+          "options": [
+            "no",
+            "came",
+            "now",
+            "like"
+          ],
+          "correct_index": 3
+        },
+        "explanation": "句子里缺少的是 like，读 /laɪk/，意思是「喜欢、像」。完整句子是 “I like red apples.”，读一读记住它。",
+        "mistake_hint": "小提示：把每个选项代进句子里读一读，看哪个最通顺。",
+        "audio_key": "audio/english_path_p4_06_07.mp3",
+        "prompt_audio_key": "audio/prompt/english_path_p4_06_07.mp3"
+      },
+      {
+        "id": "english_path_p4_06_08",
+        "node_id": "english_path_p4_06",
+        "speak_text": "You must wash your hands.",
+        "speak_lang": "en-US",
+        "phonetic": "must /mʌst/（必须）",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "You ___ wash your hands.",
+          "options": [
+            "must",
+            "like",
+            "old",
+            "with"
+          ],
+          "correct_index": 0
+        },
+        "explanation": "句子里缺少的是 must，读 /mʌst/，意思是「必须」。完整句子是 “You must wash your hands.”，读一读记住它。",
+        "mistake_hint": "小提示：把每个选项代进句子里读一读，看哪个最通顺。",
+        "audio_key": "audio/english_path_p4_06_08.mp3",
+        "prompt_audio_key": "audio/prompt/english_path_p4_06_08.mp3"
+      }
+    ]
+  },
+  {
+    "id": "english_path_p4_07",
+    "subject": "english",
+    "grade": 1,
+    "semester": 1,
+    "title": "高频词 7 · out / please / pretty / ran",
+    "subtitle": "闪卡 4 选 1 · 听音选词 · 句子填空",
+    "xp": 30,
+    "questions": [
+      {
+        "id": "english_path_p4_07_01",
+        "node_id": "english_path_p4_07",
+        "speak_text": "out",
+        "speak_lang": "en-US",
+        "phonetic": "out /aʊt/（出去、在外）",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "看单词，选出你刚才看到的词",
+          "sight_word": "out",
+          "flash_ms": 1500,
+          "options": [
+            "out",
+            "say",
+            "she",
+            "so"
+          ],
+          "correct_index": 0
+        },
+        "explanation": "刚才闪现的词是 out，读 /aʊt/，意思是「出去、在外」。out 的 ou 发 /aʊ/，和 shout 押韵。 一眼认住整个词更快哦。",
+        "mistake_hint": "小提示：想一想刚才闪过的词开头和结尾的字母。",
+        "audio_key": "audio/english_path_p4_07_01.mp3",
+        "prompt_audio_key": "audio/prompt/english_path_p4_07_01.mp3"
+      },
+      {
+        "id": "english_path_p4_07_02",
+        "node_id": "english_path_p4_07",
+        "speak_text": "please",
+        "speak_lang": "en-US",
+        "phonetic": "please /pliːz/（请）",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "看单词，选出你刚才看到的词",
+          "sight_word": "please",
+          "flash_ms": 1500,
+          "options": [
+            "please",
+            "soon",
+            "that",
+            "there"
+          ],
+          "correct_index": 0
+        },
+        "explanation": "刚才闪现的词是 please，读 /pliːz/，意思是「请」。please 里 ea 发 /iː/，有礼貌就加它。 一眼认住整个词更快哦。",
+        "mistake_hint": "小提示：想一想刚才闪过的词开头和结尾的字母。",
+        "audio_key": "audio/english_path_p4_07_02.mp3",
+        "prompt_audio_key": "audio/prompt/english_path_p4_07_02.mp3"
+      },
+      {
+        "id": "english_path_p4_07_03",
+        "node_id": "english_path_p4_07",
+        "speak_text": "pretty",
+        "speak_lang": "en-US",
+        "phonetic": "pretty /ˈprɪti/（漂亮的）",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "看单词，选出你刚才看到的词",
+          "sight_word": "pretty",
+          "flash_ms": 1500,
+          "options": [
+            "they",
+            "pretty",
+            "there",
+            "this"
+          ],
+          "correct_index": 1
+        },
+        "explanation": "刚才闪现的词是 pretty，读 /ˈprɪti/，意思是「漂亮的」。pretty 的 e 发短音 /ɪ/，y 发 /i/。 一眼认住整个词更快哦。",
+        "mistake_hint": "小提示：想一想刚才闪过的词开头和结尾的字母。",
+        "audio_key": "audio/english_path_p4_07_03.mp3",
+        "prompt_audio_key": "audio/prompt/english_path_p4_07_03.mp3"
+      },
+      {
+        "id": "english_path_p4_07_04",
+        "node_id": "english_path_p4_07",
+        "speak_text": "ran",
+        "speak_lang": "en-US",
+        "phonetic": "ran /ræn/（跑了）",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "看单词，选出你刚才看到的词",
+          "sight_word": "ran",
+          "flash_ms": 1500,
+          "options": [
+            "what",
+            "white",
+            "who",
+            "ran"
+          ],
+          "correct_index": 3
+        },
+        "explanation": "刚才闪现的词是 ran，读 /ræn/，意思是「跑了」。ran 是 run 的过去式，和 man 押韵。 一眼认住整个词更快哦。",
+        "mistake_hint": "小提示：想一想刚才闪过的词开头和结尾的字母。",
+        "audio_key": "audio/english_path_p4_07_04.mp3",
+        "prompt_audio_key": "audio/prompt/english_path_p4_07_04.mp3"
+      },
+      {
+        "id": "english_path_p4_07_05",
+        "node_id": "english_path_p4_07",
+        "speak_text": "ride",
+        "speak_lang": "en-US",
+        "phonetic": "ride /raɪd/（骑、乘）",
+        "audio_only": true,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "payload": {
+          "kind": "listening_choice",
+          "prompt": "听一听，选出你听到的单词",
+          "options": [
+            "again",
+            "ride",
+            "an",
+            "any"
+          ],
+          "correct_index": 1
+        },
+        "explanation": "听到的单词是 ride，读 /raɪd/，意思是「骑、乘」。ride 里 i-e 发长音 /aɪ/。",
+        "mistake_hint": "小提示：再点一次喇叭，注意听单词的第一个音。",
+        "audio_key": "audio/english_path_p4_07_05.mp3"
+      },
+      {
+        "id": "english_path_p4_07_06",
+        "node_id": "english_path_p4_07",
+        "speak_text": "saw",
+        "speak_lang": "en-US",
+        "phonetic": "saw /sɔː/（看见了）",
+        "audio_only": true,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "payload": {
+          "kind": "listening_choice",
+          "prompt": "听一听，选出你听到的单词",
+          "options": [
+            "as",
+            "saw",
+            "ask",
+            "by"
+          ],
+          "correct_index": 1
+        },
+        "explanation": "听到的单词是 saw，读 /sɔː/，意思是「看见了」。saw 是 see 的过去式，aw 发 /ɔː/。",
+        "mistake_hint": "小提示：再点一次喇叭，注意听单词的第一个音。",
+        "audio_key": "audio/english_path_p4_07_06.mp3"
+      },
+      {
+        "id": "english_path_p4_07_07",
+        "node_id": "english_path_p4_07",
+        "speak_text": "Can you say it again?",
+        "speak_lang": "en-US",
+        "phonetic": "say /seɪ/（说）",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "Can you ___ it again?",
+          "options": [
+            "ran",
+            "round",
+            "say",
+            "brown"
+          ],
+          "correct_index": 2
+        },
+        "explanation": "句子里缺少的是 say，读 /seɪ/，意思是「说」。完整句子是 “Can you say it again?”，读一读记住它。",
+        "mistake_hint": "小提示：把每个选项代进句子里读一读，看哪个最通顺。",
+        "audio_key": "audio/english_path_p4_07_07.mp3",
+        "prompt_audio_key": "audio/prompt/english_path_p4_07_07.mp3"
+      },
+      {
+        "id": "english_path_p4_07_08",
+        "node_id": "english_path_p4_07",
+        "speak_text": "She is my sister.",
+        "speak_lang": "en-US",
+        "phonetic": "she /ʃiː/（她）",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "___ is my sister.",
+          "options": [
+            "They",
+            "There",
+            "What",
+            "She"
+          ],
+          "correct_index": 3
+        },
+        "explanation": "句子里缺少的是 she，读 /ʃiː/，意思是「她」。完整句子是 “She is my sister.”，读一读记住它。",
+        "mistake_hint": "小提示：把每个选项代进句子里读一读，看哪个最通顺。",
+        "audio_key": "audio/english_path_p4_07_08.mp3",
+        "prompt_audio_key": "audio/prompt/english_path_p4_07_08.mp3"
+      }
+    ]
+  },
+  {
+    "id": "english_path_p4_08",
+    "subject": "english",
+    "grade": 1,
+    "semester": 1,
+    "title": "高频词 8 · this / too / under / want",
+    "subtitle": "闪卡 4 选 1 · 听音选词 · 句子填空",
+    "xp": 30,
+    "questions": [
+      {
+        "id": "english_path_p4_08_01",
+        "node_id": "english_path_p4_08",
+        "speak_text": "this",
+        "speak_lang": "en-US",
+        "phonetic": "this /ðɪs/（这个）",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "看单词，选出你刚才看到的词",
+          "sight_word": "this",
+          "flash_ms": 1500,
+          "options": [
+            "went",
+            "this",
+            "what",
+            "white"
+          ],
+          "correct_index": 1
+        },
+        "explanation": "刚才闪现的词是 this，读 /ðɪs/，意思是「这个」。this 表示这个，和 that 是一对。 一眼认住整个词更快哦。",
+        "mistake_hint": "小提示：想一想刚才闪过的词开头和结尾的字母。",
+        "audio_key": "audio/english_path_p4_08_01.mp3",
+        "prompt_audio_key": "audio/prompt/english_path_p4_08_01.mp3"
+      },
+      {
+        "id": "english_path_p4_08_02",
+        "node_id": "english_path_p4_08",
+        "speak_text": "too",
+        "speak_lang": "en-US",
+        "phonetic": "too /tuː/（也、太）",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "看单词，选出你刚才看到的词",
+          "sight_word": "too",
+          "flash_ms": 1500,
+          "options": [
+            "who",
+            "too",
+            "will",
+            "with"
+          ],
+          "correct_index": 1
+        },
+        "explanation": "刚才闪现的词是 too，读 /tuː/，意思是「也、太」。too 有「也」和「太」两个意思。 一眼认住整个词更快哦。",
+        "mistake_hint": "小提示：想一想刚才闪过的词开头和结尾的字母。",
+        "audio_key": "audio/english_path_p4_08_02.mp3",
+        "prompt_audio_key": "audio/prompt/english_path_p4_08_02.mp3"
+      },
+      {
+        "id": "english_path_p4_08_03",
+        "node_id": "english_path_p4_08",
+        "speak_text": "under",
+        "speak_lang": "en-US",
+        "phonetic": "under /ˈʌndər/（在……下）",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "看单词，选出你刚才看到的词",
+          "sight_word": "under",
+          "flash_ms": 1500,
+          "options": [
+            "under",
+            "yes",
+            "some",
+            "stop"
+          ],
+          "correct_index": 0
+        },
+        "explanation": "刚才闪现的词是 under，读 /ˈʌndər/，意思是「在……下」。under 的 u 发 /ʌ/：under the table。 一眼认住整个词更快哦。",
+        "mistake_hint": "小提示：想一想刚才闪过的词开头和结尾的字母。",
+        "audio_key": "audio/english_path_p4_08_03.mp3",
+        "prompt_audio_key": "audio/prompt/english_path_p4_08_03.mp3"
+      },
+      {
+        "id": "english_path_p4_08_04",
+        "node_id": "english_path_p4_08",
+        "speak_text": "want",
+        "speak_lang": "en-US",
+        "phonetic": "want /wɑːnt/（想要）",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "看单词，选出你刚才看到的词",
+          "sight_word": "want",
+          "flash_ms": 1500,
+          "options": [
+            "want",
+            "may",
+            "of",
+            "old"
+          ],
+          "correct_index": 0
+        },
+        "explanation": "刚才闪现的词是 want，读 /wɑːnt/，意思是「想要」。want 的 a 发 /ɑː/：I want a cat。 一眼认住整个词更快哦。",
+        "mistake_hint": "小提示：想一想刚才闪过的词开头和结尾的字母。",
+        "audio_key": "audio/english_path_p4_08_04.mp3",
+        "prompt_audio_key": "audio/prompt/english_path_p4_08_04.mp3"
+      },
+      {
+        "id": "english_path_p4_08_05",
+        "node_id": "english_path_p4_08",
+        "speak_text": "was",
+        "speak_lang": "en-US",
+        "phonetic": "was /wʌz/（是（过去式））",
+        "audio_only": true,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "payload": {
+          "kind": "listening_choice",
+          "prompt": "听一听，选出你听到的单词",
+          "options": [
+            "was",
+            "as",
+            "ask",
+            "by"
+          ],
+          "correct_index": 0
+        },
+        "explanation": "听到的单词是 was，读 /wʌz/，意思是「是（过去式）」。was 是 is 的过去式，读 /wʌz/。",
+        "mistake_hint": "小提示：再点一次喇叭，注意听单词的第一个音。",
+        "audio_key": "audio/english_path_p4_08_05.mp3"
+      },
+      {
+        "id": "english_path_p4_08_06",
+        "node_id": "english_path_p4_08",
+        "speak_text": "well",
+        "speak_lang": "en-US",
+        "phonetic": "well /wel/（好地）",
+        "audio_only": true,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "payload": {
+          "kind": "listening_choice",
+          "prompt": "听一听，选出你听到的单词",
+          "options": [
+            "his",
+            "how",
+            "well",
+            "just"
+          ],
+          "correct_index": 2
+        },
+        "explanation": "听到的单词是 well，读 /wel/，意思是「好地」。well 的 e 发 /e/，和 bell 押韵。",
+        "mistake_hint": "小提示：再点一次喇叭，注意听单词的第一个音。",
+        "audio_key": "audio/english_path_p4_08_06.mp3"
+      },
+      {
+        "id": "english_path_p4_08_07",
+        "node_id": "english_path_p4_08",
+        "speak_text": "We went to the park.",
+        "speak_lang": "en-US",
+        "phonetic": "went /went/（去了）",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "We ___ to the park.",
+          "options": [
+            "under",
+            "some",
+            "please",
+            "went"
+          ],
+          "correct_index": 3
+        },
+        "explanation": "句子里缺少的是 went，读 /went/，意思是「去了」。完整句子是 “We went to the park.”，读一读记住它。",
+        "mistake_hint": "小提示：把每个选项代进句子里读一读，看哪个最通顺。",
+        "audio_key": "audio/english_path_p4_08_07.mp3",
+        "prompt_audio_key": "audio/prompt/english_path_p4_08_07.mp3"
+      },
+      {
+        "id": "english_path_p4_08_08",
+        "node_id": "english_path_p4_08",
+        "speak_text": "What is in the box?",
+        "speak_lang": "en-US",
+        "phonetic": "what /wɑːt/（什么）",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "___ is in the box?",
+          "options": [
+            "What",
+            "This",
+            "Too",
+            "Well"
+          ],
+          "correct_index": 0
+        },
+        "explanation": "句子里缺少的是 what，读 /wɑːt/，意思是「什么」。完整句子是 “What is in the box?”，读一读记住它。",
+        "mistake_hint": "小提示：把每个选项代进句子里读一读，看哪个最通顺。",
+        "audio_key": "audio/english_path_p4_08_08.mp3",
+        "prompt_audio_key": "audio/prompt/english_path_p4_08_08.mp3"
+      }
+    ]
+  },
+  {
+    "id": "english_path_p4_09",
+    "subject": "english",
+    "grade": 1,
+    "semester": 1,
+    "title": "高频词 9 · after / again / an / any",
+    "subtitle": "闪卡 4 选 1 · 听音选词 · 句子填空",
+    "xp": 30,
+    "questions": [
+      {
+        "id": "english_path_p4_09_01",
+        "node_id": "english_path_p4_09",
+        "speak_text": "after",
+        "speak_lang": "en-US",
+        "phonetic": "after /ˈæftər/（在……之后）",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "看单词，选出你刚才看到的词",
+          "sight_word": "after",
+          "flash_ms": 1500,
+          "options": [
+            "by",
+            "could",
+            "after",
+            "every"
+          ],
+          "correct_index": 2
+        },
+        "explanation": "刚才闪现的词是 after，读 /ˈæftər/，意思是「在……之后」。after the a 发 /æ/：after school。 一眼认住整个词更快哦。",
+        "mistake_hint": "小提示：想一想刚才闪过的词开头和结尾的字母。",
+        "audio_key": "audio/english_path_p4_09_01.mp3",
+        "prompt_audio_key": "audio/prompt/english_path_p4_09_01.mp3"
+      },
+      {
+        "id": "english_path_p4_09_02",
+        "node_id": "english_path_p4_09",
+        "speak_text": "again",
+        "speak_lang": "en-US",
+        "phonetic": "again /əˈɡen/（再一次）",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "看单词，选出你刚才看到的词",
+          "sight_word": "again",
+          "flash_ms": 1500,
+          "options": [
+            "fly",
+            "after",
+            "an",
+            "again"
+          ],
+          "correct_index": 3
+        },
+        "explanation": "刚才闪现的词是 again，读 /əˈɡen/，意思是「再一次」。again 常放句尾：Try again！ 一眼认住整个词更快哦。",
+        "mistake_hint": "小提示：想一想刚才闪过的词开头和结尾的字母。",
+        "audio_key": "audio/english_path_p4_09_02.mp3",
+        "prompt_audio_key": "audio/prompt/english_path_p4_09_02.mp3"
+      },
+      {
+        "id": "english_path_p4_09_03",
+        "node_id": "english_path_p4_09",
+        "speak_text": "an",
+        "speak_lang": "en-US",
+        "phonetic": "an /æn/（一个）",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "看单词，选出你刚才看到的词",
+          "sight_word": "an",
+          "flash_ms": 1500,
+          "options": [
+            "now",
+            "an",
+            "on",
+            "our"
+          ],
+          "correct_index": 1
+        },
+        "explanation": "刚才闪现的词是 an，读 /æn/，意思是「一个」。an 用在元音开头的词前：an apple。 一眼认住整个词更快哦。",
+        "mistake_hint": "小提示：想一想刚才闪过的词开头和结尾的字母。",
+        "audio_key": "audio/english_path_p4_09_03.mp3",
+        "prompt_audio_key": "audio/prompt/english_path_p4_09_03.mp3"
+      },
+      {
+        "id": "english_path_p4_09_04",
+        "node_id": "english_path_p4_09",
+        "speak_text": "any",
+        "speak_lang": "en-US",
+        "phonetic": "any /ˈeni/（任何）",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "看单词，选出你刚才看到的词",
+          "sight_word": "any",
+          "flash_ms": 1500,
+          "options": [
+            "after",
+            "again",
+            "an",
+            "any"
+          ],
+          "correct_index": 3
+        },
+        "explanation": "刚才闪现的词是 any，读 /ˈeni/，意思是「任何」。any 的 a 发 /e/，表示任何一个。 一眼认住整个词更快哦。",
+        "mistake_hint": "小提示：想一想刚才闪过的词开头和结尾的字母。",
+        "audio_key": "audio/english_path_p4_09_04.mp3",
+        "prompt_audio_key": "audio/prompt/english_path_p4_09_04.mp3"
+      },
+      {
+        "id": "english_path_p4_09_05",
+        "node_id": "english_path_p4_09",
+        "speak_text": "as",
+        "speak_lang": "en-US",
+        "phonetic": "as /æz/（像、作为）",
+        "audio_only": true,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "payload": {
+          "kind": "listening_choice",
+          "prompt": "听一听，选出你听到的单词",
+          "options": [
+            "pretty",
+            "ran",
+            "ride",
+            "as"
+          ],
+          "correct_index": 3
+        },
+        "explanation": "听到的单词是 as，读 /æz/，意思是「像、作为」。as 的 a 发 /æ/：as big as a cat。",
+        "mistake_hint": "小提示：再点一次喇叭，注意听单词的第一个音。",
+        "audio_key": "audio/english_path_p4_09_05.mp3"
+      },
+      {
+        "id": "english_path_p4_09_06",
+        "node_id": "english_path_p4_09",
+        "speak_text": "ask",
+        "speak_lang": "en-US",
+        "phonetic": "ask /æsk/（问）",
+        "audio_only": true,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "payload": {
+          "kind": "listening_choice",
+          "prompt": "听一听，选出你听到的单词",
+          "options": [
+            "was",
+            "ask",
+            "well",
+            "went"
+          ],
+          "correct_index": 1
+        },
+        "explanation": "听到的单词是 ask，读 /æsk/，意思是「问」。ask 的 a 发 /æ/：ask for help。",
+        "mistake_hint": "小提示：再点一次喇叭，注意听单词的第一个音。",
+        "audio_key": "audio/english_path_p4_09_06.mp3"
+      },
+      {
+        "id": "english_path_p4_09_07",
+        "node_id": "english_path_p4_09",
+        "speak_text": "We could see the moon.",
+        "speak_lang": "en-US",
+        "phonetic": "could /kʊd/（能够（过去式））",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "We ___ see the moon.",
+          "options": [
+            "could",
+            "any",
+            "as",
+            "again"
+          ],
+          "correct_index": 0
+        },
+        "explanation": "句子里缺少的是 could，读 /kʊd/，意思是「能够（过去式）」。完整句子是 “We could see the moon.”，读一读记住它。",
+        "mistake_hint": "小提示：把每个选项代进句子里读一读，看哪个最通顺。",
+        "audio_key": "audio/english_path_p4_09_07.mp3",
+        "prompt_audio_key": "audio/prompt/english_path_p4_09_07.mp3"
+      },
+      {
+        "id": "english_path_p4_09_08",
+        "node_id": "english_path_p4_09",
+        "speak_text": "The bird can fly.",
+        "speak_lang": "en-US",
+        "phonetic": "fly /flaɪ/（飞）",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "The bird can ___.",
+          "options": [
+            "ask",
+            "an",
+            "after",
+            "fly"
+          ],
+          "correct_index": 3
+        },
+        "explanation": "句子里缺少的是 fly，读 /flaɪ/，意思是「飞」。完整句子是 “The bird can fly.”，读一读记住它。",
+        "mistake_hint": "小提示：把每个选项代进句子里读一读，看哪个最通顺。",
+        "audio_key": "audio/english_path_p4_09_08.mp3",
+        "prompt_audio_key": "audio/prompt/english_path_p4_09_08.mp3"
+      }
+    ]
+  },
+  {
+    "id": "english_path_p4_10",
+    "subject": "english",
+    "grade": 1,
+    "semester": 1,
+    "title": "高频词 10 · from / give / going / had",
+    "subtitle": "闪卡 4 选 1 · 听音选词 · 句子填空",
+    "xp": 30,
+    "questions": [
+      {
+        "id": "english_path_p4_10_01",
+        "node_id": "english_path_p4_10",
+        "speak_text": "from",
+        "speak_lang": "en-US",
+        "phonetic": "from /frʌm/（从……）",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "看单词，选出你刚才看到的词",
+          "sight_word": "from",
+          "flash_ms": 1500,
+          "options": [
+            "him",
+            "from",
+            "his",
+            "how"
+          ],
+          "correct_index": 1
+        },
+        "explanation": "刚才闪现的词是 from，读 /frʌm/，意思是「从……」。from 的 o 发 /ʌ/：from the park。 一眼认住整个词更快哦。",
+        "mistake_hint": "小提示：想一想刚才闪过的词开头和结尾的字母。",
+        "audio_key": "audio/english_path_p4_10_01.mp3",
+        "prompt_audio_key": "audio/prompt/english_path_p4_10_01.mp3"
+      },
+      {
+        "id": "english_path_p4_10_02",
+        "node_id": "english_path_p4_10",
+        "speak_text": "give",
+        "speak_lang": "en-US",
+        "phonetic": "give /ɡɪv/（给）",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "看单词，选出你刚才看到的词",
+          "sight_word": "give",
+          "flash_ms": 1500,
+          "options": [
+            "just",
+            "could",
+            "give",
+            "every"
+          ],
+          "correct_index": 2
+        },
+        "explanation": "刚才闪现的词是 give，读 /ɡɪv/，意思是「给」。give 的 i 发短音 /ɪ/，词尾 e 不发音。 一眼认住整个词更快哦。",
+        "mistake_hint": "小提示：想一想刚才闪过的词开头和结尾的字母。",
+        "audio_key": "audio/english_path_p4_10_02.mp3",
+        "prompt_audio_key": "audio/prompt/english_path_p4_10_02.mp3"
+      },
+      {
+        "id": "english_path_p4_10_03",
+        "node_id": "english_path_p4_10",
+        "speak_text": "going",
+        "speak_lang": "en-US",
+        "phonetic": "going /ˈɡoʊɪŋ/（去（正在））",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "看单词，选出你刚才看到的词",
+          "sight_word": "going",
+          "flash_ms": 1500,
+          "options": [
+            "going",
+            "let",
+            "live",
+            "may"
+          ],
+          "correct_index": 0
+        },
+        "explanation": "刚才闪现的词是 going，读 /ˈɡoʊɪŋ/，意思是「去（正在）」。going 是 go 加 ing：I am going home。 一眼认住整个词更快哦。",
+        "mistake_hint": "小提示：想一想刚才闪过的词开头和结尾的字母。",
+        "audio_key": "audio/english_path_p4_10_03.mp3",
+        "prompt_audio_key": "audio/prompt/english_path_p4_10_03.mp3"
+      },
+      {
+        "id": "english_path_p4_10_04",
+        "node_id": "english_path_p4_10",
+        "speak_text": "had",
+        "speak_lang": "en-US",
+        "phonetic": "had /hæd/（有（过去式））",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "看单词，选出你刚才看到的词",
+          "sight_word": "had",
+          "flash_ms": 1500,
+          "options": [
+            "our",
+            "out",
+            "please",
+            "had"
+          ],
+          "correct_index": 3
+        },
+        "explanation": "刚才闪现的词是 had，读 /hæd/，意思是「有（过去式）」。had 是 have 的过去式，a 发 /æ/。 一眼认住整个词更快哦。",
+        "mistake_hint": "小提示：想一想刚才闪过的词开头和结尾的字母。",
+        "audio_key": "audio/english_path_p4_10_04.mp3",
+        "prompt_audio_key": "audio/prompt/english_path_p4_10_04.mp3"
+      },
+      {
+        "id": "english_path_p4_10_05",
+        "node_id": "english_path_p4_10",
+        "speak_text": "has",
+        "speak_lang": "en-US",
+        "phonetic": "has /hæz/（有）",
+        "audio_only": true,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "payload": {
+          "kind": "listening_choice",
+          "prompt": "听一听，选出你听到的单词",
+          "options": [
+            "has",
+            "too",
+            "under",
+            "want"
+          ],
+          "correct_index": 0
+        },
+        "explanation": "听到的单词是 has，读 /hæz/，意思是「有」。has 和 he、she、it 搭配：She has a cat。",
+        "mistake_hint": "小提示：再点一次喇叭，注意听单词的第一个音。",
+        "audio_key": "audio/english_path_p4_10_05.mp3"
+      },
+      {
+        "id": "english_path_p4_10_06",
+        "node_id": "english_path_p4_10",
+        "speak_text": "her",
+        "speak_lang": "en-US",
+        "phonetic": "her /hɜːr/（她的；她）",
+        "audio_only": true,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "payload": {
+          "kind": "listening_choice",
+          "prompt": "听一听，选出你听到的单词",
+          "options": [
+            "was",
+            "her",
+            "well",
+            "went"
+          ],
+          "correct_index": 1
+        },
+        "explanation": "听到的单词是 her，读 /hɜːr/，意思是「她的；她」。her 既能表示她的，也是宾格的她。",
+        "mistake_hint": "小提示：再点一次喇叭，注意听单词的第一个音。",
+        "audio_key": "audio/english_path_p4_10_06.mp3"
+      },
+      {
+        "id": "english_path_p4_10_07",
+        "node_id": "english_path_p4_10",
+        "speak_text": "I gave him a book.",
+        "speak_lang": "en-US",
+        "phonetic": "him /hɪm/（他（宾格））",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "I gave ___ a book.",
+          "options": [
+            "how",
+            "just",
+            "him",
+            "from"
+          ],
+          "correct_index": 2
+        },
+        "explanation": "句子里缺少的是 him，读 /hɪm/，意思是「他（宾格）」。完整句子是 “I gave him a book.”，读一读记住它。",
+        "mistake_hint": "小提示：把每个选项代进句子里读一读，看哪个最通顺。",
+        "audio_key": "audio/english_path_p4_10_07.mp3",
+        "prompt_audio_key": "audio/prompt/english_path_p4_10_07.mp3"
+      },
+      {
+        "id": "english_path_p4_10_08",
+        "node_id": "english_path_p4_10",
+        "speak_text": "This is his hat.",
+        "speak_lang": "en-US",
+        "phonetic": "his /hɪz/（他的）",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "This is ___ hat.",
+          "options": [
+            "by",
+            "every",
+            "give",
+            "his"
+          ],
+          "correct_index": 3
+        },
+        "explanation": "句子里缺少的是 his，读 /hɪz/，意思是「他的」。完整句子是 “This is his hat.”，读一读记住它。",
+        "mistake_hint": "小提示：把每个选项代进句子里读一读，看哪个最通顺。",
+        "audio_key": "audio/english_path_p4_10_08.mp3",
+        "prompt_audio_key": "audio/prompt/english_path_p4_10_08.mp3"
+      }
+    ]
+  },
+  {
+    "id": "english_path_p4_11",
+    "subject": "english",
+    "grade": 1,
+    "semester": 1,
+    "title": "高频词 11 · know / let / live / may",
+    "subtitle": "闪卡 4 选 1 · 听音选词 · 句子填空",
+    "xp": 30,
+    "questions": [
+      {
+        "id": "english_path_p4_11_01",
+        "node_id": "english_path_p4_11",
+        "speak_text": "know",
+        "speak_lang": "en-US",
+        "phonetic": "know /noʊ/（知道）",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "看单词，选出你刚才看到的词",
+          "sight_word": "know",
+          "flash_ms": 1500,
+          "options": [
+            "once",
+            "know",
+            "open",
+            "over"
+          ],
+          "correct_index": 1
+        },
+        "explanation": "刚才闪现的词是 know，读 /noʊ/，意思是「知道」。know 的 kn 只读 /n/，k 不发音。 一眼认住整个词更快哦。",
+        "mistake_hint": "小提示：想一想刚才闪过的词开头和结尾的字母。",
+        "audio_key": "audio/english_path_p4_11_01.mp3",
+        "prompt_audio_key": "audio/prompt/english_path_p4_11_01.mp3"
+      },
+      {
+        "id": "english_path_p4_11_02",
+        "node_id": "english_path_p4_11",
+        "speak_text": "let",
+        "speak_lang": "en-US",
+        "phonetic": "let /let/（让、允许）",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "看单词，选出你刚才看到的词",
+          "sight_word": "let",
+          "flash_ms": 1500,
+          "options": [
+            "put",
+            "let",
+            "will",
+            "with"
+          ],
+          "correct_index": 1
+        },
+        "explanation": "刚才闪现的词是 let，读 /let/，意思是「让、允许」。let 的 e 发 /e/：Let me help you。 一眼认住整个词更快哦。",
+        "mistake_hint": "小提示：想一想刚才闪过的词开头和结尾的字母。",
+        "audio_key": "audio/english_path_p4_11_02.mp3",
+        "prompt_audio_key": "audio/prompt/english_path_p4_11_02.mp3"
+      },
+      {
+        "id": "english_path_p4_11_03",
+        "node_id": "english_path_p4_11",
+        "speak_text": "live",
+        "speak_lang": "en-US",
+        "phonetic": "live /lɪv/（居住）",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "看单词，选出你刚才看到的词",
+          "sight_word": "live",
+          "flash_ms": 1500,
+          "options": [
+            "going",
+            "had",
+            "has",
+            "live"
+          ],
+          "correct_index": 3
+        },
+        "explanation": "刚才闪现的词是 live，读 /lɪv/，意思是「居住」。live 读 /lɪv/，i 发短音，词尾 e 不发音。 一眼认住整个词更快哦。",
+        "mistake_hint": "小提示：想一想刚才闪过的词开头和结尾的字母。",
+        "audio_key": "audio/english_path_p4_11_03.mp3",
+        "prompt_audio_key": "audio/prompt/english_path_p4_11_03.mp3"
+      },
+      {
+        "id": "english_path_p4_11_04",
+        "node_id": "english_path_p4_11",
+        "speak_text": "may",
+        "speak_lang": "en-US",
+        "phonetic": "may /meɪ/（可以、可能）",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "看单词，选出你刚才看到的词",
+          "sight_word": "may",
+          "flash_ms": 1500,
+          "options": [
+            "yes",
+            "after",
+            "again",
+            "may"
+          ],
+          "correct_index": 3
+        },
+        "explanation": "刚才闪现的词是 may，读 /meɪ/，意思是「可以、可能」。may 的 ay 发 /eɪ/，表示可以。 一眼认住整个词更快哦。",
+        "mistake_hint": "小提示：想一想刚才闪过的词开头和结尾的字母。",
+        "audio_key": "audio/english_path_p4_11_04.mp3",
+        "prompt_audio_key": "audio/prompt/english_path_p4_11_04.mp3"
+      },
+      {
+        "id": "english_path_p4_11_05",
+        "node_id": "english_path_p4_11",
+        "speak_text": "of",
+        "speak_lang": "en-US",
+        "phonetic": "of /ʌv/（的）",
+        "audio_only": true,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "payload": {
+          "kind": "listening_choice",
+          "prompt": "听一听，选出你听到的单词",
+          "options": [
+            "ran",
+            "ride",
+            "saw",
+            "of"
+          ],
+          "correct_index": 3
+        },
+        "explanation": "听到的单词是 of，读 /ʌv/，意思是「的」。of 读 /ʌv/，f 发 /v/ 不发 /f/。",
+        "mistake_hint": "小提示：再点一次喇叭，注意听单词的第一个音。",
+        "audio_key": "audio/english_path_p4_11_05.mp3"
+      },
+      {
+        "id": "english_path_p4_11_06",
+        "node_id": "english_path_p4_11",
+        "speak_text": "old",
+        "speak_lang": "en-US",
+        "phonetic": "old /oʊld/（年老的、旧的）",
+        "audio_only": true,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "payload": {
+          "kind": "listening_choice",
+          "prompt": "听一听，选出你听到的单词",
+          "options": [
+            "was",
+            "old",
+            "well",
+            "went"
+          ],
+          "correct_index": 1
+        },
+        "explanation": "听到的单词是 old，读 /oʊld/，意思是「年老的、旧的」。old 的 o 发长音 /oʊ/，和 cold 押韵。",
+        "mistake_hint": "小提示：再点一次喇叭，注意听单词的第一个音。",
+        "audio_key": "audio/english_path_p4_11_06.mp3"
+      },
+      {
+        "id": "english_path_p4_11_07",
+        "node_id": "english_path_p4_11",
+        "speak_text": "Once there was a king.",
+        "speak_lang": "en-US",
+        "phonetic": "once /wʌns/（一次、曾经）",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "___ there was a king.",
+          "options": [
+            "Let",
+            "Old",
+            "May",
+            "Once"
+          ],
+          "correct_index": 3
+        },
+        "explanation": "句子里缺少的是 once，读 /wʌns/，意思是「一次、曾经」。完整句子是 “Once there was a king.”，读一读记住它。",
+        "mistake_hint": "小提示：把每个选项代进句子里读一读，看哪个最通顺。",
+        "audio_key": "audio/english_path_p4_11_07.mp3",
+        "prompt_audio_key": "audio/prompt/english_path_p4_11_07.mp3"
+      },
+      {
+        "id": "english_path_p4_11_08",
+        "node_id": "english_path_p4_11",
+        "speak_text": "Please open the door.",
+        "speak_lang": "en-US",
+        "phonetic": "open /ˈoʊpən/（打开）",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "Please ___ the door.",
+          "options": [
+            "open",
+            "live",
+            "know",
+            "over"
+          ],
+          "correct_index": 0
+        },
+        "explanation": "句子里缺少的是 open，读 /ˈoʊpən/，意思是「打开」。完整句子是 “Please open the door.”，读一读记住它。",
+        "mistake_hint": "小提示：把每个选项代进句子里读一读，看哪个最通顺。",
+        "audio_key": "audio/english_path_p4_11_08.mp3",
+        "prompt_audio_key": "audio/prompt/english_path_p4_11_08.mp3"
+      }
+    ]
+  },
+  {
+    "id": "english_path_p4_12",
+    "subject": "english",
+    "grade": 1,
+    "semester": 1,
+    "title": "高频词 12 · round / some / stop / take",
+    "subtitle": "闪卡 4 选 1 · 听音选词 · 句子填空",
+    "xp": 30,
+    "questions": [
+      {
+        "id": "english_path_p4_12_01",
+        "node_id": "english_path_p4_12",
+        "speak_text": "round",
+        "speak_lang": "en-US",
+        "phonetic": "round /raʊnd/（圆的）",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "看单词，选出你刚才看到的词",
+          "sight_word": "round",
+          "flash_ms": 1500,
+          "options": [
+            "then",
+            "think",
+            "round",
+            "walk"
+          ],
+          "correct_index": 2
+        },
+        "explanation": "刚才闪现的词是 round，读 /raʊnd/，意思是「圆的」。round 里 ou 发 /aʊ/，和 sound 押韵。 一眼认住整个词更快哦。",
+        "mistake_hint": "小提示：想一想刚才闪过的词开头和结尾的字母。",
+        "audio_key": "audio/english_path_p4_12_01.mp3",
+        "prompt_audio_key": "audio/prompt/english_path_p4_12_01.mp3"
+      },
+      {
+        "id": "english_path_p4_12_02",
+        "node_id": "english_path_p4_12",
+        "speak_text": "some",
+        "speak_lang": "en-US",
+        "phonetic": "some /sʌm/（一些）",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "看单词，选出你刚才看到的词",
+          "sight_word": "some",
+          "flash_ms": 1500,
+          "options": [
+            "were",
+            "when",
+            "some",
+            "him"
+          ],
+          "correct_index": 2
+        },
+        "explanation": "刚才闪现的词是 some，读 /sʌm/，意思是「一些」。some 的 o 发 /ʌ/，词尾 e 不发音。 一眼认住整个词更快哦。",
+        "mistake_hint": "小提示：想一想刚才闪过的词开头和结尾的字母。",
+        "audio_key": "audio/english_path_p4_12_02.mp3",
+        "prompt_audio_key": "audio/prompt/english_path_p4_12_02.mp3"
+      },
+      {
+        "id": "english_path_p4_12_03",
+        "node_id": "english_path_p4_12",
+        "speak_text": "stop",
+        "speak_lang": "en-US",
+        "phonetic": "stop /stɑːp/（停下）",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "看单词，选出你刚才看到的词",
+          "sight_word": "stop",
+          "flash_ms": 1500,
+          "options": [
+            "them",
+            "then",
+            "think",
+            "stop"
+          ],
+          "correct_index": 3
+        },
+        "explanation": "刚才闪现的词是 stop，读 /stɑːp/，意思是「停下」。stop 的 o 发 /ɑː/：Stop the car！ 一眼认住整个词更快哦。",
+        "mistake_hint": "小提示：想一想刚才闪过的词开头和结尾的字母。",
+        "audio_key": "audio/english_path_p4_12_03.mp3",
+        "prompt_audio_key": "audio/prompt/english_path_p4_12_03.mp3"
+      },
+      {
+        "id": "english_path_p4_12_04",
+        "node_id": "english_path_p4_12",
+        "speak_text": "take",
+        "speak_lang": "en-US",
+        "phonetic": "take /teɪk/（拿、带）",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "看单词，选出你刚才看到的词",
+          "sight_word": "take",
+          "flash_ms": 1500,
+          "options": [
+            "take",
+            "again",
+            "an",
+            "any"
+          ],
+          "correct_index": 0
+        },
+        "explanation": "刚才闪现的词是 take，读 /teɪk/，意思是「拿、带」。take 里 a-e 发长音 /eɪ/，像 cake。 一眼认住整个词更快哦。",
+        "mistake_hint": "小提示：想一想刚才闪过的词开头和结尾的字母。",
+        "audio_key": "audio/english_path_p4_12_04.mp3",
+        "prompt_audio_key": "audio/prompt/english_path_p4_12_04.mp3"
+      },
+      {
+        "id": "english_path_p4_12_05",
+        "node_id": "english_path_p4_12",
+        "speak_text": "thank",
+        "speak_lang": "en-US",
+        "phonetic": "thank /θæŋk/（感谢）",
+        "audio_only": true,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "payload": {
+          "kind": "listening_choice",
+          "prompt": "听一听，选出你听到的单词",
+          "options": [
+            "live",
+            "may",
+            "thank",
+            "of"
+          ],
+          "correct_index": 2
+        },
+        "explanation": "听到的单词是 thank，读 /θæŋk/，意思是「感谢」。thank 的 th 要咬舌，nk 发 /ŋk/。",
+        "mistake_hint": "小提示：再点一次喇叭，注意听单词的第一个音。",
+        "audio_key": "audio/english_path_p4_12_05.mp3"
+      },
+      {
+        "id": "english_path_p4_12_06",
+        "node_id": "english_path_p4_12",
+        "speak_text": "them",
+        "speak_lang": "en-US",
+        "phonetic": "them /ðem/（他们（宾格））",
+        "audio_only": true,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "payload": {
+          "kind": "listening_choice",
+          "prompt": "听一听，选出你听到的单词",
+          "options": [
+            "from",
+            "give",
+            "them",
+            "going"
+          ],
+          "correct_index": 2
+        },
+        "explanation": "听到的单词是 them，读 /ðem/，意思是「他们（宾格）」。them 的 th 要咬舌，用在动词后面。",
+        "mistake_hint": "小提示：再点一次喇叭，注意听单词的第一个音。",
+        "audio_key": "audio/english_path_p4_12_06.mp3"
+      },
+      {
+        "id": "english_path_p4_12_07",
+        "node_id": "english_path_p4_12",
+        "speak_text": "I ate breakfast, then I went to school.",
+        "speak_lang": "en-US",
+        "phonetic": "then /ðen/（然后）",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "I ate breakfast, ___ I went to school.",
+          "options": [
+            "some",
+            "round",
+            "stop",
+            "then"
+          ],
+          "correct_index": 3
+        },
+        "explanation": "句子里缺少的是 then，读 /ðen/，意思是「然后」。完整句子是 “I ate breakfast, then I went to school.”，读一读记住它。",
+        "mistake_hint": "小提示：把每个选项代进句子里读一读，看哪个最通顺。",
+        "audio_key": "audio/english_path_p4_12_07.mp3",
+        "prompt_audio_key": "audio/prompt/english_path_p4_12_07.mp3"
+      },
+      {
+        "id": "english_path_p4_12_08",
+        "node_id": "english_path_p4_12",
+        "speak_text": "When did you come home?",
+        "speak_lang": "en-US",
+        "phonetic": "when /wen/（什么时候）",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "___ did you come home?",
+          "options": [
+            "When",
+            "Then",
+            "Some",
+            "Take"
+          ],
+          "correct_index": 0
+        },
+        "explanation": "句子里缺少的是 when，读 /wen/，意思是「什么时候」。完整句子是 “When did you come home?”，读一读记住它。",
+        "mistake_hint": "小提示：把每个选项代进句子里读一读，看哪个最通顺。",
+        "audio_key": "audio/english_path_p4_12_08.mp3",
+        "prompt_audio_key": "audio/prompt/english_path_p4_12_08.mp3"
+      }
+    ]
   }
 ]
