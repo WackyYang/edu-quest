@@ -56,6 +56,7 @@ impl MathVisual {
 }
 
 /// 注音短文中的一句：汉字与逐字对齐的拼音。
+/// 部分注音短文用 `-` 占位表示这个字不显示拼音（空出位置让孩子自己读）。
 #[derive(Debug, Clone, PartialEq, Eq, Serialize, Deserialize)]
 pub struct PassageLine {
     pub hanzi: String,

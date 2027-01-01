@@ -1,0 +1,1416 @@
+[
+  {
+    "id": "pinyin_s5_01",
+    "subject": "pinyin",
+    "grade": 6,
+    "semester": 2,
+    "title": "S5 注音阅读① · 自己读短文",
+    "subtitle": "两篇全注音小故事，读懂以后回答问题，再读一读句子",
+    "xp": 25,
+    "questions": [
+      {
+        "id": "pinyin_s5_01_q01",
+        "node_id": "pinyin_s5_01",
+        "speak_text": "早上，太阳出来了。小公鸡站在草地上。它看见一只小虫。小公鸡把虫送给小鸡。小鸡高兴地说：“谢谢你！”",
+        "speak_lang": "zh-CN",
+        "phonetic": "一句一句拼着读，把短文读明白",
+        "audio_only": true,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "payload": {
+          "kind": "pinyin_reading",
+          "prompt": "读一读全注音短文《小公鸡》，再回答问题。",
+          "passages": [
+            {
+              "title": "小公鸡",
+              "lines": [
+                {
+                  "hanzi": "早上，太阳出来了。",
+                  "pinyin": "zǎo shang tài yáng chū lái le",
+                  "audio_key": "audio/pinyin_s5_01_q01_p1_1.mp3"
+                },
+                {
+                  "hanzi": "小公鸡站在草地上。",
+                  "pinyin": "xiǎo gōng jī zhàn zài cǎo dì shàng",
+                  "audio_key": "audio/pinyin_s5_01_q01_p1_2.mp3"
+                },
+                {
+                  "hanzi": "它看见一只小虫。",
+                  "pinyin": "tā kàn jiàn yì zhī xiǎo chóng",
+                  "audio_key": "audio/pinyin_s5_01_q01_p1_3.mp3"
+                },
+                {
+                  "hanzi": "小公鸡把虫送给小鸡。",
+                  "pinyin": "xiǎo gōng jī bǎ chóng sòng gěi xiǎo jī",
+                  "audio_key": "audio/pinyin_s5_01_q01_p1_4.mp3"
+                },
+                {
+                  "hanzi": "小鸡高兴地说：“谢谢你！”",
+                  "pinyin": "xiǎo jī gāo xìng de shuō xiè xie nǐ",
+                  "audio_key": "audio/pinyin_s5_01_q01_p1_5.mp3"
+                }
+              ],
+              "audio_key": "audio/pinyin_s5_01_q01_p1.mp3"
+            }
+          ],
+          "question": {
+            "prompt": "《小公鸡》里，小公鸡把虫子送给了谁？",
+            "options": [
+              "小猫",
+              "小鸡",
+              "小鸟",
+              "小鸭"
+            ],
+            "correct_index": 1
+          }
+        },
+        "explanation": "短文第四句说“小公鸡把虫送给小鸡”，所以收到虫子的是小鸡。读短文时把每一句连起来想画面，就能找到答案。",
+        "mistake_hint": "回到短文第四句，找一找“送给”后面的词。",
+        "skill": [
+          "pinyin:read"
+        ],
+        "audio_key": "audio/pinyin_s5_01_q01.mp3"
+      },
+      {
+        "id": "pinyin_s5_01_q02",
+        "node_id": "pinyin_s5_01",
+        "speak_text": "草地上",
+        "speak_lang": "zh-CN",
+        "phonetic": "回到短文里找一找答案",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "《小公鸡》里，小公鸡是在哪里看见小虫的？",
+          "options": [
+            "大树上",
+            "小河里",
+            "草地上",
+            "屋子里"
+          ],
+          "correct_index": 2
+        },
+        "explanation": "短文第二句说小公鸡站在草地上，接着就看见了一只小虫，所以是在草地上看见的。读的时候注意“站”和“看见”两句挨在一起。",
+        "mistake_hint": "再读第二句和第三句，注意地点词。",
+        "skill": [
+          "pinyin:read"
+        ],
+        "audio_key": "audio/pinyin_s5_01_q02.mp3",
+        "prompt_audio_key": "audio/prompt/pinyin_s5_01_q02.mp3"
+      },
+      {
+        "id": "pinyin_s5_01_q03",
+        "node_id": "pinyin_s5_01",
+        "speak_text": "天黑了，下雨了。小蚂蚁躲到树叶下。一只小蜗牛慢慢地爬过来。它们一起听雨声。雨停了，天上有彩虹。",
+        "speak_lang": "zh-CN",
+        "phonetic": "一句一句拼着读，把短文读明白",
+        "audio_only": true,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "payload": {
+          "kind": "pinyin_reading",
+          "prompt": "读一读全注音短文《下雨了》，再回答问题。",
+          "passages": [
+            {
+              "title": "下雨了",
+              "lines": [
+                {
+                  "hanzi": "天黑了，下雨了。",
+                  "pinyin": "tiān hēi le xià yǔ le",
+                  "audio_key": "audio/pinyin_s5_01_q03_p1_1.mp3"
+                },
+                {
+                  "hanzi": "小蚂蚁躲到树叶下。",
+                  "pinyin": "xiǎo mǎ yǐ duǒ dào shù yè xià",
+                  "audio_key": "audio/pinyin_s5_01_q03_p1_2.mp3"
+                },
+                {
+                  "hanzi": "一只小蜗牛慢慢地爬过来。",
+                  "pinyin": "yì zhī xiǎo wō niú màn màn de pá guò lái",
+                  "audio_key": "audio/pinyin_s5_01_q03_p1_3.mp3"
+                },
+                {
+                  "hanzi": "它们一起听雨声。",
+                  "pinyin": "tā men yì qǐ tīng yǔ shēng",
+                  "audio_key": "audio/pinyin_s5_01_q03_p1_4.mp3"
+                },
+                {
+                  "hanzi": "雨停了，天上有彩虹。",
+                  "pinyin": "yǔ tíng le tiān shàng yǒu cǎi hóng",
+                  "audio_key": "audio/pinyin_s5_01_q03_p1_5.mp3"
+                }
+              ],
+              "audio_key": "audio/pinyin_s5_01_q03_p1.mp3"
+            }
+          ],
+          "question": {
+            "prompt": "《下雨了》里，谁躲到了树叶下面？",
+            "options": [
+              "小蚂蚁",
+              "小蜗牛",
+              "小蝴蝶",
+              "小青蛙"
+            ],
+            "correct_index": 0
+          }
+        },
+        "explanation": "短文第二句写“小蚂蚁躲到树叶下”，所以是小蚂蚁。小蜗牛是慢慢地爬过来的，别把它和躲雨的小蚂蚁弄混。",
+        "mistake_hint": "把第二句的拼音拼一遍，看看“躲”字前面是谁。",
+        "skill": [
+          "pinyin:read"
+        ],
+        "audio_key": "audio/pinyin_s5_01_q03.mp3"
+      },
+      {
+        "id": "pinyin_s5_01_q04",
+        "node_id": "pinyin_s5_01",
+        "speak_text": "彩虹",
+        "speak_lang": "zh-CN",
+        "phonetic": "回到短文里找一找答案",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "《下雨了》里，雨停了以后天上有什么？",
+          "options": [
+            "星星",
+            "雪花",
+            "太阳",
+            "彩虹"
+          ],
+          "correct_index": 3
+        },
+        "explanation": "短文最后一句写“雨停了，天上有彩虹”，所以雨停后出现的是彩虹。读故事要记住每句话说了什么，问“后来”就找最后一句。",
+        "mistake_hint": "读最后一句，拼一拼 cǎi hóng。",
+        "skill": [
+          "pinyin:read"
+        ],
+        "audio_key": "audio/pinyin_s5_01_q04.mp3",
+        "prompt_audio_key": "audio/prompt/pinyin_s5_01_q04.mp3"
+      },
+      {
+        "id": "pinyin_s5_01_q05",
+        "node_id": "pinyin_s5_01",
+        "speak_text": "小公鸡把虫送给小鸡",
+        "speak_lang": "zh-CN",
+        "phonetic": "先拼一拼，再大声读出来",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "payload": {
+          "kind": "read_aloud",
+          "prompt": "看拼音读句子：xiǎo gōng jī bǎ chóng sòng gěi xiǎo jī",
+          "target_text": "小公鸡把虫送给小鸡",
+          "min_score": 60
+        },
+        "explanation": "这句拼音读作“小公鸡把虫送给小鸡”。bǎ 是“把”，sòng gěi 是“送给”，gěi 是第三声，读的时候声调要降下去再升起来。",
+        "mistake_hint": "gěi 是第三声，别读成第一声。",
+        "skill": [
+          "pinyin:read"
+        ],
+        "audio_key": "audio/pinyin_s5_01_q05.mp3",
+        "prompt_audio_key": "audio/prompt/pinyin_s5_01_q05.mp3"
+      },
+      {
+        "id": "pinyin_s5_01_q06",
+        "node_id": "pinyin_s5_01",
+        "speak_text": "一只小蜗牛慢慢地爬过来",
+        "speak_lang": "zh-CN",
+        "phonetic": "先拼一拼，再大声读出来",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "payload": {
+          "kind": "read_aloud",
+          "prompt": "看拼音读句子：yì zhī xiǎo wō niú màn màn de pá guò lái",
+          "target_text": "一只小蜗牛慢慢地爬过来",
+          "min_score": 60
+        },
+        "explanation": "这句拼音读作“一只小蜗牛慢慢地爬过来”。màn màn 是两个第四声，“慢慢地”读得又轻又缓，像蜗牛一样慢。",
+        "mistake_hint": "màn 是第四声，不要读成第二声。",
+        "skill": [
+          "pinyin:read"
+        ],
+        "audio_key": "audio/pinyin_s5_01_q06.mp3",
+        "prompt_audio_key": "audio/prompt/pinyin_s5_01_q06.mp3"
+      },
+      {
+        "id": "pinyin_s5_01_q07",
+        "node_id": "pinyin_s5_01",
+        "speak_text": "小公鸡",
+        "speak_lang": "zh-CN",
+        "phonetic": "先拼出声母和韵母，再连起来读",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "看拼音选词：xiǎo gōng jī",
+          "options": [
+            "小公鸡",
+            "小母鸡",
+            "小花猫",
+            "小鸭子"
+          ],
+          "correct_index": 0
+        },
+        "explanation": "xiǎo 是“小”，gōng 是“公”，jī 是“鸡”，合起来就是“小公鸡”。拼的时候 d 和 j 要分清。",
+        "mistake_hint": "gōng jī 里 j 是声母，别和“公”读成 kōng。",
+        "skill": [
+          "pinyin:decode"
+        ],
+        "audio_key": "audio/pinyin_s5_01_q07.mp3",
+        "prompt_audio_key": "audio/prompt/pinyin_s5_01_q07.mp3"
+      },
+      {
+        "id": "pinyin_s5_01_q08",
+        "node_id": "pinyin_s5_01",
+        "speak_text": "下雨",
+        "speak_lang": "zh-CN",
+        "phonetic": "先拼出声母和韵母，再连起来读",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "看拼音选词：xià yǔ",
+          "options": [
+            "下雪",
+            "下雨",
+            "刮风",
+            "打雷"
+          ],
+          "correct_index": 1
+        },
+        "explanation": "xià 是“下”，yǔ 是“雨”，合起来就是“下雨”。yǔ 是整体认读音节，不用拼，直接读出来。",
+        "mistake_hint": "yǔ 读第三声，像“雨”字一样。",
+        "skill": [
+          "pinyin:decode"
+        ],
+        "audio_key": "audio/pinyin_s5_01_q08.mp3",
+        "prompt_audio_key": "audio/prompt/pinyin_s5_01_q08.mp3"
+      },
+      {
+        "id": "pinyin_s5_01_q09",
+        "node_id": "pinyin_s5_01",
+        "speak_text": "彩虹",
+        "speak_lang": "zh-CN",
+        "phonetic": "先拼出声母和韵母，再连起来读",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "看拼音选词：cǎi hóng",
+          "options": [
+            "白云",
+            "彩笔",
+            "彩虹",
+            "太阳"
+          ],
+          "correct_index": 2
+        },
+        "explanation": "cǎi 是“彩”，hóng 是“虹”，合起来就是“彩虹”。hóng 的韵母是后鼻音 ong，读的时候要把音放在鼻子里。",
+        "mistake_hint": "hóng 是后鼻音，别读成前鼻音 hón。",
+        "skill": [
+          "pinyin:decode"
+        ],
+        "audio_key": "audio/pinyin_s5_01_q09.mp3",
+        "prompt_audio_key": "audio/prompt/pinyin_s5_01_q09.mp3"
+      },
+      {
+        "id": "pinyin_s5_01_q10",
+        "node_id": "pinyin_s5_01",
+        "speak_text": "蜗牛",
+        "speak_lang": "zh-CN",
+        "phonetic": "先拼出声母和韵母，再连起来读",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "看拼音选词：wō niú",
+          "options": [
+            "蜗牛",
+            "青蛙",
+            "蚂蚁",
+            "蝴蝶"
+          ],
+          "correct_index": 0
+        },
+        "explanation": "wō 是“蜗”，niú 是“牛”，合起来就是“蜗牛”。niú 的韵母是 iu，声调标在 u 上，读作第二声。",
+        "mistake_hint": "niú 声调标在 u 上，是第二声。",
+        "skill": [
+          "pinyin:decode"
+        ],
+        "audio_key": "audio/pinyin_s5_01_q10.mp3",
+        "prompt_audio_key": "audio/prompt/pinyin_s5_01_q10.mp3"
+      }
+    ]
+  },
+  {
+    "id": "pinyin_s5_02",
+    "subject": "pinyin",
+    "grade": 6,
+    "semester": 2,
+    "title": "S5 注音阅读② · 春天和花园",
+    "subtitle": "再读两篇全注音短文，边读边想画面",
+    "xp": 25,
+    "questions": [
+      {
+        "id": "pinyin_s5_02_q01",
+        "node_id": "pinyin_s5_02",
+        "speak_text": "春天到了，花开了。小草绿了，柳树发芽了。小鸟在树上唱歌。蝴蝶在花间跳舞。我们一起去公园。公园里真热闹！",
+        "speak_lang": "zh-CN",
+        "phonetic": "一句一句拼着读，把短文读明白",
+        "audio_only": true,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "payload": {
+          "kind": "pinyin_reading",
+          "prompt": "读一读全注音短文《春天》，再回答问题。",
+          "passages": [
+            {
+              "title": "春天",
+              "lines": [
+                {
+                  "hanzi": "春天到了，花开了。",
+                  "pinyin": "chūn tiān dào le huā kāi le",
+                  "audio_key": "audio/pinyin_s5_02_q01_p1_1.mp3"
+                },
+                {
+                  "hanzi": "小草绿了，柳树发芽了。",
+                  "pinyin": "xiǎo cǎo lǜ le liǔ shù fā yá le",
+                  "audio_key": "audio/pinyin_s5_02_q01_p1_2.mp3"
+                },
+                {
+                  "hanzi": "小鸟在树上唱歌。",
+                  "pinyin": "xiǎo niǎo zài shù shàng chàng gē",
+                  "audio_key": "audio/pinyin_s5_02_q01_p1_3.mp3"
+                },
+                {
+                  "hanzi": "蝴蝶在花间跳舞。",
+                  "pinyin": "hú dié zài huā jiān tiào wǔ",
+                  "audio_key": "audio/pinyin_s5_02_q01_p1_4.mp3"
+                },
+                {
+                  "hanzi": "我们一起去公园。",
+                  "pinyin": "wǒ men yì qǐ qù gōng yuán",
+                  "audio_key": "audio/pinyin_s5_02_q01_p1_5.mp3"
+                },
+                {
+                  "hanzi": "公园里真热闹！",
+                  "pinyin": "gōng yuán lǐ zhēn rè nao",
+                  "audio_key": "audio/pinyin_s5_02_q01_p1_6.mp3"
+                }
+              ],
+              "audio_key": "audio/pinyin_s5_02_q01_p1.mp3"
+            }
+          ],
+          "question": {
+            "prompt": "《春天》里，谁在树上唱歌？",
+            "options": [
+              "蝴蝶",
+              "小鸟",
+              "小鱼",
+              "小兔"
+            ],
+            "correct_index": 1
+          }
+        },
+        "explanation": "短文第三句写“小鸟在树上唱歌”，所以唱歌的是小鸟。蝴蝶是在花间跳舞的，读的时候把两种小动物分清楚。",
+        "mistake_hint": "把第三句的拼音拼一拼，看看谁在树上。",
+        "skill": [
+          "pinyin:read"
+        ],
+        "audio_key": "audio/pinyin_s5_02_q01.mp3"
+      },
+      {
+        "id": "pinyin_s5_02_q02",
+        "node_id": "pinyin_s5_02",
+        "speak_text": "发芽了",
+        "speak_lang": "zh-CN",
+        "phonetic": "回到短文里找一找答案",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "《春天》里，柳树怎么样了？",
+          "options": [
+            "落叶了",
+            "开花了",
+            "发芽了",
+            "变黄了"
+          ],
+          "correct_index": 2
+        },
+        "explanation": "短文第二句说“小草绿了，柳树发芽了”，所以柳树发芽了。春天里小草变绿、柳树发芽，是常见的景色。",
+        "mistake_hint": "读第二句，找一找“柳树”后面的词。",
+        "skill": [
+          "pinyin:read"
+        ],
+        "audio_key": "audio/pinyin_s5_02_q02.mp3",
+        "prompt_audio_key": "audio/prompt/pinyin_s5_02_q02.mp3"
+      },
+      {
+        "id": "pinyin_s5_02_q03",
+        "node_id": "pinyin_s5_02",
+        "speak_text": "我在花盆里种下一粒种子。我每天给它浇水。过了几天，种子发芽了。小芽长出了两片叶子。后来，它开出一朵小红花。",
+        "speak_lang": "zh-CN",
+        "phonetic": "一句一句拼着读，把短文读明白",
+        "audio_only": true,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "payload": {
+          "kind": "pinyin_reading",
+          "prompt": "读一读全注音短文《种花》，再回答问题。",
+          "passages": [
+            {
+              "title": "种花",
+              "lines": [
+                {
+                  "hanzi": "我在花盆里种下一粒种子。",
+                  "pinyin": "wǒ zài huā pén lǐ zhòng xià yí lì zhǒng zi",
+                  "audio_key": "audio/pinyin_s5_02_q03_p1_1.mp3"
+                },
+                {
+                  "hanzi": "我每天给它浇水。",
+                  "pinyin": "wǒ měi tiān gěi tā jiāo shuǐ",
+                  "audio_key": "audio/pinyin_s5_02_q03_p1_2.mp3"
+                },
+                {
+                  "hanzi": "过了几天，种子发芽了。",
+                  "pinyin": "guò le jǐ tiān zhǒng zi fā yá le",
+                  "audio_key": "audio/pinyin_s5_02_q03_p1_3.mp3"
+                },
+                {
+                  "hanzi": "小芽长出了两片叶子。",
+                  "pinyin": "xiǎo yá zhǎng chū le liǎng piàn yè zi",
+                  "audio_key": "audio/pinyin_s5_02_q03_p1_4.mp3"
+                },
+                {
+                  "hanzi": "后来，它开出一朵小红花。",
+                  "pinyin": "hòu lái tā kāi chū yì duǒ xiǎo hóng huā",
+                  "audio_key": "audio/pinyin_s5_02_q03_p1_5.mp3"
+                }
+              ],
+              "audio_key": "audio/pinyin_s5_02_q03_p1.mp3"
+            }
+          ],
+          "question": {
+            "prompt": "《种花》里，“我”每天给种子做什么？",
+            "options": [
+              "浇水",
+              "唱歌",
+              "晒太阳",
+              "把它搬走"
+            ],
+            "correct_index": 0
+          }
+        },
+        "explanation": "短文第二句写“我每天给它浇水”，所以“我”每天给种子浇水。种子有水才会发芽，读的时候注意“每天”这个词。",
+        "mistake_hint": "读第二句，拼一拼 jiāo shuǐ。",
+        "skill": [
+          "pinyin:read"
+        ],
+        "audio_key": "audio/pinyin_s5_02_q03.mp3"
+      },
+      {
+        "id": "pinyin_s5_02_q04",
+        "node_id": "pinyin_s5_02",
+        "speak_text": "一朵小红花",
+        "speak_lang": "zh-CN",
+        "phonetic": "回到短文里找一找答案",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "《种花》里，种子最后开出了什么？",
+          "options": [
+            "一片草地",
+            "一个大西瓜",
+            "一棵大树",
+            "一朵小红花"
+          ],
+          "correct_index": 3
+        },
+        "explanation": "短文最后一句写“后来，它开出一朵小红花”，所以种子最后开出了一朵小红花。故事按“种下—浇水—发芽—开花”的顺序读就明白了。",
+        "mistake_hint": "读最后一句，注意“小红花”三个字。",
+        "skill": [
+          "pinyin:read"
+        ],
+        "audio_key": "audio/pinyin_s5_02_q04.mp3",
+        "prompt_audio_key": "audio/prompt/pinyin_s5_02_q04.mp3"
+      },
+      {
+        "id": "pinyin_s5_02_q05",
+        "node_id": "pinyin_s5_02",
+        "speak_text": "小鸟在树上唱歌",
+        "speak_lang": "zh-CN",
+        "phonetic": "先拼一拼，再大声读出来",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "payload": {
+          "kind": "read_aloud",
+          "prompt": "看拼音读句子：xiǎo niǎo zài shù shàng chàng gē",
+          "target_text": "小鸟在树上唱歌",
+          "min_score": 60
+        },
+        "explanation": "这句拼音读作“小鸟在树上唱歌”。chàng 是第四声，gē 是第一声，两个音节连起来就是“唱歌”。",
+        "mistake_hint": "chàng gē 的声调是第四声加第一声。",
+        "skill": [
+          "pinyin:read"
+        ],
+        "audio_key": "audio/pinyin_s5_02_q05.mp3",
+        "prompt_audio_key": "audio/prompt/pinyin_s5_02_q05.mp3"
+      },
+      {
+        "id": "pinyin_s5_02_q06",
+        "node_id": "pinyin_s5_02",
+        "speak_text": "我每天给它浇水",
+        "speak_lang": "zh-CN",
+        "phonetic": "先拼一拼，再大声读出来",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "payload": {
+          "kind": "read_aloud",
+          "prompt": "看拼音读句子：wǒ měi tiān gěi tā jiāo shuǐ",
+          "target_text": "我每天给它浇水",
+          "min_score": 60
+        },
+        "explanation": "这句拼音读作“我每天给它浇水”。měi 是第三声，jiāo 是第一声，shuǐ 是第三声，“水”字读第三声。",
+        "mistake_hint": "měi 和 shuǐ 都是第三声，读的时候要弯一下。",
+        "skill": [
+          "pinyin:read"
+        ],
+        "audio_key": "audio/pinyin_s5_02_q06.mp3",
+        "prompt_audio_key": "audio/prompt/pinyin_s5_02_q06.mp3"
+      },
+      {
+        "id": "pinyin_s5_02_q07",
+        "node_id": "pinyin_s5_02",
+        "speak_text": "春天",
+        "speak_lang": "zh-CN",
+        "phonetic": "先拼出声母和韵母，再连起来读",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "看拼音选词：chūn tiān",
+          "options": [
+            "春天",
+            "秋天",
+            "夏天",
+            "冬天"
+          ],
+          "correct_index": 0
+        },
+        "explanation": "chūn 是“春”，tiān 是“天”，合起来就是“春天”。chūn 的声母是 ch，要翘起舌头读。",
+        "mistake_hint": "chūn 是翘舌音，不要读成 cūn。",
+        "skill": [
+          "pinyin:decode"
+        ],
+        "audio_key": "audio/pinyin_s5_02_q07.mp3",
+        "prompt_audio_key": "audio/prompt/pinyin_s5_02_q07.mp3"
+      },
+      {
+        "id": "pinyin_s5_02_q08",
+        "node_id": "pinyin_s5_02",
+        "speak_text": "柳树",
+        "speak_lang": "zh-CN",
+        "phonetic": "先拼出声母和韵母，再连起来读",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "看拼音选词：liǔ shù",
+          "options": [
+            "杨树",
+            "柳树",
+            "松树",
+            "桃树"
+          ],
+          "correct_index": 1
+        },
+        "explanation": "liǔ 是“柳”，shù 是“树”，合起来就是“柳树”。liǔ 的韵母是 iu，声调标在 u 上。",
+        "mistake_hint": "liǔ 的声调标在 u 上，是第三声。",
+        "skill": [
+          "pinyin:decode"
+        ],
+        "audio_key": "audio/pinyin_s5_02_q08.mp3",
+        "prompt_audio_key": "audio/prompt/pinyin_s5_02_q08.mp3"
+      },
+      {
+        "id": "pinyin_s5_02_q09",
+        "node_id": "pinyin_s5_02",
+        "speak_text": "浇水",
+        "speak_lang": "zh-CN",
+        "phonetic": "先拼出声母和韵母，再连起来读",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "看拼音选词：jiāo shuǐ",
+          "options": [
+            "跑步",
+            "游泳",
+            "浇水",
+            "种树"
+          ],
+          "correct_index": 2
+        },
+        "explanation": "jiāo 是“浇”，shuǐ 是“水”，合起来就是“浇水”。jiāo 是三拼音节，由 j、i、āo 组成。",
+        "mistake_hint": "jiāo 里有介母 i，别漏掉。",
+        "skill": [
+          "pinyin:decode"
+        ],
+        "audio_key": "audio/pinyin_s5_02_q09.mp3",
+        "prompt_audio_key": "audio/prompt/pinyin_s5_02_q09.mp3"
+      },
+      {
+        "id": "pinyin_s5_02_q10",
+        "node_id": "pinyin_s5_02",
+        "speak_text": "花盆",
+        "speak_lang": "zh-CN",
+        "phonetic": "先拼出声母和韵母，再连起来读",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "看拼音选词：huā pén",
+          "options": [
+            "花盆",
+            "花朵",
+            "花瓶",
+            "草地"
+          ],
+          "correct_index": 0
+        },
+        "explanation": "huā 是“花”，pén 是“盆”，合起来就是“花盆”。huā 是第一声，pén 是第二声，读准声调就能选对。",
+        "mistake_hint": "pén 是前鼻音 en，读第二声。",
+        "skill": [
+          "pinyin:decode"
+        ],
+        "audio_key": "audio/pinyin_s5_02_q10.mp3",
+        "prompt_audio_key": "audio/prompt/pinyin_s5_02_q10.mp3"
+      }
+    ]
+  },
+  {
+    "id": "pinyin_s5_03",
+    "subject": "pinyin",
+    "grade": 6,
+    "semester": 2,
+    "title": "S5 部分注音 · 生字有拼音",
+    "subtitle": "认识的字自己读，只有生字才标拼音，试一试吧",
+    "xp": 25,
+    "questions": [
+      {
+        "id": "pinyin_s5_03_q01",
+        "node_id": "pinyin_s5_03",
+        "speak_text": "今天早上，我背着书包去上学。到了学校，我看见了老师。上课的时候，我认真地听讲。下课了，我和同学一起做游戏。下午放学，我高高兴兴地回家。",
+        "speak_lang": "zh-CN",
+        "phonetic": "一句一句拼着读，把短文读明白",
+        "audio_only": true,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "payload": {
+          "kind": "pinyin_reading",
+          "prompt": "这一篇有的字有拼音，请自己读一读，再回答问题。",
+          "passages": [
+            {
+              "title": "小明的一天",
+              "lines": [
+                {
+                  "hanzi": "今天早上，我背着书包去上学。",
+                  "pinyin": "- - - - - bēi zhe - - - - xué",
+                  "audio_key": "audio/pinyin_s5_03_q01_p1_1.mp3"
+                },
+                {
+                  "hanzi": "到了学校，我看见了老师。",
+                  "pinyin": "- - xué xiào - kàn jiàn - lǎo shī",
+                  "audio_key": "audio/pinyin_s5_03_q01_p1_2.mp3"
+                },
+                {
+                  "hanzi": "上课的时候，我认真地听讲。",
+                  "pinyin": "- - - shí hou - rèn zhēn - tīng jiǎng",
+                  "audio_key": "audio/pinyin_s5_03_q01_p1_3.mp3"
+                },
+                {
+                  "hanzi": "下课了，我和同学一起做游戏。",
+                  "pinyin": "- - - - - tóng xué - - zuò yóu xì",
+                  "audio_key": "audio/pinyin_s5_03_q01_p1_4.mp3"
+                },
+                {
+                  "hanzi": "下午放学，我高高兴兴地回家。",
+                  "pinyin": "- - fàng xué - gāo gāo xìng xìng - huí jiā",
+                  "audio_key": "audio/pinyin_s5_03_q01_p1_5.mp3"
+                }
+              ],
+              "audio_key": "audio/pinyin_s5_03_q01_p1.mp3"
+            }
+          ],
+          "question": {
+            "prompt": "《小明的一天》里，下课以后“我”和同学做什么？",
+            "options": [
+              "写作业",
+              "做游戏",
+              "踢足球",
+              "画画"
+            ],
+            "correct_index": 1
+          }
+        },
+        "explanation": "短文第四句写“下课了，我和同学一起做游戏”，所以下课以后是和小伙伴一起做游戏。读这一篇时要先看有拼音的字，再连起来猜整句。",
+        "mistake_hint": "读第四句，拼一拼 zuò yóu xì。",
+        "skill": [
+          "pinyin:read"
+        ],
+        "audio_key": "audio/pinyin_s5_03_q01.mp3"
+      },
+      {
+        "id": "pinyin_s5_03_q02",
+        "node_id": "pinyin_s5_03",
+        "speak_text": "背着书包",
+        "speak_lang": "zh-CN",
+        "phonetic": "回到短文里找一找答案",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "《小明的一天》里，“我”是怎么去上学的？",
+          "options": [
+            "坐着公交车",
+            "骑着自行车",
+            "背着书包",
+            "牵着小狗"
+          ],
+          "correct_index": 2
+        },
+        "explanation": "短文第一句写“我背着书包去上学”，所以是背着书包去上学。没有拼音的字可以靠前面的拼音和已经认识的词猜出来。",
+        "mistake_hint": "再读第一句，注意有拼音的 bēi zhe 两个字。",
+        "skill": [
+          "pinyin:read"
+        ],
+        "audio_key": "audio/pinyin_s5_03_q02.mp3",
+        "prompt_audio_key": "audio/prompt/pinyin_s5_03_q02.mp3"
+      },
+      {
+        "id": "pinyin_s5_03_q03",
+        "node_id": "pinyin_s5_03",
+        "speak_text": "我家有三口人：爸爸、妈妈和我。爸爸是医生，工作很忙。妈妈做饭特别香。晚上，我们一家人一起吃饭。我爱我的家。",
+        "speak_lang": "zh-CN",
+        "phonetic": "一句一句拼着读，把短文读明白",
+        "audio_only": true,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "payload": {
+          "kind": "pinyin_reading",
+          "prompt": "这一篇有的字有拼音，请自己读一读，再回答问题。",
+          "passages": [
+            {
+              "title": "我的家",
+              "lines": [
+                {
+                  "hanzi": "我家有三口人：爸爸、妈妈和我。",
+                  "pinyin": "- - - sān kǒu rén bà ba - - - -",
+                  "audio_key": "audio/pinyin_s5_03_q03_p1_1.mp3"
+                },
+                {
+                  "hanzi": "爸爸是医生，工作很忙。",
+                  "pinyin": "- - - yī shēng gōng zuò - máng",
+                  "audio_key": "audio/pinyin_s5_03_q03_p1_2.mp3"
+                },
+                {
+                  "hanzi": "妈妈做饭特别香。",
+                  "pinyin": "- - zuò fàn tè bié xiāng",
+                  "audio_key": "audio/pinyin_s5_03_q03_p1_3.mp3"
+                },
+                {
+                  "hanzi": "晚上，我们一家人一起吃饭。",
+                  "pinyin": "wǎn shang - - - jiā rén - - chī fàn",
+                  "audio_key": "audio/pinyin_s5_03_q03_p1_4.mp3"
+                },
+                {
+                  "hanzi": "我爱我的家。",
+                  "pinyin": "- ài - - jiā",
+                  "audio_key": "audio/pinyin_s5_03_q03_p1_5.mp3"
+                }
+              ],
+              "audio_key": "audio/pinyin_s5_03_q03_p1.mp3"
+            }
+          ],
+          "question": {
+            "prompt": "《我的家》里，爸爸做什么工作？",
+            "options": [
+              "医生",
+              "老师",
+              "司机",
+              "厨师"
+            ],
+            "correct_index": 0
+          }
+        },
+        "explanation": "短文第二句写“爸爸是医生，工作很忙”，所以爸爸是医生。遇到不注音的字，可以联系前后文想一想它的意思。",
+        "mistake_hint": "读第二句，拼一拼 yī shēng。",
+        "skill": [
+          "pinyin:read"
+        ],
+        "audio_key": "audio/pinyin_s5_03_q03.mp3"
+      },
+      {
+        "id": "pinyin_s5_03_q04",
+        "node_id": "pinyin_s5_03",
+        "speak_text": "特别香",
+        "speak_lang": "zh-CN",
+        "phonetic": "回到短文里找一找答案",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "《我的家》里，妈妈做的饭怎么样？",
+          "options": [
+            "不够吃",
+            "有点咸",
+            "太凉了",
+            "特别香"
+          ],
+          "correct_index": 3
+        },
+        "explanation": "短文第三句写“妈妈做饭特别香”，所以妈妈做的饭特别香。读这一篇时可以先把有拼音的字读出来，再猜整句意思。",
+        "mistake_hint": "读第三句，拼一拼 tè bié xiāng。",
+        "skill": [
+          "pinyin:read"
+        ],
+        "audio_key": "audio/pinyin_s5_03_q04.mp3",
+        "prompt_audio_key": "audio/prompt/pinyin_s5_03_q04.mp3"
+      },
+      {
+        "id": "pinyin_s5_03_q05",
+        "node_id": "pinyin_s5_03",
+        "speak_text": "下课了我和同学一起做游戏",
+        "speak_lang": "zh-CN",
+        "phonetic": "先拼一拼，再大声读出来",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "payload": {
+          "kind": "read_aloud",
+          "prompt": "看拼音读句子：xià kè le wǒ hé tóng xué yì qǐ zuò yóu xì",
+          "target_text": "下课了我和同学一起做游戏",
+          "min_score": 60
+        },
+        "explanation": "这句拼音读作“下课了，我和同学一起做游戏”。yóu xì 是“游戏”，xì 是第四声，读得短而有力。",
+        "mistake_hint": "yóu xì 的 xì 是第四声。",
+        "skill": [
+          "pinyin:read"
+        ],
+        "audio_key": "audio/pinyin_s5_03_q05.mp3",
+        "prompt_audio_key": "audio/prompt/pinyin_s5_03_q05.mp3"
+      },
+      {
+        "id": "pinyin_s5_03_q06",
+        "node_id": "pinyin_s5_03",
+        "speak_text": "晚上我们一家人一起吃饭",
+        "speak_lang": "zh-CN",
+        "phonetic": "先拼一拼，再大声读出来",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "payload": {
+          "kind": "read_aloud",
+          "prompt": "看拼音读句子：wǎn shang wǒ men yì jiā rén yì qǐ chī fàn",
+          "target_text": "晚上我们一家人一起吃饭",
+          "min_score": 60
+        },
+        "explanation": "这句拼音读作“晚上，我们一家人一起吃饭”。yì jiā rén 里“一”变成第二声，读作 yì，这是变调的规律。",
+        "mistake_hint": "“一”在“家人”前读第二声 yì。",
+        "skill": [
+          "pinyin:read"
+        ],
+        "audio_key": "audio/pinyin_s5_03_q06.mp3",
+        "prompt_audio_key": "audio/prompt/pinyin_s5_03_q06.mp3"
+      },
+      {
+        "id": "pinyin_s5_03_q07",
+        "node_id": "pinyin_s5_03",
+        "speak_text": "学校",
+        "speak_lang": "zh-CN",
+        "phonetic": "先拼出声母和韵母，再连起来读",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "看拼音选词：xué xiào",
+          "options": [
+            "学校",
+            "书包",
+            "老师",
+            "同学"
+          ],
+          "correct_index": 0
+        },
+        "explanation": "xué 是“学”，xiào 是“校”，合起来就是“学校”。xiào 的声母是 x，韵母是 iao，是三拼音节。",
+        "mistake_hint": "xiào 里有介母 i，别读成 xiào 以外的音。",
+        "skill": [
+          "pinyin:decode"
+        ],
+        "audio_key": "audio/pinyin_s5_03_q07.mp3",
+        "prompt_audio_key": "audio/prompt/pinyin_s5_03_q07.mp3"
+      },
+      {
+        "id": "pinyin_s5_03_q08",
+        "node_id": "pinyin_s5_03",
+        "speak_text": "做游戏",
+        "speak_lang": "zh-CN",
+        "phonetic": "先拼出声母和韵母，再连起来读",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "看拼音选词：zuò yóu xì",
+          "options": [
+            "做作业",
+            "做游戏",
+            "听音乐",
+            "踢足球"
+          ],
+          "correct_index": 1
+        },
+        "explanation": "zuò 是“做”，yóu 是“游”，xì 是“戏”，合起来就是“做游戏”。yóu 的韵母是 iu 加 ou 的复韵母，仔细连读。",
+        "mistake_hint": "yóu xì 是轻声连读，注意 xì 是第四声。",
+        "skill": [
+          "pinyin:decode"
+        ],
+        "audio_key": "audio/pinyin_s5_03_q08.mp3",
+        "prompt_audio_key": "audio/prompt/pinyin_s5_03_q08.mp3"
+      },
+      {
+        "id": "pinyin_s5_03_q09",
+        "node_id": "pinyin_s5_03",
+        "speak_text": "医生",
+        "speak_lang": "zh-CN",
+        "phonetic": "先拼出声母和韵母，再连起来读",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "看拼音选词：yī shēng",
+          "options": [
+            "学生",
+            "老师",
+            "医生",
+            "护士"
+          ],
+          "correct_index": 2
+        },
+        "explanation": "yī 是“医”，shēng 是“生”，合起来就是“医生”。shēng 是后鼻音，读的时候把音收到鼻子里。",
+        "mistake_hint": "shēng 是后鼻音，不要读成 shēn。",
+        "skill": [
+          "pinyin:decode"
+        ],
+        "audio_key": "audio/pinyin_s5_03_q09.mp3",
+        "prompt_audio_key": "audio/prompt/pinyin_s5_03_q09.mp3"
+      },
+      {
+        "id": "pinyin_s5_03_q10",
+        "node_id": "pinyin_s5_03",
+        "speak_text": "一家人",
+        "speak_lang": "zh-CN",
+        "phonetic": "先拼出声母和韵母，再连起来读",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "看拼音选词：yì jiā rén",
+          "options": [
+            "一家人",
+            "一位人",
+            "一群羊",
+            "一只鸟"
+          ],
+          "correct_index": 0
+        },
+        "explanation": "yì 是“一”，jiā 是“家”，rén 是“人”，合起来就是“一家人”。“一家”的“一”读第二声 yì。",
+        "mistake_hint": "“一”在这里读第二声 yì。",
+        "skill": [
+          "pinyin:decode"
+        ],
+        "audio_key": "audio/pinyin_s5_03_q10.mp3",
+        "prompt_audio_key": "audio/prompt/pinyin_s5_03_q10.mp3"
+      }
+    ]
+  },
+  {
+    "id": "pinyin_s5_04",
+    "subject": "pinyin",
+    "grade": 6,
+    "semester": 2,
+    "title": "S5 注音阅读③ · 小鸭和小鸡",
+    "subtitle": "读两篇全注音短文，试试不看拼音也能读下来",
+    "xp": 25,
+    "questions": [
+      {
+        "id": "pinyin_s5_04_q01",
+        "node_id": "pinyin_s5_04",
+        "speak_text": "小鸭和小鸡是好朋友。有一天，它们去河边玩。小鸡不小心掉进了水里。小鸭马上游过去救它。小鸡抓住小鸭的翅膀。它们一起上了岸。",
+        "speak_lang": "zh-CN",
+        "phonetic": "一句一句拼着读，把短文读明白",
+        "audio_only": true,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "payload": {
+          "kind": "pinyin_reading",
+          "prompt": "读一读全注音短文《小鸭和小鸡》，再回答问题。",
+          "passages": [
+            {
+              "title": "小鸭和小鸡",
+              "lines": [
+                {
+                  "hanzi": "小鸭和小鸡是好朋友。",
+                  "pinyin": "xiǎo yā hé xiǎo jī shì hǎo péng you",
+                  "audio_key": "audio/pinyin_s5_04_q01_p1_1.mp3"
+                },
+                {
+                  "hanzi": "有一天，它们去河边玩。",
+                  "pinyin": "yǒu yì tiān tā men qù hé biān wán",
+                  "audio_key": "audio/pinyin_s5_04_q01_p1_2.mp3"
+                },
+                {
+                  "hanzi": "小鸡不小心掉进了水里。",
+                  "pinyin": "xiǎo jī bù xiǎo xīn diào jìn le shuǐ lǐ",
+                  "audio_key": "audio/pinyin_s5_04_q01_p1_3.mp3"
+                },
+                {
+                  "hanzi": "小鸭马上游过去救它。",
+                  "pinyin": "xiǎo yā mǎ shàng yóu guò qù jiù tā",
+                  "audio_key": "audio/pinyin_s5_04_q01_p1_4.mp3"
+                },
+                {
+                  "hanzi": "小鸡抓住小鸭的翅膀。",
+                  "pinyin": "xiǎo jī zhuā zhù xiǎo yā de chì bǎng",
+                  "audio_key": "audio/pinyin_s5_04_q01_p1_5.mp3"
+                },
+                {
+                  "hanzi": "它们一起上了岸。",
+                  "pinyin": "tā men yì qǐ shàng le àn",
+                  "audio_key": "audio/pinyin_s5_04_q01_p1_6.mp3"
+                }
+              ],
+              "audio_key": "audio/pinyin_s5_04_q01_p1.mp3"
+            }
+          ],
+          "question": {
+            "prompt": "《小鸭和小鸡》里，谁不小心掉进了水里？",
+            "options": [
+              "小鸭",
+              "小鸡",
+              "小鱼",
+              "小青蛙"
+            ],
+            "correct_index": 1
+          }
+        },
+        "explanation": "短文第三句写“小鸡不小心掉进了水里”，所以掉进水里的是小鸡。小鸭会游泳，马上游过去救它。",
+        "mistake_hint": "读第三句，拼一拼 diào jìn 两个字。",
+        "skill": [
+          "pinyin:read"
+        ],
+        "audio_key": "audio/pinyin_s5_04_q01.mp3"
+      },
+      {
+        "id": "pinyin_s5_04_q02",
+        "node_id": "pinyin_s5_04",
+        "speak_text": "游过去",
+        "speak_lang": "zh-CN",
+        "phonetic": "回到短文里找一找答案",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "《小鸭和小鸡》里，小鸭是怎么救小鸡的？",
+          "options": [
+            "飞过去",
+            "跑过去",
+            "游过去",
+            "叫人来"
+          ],
+          "correct_index": 2
+        },
+        "explanation": "短文第四句写“小鸭马上游过去救它”，所以小鸭是游过去救小鸡的。小鸭会游泳，遇到事情会想办法。",
+        "mistake_hint": "读第四句，找一找“游过去”三个字的拼音。",
+        "skill": [
+          "pinyin:read"
+        ],
+        "audio_key": "audio/pinyin_s5_04_q02.mp3",
+        "prompt_audio_key": "audio/prompt/pinyin_s5_04_q02.mp3"
+      },
+      {
+        "id": "pinyin_s5_04_q03",
+        "node_id": "pinyin_s5_04",
+        "speak_text": "晚上，月亮升起来了。月亮弯弯的，像一条小船。小狗坐在门口看月亮。月亮好像在对着它笑。小狗困了，回屋睡觉了。",
+        "speak_lang": "zh-CN",
+        "phonetic": "一句一句拼着读，把短文读明白",
+        "audio_only": true,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "payload": {
+          "kind": "pinyin_reading",
+          "prompt": "读一读全注音短文《月亮》，再回答问题。",
+          "passages": [
+            {
+              "title": "月亮",
+              "lines": [
+                {
+                  "hanzi": "晚上，月亮升起来了。",
+                  "pinyin": "wǎn shang yuè liang shēng qǐ lái le",
+                  "audio_key": "audio/pinyin_s5_04_q03_p1_1.mp3"
+                },
+                {
+                  "hanzi": "月亮弯弯的，像一条小船。",
+                  "pinyin": "yuè liang wān wān de xiàng yì tiáo xiǎo chuán",
+                  "audio_key": "audio/pinyin_s5_04_q03_p1_2.mp3"
+                },
+                {
+                  "hanzi": "小狗坐在门口看月亮。",
+                  "pinyin": "xiǎo gǒu zuò zài mén kǒu kàn yuè liang",
+                  "audio_key": "audio/pinyin_s5_04_q03_p1_3.mp3"
+                },
+                {
+                  "hanzi": "月亮好像在对着它笑。",
+                  "pinyin": "yuè liang hǎo xiàng zài duì zhe tā xiào",
+                  "audio_key": "audio/pinyin_s5_04_q03_p1_4.mp3"
+                },
+                {
+                  "hanzi": "小狗困了，回屋睡觉了。",
+                  "pinyin": "xiǎo gǒu kùn le huí wū shuì jiào le",
+                  "audio_key": "audio/pinyin_s5_04_q03_p1_5.mp3"
+                }
+              ],
+              "audio_key": "audio/pinyin_s5_04_q03_p1.mp3"
+            }
+          ],
+          "question": {
+            "prompt": "《月亮》里，月亮像什么？",
+            "options": [
+              "小船",
+              "小桥",
+              "小伞",
+              "小球"
+            ],
+            "correct_index": 0
+          }
+        },
+        "explanation": "短文第二句写“月亮弯弯的，像一条小船”，所以月亮像小船。弯弯的月亮两头尖尖，和小船很像。",
+        "mistake_hint": "读第二句，拼一拼 xiǎo chuán。",
+        "skill": [
+          "pinyin:read"
+        ],
+        "audio_key": "audio/pinyin_s5_04_q03.mp3"
+      },
+      {
+        "id": "pinyin_s5_04_q04",
+        "node_id": "pinyin_s5_04",
+        "speak_text": "回屋睡觉",
+        "speak_lang": "zh-CN",
+        "phonetic": "回到短文里找一找答案",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "《月亮》里，小狗看完月亮去做什么了？",
+          "options": [
+            "去啃骨头",
+            "去跑步",
+            "去找小猫",
+            "回屋睡觉"
+          ],
+          "correct_index": 3
+        },
+        "explanation": "短文最后一句写“小狗困了，回屋睡觉了”，所以小狗困了就回屋睡觉了。读故事要按顺序读到最后一句。",
+        "mistake_hint": "读最后一句，拼一拼 shuì jiào。",
+        "skill": [
+          "pinyin:read"
+        ],
+        "audio_key": "audio/pinyin_s5_04_q04.mp3",
+        "prompt_audio_key": "audio/prompt/pinyin_s5_04_q04.mp3"
+      },
+      {
+        "id": "pinyin_s5_04_q05",
+        "node_id": "pinyin_s5_04",
+        "speak_text": "小鸡抓住小鸭的翅膀",
+        "speak_lang": "zh-CN",
+        "phonetic": "先拼一拼，再大声读出来",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "payload": {
+          "kind": "read_aloud",
+          "prompt": "看拼音读句子：xiǎo jī zhuā zhù xiǎo yā de chì bǎng",
+          "target_text": "小鸡抓住小鸭的翅膀",
+          "min_score": 60
+        },
+        "explanation": "这句拼音读作“小鸡抓住小鸭的翅膀”。zhuā 是第一声，chì bǎng 是“翅膀”，bǎng 是后鼻音。",
+        "mistake_hint": "chì bǎng 的 bǎng 是第三声后鼻音。",
+        "skill": [
+          "pinyin:read"
+        ],
+        "audio_key": "audio/pinyin_s5_04_q05.mp3",
+        "prompt_audio_key": "audio/prompt/pinyin_s5_04_q05.mp3"
+      },
+      {
+        "id": "pinyin_s5_04_q06",
+        "node_id": "pinyin_s5_04",
+        "speak_text": "月亮好像在对着它笑",
+        "speak_lang": "zh-CN",
+        "phonetic": "先拼一拼，再大声读出来",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "payload": {
+          "kind": "read_aloud",
+          "prompt": "看拼音读句子：yuè liang hǎo xiàng zài duì zhe tā xiào",
+          "target_text": "月亮好像在对着它笑",
+          "min_score": 60
+        },
+        "explanation": "这句拼音读作“月亮好像在对着它笑”。yuè 是整体认读音节，xiàng 是后鼻音，xiào 是三拼音节。",
+        "mistake_hint": "yuè 读第四声，是整体认读音节。",
+        "skill": [
+          "pinyin:read"
+        ],
+        "audio_key": "audio/pinyin_s5_04_q06.mp3",
+        "prompt_audio_key": "audio/prompt/pinyin_s5_04_q06.mp3"
+      },
+      {
+        "id": "pinyin_s5_04_q07",
+        "node_id": "pinyin_s5_04",
+        "speak_text": "好朋友",
+        "speak_lang": "zh-CN",
+        "phonetic": "先拼出声母和韵母，再连起来读",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "看拼音选词：hǎo péng you",
+          "options": [
+            "好朋友",
+            "好学生",
+            "好孩子",
+            "好老师"
+          ],
+          "correct_index": 0
+        },
+        "explanation": "hǎo 是“好”，péng you 是“朋友”，合起来就是“好朋友”。you 在这里读轻声，要读得又轻又短。",
+        "mistake_hint": "péng you 的 you 读轻声。",
+        "skill": [
+          "pinyin:decode"
+        ],
+        "audio_key": "audio/pinyin_s5_04_q07.mp3",
+        "prompt_audio_key": "audio/prompt/pinyin_s5_04_q07.mp3"
+      },
+      {
+        "id": "pinyin_s5_04_q08",
+        "node_id": "pinyin_s5_04",
+        "speak_text": "翅膀",
+        "speak_lang": "zh-CN",
+        "phonetic": "先拼出声母和韵母，再连起来读",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "看拼音选词：chì bǎng",
+          "options": [
+            "爪子",
+            "翅膀",
+            "尾巴",
+            "羽毛"
+          ],
+          "correct_index": 1
+        },
+        "explanation": "chì 是“翅”，bǎng 是“膀”，合起来就是“翅膀”。chì 是整体认读音节，要翘起舌头读。",
+        "mistake_hint": "chì 是整体认读音节，不用拼。",
+        "skill": [
+          "pinyin:decode"
+        ],
+        "audio_key": "audio/pinyin_s5_04_q08.mp3",
+        "prompt_audio_key": "audio/prompt/pinyin_s5_04_q08.mp3"
+      },
+      {
+        "id": "pinyin_s5_04_q09",
+        "node_id": "pinyin_s5_04",
+        "speak_text": "睡觉",
+        "speak_lang": "zh-CN",
+        "phonetic": "先拼出声母和韵母，再连起来读",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "看拼音选词：shuì jiào",
+          "options": [
+            "起床",
+            "吃饭",
+            "睡觉",
+            "洗脸"
+          ],
+          "correct_index": 2
+        },
+        "explanation": "shuì 是“睡”，jiào 是“觉”，合起来就是“睡觉”。shuì 的声调标在 i 上，标调时 i 上要去点。",
+        "mistake_hint": "shuì 里 i 标了第四声，上面的点不见了。",
+        "skill": [
+          "pinyin:decode"
+        ],
+        "audio_key": "audio/pinyin_s5_04_q09.mp3",
+        "prompt_audio_key": "audio/prompt/pinyin_s5_04_q09.mp3"
+      },
+      {
+        "id": "pinyin_s5_04_q10",
+        "node_id": "pinyin_s5_04",
+        "speak_text": "月亮",
+        "speak_lang": "zh-CN",
+        "phonetic": "先拼出声母和韵母，再连起来读",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "看拼音选词：yuè liang",
+          "options": [
+            "月亮",
+            "太阳",
+            "星星",
+            "白云"
+          ],
+          "correct_index": 0
+        },
+        "explanation": "yuè 是“月”，liang 是“亮”，合起来就是“月亮”。“月亮”的“亮”读轻声 liang，不要读得太重。",
+        "mistake_hint": "liang 在这个词里读轻声。",
+        "skill": [
+          "pinyin:decode"
+        ],
+        "audio_key": "audio/pinyin_s5_04_q10.mp3",
+        "prompt_audio_key": "audio/prompt/pinyin_s5_04_q10.mp3"
+      }
+    ]
+  }
+]

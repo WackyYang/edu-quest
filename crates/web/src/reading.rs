@@ -5,6 +5,7 @@ use crate::audio;
 
 /// 把一句话的汉字和拼音拆成逐字对齐的 (汉字, 拼音) 小组。
 /// 标点附着在它前一个汉字上，不单独占拼音音节。
+/// 部分注音短文里用 `-` 表示这个字不显示拼音（留下空位，自己读）。
 fn line_pairs(line: &PassageLine) -> Vec<(String, String)> {
     let tokens: Vec<&str> = line.pinyin.split_whitespace().collect();
     let mut pairs: Vec<(String, String)> = Vec::new();
@@ -22,7 +23,8 @@ fn line_pairs(line: &PassageLine) -> Vec<(String, String)> {
                 pairs.push((ch.to_string(), String::new()));
             }
         } else if let Some(token) = tokens.get(token_idx) {
-            pairs.push((ch.to_string(), (*token).to_string()));
+            let pinyin = if *token == "-" { String::new() } else { (*token).to_string() };
+            pairs.push((ch.to_string(), pinyin));
             token_idx += 1;
         } else {
             pairs.push((ch.to_string(), String::new()));
@@ -53,6 +55,10 @@ pub fn PinyinReadingView(
                         .map(|line| line.hanzi.as_str())
                         .collect::<Vec<_>>()
                         .join("");
+                    let has_hidden = passage
+                        .lines
+                        .iter()
+                        .any(|line| line.pinyin.split_whitespace().any(|t| t == "-"));
                     rsx! {
                         div { key: "passage-{pi}", class: "rounded-3xl border-2 border-sky-200 bg-gradient-to-b from-sky-50/70 to-white p-4 space-y-3",
                             div { class: "flex items-center justify-between gap-2",
@@ -87,9 +93,14 @@ pub fn PinyinReadingView(
                                                 },
                                                 div { class: "flex flex-wrap items-end gap-x-1.5 gap-y-1",
                                                     for (ci, (hanzi, pinyin)) in pairs.into_iter().enumerate() {
-                                                        div { key: "pair-{ci}", class: "flex flex-col items-center",
-                                                            span { class: "text-[11px] sm:text-xs font-bold text-[#0284c7] leading-none", "{pinyin}" }
-                                                            span { class: "text-xl sm:text-2xl font-extrabold text-slate-800 leading-tight", "{hanzi}" }
+                                                        {
+                                                            let shown_pinyin = if pinyin.is_empty() { "\u{00a0}".to_string() } else { pinyin };
+                                                            rsx! {
+                                                                div { key: "pair-{ci}", class: "flex flex-col items-center",
+                                                                    span { class: "text-[11px] sm:text-xs font-bold text-[#0284c7] leading-none", "{shown_pinyin}" }
+                                                                    span { class: "text-xl sm:text-2xl font-extrabold text-slate-800 leading-tight", "{hanzi}" }
+                                                                }
+                                                            }
                                                         }
                                                     }
                                                 }
@@ -98,7 +109,11 @@ pub fn PinyinReadingView(
                                     }
                                 }
                             }
-                            div { class: "text-[11px] font-bold text-slate-400", "👆 点句子可以听老师读一遍" }
+                            if has_hidden {
+                                div { class: "text-[11px] font-bold text-amber-500", "✨ 有的字没有拼音，先自己读一读，再点句子听一听" }
+                            } else {
+                                div { class: "text-[11px] font-bold text-slate-400", "👆 点句子可以听老师读一遍" }
+                            }
                         }
                     }
                 }

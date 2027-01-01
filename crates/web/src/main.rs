@@ -121,6 +121,8 @@ const ENGLISH_PATH_STORY_JSON: &str =
     include_str!("../../../assets/curriculum/english_path_story.json");
 /// 数学王国新课标学习路径新增关卡（与 12 册重写后的数学关按 path_order 合并）。
 const MATH_PATH_JSON: &str = include_str!("../../../assets/curriculum/math_path.json");
+/// 拼音岛 S5 注音阅读新增关卡（全注音短文 + 部分注音 + 整句跟读），排在拼音岛末尾。
+const PINYIN_S5_JSON: &str = include_str!("../../../assets/curriculum/pinyin_s5.json");
 
 fn load_all_lessons() -> Vec<Lesson> {
     let mut lessons: Vec<Lesson> = BANKS
@@ -137,6 +139,9 @@ fn load_all_lessons() -> Vec<Lesson> {
         load_lessons_from_json(ENGLISH_PATH_STORY_JSON).expect("英语分级绘本题库 JSON 必须合法"),
     );
     lessons.extend(load_lessons_from_json(MATH_PATH_JSON).expect("数学学习路径题库 JSON 必须合法"));
+    lessons.extend(
+        load_lessons_from_json(PINYIN_S5_JSON).expect("拼音 S5 注音阅读题库 JSON 必须合法"),
+    );
     lessons
 }
 

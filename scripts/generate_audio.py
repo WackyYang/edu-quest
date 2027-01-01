@@ -68,10 +68,6 @@ async def generate_bank(edge_tts, curriculum):
             q["audio_key"] = f"audio/{q['id']}.mp3"
             jobs.append((text, voice, out_path, curriculum))
 
-            if q.get("audio_only", False):
-                q.pop("prompt_audio_key", None)
-                continue
-
             payload = q.get("payload") or {}
             if payload.get("kind") == "story_read":
                 pages = payload.get("pages") or []
@@ -88,6 +84,30 @@ async def generate_bank(edge_tts, curriculum):
                     payload["audio_key"] = f"audio/{q['id']}_all.mp3"
                     jobs.append((" ".join(story_parts), VOICE_MAP["en-US"],
                                  os.path.join(OUT_DIR, f"{q['id']}_all.mp3"), curriculum))
+
+            if payload.get("kind") == "pinyin_reading":
+                for pi, passage in enumerate(payload.get("passages") or [], start=1):
+                    lines = passage.get("lines") or []
+                    passage_parts = []
+                    for li, line in enumerate(lines, start=1):
+                        line_text = (line.get("hanzi") or "").strip()
+                        if not line_text:
+                            continue
+                        passage_parts.append(line_text)
+                        key = line.get("audio_key") or f"audio/{q['id']}_p{pi}_{li}.mp3"
+                        line["audio_key"] = key
+                        rel = key[len("audio/"):] if key.startswith("audio/") else key
+                        jobs.append((line_text, voice, os.path.join(OUT_DIR, rel), curriculum))
+                    if passage_parts:
+                        key = passage.get("audio_key") or f"audio/{q['id']}_p{pi}.mp3"
+                        passage["audio_key"] = key
+                        rel = key[len("audio/"):] if key.startswith("audio/") else key
+                        jobs.append(("".join(passage_parts), voice,
+                                     os.path.join(OUT_DIR, rel), curriculum))
+
+            if q.get("audio_only", False):
+                q.pop("prompt_audio_key", None)
+                continue
 
             prompt_text = payload.get("prompt", "").strip()
             if not prompt_text:
