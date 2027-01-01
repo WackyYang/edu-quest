@@ -120,6 +120,82 @@ mod tests {
     }
 
     #[test]
+    fn pinyin_s5_reading_levels_cover_full_partial_passages_and_read_aloud() {
+        let raw = include_str!("../../../assets/curriculum/pinyin_s5.json");
+        let lessons = load_lessons_from_json(raw).unwrap();
+        assert_eq!(lessons.len(), 4);
+        let mut full_passages = 0;
+        let mut partial_passages = 0;
+        let mut reading_questions = 0;
+        let mut read_aloud = 0;
+        for lesson in &lessons {
+            assert_eq!(lesson.subject, Subject::Pinyin);
+            assert_eq!(lesson.questions.len(), 10);
+            assert!(lesson.id.starts_with("pinyin_s5_"));
+            for q in &lesson.questions {
+                assert_eq!(q.node_id, lesson.id);
+                match &q.payload {
+                    QuestionPayload::PinyinReading {
+                        passages, question, ..
+                    } => {
+                        reading_questions += 1;
+                        assert!(question.options.len() >= 2);
+                        assert!(question.correct_index < question.options.len());
+                        for passage in passages {
+                            assert!(
+                                (4..=8).contains(&passage.lines.len()),
+                                "每篇短文 4–8 句：{}",
+                                passage.title
+                            );
+                            let mut hidden = 0;
+                            for line in &passage.lines {
+                                let chars = line
+                                    .hanzi
+                                    .chars()
+                                    .filter(|c| {
+                                        !matches!(
+                                            c,
+                                            '，' | '。' | '！' | '？' | '、' | '；' | '：' | '“'
+                                                | '”' | '‘' | '’' | '（' | '）' | ',' | '.' | '!'
+                                                | '?' | '…'
+                                        )
+                                    })
+                                    .count();
+                                let tokens: Vec<&str> = line.pinyin.split_whitespace().collect();
+                                assert_eq!(chars, tokens.len(), "拼音与汉字对齐：{}", line.hanzi);
+                                hidden += tokens.iter().filter(|t| **t == "-").count();
+                                assert!(
+                                    tokens.iter().any(|t| *t != "-"),
+                                    "每句至少保留一个拼音：{}",
+                                    line.hanzi
+                                );
+                            }
+                            if hidden > 0 {
+                                partial_passages += 1;
+                            } else {
+                                full_passages += 1;
+                            }
+                        }
+                    }
+                    QuestionPayload::ReadAloud { target_text, .. } => {
+                        read_aloud += 1;
+                        assert!(!target_text.trim().is_empty());
+                        assert!(q
+                            .payload
+                            .prompt()
+                            .starts_with("看拼音读句子："));
+                    }
+                    _ => {}
+                }
+            }
+        }
+        assert_eq!(full_passages, 6, "6 篇全注音短文");
+        assert_eq!(partial_passages, 2, "2 篇部分注音短文");
+        assert_eq!(reading_questions, 8, "每篇 1 道阅读题");
+        assert_eq!(read_aloud, 8, "每关 2 道整句跟读");
+    }
+
+    #[test]
     fn every_question_has_audio_and_math_questions_have_visuals() {
         let raw = include_str!("../../../assets/curriculum/g1_s1.json");
         let lessons = load_lessons_from_json(raw).unwrap();
