@@ -1,5 +1,7 @@
 #!/usr/bin/env python3
-"""为汉字森林第一学段 1600 字生成单字读音 MP3（assets/audio/hanzi/）。
+"""为汉字森林学段一（1600 字）+ 学段二新增认识字（900 字）生成单字读音 MP3（assets/audio/hanzi/）。
+
+已存在的音频会跳过，可重复运行；学段二的 800 个写字字来自学段一字表，音频已覆盖。
 
 用法：
     python3 scripts/generate_hanzi_audio.py
@@ -9,7 +11,7 @@ import json
 import os
 import sys
 
-STAGE1 = "assets/hanzi/stage1.json"
+STAGE_FILES = ["assets/hanzi/stage1.json", "assets/hanzi/stage2.json"]
 OUT_DIR = "assets/audio/hanzi"
 VOICE = "zh-CN-XiaoxiaoNeural"
 MAX_CONCURRENCY = 4
@@ -31,11 +33,24 @@ async def synthesize(edge_tts, text, out_path):
     return False
 
 
+def load_entries():
+    entries = []
+    seen = set()
+    for path in STAGE_FILES:
+        with open(path, encoding="utf-8") as f:
+            for entry in json.load(f):
+                ch = entry["c"]
+                if ch in seen:
+                    continue
+                seen.add(ch)
+                entries.append(entry)
+    return entries
+
+
 async def main():
     import edge_tts
 
-    with open(STAGE1, encoding="utf-8") as f:
-        entries = json.load(f)
+    entries = load_entries()
     os.makedirs(OUT_DIR, exist_ok=True)
     sem = asyncio.Semaphore(MAX_CONCURRENCY)
     stats = {"generated": 0, "skipped": 0, "failed": 0}

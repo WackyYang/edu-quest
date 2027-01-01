@@ -121,7 +121,8 @@ fn base_lessons(all: &[Lesson], subject: Subject) -> Vec<Lesson> {
 
 /// 动态生成一张世界地图的全部关卡：
 /// - 英语城堡：新学习路径（P1 字母启蒙 → P2 → P3 → P4 → 绘本）在前，12 册英语关 24 关在后；
-/// - 汉字森林：学段一 240 关（16 个认字单元 + 8 个写字单元）在前，12 册语文关 24 关在后；
+/// - 汉字森林：学段一 240 关（16 个认字单元 + 8 个写字单元）在前，12 册语文关 24 关居中，
+///   学段二 170 关（9 个认字单元 + 8 个写字单元）接在后面；
 /// - 数学王国：12 册数学关 24 关（重写为课标内容）与 math_path.json 新增 16 关按 path_order 组成 40 关新路径；
 /// - 拼音岛：12 册拼音关卡全部列入。
 pub fn world_lessons_with(
@@ -142,8 +143,19 @@ pub fn world_lessons_with(
             path
         }
         Subject::Chinese => {
-            let mut out = hanzi_lessons.to_vec();
+            // 学段二（hanzi_s2_）接在 12 册语文关之后，保持已有语文关与段号/Boss id 不变。
+            let mut out: Vec<Lesson> = hanzi_lessons
+                .iter()
+                .filter(|lesson| !lesson.id.starts_with("hanzi_s2_"))
+                .cloned()
+                .collect();
             out.extend(old);
+            out.extend(
+                hanzi_lessons
+                    .iter()
+                    .filter(|lesson| lesson.id.starts_with("hanzi_s2_"))
+                    .cloned(),
+            );
             out
         }
         _ => old,
@@ -686,6 +698,35 @@ mod tests {
         assert!(world[0].id.starts_with("hanzi_s1_u1_"));
         assert!(world[9].id.starts_with("hanzi_s1_u1_"));
         assert!(!world[10].id.starts_with("hanzi_s1_u1_"));
+    }
+
+    #[test]
+    fn chinese_world_puts_stage2_after_bank_lessons() {
+        let all = synthetic_world(Subject::Chinese, 24);
+        let base = all[0].clone();
+        let mut hanzi: Vec<Lesson> = (0..12)
+            .map(|i| {
+                let mut lesson = base.clone();
+                lesson.id = format!("hanzi_s1_u1_l{}", i + 1);
+                lesson
+            })
+            .collect();
+        hanzi.extend((0..10).map(|i| {
+            let mut lesson = base.clone();
+            lesson.id = format!("hanzi_s2_u1_l{}", i + 1);
+            lesson
+        }));
+        let world = world_lessons_with(&all, Subject::Chinese, &hanzi);
+        assert_eq!(world.len(), 46);
+        assert!(world[..12].iter().all(|l| l.id.starts_with("hanzi_s1_")));
+        assert!(world[12..36]
+            .iter()
+            .all(|l| !l.id.starts_with("hanzi_s2_") && !l.id.starts_with("hanzi_s1_")));
+        assert_eq!(world[36].id, "hanzi_s2_u1_l1");
+        assert_eq!(world[45].id, "hanzi_s2_u1_l10");
+        // 12 册语文关仍在原来的段位置上（第 2-5 段），段号不漂移。
+        assert_eq!(segment_of(12), 1);
+        assert_eq!(segment_of(35), 4);
     }
 
     #[test]
