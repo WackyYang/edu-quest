@@ -256,7 +256,7 @@
           ],
           "correct_index": 0
         },
-        "explanation": "xiǎo 是“小”，gōng 是“公”，jī 是“鸡”，合起来就是“小公鸡”。拼的时候 d 和 j 要分清。",
+        "explanation": "xiǎo 是“小”，gōng 是“公”，jī 是“鸡”，合起来就是“小公鸡”。拼的时候 g 和 j 要分清。",
         "mistake_hint": "gōng jī 里 j 是声母，别和“公”读成 kōng。",
         "skill": [
           "pinyin:decode"
@@ -935,8 +935,8 @@
           "target_text": "晚上我们一家人一起吃饭",
           "min_score": 60
         },
-        "explanation": "这句拼音读作“晚上，我们一家人一起吃饭”。yì jiā rén 里“一”变成第二声，读作 yì，这是变调的规律。",
-        "mistake_hint": "“一”在“家人”前读第二声 yì。",
+        "explanation": "这句拼音读作“晚上，我们一家人一起吃饭”。yì jiā rén 里“一”变成第四声，读作 yì，这是变调的规律。",
+        "mistake_hint": "“一”在“家人”前读第四声 yì。",
         "skill": [
           "pinyin:read"
         ],
@@ -991,7 +991,7 @@
           ],
           "correct_index": 1
         },
-        "explanation": "zuò 是“做”，yóu 是“游”，xì 是“戏”，合起来就是“做游戏”。yóu 的韵母是 iu 加 ou 的复韵母，仔细连读。",
+        "explanation": "zuò 是“做”，yóu 是“游”，xì 是“戏”，合起来就是“做游戏”。yóu 的韵母是 iu，读的时候从 i 滑向 ou。",
         "mistake_hint": "yóu xì 是轻声连读，注意 xì 是第四声。",
         "skill": [
           "pinyin:decode"
@@ -1047,8 +1047,8 @@
           ],
           "correct_index": 0
         },
-        "explanation": "yì 是“一”，jiā 是“家”，rén 是“人”，合起来就是“一家人”。“一家”的“一”读第二声 yì。",
-        "mistake_hint": "“一”在这里读第二声 yì。",
+        "explanation": "yì 是“一”，jiā 是“家”，rén 是“人”，合起来就是“一家人”。“一家”的“一”读第四声 yì。",
+        "mistake_hint": "“一”在这里读第四声 yì。",
         "skill": [
           "pinyin:decode"
         ],
