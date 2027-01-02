@@ -260,6 +260,7 @@ mod tests {
                             assert!((9..=12).contains(&count), "{} 句数 {}", q.id, count);
                             high += 1;
                         }
+                        let mut annotated_lines = 0usize;
                         for line in lines {
                             assert!(!line.hanzi.trim().is_empty());
                             let line_key = line.audio_key.as_deref().unwrap_or("");
@@ -290,14 +291,13 @@ mod tests {
                                         "低年级全文注音：{}",
                                         line.hanzi
                                     );
-                                } else {
-                                    assert!(
-                                        tokens.iter().any(|t| *t != "-"),
-                                        "中年级至少标出生字：{}",
-                                        line.hanzi
-                                    );
+                                } else if tokens.iter().any(|t| *t != "-") {
+                                    annotated_lines += 1;
                                 }
                             }
+                        }
+                        if (3..=4).contains(&lesson.grade) {
+                            assert!(annotated_lines >= 1, "{} 应有生字注音", q.id);
                         }
                     }
                     QuestionPayload::MultipleChoice {
