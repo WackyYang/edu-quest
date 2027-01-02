@@ -1,0 +1,890 @@
+[
+  {
+    "id": "english_path_talk_01",
+    "subject": "english",
+    "grade": 1,
+    "semester": 1,
+    "title": "对话 1 · Hello 打招呼",
+    "subtitle": "对话补全 · 8 题 · 气泡对话选回应 + 听音 + 跟读",
+    "xp": 30,
+    "questions": [
+      {
+        "id": "english_path_talk_01_01",
+        "node_id": "english_path_talk_01",
+        "speak_text": "My name is Mia.",
+        "speak_lang": "en-US",
+        "phonetic": "name /neɪm/（名字）",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "读一读对话，选出最合适的回应",
+          "dialogue": [
+            "A: Hello! What's your name?",
+            "B: ______"
+          ],
+          "options": [
+            "My name is Mia.",
+            "I am fine, thank you.",
+            "It is a red pen."
+          ],
+          "correct_index": 0
+        },
+        "explanation": "对方问 What's your name?（你叫什么名字？），回答要用 My name is ... 说出自己的名字，所以 My name is Mia. 最合适。",
+        "mistake_hint": "小提示：问名字，就用 My name is ... 来回答。",
+        "audio_key": "audio/english_path_talk_01_01.mp3",
+        "prompt_audio_key": "audio/prompt/english_path_talk_01_01.mp3"
+      },
+      {
+        "id": "english_path_talk_01_02",
+        "node_id": "english_path_talk_01",
+        "speak_text": "Nice to meet you too.",
+        "speak_lang": "en-US",
+        "phonetic": "meet /miːt/（见面）",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "读一读对话，选出最合适的回应",
+          "dialogue": [
+            "A: Nice to meet you, Mia.",
+            "B: ______"
+          ],
+          "options": [
+            "Nice to meet you too.",
+            "Good night.",
+            "I have a red ball."
+          ],
+          "correct_index": 0
+        },
+        "explanation": "第一次见面对方说 Nice to meet you.（很高兴认识你），礼貌的回答是 Nice to meet you too.（我也很高兴认识你）。",
+        "mistake_hint": "小提示：别人说 nice to meet you，你也回同一句。",
+        "audio_key": "audio/english_path_talk_01_02.mp3",
+        "prompt_audio_key": "audio/prompt/english_path_talk_01_02.mp3"
+      },
+      {
+        "id": "english_path_talk_01_03",
+        "node_id": "english_path_talk_01",
+        "speak_text": "I am fine, thank you.",
+        "speak_lang": "en-US",
+        "phonetic": "fine /faɪn/（很好）",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "读一读对话，选出最合适的回应",
+          "dialogue": [
+            "A: How are you today?",
+            "B: ______"
+          ],
+          "options": [
+            "I am fine, thank you.",
+            "My name is Tom.",
+            "It is a blue cat."
+          ],
+          "correct_index": 0
+        },
+        "explanation": "How are you? 是在问候“你好吗？”，回答要说说自己的感觉：I am fine, thank you. 表示“我很好，谢谢”。",
+        "mistake_hint": "小提示：How are you 问的是“你好吗”。",
+        "audio_key": "audio/english_path_talk_01_03.mp3",
+        "prompt_audio_key": "audio/prompt/english_path_talk_01_03.mp3"
+      },
+      {
+        "id": "english_path_talk_01_04",
+        "node_id": "english_path_talk_01",
+        "speak_text": "Good morning, Amy. How are you?",
+        "speak_lang": "en-US",
+        "phonetic": "morning /ˈmɔːrnɪŋ/（早上）",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "读一读对话，选出最合适的回应",
+          "dialogue": [
+            "A: Good morning, Miss Li.",
+            "B: ______"
+          ],
+          "options": [
+            "Good morning, Amy. How are you?",
+            "Good night, Mum.",
+            "It is rainy today."
+          ],
+          "correct_index": 0
+        },
+        "explanation": "早上见面说 Good morning，老师也要用 Good morning 回礼，再问一句 How are you? 更亲切；Good night 是晚上说的。",
+        "mistake_hint": "小提示：说早上好，就用 Good morning 回应。",
+        "audio_key": "audio/english_path_talk_01_04.mp3",
+        "prompt_audio_key": "audio/prompt/english_path_talk_01_04.mp3"
+      },
+      {
+        "id": "english_path_talk_01_05",
+        "node_id": "english_path_talk_01",
+        "speak_text": "Hello, Ben! Nice to meet you.",
+        "speak_lang": "en-US",
+        "phonetic": "friend /frend/（朋友）",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "读一读对话，选出最合适的回应",
+          "dialogue": [
+            "A: This is my friend, Ben.",
+            "B: ______"
+          ],
+          "options": [
+            "Hello, Ben! Nice to meet you.",
+            "Close the door, please.",
+            "I like apples."
+          ],
+          "correct_index": 0
+        },
+        "explanation": "对方介绍朋友 Ben 时，要先打招呼再说 Nice to meet you.，这才是第一次见面最礼貌的回应。",
+        "mistake_hint": "小提示：第一次见面要说 Nice to meet you.",
+        "audio_key": "audio/english_path_talk_01_05.mp3",
+        "prompt_audio_key": "audio/prompt/english_path_talk_01_05.mp3"
+      },
+      {
+        "id": "english_path_talk_01_06",
+        "node_id": "english_path_talk_01",
+        "speak_text": "Bye! See you tomorrow.",
+        "speak_lang": "en-US",
+        "phonetic": "tomorrow /təˈmɑːroʊ/（明天）",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "读一读对话，选出最合适的回应",
+          "dialogue": [
+            "A: Goodbye! See you tomorrow.",
+            "B: ______"
+          ],
+          "options": [
+            "Bye! See you tomorrow.",
+            "Thank you very much.",
+            "It is a dog."
+          ],
+          "correct_index": 0
+        },
+        "explanation": "对方说 Goodbye! See you tomorrow.，我们也要用 Bye! See you tomorrow. 道别，意思是“再见，明天见”。",
+        "mistake_hint": "小提示：道别的话要和对方说的相配。",
+        "audio_key": "audio/english_path_talk_01_06.mp3",
+        "prompt_audio_key": "audio/prompt/english_path_talk_01_06.mp3"
+      },
+      {
+        "id": "english_path_talk_01_07",
+        "node_id": "english_path_talk_01",
+        "speak_text": "What's your name?",
+        "speak_lang": "en-US",
+        "phonetic": "听到的是 What's your name?（你叫什么名字？）",
+        "audio_only": true,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "payload": {
+          "kind": "listening_choice",
+          "prompt": "听一听，选出最合适的回应",
+          "options": [
+            "My name is Mia.",
+            "I am nine years old.",
+            "Yes, I do."
+          ],
+          "correct_index": 0
+        },
+        "explanation": "听到的是 What's your name?（你叫什么名字？），所以要回答自己的名字 My name is Mia.，其他选项答非所问。",
+        "mistake_hint": "小提示：留意听到的是 name 还是 age。",
+        "audio_key": "audio/english_path_talk_01_07.mp3"
+      },
+      {
+        "id": "english_path_talk_01_08",
+        "node_id": "english_path_talk_01",
+        "speak_text": "Hello! What's your name?",
+        "speak_lang": "en-US",
+        "phonetic": "跟读提示：Hello! What's your name?（你好！你叫什么名字？）",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "payload": {
+          "kind": "read_aloud",
+          "prompt": "大声跟读下面的句子，读清楚每个单词。",
+          "target_text": "Hello! What's your name?",
+          "min_score": 60
+        },
+        "explanation": "跟读 Hello! What's your name? 意思是“你好！你叫什么名字？”。注意 name 读 /neɪm/，嘴巴要稍微张开一点。",
+        "mistake_hint": "小提示：name 的 a 发 /eɪ/，别读成 /æ/。",
+        "audio_key": "audio/english_path_talk_01_08.mp3",
+        "prompt_audio_key": "audio/prompt/english_path_talk_01_08.mp3"
+      }
+    ]
+  },
+  {
+    "id": "english_path_talk_02",
+    "subject": "english",
+    "grade": 1,
+    "semester": 1,
+    "title": "对话 2 · At School 在学校",
+    "subtitle": "对话补全 · 8 题 · 气泡对话选回应 + 听音 + 跟读",
+    "xp": 30,
+    "questions": [
+      {
+        "id": "english_path_talk_02_01",
+        "node_id": "english_path_talk_02",
+        "speak_text": "Yes, it is my pencil.",
+        "speak_lang": "en-US",
+        "phonetic": "pencil /ˈpensl/（铅笔）",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "读一读对话，选出最合适的回应",
+          "dialogue": [
+            "A: Is this your pencil?",
+            "B: ______"
+          ],
+          "options": [
+            "Yes, it is my pencil.",
+            "Yes, it is a cat.",
+            "No, I am fine."
+          ],
+          "correct_index": 0
+        },
+        "explanation": "对方问“这是你的铅笔吗？”，回答 Yes, it is my pencil. 才对应 pencil；说 cat 或者 fine 都答非所问。",
+        "mistake_hint": "小提示：问句里问的是 pencil，回答也要说 pencil。",
+        "audio_key": "audio/english_path_talk_02_01.mp3",
+        "prompt_audio_key": "audio/prompt/english_path_talk_02_01.mp3"
+      },
+      {
+        "id": "english_path_talk_02_02",
+        "node_id": "english_path_talk_02",
+        "speak_text": "It is on the desk.",
+        "speak_lang": "en-US",
+        "phonetic": "desk /desk/（书桌）",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "读一读对话，选出最合适的回应",
+          "dialogue": [
+            "A: Where is my book?",
+            "B: ______"
+          ],
+          "options": [
+            "It is on the desk.",
+            "It is a blue cup.",
+            "I am seven."
+          ],
+          "correct_index": 0
+        },
+        "explanation": "对方问 Where is my book?（我的书在哪里？），要回答地点：It is on the desk. 表示“它在书桌上”。",
+        "mistake_hint": "小提示：Where 问地点，要用 on / in / under 回答。",
+        "audio_key": "audio/english_path_talk_02_02.mp3",
+        "prompt_audio_key": "audio/prompt/english_path_talk_02_02.mp3"
+      },
+      {
+        "id": "english_path_talk_02_03",
+        "node_id": "english_path_talk_02",
+        "speak_text": "It is a white eraser.",
+        "speak_lang": "en-US",
+        "phonetic": "eraser /ɪˈreɪsər/（橡皮）",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "读一读对话，选出最合适的回应",
+          "dialogue": [
+            "A: What is this?",
+            "B: ______"
+          ],
+          "options": [
+            "It is a white eraser.",
+            "It is my friend.",
+            "I like red."
+          ],
+          "correct_index": 0
+        },
+        "explanation": "What is this? 是在问“这是什么？”，回答 It is a white eraser. 说出物品名称，才符合问句。",
+        "mistake_hint": "小提示：What is this 问东西是什么。",
+        "audio_key": "audio/english_path_talk_02_03.mp3",
+        "prompt_audio_key": "audio/prompt/english_path_talk_02_03.mp3"
+      },
+      {
+        "id": "english_path_talk_02_04",
+        "node_id": "english_path_talk_02",
+        "speak_text": "Here you are.",
+        "speak_lang": "en-US",
+        "phonetic": "ruler /ˈruːlər/（尺子）",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "读一读对话，选出最合适的回应",
+          "dialogue": [
+            "A: Can I have a ruler, please?",
+            "B: ______"
+          ],
+          "options": [
+            "Here you are.",
+            "Good night.",
+            "I am fine."
+          ],
+          "correct_index": 0
+        },
+        "explanation": "对方问 Can I have a ruler, please?（能给我一把尺子吗？），递东西时要说 Here you are.（给你）最合适。",
+        "mistake_hint": "小提示：把东西递给别人时说 Here you are.",
+        "audio_key": "audio/english_path_talk_02_04.mp3",
+        "prompt_audio_key": "audio/prompt/english_path_talk_02_04.mp3"
+      },
+      {
+        "id": "english_path_talk_02_05",
+        "node_id": "english_path_talk_02",
+        "speak_text": "It is Lily's bag.",
+        "speak_lang": "en-US",
+        "phonetic": "whose /huːz/（谁的）",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "读一读对话，选出最合适的回应",
+          "dialogue": [
+            "A: Whose bag is this?",
+            "B: ______"
+          ],
+          "options": [
+            "It is Lily's bag.",
+            "It is under the tree.",
+            "Yes, I can."
+          ],
+          "correct_index": 0
+        },
+        "explanation": "Whose bag is this? 是在问“这是谁的包？”，回答要说是谁的：It is Lily's bag. 才正确。",
+        "mistake_hint": "小提示：Whose 问是谁的，回答要带名字加 's。",
+        "audio_key": "audio/english_path_talk_02_05.mp3",
+        "prompt_audio_key": "audio/prompt/english_path_talk_02_05.mp3"
+      },
+      {
+        "id": "english_path_talk_02_06",
+        "node_id": "english_path_talk_02",
+        "speak_text": "You are welcome.",
+        "speak_lang": "en-US",
+        "phonetic": "welcome /ˈwelkəm/（欢迎）",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "读一读对话，选出最合适的回应",
+          "dialogue": [
+            "A: Thank you for your help.",
+            "B: ______"
+          ],
+          "options": [
+            "You are welcome.",
+            "It is a classroom.",
+            "I am ten."
+          ],
+          "correct_index": 0
+        },
+        "explanation": "别人说 Thank you for your help.（谢谢你的帮助），我们要回答 You are welcome.（不客气）。",
+        "mistake_hint": "小提示：别人道谢，我们说“不客气”。",
+        "audio_key": "audio/english_path_talk_02_06.mp3",
+        "prompt_audio_key": "audio/prompt/english_path_talk_02_06.mp3"
+      },
+      {
+        "id": "english_path_talk_02_07",
+        "node_id": "english_path_talk_02",
+        "speak_text": "Open your book, please.",
+        "speak_lang": "en-US",
+        "phonetic": "听到的是 Open your book, please.（请打开你的书。）",
+        "audio_only": true,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "payload": {
+          "kind": "listening_choice",
+          "prompt": "听一听，选出最合适的回应",
+          "options": [
+            "Yes, Miss Li.",
+            "It is a book.",
+            "My book is red."
+          ],
+          "correct_index": 0
+        },
+        "explanation": "听到 Open your book, please.（请打开你的书），学生应回答 Yes, Miss Li.，表示听懂了并照做。",
+        "mistake_hint": "小提示：听到老师发出的指令，要回答“是”。",
+        "audio_key": "audio/english_path_talk_02_07.mp3"
+      },
+      {
+        "id": "english_path_talk_02_08",
+        "node_id": "english_path_talk_02",
+        "speak_text": "Where is my book? It is on the desk.",
+        "speak_lang": "en-US",
+        "phonetic": "跟读提示：Where is my book? It is on the desk.（我的书在哪里？它在书桌上。）",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "payload": {
+          "kind": "read_aloud",
+          "prompt": "大声跟读下面的句子，读清楚每个单词。",
+          "target_text": "Where is my book? It is on the desk.",
+          "min_score": 60
+        },
+        "explanation": "跟读 Where is my book? It is on the desk. 意思是“我的书在哪里？它在书桌上”。注意 desk 的 /sk/ 要连读。",
+        "mistake_hint": "小提示：desk 结尾的 /sk/ 连在一起读。",
+        "audio_key": "audio/english_path_talk_02_08.mp3",
+        "prompt_audio_key": "audio/prompt/english_path_talk_02_08.mp3"
+      }
+    ]
+  },
+  {
+    "id": "english_path_talk_03",
+    "subject": "english",
+    "grade": 1,
+    "semester": 1,
+    "title": "对话 3 · At the Shop 买东西",
+    "subtitle": "对话补全 · 8 题 · 气泡对话选回应 + 听音 + 跟读",
+    "xp": 30,
+    "questions": [
+      {
+        "id": "english_path_talk_03_01",
+        "node_id": "english_path_talk_03",
+        "speak_text": "Yes, I want an apple.",
+        "speak_lang": "en-US",
+        "phonetic": "help /help/（帮忙）",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "读一读对话，选出最合适的回应",
+          "dialogue": [
+            "A: Can I help you?",
+            "B: ______"
+          ],
+          "options": [
+            "Yes, I want an apple.",
+            "I am fine, thank you.",
+            "Good night."
+          ],
+          "correct_index": 0
+        },
+        "explanation": "店员问 Can I help you?（需要帮忙吗？），顾客要说出想买的东西：Yes, I want an apple. 最合适。",
+        "mistake_hint": "小提示：在商店里要告诉店员你想买什么。",
+        "audio_key": "audio/english_path_talk_03_01.mp3",
+        "prompt_audio_key": "audio/prompt/english_path_talk_03_01.mp3"
+      },
+      {
+        "id": "english_path_talk_03_02",
+        "node_id": "english_path_talk_03",
+        "speak_text": "It is five yuan.",
+        "speak_lang": "en-US",
+        "phonetic": "how much（多少钱）",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "读一读对话，选出最合适的回应",
+          "dialogue": [
+            "A: How much is this car?",
+            "B: ______"
+          ],
+          "options": [
+            "It is five yuan.",
+            "It is in the box.",
+            "I have a car."
+          ],
+          "correct_index": 0
+        },
+        "explanation": "How much is this car? 是在问价格，回答要用钱数 It is five yuan.，不能回答位置或“我有一辆车”。",
+        "mistake_hint": "小提示：How much 问价钱，要用数字回答。",
+        "audio_key": "audio/english_path_talk_03_02.mp3",
+        "prompt_audio_key": "audio/prompt/english_path_talk_03_02.mp3"
+      },
+      {
+        "id": "english_path_talk_03_03",
+        "node_id": "english_path_talk_03",
+        "speak_text": "Thank you very much.",
+        "speak_lang": "en-US",
+        "phonetic": "ice cream /ˈaɪs kriːm/（冰淇淋）",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "读一读对话，选出最合适的回应",
+          "dialogue": [
+            "A: Here is your ice cream.",
+            "B: ______"
+          ],
+          "options": [
+            "Thank you very much.",
+            "You are welcome.",
+            "My name is Ben."
+          ],
+          "correct_index": 0
+        },
+        "explanation": "店员把冰淇淋递给你说 Here is your ice cream.，要礼貌地说 Thank you very much.（非常感谢）。",
+        "mistake_hint": "小提示：别人给你东西，要先说谢谢。",
+        "audio_key": "audio/english_path_talk_03_03.mp3",
+        "prompt_audio_key": "audio/prompt/english_path_talk_03_03.mp3"
+      },
+      {
+        "id": "english_path_talk_03_04",
+        "node_id": "english_path_talk_03",
+        "speak_text": "A red one, please.",
+        "speak_lang": "en-US",
+        "phonetic": "red /red/（红色）",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "读一读对话，选出最合适的回应",
+          "dialogue": [
+            "A: Do you want a red one or a blue one?",
+            "B: ______"
+          ],
+          "options": [
+            "A red one, please.",
+            "Yes, I do.",
+            "It is a shop."
+          ],
+          "correct_index": 0
+        },
+        "explanation": "对方问 Do you want a red one or a blue one?，要选一个回答：A red one, please. 表示“请给我红色的”。",
+        "mistake_hint": "小提示：问红色还是蓝色，要选一种回答。",
+        "audio_key": "audio/english_path_talk_03_04.mp3",
+        "prompt_audio_key": "audio/prompt/english_path_talk_03_04.mp3"
+      },
+      {
+        "id": "english_path_talk_03_05",
+        "node_id": "english_path_talk_03",
+        "speak_text": "That is OK. I will take juice.",
+        "speak_lang": "en-US",
+        "phonetic": "milk /mɪlk/（牛奶）",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "读一读对话，选出最合适的回应",
+          "dialogue": [
+            "A: Sorry, we have no milk today.",
+            "B: ______"
+          ],
+          "options": [
+            "That is OK. I will take juice.",
+            "Thank you for the milk.",
+            "I like cats."
+          ],
+          "correct_index": 0
+        },
+        "explanation": "店员说没有牛奶了，礼貌的回应是 That is OK. I will take juice.（没关系，我要果汁吧）。",
+        "mistake_hint": "小提示：没有牛奶，就选另一种饮料。",
+        "audio_key": "audio/english_path_talk_03_05.mp3",
+        "prompt_audio_key": "audio/prompt/english_path_talk_03_05.mp3"
+      },
+      {
+        "id": "english_path_talk_03_06",
+        "node_id": "english_path_talk_03",
+        "speak_text": "Thank you! You too.",
+        "speak_lang": "en-US",
+        "phonetic": "nice /naɪs/（好的）",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "读一读对话，选出最合适的回应",
+          "dialogue": [
+            "A: Have a nice day!",
+            "B: ______"
+          ],
+          "options": [
+            "Thank you! You too.",
+            "I am sorry.",
+            "No, it is not."
+          ],
+          "correct_index": 0
+        },
+        "explanation": "别人说 Have a nice day!（祝你今天愉快），要回答 Thank you! You too.（谢谢，你也一样）。",
+        "mistake_hint": "小提示：别人祝福你，要说谢谢并回祝福。",
+        "audio_key": "audio/english_path_talk_03_06.mp3",
+        "prompt_audio_key": "audio/prompt/english_path_talk_03_06.mp3"
+      },
+      {
+        "id": "english_path_talk_03_07",
+        "node_id": "english_path_talk_03",
+        "speak_text": "How much is it?",
+        "speak_lang": "en-US",
+        "phonetic": "听到的是 How much is it?（这个多少钱？）",
+        "audio_only": true,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "payload": {
+          "kind": "listening_choice",
+          "prompt": "听一听，选出最合适的回应",
+          "options": [
+            "It is ten yuan.",
+            "It is a banana.",
+            "Here you are."
+          ],
+          "correct_index": 0
+        },
+        "explanation": "听到 How much is it?（这个多少钱？），要回答价格 It is ten yuan.；其他选项说物品或“给你”。",
+        "mistake_hint": "小提示：How much 问价钱。",
+        "audio_key": "audio/english_path_talk_03_07.mp3"
+      },
+      {
+        "id": "english_path_talk_03_08",
+        "node_id": "english_path_talk_03",
+        "speak_text": "Can I have an apple, please?",
+        "speak_lang": "en-US",
+        "phonetic": "跟读提示：Can I have an apple, please?（请给我一个苹果好吗？）",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "payload": {
+          "kind": "read_aloud",
+          "prompt": "大声跟读下面的句子，读清楚每个单词。",
+          "target_text": "Can I have an apple, please?",
+          "min_score": 60
+        },
+        "explanation": "跟读 Can I have an apple, please? 意思是“请给我一个苹果好吗？”。注意 apple 的 /æ/ 音要读清楚。",
+        "mistake_hint": "小提示：apple 开头的 a 发 /æ/ 的音。",
+        "audio_key": "audio/english_path_talk_03_08.mp3",
+        "prompt_audio_key": "audio/prompt/english_path_talk_03_08.mp3"
+      }
+    ]
+  },
+  {
+    "id": "english_path_talk_04",
+    "subject": "english",
+    "grade": 1,
+    "semester": 1,
+    "title": "对话 4 · At Home 在家里",
+    "subtitle": "对话补全 · 8 题 · 气泡对话选回应 + 听音 + 跟读",
+    "xp": 30,
+    "questions": [
+      {
+        "id": "english_path_talk_04_01",
+        "node_id": "english_path_talk_04",
+        "speak_text": "I am reading a book.",
+        "speak_lang": "en-US",
+        "phonetic": "reading /ˈriːdɪŋ/（正在读）",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "读一读对话，选出最合适的回应",
+          "dialogue": [
+            "A: What are you doing?",
+            "B: ______"
+          ],
+          "options": [
+            "I am reading a book.",
+            "I am tall.",
+            "It is a bed."
+          ],
+          "correct_index": 0
+        },
+        "explanation": "What are you doing? 是在问“你在做什么？”，回答要用现在进行时：I am reading a book. 才符合问句。",
+        "mistake_hint": "小提示：问“正在做什么”，要用 am + doing 回答。",
+        "audio_key": "audio/english_path_talk_04_01.mp3",
+        "prompt_audio_key": "audio/prompt/english_path_talk_04_01.mp3"
+      },
+      {
+        "id": "english_path_talk_04_02",
+        "node_id": "english_path_talk_04",
+        "speak_text": "She is in the kitchen.",
+        "speak_lang": "en-US",
+        "phonetic": "kitchen /ˈkɪtʃɪn/（厨房）",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "读一读对话，选出最合适的回应",
+          "dialogue": [
+            "A: Where is Mum?",
+            "B: ______"
+          ],
+          "options": [
+            "She is in the kitchen.",
+            "She is my mother.",
+            "He is in the car."
+          ],
+          "correct_index": 0
+        },
+        "explanation": "Where is Mum? 是在问妈妈在哪里，要回答地点：She is in the kitchen.（她在厨房）。",
+        "mistake_hint": "小提示：Where 问地点，要用 in / on / under 回答。",
+        "audio_key": "audio/english_path_talk_04_02.mp3",
+        "prompt_audio_key": "audio/prompt/english_path_talk_04_02.mp3"
+      },
+      {
+        "id": "english_path_talk_04_03",
+        "node_id": "english_path_talk_04",
+        "speak_text": "Sure, I can help you.",
+        "speak_lang": "en-US",
+        "phonetic": "help /help/（帮忙）",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "读一读对话，选出最合适的回应",
+          "dialogue": [
+            "A: Can you help me, please?",
+            "B: ______"
+          ],
+          "options": [
+            "Sure, I can help you.",
+            "I am seven years old.",
+            "It is my book."
+          ],
+          "correct_index": 0
+        },
+        "explanation": "对方请求 Can you help me, please?，要回答 Sure, I can help you.（当然，我能帮你）表示愿意帮忙。",
+        "mistake_hint": "小提示：别人请你帮忙，要回应“我可以”。",
+        "audio_key": "audio/english_path_talk_04_03.mp3",
+        "prompt_audio_key": "audio/prompt/english_path_talk_04_03.mp3"
+      },
+      {
+        "id": "english_path_talk_04_04",
+        "node_id": "english_path_talk_04",
+        "speak_text": "Good idea!",
+        "speak_lang": "en-US",
+        "phonetic": "idea /aɪˈdɪə/（主意）",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "读一读对话，选出最合适的回应",
+          "dialogue": [
+            "A: Let's play with the ball.",
+            "B: ______"
+          ],
+          "options": [
+            "Good idea!",
+            "No, it is not.",
+            "I am sorry to hear that."
+          ],
+          "correct_index": 0
+        },
+        "explanation": "对方说 Let's play with the ball.（我们去玩球吧），赞同要说 Good idea!（好主意）。",
+        "mistake_hint": "小提示：赞同别人的提议，可以说 Good idea!",
+        "audio_key": "audio/english_path_talk_04_04.mp3",
+        "prompt_audio_key": "audio/prompt/english_path_talk_04_04.mp3"
+      },
+      {
+        "id": "english_path_talk_04_05",
+        "node_id": "english_path_talk_04",
+        "speak_text": "OK, good night, Mum.",
+        "speak_lang": "en-US",
+        "phonetic": "bed /bed/（床）",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "读一读对话，选出最合适的回应",
+          "dialogue": [
+            "A: Time to go to bed.",
+            "B: ______"
+          ],
+          "options": [
+            "OK, good night, Mum.",
+            "Good morning, Mum.",
+            "I want a cake."
+          ],
+          "correct_index": 0
+        },
+        "explanation": "Time to go to bed. 是让你去睡觉，回答 OK, good night, Mum. 道晚安最合适。",
+        "mistake_hint": "小提示：去睡觉要说 good night。",
+        "audio_key": "audio/english_path_talk_04_05.mp3",
+        "prompt_audio_key": "audio/prompt/english_path_talk_04_05.mp3"
+      },
+      {
+        "id": "english_path_talk_04_06",
+        "node_id": "english_path_talk_04",
+        "speak_text": "Yes, it is my room.",
+        "speak_lang": "en-US",
+        "phonetic": "room /ruːm/（房间）",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "读一读对话，选出最合适的回应",
+          "dialogue": [
+            "A: Is this your room?",
+            "B: ______"
+          ],
+          "options": [
+            "Yes, it is my room.",
+            "Yes, it is a cat.",
+            "No, I am not."
+          ],
+          "correct_index": 0
+        },
+        "explanation": "Is this your room? 是在问“这是你的房间吗？”，回答 Yes, it is my room. 才能对应 room。",
+        "mistake_hint": "小提示：问句问的是 room，回答也要说 room。",
+        "audio_key": "audio/english_path_talk_04_06.mp3",
+        "prompt_audio_key": "audio/prompt/english_path_talk_04_06.mp3"
+      },
+      {
+        "id": "english_path_talk_04_07",
+        "node_id": "english_path_talk_04",
+        "speak_text": "Where is my ball?",
+        "speak_lang": "en-US",
+        "phonetic": "听到的是 Where is my ball?（我的球在哪里？）",
+        "audio_only": true,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "payload": {
+          "kind": "listening_choice",
+          "prompt": "听一听，选出最合适的回应",
+          "options": [
+            "It is under the bed.",
+            "It is a ball.",
+            "I am nine."
+          ],
+          "correct_index": 0
+        },
+        "explanation": "听到 Where is my ball?（我的球在哪里？），要回答地点 It is under the bed.（它在床下）。",
+        "mistake_hint": "小提示：Where 问地点，要说出位置。",
+        "audio_key": "audio/english_path_talk_04_07.mp3"
+      },
+      {
+        "id": "english_path_talk_04_08",
+        "node_id": "english_path_talk_04",
+        "speak_text": "I am reading a book.",
+        "speak_lang": "en-US",
+        "phonetic": "跟读提示：I am reading a book.（我正在看一本书。）",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "payload": {
+          "kind": "read_aloud",
+          "prompt": "大声跟读下面的句子，读清楚每个单词。",
+          "target_text": "I am reading a book.",
+          "min_score": 60
+        },
+        "explanation": "跟读 I am reading a book. 意思是“我正在看一本书”。读的时候注意 reading 的 /iː/ 要拖长一点。",
+        "mistake_hint": "小提示：reading 的第一个元音发长音 /iː/。",
+        "audio_key": "audio/english_path_talk_04_08.mp3",
+        "prompt_audio_key": "audio/prompt/english_path_talk_04_08.mp3"
+      }
+    ]
+  }
+]

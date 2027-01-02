@@ -117,9 +117,14 @@ fn load_bank_index() -> usize {
 const ENGLISH_PATH_JSON: &str = include_str!("../../../assets/curriculum/english_path.json");
 /// 拼读进阶（P3 二合辅音/元音/魔法 e）。
 const ENGLISH_PATH_P3_JSON: &str = include_str!("../../../assets/curriculum/english_path_p3.json");
-/// 分级绘本 Level A（story_read 读者 + 读后理解题）。
+/// 分级绘本 Level A / Level B / Level C（story_read 读者 + 读后理解题）。
 const ENGLISH_PATH_STORY_JSON: &str =
     include_str!("../../../assets/curriculum/english_path_story.json");
+/// 对话补全（气泡对话选回应）与读短文回答问题。
+const ENGLISH_PATH_TALK_JSON: &str =
+    include_str!("../../../assets/curriculum/english_path_talk.json");
+const ENGLISH_PATH_READ_JSON: &str =
+    include_str!("../../../assets/curriculum/english_path_read.json");
 /// 数学王国新课标学习路径新增关卡（与 12 册重写后的数学关按 path_order 合并）。
 const MATH_PATH_JSON: &str = include_str!("../../../assets/curriculum/math_path.json");
 /// 拼音岛 S5 注音阅读新增关卡（全注音短文 + 部分注音 + 整句跟读），排在拼音岛末尾。
@@ -138,6 +143,12 @@ fn load_all_lessons() -> Vec<Lesson> {
     );
     lessons.extend(
         load_lessons_from_json(ENGLISH_PATH_STORY_JSON).expect("英语分级绘本题库 JSON 必须合法"),
+    );
+    lessons.extend(
+        load_lessons_from_json(ENGLISH_PATH_TALK_JSON).expect("英语对话补全题库 JSON 必须合法"),
+    );
+    lessons.extend(
+        load_lessons_from_json(ENGLISH_PATH_READ_JSON).expect("英语阅读题库 JSON 必须合法"),
     );
     lessons.extend(load_lessons_from_json(MATH_PATH_JSON).expect("数学学习路径题库 JSON 必须合法"));
     lessons.extend(
@@ -1608,10 +1619,33 @@ fn App() -> Element {
 
                                     // 动态题型渲染
                                     match q.payload.clone() {
-                                        QuestionPayload::MultipleChoice { options, correct_index, hint_visual, option_icons, sight_word, flash_ms, .. } => rsx! {
+                                        QuestionPayload::MultipleChoice { options, correct_index, hint_visual, option_icons, sight_word, flash_ms, dialogue, passage, .. } => rsx! {
                                             div { class: "space-y-4",
                                                 if let Some(visual) = hint_visual.as_ref() {
                                                     {render_math_visual(visual)}
+                                                }
+                                                if let Some(lines) = dialogue.clone() {
+                                                    div { class: "space-y-2",
+                                                        for (i, line) in lines.into_iter().enumerate() {
+                                                            {
+                                                                let is_first = i % 2 == 0;
+                                                                let row_cls = if is_first { "flex justify-start" } else { "flex justify-end" };
+                                                                let bubble_cls = if is_first {
+                                                                    "max-w-[85%] px-4 py-2.5 rounded-2xl rounded-tl-sm border-2 border-sky-200 bg-sky-50 text-slate-800 font-extrabold text-base sm:text-lg"
+                                                                } else {
+                                                                    "max-w-[85%] px-4 py-2.5 rounded-2xl rounded-tr-sm border-2 border-[#58cc02] bg-[#d7ffb8] text-slate-800 font-extrabold text-base sm:text-lg"
+                                                                };
+                                                                rsx! {
+                                                                    div { key: "dialogue-{i}", class: "{row_cls}",
+                                                                        div { class: "{bubble_cls}", "{line}" }
+                                                                    }
+                                                                }
+                                                            }
+                                                        }
+                                                    }
+                                                }
+                                                if let Some(text) = passage.clone() {
+                                                    div { class: "rounded-2xl border-2 border-sky-200 bg-sky-50/70 p-4 text-base sm:text-lg font-bold text-slate-700 leading-relaxed whitespace-pre-line", "{text}" }
                                                 }
                                                 if let Some(word) = sight_word {
                                                     SightFlashQuestion {

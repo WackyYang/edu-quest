@@ -78,7 +78,8 @@ pub const ENGLISH_PATH_PREFIX: &str = "english_path_";
 pub const MATH_PATH_PREFIX: &str = "math_path_";
 
 /// 英语学习路径的关卡顺序：P1 字母启蒙 → P2 CVC → P3 拼读进阶 → P4 高频词
-/// → Level A 绘本（story 01–04）→ Level B 绘本（story 05 起）。同阶段按关卡编号排序。
+/// → Level A 绘本（story 01–04）→ Level B（story 05–08）→ Level C（story 09–12）
+/// → 对话补全（talk）→ 读短文回答问题（read）。同阶段按关卡编号排序。
 fn english_path_rank(id: &str) -> (u8, u32) {
     let number = id
         .rsplit('_')
@@ -96,11 +97,17 @@ fn english_path_rank(id: &str) -> (u8, u32) {
     } else if id.starts_with("english_path_story_") {
         if number <= 4 {
             4
-        } else {
+        } else if number <= 8 {
             5
+        } else {
+            6
         }
+    } else if id.starts_with("english_path_talk_") {
+        7
+    } else if id.starts_with("english_path_read_") {
+        8
     } else {
-        6
+        9
     };
     (stage, number)
 }
@@ -131,7 +138,7 @@ fn base_lessons(all: &[Lesson], subject: Subject) -> Vec<Lesson> {
 }
 
 /// 动态生成一张世界地图的全部关卡：
-/// - 英语城堡：新学习路径（P1 字母启蒙 → P2 → P3 → P4 → 绘本）在前，12 册英语关 24 关在后；
+/// - 英语城堡：新学习路径（P1 字母启蒙 → P2 → P3 → P4 → 绘本 Level A/B/C → 对话补全 → 读短文）在前，12 册英语关 24 关在后；
 /// - 汉字森林：学段一 240 关（16 个认字单元 + 8 个写字单元）在前，12 册语文关 24 关居中，
 ///   学段二 170 关（9 个认字单元 + 8 个写字单元）、学段三 140 关（5 个认字单元 + 9 个写字单元）依次接在后面；
 /// - 数学王国：12 册数学关 24 关（重写为课标内容）与 math_path.json 新增 16 关按 path_order 组成 40 关新路径；
@@ -644,8 +651,65 @@ mod tests {
             english_path_rank("english_path_story_04") < english_path_rank("english_path_story_05")
         );
         assert!(
-            english_path_rank("english_path_story_08") < english_path_rank("english_path_p5_01")
+            english_path_rank("english_path_story_08") < english_path_rank("english_path_story_09")
         );
+        assert!(
+            english_path_rank("english_path_story_12") < english_path_rank("english_path_talk_01")
+        );
+        assert!(
+            english_path_rank("english_path_talk_04") < english_path_rank("english_path_read_01")
+        );
+        assert!(
+            english_path_rank("english_path_read_04") < english_path_rank("english_path_p5_01")
+        );
+    }
+
+    #[test]
+    fn english_world_places_level_c_talk_and_reading_before_old_banks() {
+        const BANKS: [&str; 5] = [
+            include_str!("../../../assets/curriculum/english_path.json"),
+            include_str!("../../../assets/curriculum/english_path_p3.json"),
+            include_str!("../../../assets/curriculum/english_path_story.json"),
+            include_str!("../../../assets/curriculum/english_path_talk.json"),
+            include_str!("../../../assets/curriculum/english_path_read.json"),
+        ];
+        let mut all: Vec<Lesson> = BANKS
+            .iter()
+            .flat_map(|raw| load_lessons_from_json(raw).unwrap())
+            .collect();
+        assert_eq!(all.len(), 56);
+        let old = sample_lessons();
+        let english_old: Vec<Lesson> = old
+            .iter()
+            .filter(|lesson| lesson.subject == Subject::English)
+            .cloned()
+            .collect();
+        while all
+            .iter()
+            .filter(|l| l.subject == Subject::English && !l.id.starts_with(ENGLISH_PATH_PREFIX))
+            .count()
+            < 24
+        {
+            for lesson in &english_old {
+                let idx = all.len();
+                let mut cloned = lesson.clone();
+                cloned.id = format!("old_{idx}_{}", lesson.id);
+                cloned.grade = 1 + (idx % 6) as u8;
+                cloned.semester = 1 + (idx % 2) as u8;
+                all.push(cloned);
+            }
+        }
+        let world = world_lessons(&all, Subject::English);
+        assert_eq!(world.len(), 80);
+        assert_eq!(world[36].id, "english_path_story_01");
+        assert_eq!(world[44].id, "english_path_story_09");
+        assert_eq!(world[47].id, "english_path_story_12");
+        assert_eq!(world[48].id, "english_path_talk_01");
+        assert_eq!(world[51].id, "english_path_talk_04");
+        assert_eq!(world[52].id, "english_path_read_01");
+        assert_eq!(world[55].id, "english_path_read_04");
+        assert!(!world[56].id.starts_with(ENGLISH_PATH_PREFIX));
+        assert_eq!(segment_count(world.len()), 10);
     }
 
     #[test]

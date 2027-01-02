@@ -922,5 +922,819 @@
         "prompt_audio_key": "audio/prompt/english_path_story_08_03.mp3"
       }
     ]
+  },
+  {
+    "id": "english_path_story_09",
+    "subject": "english",
+    "grade": 1,
+    "semester": 1,
+    "title": "绘本 9 · The Lost Puppy",
+    "subtitle": "Level C · 16 句 · 3 段 · 152 词 · 读后 4 题",
+    "xp": 40,
+    "questions": [
+      {
+        "id": "english_path_story_09_01",
+        "node_id": "english_path_story_09",
+        "speak_text": "Lily and her dad went to the park on a sunny morning. They took a red ball and a big picnic bag. “Let's play by the big tree,” said Dad. Lily ran to the tree and heard a soft sound. “Woof! Woof!” A little puppy was under a bench. The puppy was wet and scared. “Oh, little puppy, where is your home?” asked Lily. The puppy had a blue collar with a small tag. Dad read the tag and said, “This is Max! He lives on Oak Street.” Lily gave Max some water and a piece of bread. Max wagged his tail and ate the bread quickly. Then they walked to Oak Street together. A worried girl was standing by a gate. “Max! You are safe!” she cried. The girl thanked Lily and Dad again and again. Lily smiled and said, “Max is a good puppy. I am glad he is home.”",
+        "speak_lang": "en-US",
+        "phonetic": "The Lost Puppy（Level C 分级绘本）",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "payload": {
+          "kind": "story_read",
+          "prompt": "读一读这个故事，点句子听老师读，读完回答下面的问题",
+          "title": "绘本 9 · The Lost Puppy",
+          "pages": [
+            {
+              "text": "Lily and her dad went to the park on a sunny morning.",
+              "emoji": "☀️",
+              "audio_key": "audio/english_path_story_09_01_p1.mp3"
+            },
+            {
+              "text": "They took a red ball and a big picnic bag.",
+              "emoji": "🧺",
+              "audio_key": "audio/english_path_story_09_01_p2.mp3"
+            },
+            {
+              "text": "“Let's play by the big tree,” said Dad.",
+              "emoji": "🌳",
+              "audio_key": "audio/english_path_story_09_01_p3.mp3"
+            },
+            {
+              "text": "Lily ran to the tree and heard a soft sound.",
+              "emoji": "👂",
+              "audio_key": "audio/english_path_story_09_01_p4.mp3"
+            },
+            {
+              "text": "“Woof! Woof!” A little puppy was under a bench.",
+              "emoji": "🐶",
+              "audio_key": "audio/english_path_story_09_01_p5.mp3"
+            },
+            {
+              "text": "The puppy was wet and scared.",
+              "emoji": "😟",
+              "audio_key": "audio/english_path_story_09_01_p6.mp3"
+            },
+            {
+              "text": "“Oh, little puppy, where is your home?” asked Lily.",
+              "emoji": "🏠",
+              "paragraph_break": true,
+              "audio_key": "audio/english_path_story_09_01_p7.mp3"
+            },
+            {
+              "text": "The puppy had a blue collar with a small tag.",
+              "emoji": "🔵",
+              "audio_key": "audio/english_path_story_09_01_p8.mp3"
+            },
+            {
+              "text": "Dad read the tag and said, “This is Max! He lives on Oak Street.”",
+              "emoji": "📛",
+              "audio_key": "audio/english_path_story_09_01_p9.mp3"
+            },
+            {
+              "text": "Lily gave Max some water and a piece of bread.",
+              "emoji": "💧",
+              "audio_key": "audio/english_path_story_09_01_p10.mp3"
+            },
+            {
+              "text": "Max wagged his tail and ate the bread quickly.",
+              "emoji": "🍞",
+              "audio_key": "audio/english_path_story_09_01_p11.mp3"
+            },
+            {
+              "text": "Then they walked to Oak Street together.",
+              "emoji": "🚶",
+              "audio_key": "audio/english_path_story_09_01_p12.mp3"
+            },
+            {
+              "text": "A worried girl was standing by a gate.",
+              "emoji": "😰",
+              "paragraph_break": true,
+              "audio_key": "audio/english_path_story_09_01_p13.mp3"
+            },
+            {
+              "text": "“Max! You are safe!” she cried.",
+              "emoji": "🎉",
+              "audio_key": "audio/english_path_story_09_01_p14.mp3"
+            },
+            {
+              "text": "The girl thanked Lily and Dad again and again.",
+              "emoji": "🙏",
+              "audio_key": "audio/english_path_story_09_01_p15.mp3"
+            },
+            {
+              "text": "Lily smiled and said, “Max is a good puppy. I am glad he is home.”",
+              "emoji": "😊",
+              "audio_key": "audio/english_path_story_09_01_p16.mp3"
+            }
+          ],
+          "question": {
+            "prompt": "What color was Max's collar?",
+            "options": [
+              "blue",
+              "red",
+              "green"
+            ],
+            "correct_index": 0
+          },
+          "audio_key": "audio/english_path_story_09_01_all.mp3"
+        },
+        "explanation": "故事里写着 “The puppy had a blue collar with a small tag.”，Max 的项圈是蓝色的。回到那一句点开再听一遍，就能找到 blue。",
+        "mistake_hint": "小提示：找一找写 collar 的那一句，看看前面的颜色词。",
+        "audio_key": "audio/english_path_story_09_01.mp3",
+        "prompt_audio_key": "audio/prompt/english_path_story_09_01.mp3"
+      },
+      {
+        "id": "english_path_story_09_02",
+        "node_id": "english_path_story_09",
+        "speak_text": "What did Lily and Dad do first in the story?",
+        "speak_lang": "en-US",
+        "phonetic": "order /ˈɔːrdər/（顺序题）",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "What did Lily and Dad do first in the story?",
+          "options": [
+            "They went to the park.",
+            "They gave Max some water.",
+            "They walked to Oak Street."
+          ],
+          "correct_index": 0
+        },
+        "explanation": "故事第一句就是 “Lily and her dad went to the park on a sunny morning.”，所以最先发生的是去公园；给水、去 Oak Street 都是后来的事。",
+        "mistake_hint": "小提示：顺序题先看故事开头第一句，再往下核对。",
+        "audio_key": "audio/english_path_story_09_02.mp3",
+        "prompt_audio_key": "audio/prompt/english_path_story_09_02.mp3"
+      },
+      {
+        "id": "english_path_story_09_03",
+        "node_id": "english_path_story_09",
+        "speak_text": "Why did the girl say Max you are safe?",
+        "speak_lang": "en-US",
+        "phonetic": "inference（推断题）",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "Why did the girl say “Max! You are safe!”?",
+          "options": [
+            "She was worried about Max.",
+            "She was hungry.",
+            "She lost her ball."
+          ],
+          "correct_index": 0
+        },
+        "explanation": "女孩站在门口显得很担心（worried），看到 Max 回来就喊“你安全了”，说明她一直在担心走丢的小狗，所以选第一项。",
+        "mistake_hint": "小提示：想一想女孩见到 Max 之前为什么站在门口。",
+        "audio_key": "audio/english_path_story_09_03.mp3",
+        "prompt_audio_key": "audio/prompt/english_path_story_09_03.mp3"
+      },
+      {
+        "id": "english_path_story_09_04",
+        "node_id": "english_path_story_09",
+        "speak_text": "What does worried mean in the story?",
+        "speak_lang": "en-US",
+        "phonetic": "worried /ˈwɜːrid/（担心的）",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "What does “worried” mean in the story?",
+          "options": [
+            "Not happy because of a problem",
+            "Very happy and excited",
+            "Very hungry and tired"
+          ],
+          "correct_index": 0
+        },
+        "explanation": "女孩找不到 Max，心里很着急，所以 worried 是“担心、不安”的意思，和后文的 safe（安全）正好相对。",
+        "mistake_hint": "小提示：从女孩的动作和表情来猜这个词的意思。",
+        "audio_key": "audio/english_path_story_09_04.mp3",
+        "prompt_audio_key": "audio/prompt/english_path_story_09_04.mp3"
+      }
+    ]
+  },
+  {
+    "id": "english_path_story_10",
+    "subject": "english",
+    "grade": 1,
+    "semester": 1,
+    "title": "绘本 10 · The Rainy Day Surprise",
+    "subtitle": "Level C · 18 句 · 3 段 · 155 词 · 读后 4 题",
+    "xp": 40,
+    "questions": [
+      {
+        "id": "english_path_story_10_01",
+        "node_id": "english_path_story_10",
+        "speak_text": "It was a grey and rainy day. Sam looked out of the window and felt sad. “We cannot go to the beach today,” he said. His mum smiled and gave him a big box. “Open it and see,” she said. Inside the box were paper, glue, and many old socks. Sam and Mum made a sock rabbit first. They made a long sock snake and a funny bear too. Then Sam had a great idea. He made a big paper boat and painted it blue. Mum filled the sink with water. The blue boat sailed across the sink and hit a spoon. “It is a beach in our kitchen!” laughed Sam. Later the rain stopped and the sun came out. Sam put on his boots and ran to the garden. A big puddle waited by the fence. He put his blue boat in the puddle and smiled. “Rainy days can be fun too!” he said.",
+        "speak_lang": "en-US",
+        "phonetic": "The Rainy Day Surprise（Level C 分级绘本）",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "payload": {
+          "kind": "story_read",
+          "prompt": "读一读这个故事，点句子听老师读，读完回答下面的问题",
+          "title": "绘本 10 · The Rainy Day Surprise",
+          "pages": [
+            {
+              "text": "It was a grey and rainy day.",
+              "emoji": "🌧️",
+              "audio_key": "audio/english_path_story_10_01_p1.mp3"
+            },
+            {
+              "text": "Sam looked out of the window and felt sad.",
+              "emoji": "😔",
+              "audio_key": "audio/english_path_story_10_01_p2.mp3"
+            },
+            {
+              "text": "“We cannot go to the beach today,” he said.",
+              "emoji": "🏖️",
+              "audio_key": "audio/english_path_story_10_01_p3.mp3"
+            },
+            {
+              "text": "His mum smiled and gave him a big box.",
+              "emoji": "📦",
+              "audio_key": "audio/english_path_story_10_01_p4.mp3"
+            },
+            {
+              "text": "“Open it and see,” she said.",
+              "emoji": "🎁",
+              "audio_key": "audio/english_path_story_10_01_p5.mp3"
+            },
+            {
+              "text": "Inside the box were paper, glue, and many old socks.",
+              "emoji": "🧦",
+              "audio_key": "audio/english_path_story_10_01_p6.mp3"
+            },
+            {
+              "text": "Sam and Mum made a sock rabbit first.",
+              "emoji": "🐰",
+              "paragraph_break": true,
+              "audio_key": "audio/english_path_story_10_01_p7.mp3"
+            },
+            {
+              "text": "They made a long sock snake and a funny bear too.",
+              "emoji": "🐍",
+              "audio_key": "audio/english_path_story_10_01_p8.mp3"
+            },
+            {
+              "text": "Then Sam had a great idea.",
+              "emoji": "💡",
+              "audio_key": "audio/english_path_story_10_01_p9.mp3"
+            },
+            {
+              "text": "He made a big paper boat and painted it blue.",
+              "emoji": "⛵",
+              "audio_key": "audio/english_path_story_10_01_p10.mp3"
+            },
+            {
+              "text": "Mum filled the sink with water.",
+              "emoji": "🚰",
+              "audio_key": "audio/english_path_story_10_01_p11.mp3"
+            },
+            {
+              "text": "The blue boat sailed across the sink and hit a spoon.",
+              "emoji": "🥄",
+              "audio_key": "audio/english_path_story_10_01_p12.mp3"
+            },
+            {
+              "text": "“It is a beach in our kitchen!” laughed Sam.",
+              "emoji": "😄",
+              "audio_key": "audio/english_path_story_10_01_p13.mp3"
+            },
+            {
+              "text": "Later the rain stopped and the sun came out.",
+              "emoji": "☀️",
+              "paragraph_break": true,
+              "audio_key": "audio/english_path_story_10_01_p14.mp3"
+            },
+            {
+              "text": "Sam put on his boots and ran to the garden.",
+              "emoji": "🥾",
+              "audio_key": "audio/english_path_story_10_01_p15.mp3"
+            },
+            {
+              "text": "A big puddle waited by the fence.",
+              "emoji": "💦",
+              "audio_key": "audio/english_path_story_10_01_p16.mp3"
+            },
+            {
+              "text": "He put his blue boat in the puddle and smiled.",
+              "emoji": "😊",
+              "audio_key": "audio/english_path_story_10_01_p17.mp3"
+            },
+            {
+              "text": "“Rainy days can be fun too!” he said.",
+              "emoji": "🌈",
+              "audio_key": "audio/english_path_story_10_01_p18.mp3"
+            }
+          ],
+          "question": {
+            "prompt": "What did Mum give Sam?",
+            "options": [
+              "A big box",
+              "A new ball",
+              "A red coat"
+            ],
+            "correct_index": 0
+          },
+          "audio_key": "audio/english_path_story_10_01_all.mp3"
+        },
+        "explanation": "故事里写着 “His mum smiled and gave him a big box.”，妈妈给 Sam 的是一个纸箱，里面装着纸、胶水和旧袜子。",
+        "mistake_hint": "小提示：找一找妈妈给 Sam 东西的那一句。",
+        "audio_key": "audio/english_path_story_10_01.mp3",
+        "prompt_audio_key": "audio/prompt/english_path_story_10_01.mp3"
+      },
+      {
+        "id": "english_path_story_10_02",
+        "node_id": "english_path_story_10",
+        "speak_text": "What did Sam make first?",
+        "speak_lang": "en-US",
+        "phonetic": "order /ˈɔːrdər/（顺序题）",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "What did Sam make first?",
+          "options": [
+            "A sock rabbit",
+            "A paper boat",
+            "A sock snake"
+          ],
+          "correct_index": 0
+        },
+        "explanation": "故事里写着 “Sam and Mum made a sock rabbit first.”，他们先做了袜子兔子，之后才做袜子蛇和纸船。",
+        "mistake_hint": "小提示：找一找带有 first 的那一句。",
+        "audio_key": "audio/english_path_story_10_02.mp3",
+        "prompt_audio_key": "audio/prompt/english_path_story_10_02.mp3"
+      },
+      {
+        "id": "english_path_story_10_03",
+        "node_id": "english_path_story_10",
+        "speak_text": "Why did Sam laugh in the kitchen?",
+        "speak_lang": "en-US",
+        "phonetic": "inference（推断题）",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "Why did Sam laugh in the kitchen?",
+          "options": [
+            "He had fun with his boat in the sink.",
+            "He saw a real beach.",
+            "He ate a big cake."
+          ],
+          "correct_index": 0
+        },
+        "explanation": "Sam 把纸船放进水槽，看它撞到勺子还笑着说“这是厨房里的海滩”，说明他在厨房里玩得很开心，并不是真的看到了海滩。",
+        "mistake_hint": "小提示：注意 beach 前面有没有 real 这个词。",
+        "audio_key": "audio/english_path_story_10_03.mp3",
+        "prompt_audio_key": "audio/prompt/english_path_story_10_03.mp3"
+      },
+      {
+        "id": "english_path_story_10_04",
+        "node_id": "english_path_story_10",
+        "speak_text": "What is a puddle?",
+        "speak_lang": "en-US",
+        "phonetic": "puddle /ˈpʌdl/（小水坑）",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "What is a “puddle”?",
+          "options": [
+            "A small pool of water on the ground",
+            "A big box for toys",
+            "A kind of paper boat"
+          ],
+          "correct_index": 0
+        },
+        "explanation": "雨后院子里积水的小水坑叫 puddle，故事里 Sam 把蓝色小船放进水坑里玩，所以它是地上的小水洼。",
+        "mistake_hint": "小提示：想一想下雨以后院子里会出现什么。",
+        "audio_key": "audio/english_path_story_10_04.mp3",
+        "prompt_audio_key": "audio/prompt/english_path_story_10_04.mp3"
+      }
+    ]
+  },
+  {
+    "id": "english_path_story_11",
+    "subject": "english",
+    "grade": 1,
+    "semester": 1,
+    "title": "绘本 11 · The Little Seed",
+    "subtitle": "Level C · 18 句 · 3 段 · 150 词 · 读后 4 题",
+    "xp": 40,
+    "questions": [
+      {
+        "id": "english_path_story_11_01",
+        "node_id": "english_path_story_11",
+        "speak_text": "Mia found a small seed in her garden. “What will this seed grow into?” she asked. Her grandpa said, “Put it in the soil and give it water.” Mia made a little hole and put the seed inside. She watered it every day and waited. One week later, a tiny green shoot came out of the soil. Mia jumped and called Grandpa. “Look! My seed is awake!” she said. Every morning she checked the shoot. It grew a little taller each day. Soon it had two big green leaves and a strong stem. Then one morning a yellow flower opened. A busy bee came to visit the flower. “Thank you, little bee,” said Mia. A few weeks later, the flower made many new seeds. Mia put some seeds in a paper bag. She gave them to her friends at school. “Plant them and see!” she said with a big smile.",
+        "speak_lang": "en-US",
+        "phonetic": "The Little Seed（Level C 分级绘本）",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "payload": {
+          "kind": "story_read",
+          "prompt": "读一读这个故事，点句子听老师读，读完回答下面的问题",
+          "title": "绘本 11 · The Little Seed",
+          "pages": [
+            {
+              "text": "Mia found a small seed in her garden.",
+              "emoji": "🌱",
+              "audio_key": "audio/english_path_story_11_01_p1.mp3"
+            },
+            {
+              "text": "“What will this seed grow into?” she asked.",
+              "emoji": "🤔",
+              "audio_key": "audio/english_path_story_11_01_p2.mp3"
+            },
+            {
+              "text": "Her grandpa said, “Put it in the soil and give it water.”",
+              "emoji": "🪴",
+              "audio_key": "audio/english_path_story_11_01_p3.mp3"
+            },
+            {
+              "text": "Mia made a little hole and put the seed inside.",
+              "emoji": "🕳️",
+              "audio_key": "audio/english_path_story_11_01_p4.mp3"
+            },
+            {
+              "text": "She watered it every day and waited.",
+              "emoji": "💧",
+              "audio_key": "audio/english_path_story_11_01_p5.mp3"
+            },
+            {
+              "text": "One week later, a tiny green shoot came out of the soil.",
+              "emoji": "🌿",
+              "paragraph_break": true,
+              "audio_key": "audio/english_path_story_11_01_p6.mp3"
+            },
+            {
+              "text": "Mia jumped and called Grandpa.",
+              "emoji": "🎉",
+              "audio_key": "audio/english_path_story_11_01_p7.mp3"
+            },
+            {
+              "text": "“Look! My seed is awake!” she said.",
+              "emoji": "😄",
+              "audio_key": "audio/english_path_story_11_01_p8.mp3"
+            },
+            {
+              "text": "Every morning she checked the shoot.",
+              "emoji": "🌅",
+              "audio_key": "audio/english_path_story_11_01_p9.mp3"
+            },
+            {
+              "text": "It grew a little taller each day.",
+              "emoji": "📏",
+              "audio_key": "audio/english_path_story_11_01_p10.mp3"
+            },
+            {
+              "text": "Soon it had two big green leaves and a strong stem.",
+              "emoji": "🍃",
+              "audio_key": "audio/english_path_story_11_01_p11.mp3"
+            },
+            {
+              "text": "Then one morning a yellow flower opened.",
+              "emoji": "🌻",
+              "audio_key": "audio/english_path_story_11_01_p12.mp3"
+            },
+            {
+              "text": "A busy bee came to visit the flower.",
+              "emoji": "🐝",
+              "paragraph_break": true,
+              "audio_key": "audio/english_path_story_11_01_p13.mp3"
+            },
+            {
+              "text": "“Thank you, little bee,” said Mia.",
+              "emoji": "🌼",
+              "audio_key": "audio/english_path_story_11_01_p14.mp3"
+            },
+            {
+              "text": "A few weeks later, the flower made many new seeds.",
+              "emoji": "🌾",
+              "audio_key": "audio/english_path_story_11_01_p15.mp3"
+            },
+            {
+              "text": "Mia put some seeds in a paper bag.",
+              "emoji": "🛍️",
+              "audio_key": "audio/english_path_story_11_01_p16.mp3"
+            },
+            {
+              "text": "She gave them to her friends at school.",
+              "emoji": "🏫",
+              "audio_key": "audio/english_path_story_11_01_p17.mp3"
+            },
+            {
+              "text": "“Plant them and see!” she said with a big smile.",
+              "emoji": "😊",
+              "audio_key": "audio/english_path_story_11_01_p18.mp3"
+            }
+          ],
+          "question": {
+            "prompt": "Where did Mia find the seed?",
+            "options": [
+              "In her garden",
+              "In a box",
+              "At school"
+            ],
+            "correct_index": 0
+          },
+          "audio_key": "audio/english_path_story_11_01_all.mp3"
+        },
+        "explanation": "故事第一句写着 “Mia found a small seed in her garden.”，Mia 是在自己的花园里发现的小种子，后来才把新种子带去学校。",
+        "mistake_hint": "小提示：找一找写 seed 的第一句，看看地点。",
+        "audio_key": "audio/english_path_story_11_01.mp3",
+        "prompt_audio_key": "audio/prompt/english_path_story_11_01.mp3"
+      },
+      {
+        "id": "english_path_story_11_02",
+        "node_id": "english_path_story_11",
+        "speak_text": "What did Mia do right after the shoot came out?",
+        "speak_lang": "en-US",
+        "phonetic": "order /ˈɔːrdər/（顺序题）",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "What did Mia do right after the shoot came out?",
+          "options": [
+            "She called Grandpa.",
+            "She put seeds in a bag.",
+            "She gave seeds to her friends."
+          ],
+          "correct_index": 0
+        },
+        "explanation": "小芽钻出土后，故事写着 “Mia jumped and called Grandpa.”，她马上叫来了爷爷，分种子是几个星期以后才发生的事。",
+        "mistake_hint": "小提示：先找到写 shoot came out 的那一句。",
+        "audio_key": "audio/english_path_story_11_02.mp3",
+        "prompt_audio_key": "audio/prompt/english_path_story_11_02.mp3"
+      },
+      {
+        "id": "english_path_story_11_03",
+        "node_id": "english_path_story_11",
+        "speak_text": "Why did Mia give seeds to her friends?",
+        "speak_lang": "en-US",
+        "phonetic": "inference（推断题）",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "Why did Mia give seeds to her friends?",
+          "options": [
+            "She wanted them to grow flowers too.",
+            "She did not like the seeds.",
+            "She wanted to buy a new bag."
+          ],
+          "correct_index": 0
+        },
+        "explanation": "Mia 把新种子放进纸袋分给同学，还说 “Plant them and see!”，说明她希望朋友也能种出漂亮的花，所以选第一项。",
+        "mistake_hint": "小提示：想一想 Mia 说 Plant them and see 的心情。",
+        "audio_key": "audio/english_path_story_11_03.mp3",
+        "prompt_audio_key": "audio/prompt/english_path_story_11_03.mp3"
+      },
+      {
+        "id": "english_path_story_11_04",
+        "node_id": "english_path_story_11",
+        "speak_text": "What does soil mean?",
+        "speak_lang": "en-US",
+        "phonetic": "soil /sɔɪl/（土壤）",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "What does “soil” mean?",
+          "options": [
+            "The earth where plants grow",
+            "A small paper bag",
+            "A kind of flower"
+          ],
+          "correct_index": 0
+        },
+        "explanation": "爷爷让 Mia 把种子放进 soil 里再浇水，种子在土里发芽长大，可见 soil 就是植物生长的泥土、土壤。",
+        "mistake_hint": "小提示：看看种子种在哪里才能发芽。",
+        "audio_key": "audio/english_path_story_11_04.mp3",
+        "prompt_audio_key": "audio/prompt/english_path_story_11_04.mp3"
+      }
+    ]
+  },
+  {
+    "id": "english_path_story_12",
+    "subject": "english",
+    "grade": 1,
+    "semester": 1,
+    "title": "绘本 12 · The Train to the Sea",
+    "subtitle": "Level C · 18 句 · 3 段 · 158 词 · 读后 4 题",
+    "xp": 40,
+    "questions": [
+      {
+        "id": "english_path_story_12_01",
+        "node_id": "english_path_story_12",
+        "speak_text": "Tom and his mum took a blue train to the sea. Tom sat by the window and watched the green hills. “How long will it take?” he asked. “About two hours,” said Mum. Tom read a book and ate a sweet apple. Then the train went into a dark tunnel. Everything was black for a minute. When the train came out, Tom saw water on both sides. “Look, Mum! The sea!” he shouted. The train stopped at a small station near the beach. They walked on the warm sand and looked for shells. Tom found a big orange shell and a small white one. A friendly dog ran over and licked Tom's hand. Tom laughed and gave the dog a pat. In the afternoon, they ate ice cream under a big umbrella. Then it was time to go home. On the train, Tom held his two shells and fell asleep. “We must come back next week,” he said.",
+        "speak_lang": "en-US",
+        "phonetic": "The Train to the Sea（Level C 分级绘本）",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "payload": {
+          "kind": "story_read",
+          "prompt": "读一读这个故事，点句子听老师读，读完回答下面的问题",
+          "title": "绘本 12 · The Train to the Sea",
+          "pages": [
+            {
+              "text": "Tom and his mum took a blue train to the sea.",
+              "emoji": "🚆",
+              "audio_key": "audio/english_path_story_12_01_p1.mp3"
+            },
+            {
+              "text": "Tom sat by the window and watched the green hills.",
+              "emoji": "🏞️",
+              "audio_key": "audio/english_path_story_12_01_p2.mp3"
+            },
+            {
+              "text": "“How long will it take?” he asked.",
+              "emoji": "⏰",
+              "audio_key": "audio/english_path_story_12_01_p3.mp3"
+            },
+            {
+              "text": "“About two hours,” said Mum.",
+              "emoji": "🕛",
+              "audio_key": "audio/english_path_story_12_01_p4.mp3"
+            },
+            {
+              "text": "Tom read a book and ate a sweet apple.",
+              "emoji": "🍎",
+              "audio_key": "audio/english_path_story_12_01_p5.mp3"
+            },
+            {
+              "text": "Then the train went into a dark tunnel.",
+              "emoji": "🌑",
+              "audio_key": "audio/english_path_story_12_01_p6.mp3"
+            },
+            {
+              "text": "Everything was black for a minute.",
+              "emoji": "⚫",
+              "audio_key": "audio/english_path_story_12_01_p7.mp3"
+            },
+            {
+              "text": "When the train came out, Tom saw water on both sides.",
+              "emoji": "🌊",
+              "paragraph_break": true,
+              "audio_key": "audio/english_path_story_12_01_p8.mp3"
+            },
+            {
+              "text": "“Look, Mum! The sea!” he shouted.",
+              "emoji": "📣",
+              "audio_key": "audio/english_path_story_12_01_p9.mp3"
+            },
+            {
+              "text": "The train stopped at a small station near the beach.",
+              "emoji": "🚉",
+              "audio_key": "audio/english_path_story_12_01_p10.mp3"
+            },
+            {
+              "text": "They walked on the warm sand and looked for shells.",
+              "emoji": "🐚",
+              "audio_key": "audio/english_path_story_12_01_p11.mp3"
+            },
+            {
+              "text": "Tom found a big orange shell and a small white one.",
+              "emoji": "🐚",
+              "audio_key": "audio/english_path_story_12_01_p12.mp3"
+            },
+            {
+              "text": "A friendly dog ran over and licked Tom's hand.",
+              "emoji": "🐕",
+              "audio_key": "audio/english_path_story_12_01_p13.mp3"
+            },
+            {
+              "text": "Tom laughed and gave the dog a pat.",
+              "emoji": "🤗",
+              "audio_key": "audio/english_path_story_12_01_p14.mp3"
+            },
+            {
+              "text": "In the afternoon, they ate ice cream under a big umbrella.",
+              "emoji": "🍦",
+              "paragraph_break": true,
+              "audio_key": "audio/english_path_story_12_01_p15.mp3"
+            },
+            {
+              "text": "Then it was time to go home.",
+              "emoji": "🏠",
+              "audio_key": "audio/english_path_story_12_01_p16.mp3"
+            },
+            {
+              "text": "On the train, Tom held his two shells and fell asleep.",
+              "emoji": "😴",
+              "audio_key": "audio/english_path_story_12_01_p17.mp3"
+            },
+            {
+              "text": "“We must come back next week,” he said.",
+              "emoji": "🌟",
+              "audio_key": "audio/english_path_story_12_01_p18.mp3"
+            }
+          ],
+          "question": {
+            "prompt": "How did Tom and his mum go to the sea?",
+            "options": [
+              "By train",
+              "By bus",
+              "By car"
+            ],
+            "correct_index": 0
+          },
+          "audio_key": "audio/english_path_story_12_01_all.mp3"
+        },
+        "explanation": "故事第一句写着 “Tom and his mum took a blue train to the sea.”，他们是坐蓝色火车去海边的，不是坐公交车或小汽车。",
+        "mistake_hint": "小提示：看故事第一句里的交通工具。",
+        "audio_key": "audio/english_path_story_12_01.mp3",
+        "prompt_audio_key": "audio/prompt/english_path_story_12_01.mp3"
+      },
+      {
+        "id": "english_path_story_12_02",
+        "node_id": "english_path_story_12",
+        "speak_text": "What happened right before Tom saw the sea?",
+        "speak_lang": "en-US",
+        "phonetic": "order /ˈɔːrdər/（顺序题）",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "What happened right before Tom saw the sea?",
+          "options": [
+            "The train went into a dark tunnel.",
+            "They ate ice cream.",
+            "They walked on the sand."
+          ],
+          "correct_index": 0
+        },
+        "explanation": "故事里先写火车钻进黑黑的隧道，出了隧道下一句就是 Tom 看见大海，所以答案是隧道；吃冰淇淋和踩沙滩都是到海边以后的事。",
+        "mistake_hint": "小提示：找到写 saw water 的那一句，往前读一句。",
+        "audio_key": "audio/english_path_story_12_02.mp3",
+        "prompt_audio_key": "audio/prompt/english_path_story_12_02.mp3"
+      },
+      {
+        "id": "english_path_story_12_03",
+        "node_id": "english_path_story_12",
+        "speak_text": "How did Tom feel about the trip?",
+        "speak_lang": "en-US",
+        "phonetic": "inference（推断题）",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "How did Tom feel about the trip?",
+          "options": [
+            "He liked it and wanted to come back.",
+            "He was bored and wanted to go home.",
+            "He was angry with his mum."
+          ],
+          "correct_index": 0
+        },
+        "explanation": "Tom 一路上又笑又玩，回家还说 “We must come back next week.”，说明他很喜欢这次旅行，还想再来，所以选第一项。",
+        "mistake_hint": "小提示：看看 Tom 最后说的那句话是什么心情。",
+        "audio_key": "audio/english_path_story_12_03.mp3",
+        "prompt_audio_key": "audio/prompt/english_path_story_12_03.mp3"
+      },
+      {
+        "id": "english_path_story_12_04",
+        "node_id": "english_path_story_12",
+        "speak_text": "What are shells?",
+        "speak_lang": "en-US",
+        "phonetic": "shell /ʃel/（贝壳）",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "What are “shells”?",
+          "options": [
+            "Hard things from the sea",
+            "Soft fruits",
+            "Small trains"
+          ],
+          "correct_index": 0
+        },
+        "explanation": "海边沙滩上能找到的贝壳叫 shells，故事里 Tom 找到了一个橙色的大贝壳和一个白色的小贝壳，它们都是海里硬硬的东西。",
+        "mistake_hint": "小提示：想想在沙滩上能捡到什么。",
+        "audio_key": "audio/english_path_story_12_04.mp3",
+        "prompt_audio_key": "audio/prompt/english_path_story_12_04.mp3"
+      }
+    ]
   }
 ]

@@ -83,6 +83,9 @@ pub struct StoryPage {
     pub emoji: Option<String>,
     #[serde(default)]
     pub audio_key: Option<String>,
+    /// 是否在朗读前留出段落间隔（Level C 长绘本分 2–3 段用）。
+    #[serde(default)]
+    pub paragraph_break: bool,
 }
 
 /// 读完短文后作答的小题（选择题结构）。
@@ -111,6 +114,12 @@ pub enum QuestionPayload {
         /// 闪卡停留毫秒数（默认 1500ms）。
         #[serde(default)]
         flash_ms: Option<u32>,
+        /// 对话补全题：按顺序展示的气泡对话（如 ["A: Hello!", "B: ______"]）。
+        #[serde(default)]
+        dialogue: Option<Vec<String>>,
+        /// 阅读理解题：题目上方展示的短文。
+        #[serde(default)]
+        passage: Option<String>,
         options: Vec<String>,
         correct_index: usize,
     },

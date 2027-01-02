@@ -767,7 +767,9 @@ mod tests {
         let lessons = load_lessons_from_json(raw).unwrap();
         let level_b: Vec<&Lesson> = lessons
             .iter()
-            .filter(|l| l.id.as_str() >= "english_path_story_05")
+            .filter(|l| {
+                l.id.as_str() >= "english_path_story_05" && l.id.as_str() <= "english_path_story_08"
+            })
             .collect();
         assert_eq!(level_b.len(), 4);
         for lesson in level_b {
@@ -794,6 +796,147 @@ mod tests {
             assert!(lesson.questions[1..]
                 .iter()
                 .all(|q| matches!(&q.payload, QuestionPayload::MultipleChoice { .. })));
+        }
+    }
+
+    #[test]
+    fn english_story_level_c_lessons_have_long_text_and_four_questions() {
+        let raw = include_str!("../../../assets/curriculum/english_path_story.json");
+        let lessons = load_lessons_from_json(raw).unwrap();
+        let level_c: Vec<&Lesson> = lessons
+            .iter()
+            .filter(|l| l.id.as_str() >= "english_path_story_09")
+            .collect();
+        assert_eq!(level_c.len(), 4);
+        for lesson in level_c {
+            assert_eq!(lesson.questions.len(), 4);
+            match &lesson.questions[0].payload {
+                QuestionPayload::StoryRead {
+                    pages, question, ..
+                } => {
+                    assert!((12..=20).contains(&pages.len()), "{} 句数", lesson.id);
+                    let words: usize = pages
+                        .iter()
+                        .map(|p| p.text.split_whitespace().count())
+                        .sum();
+                    assert!(
+                        (100..=180).contains(&words),
+                        "{} 词数 {} 应在 100–180",
+                        lesson.id,
+                        words
+                    );
+                    let paragraphs = 1 + pages.iter().filter(|p| p.paragraph_break).count();
+                    assert!(
+                        (2..=3).contains(&paragraphs),
+                        "{} 段数 {} 应在 2–3",
+                        lesson.id,
+                        paragraphs
+                    );
+                    assert!(question.options.len() >= 3);
+                }
+                other => panic!("Level C 绘本首题应为 story_read: {:?}", other),
+            }
+            assert!(lesson.questions[1..]
+                .iter()
+                .all(|q| matches!(&q.payload, QuestionPayload::MultipleChoice { .. })));
+            for q in &lesson.questions {
+                let len = q.explanation.trim().chars().count();
+                assert!(
+                    (40..=120).contains(&len),
+                    "{} 讲解长度 {} 应在 40–120",
+                    q.id,
+                    len
+                );
+            }
+        }
+    }
+
+    #[test]
+    fn english_talk_and_reading_lessons_parse() {
+        let talk = load_lessons_from_json(include_str!(
+            "../../../assets/curriculum/english_path_talk.json"
+        ))
+        .unwrap();
+        assert_eq!(talk.len(), 4);
+        assert!(talk
+            .iter()
+            .all(|l| l.questions.len() == 8 && l.subject == Subject::English));
+        for lesson in &talk {
+            let mut dialogue_mc = 0;
+            let mut listening = 0;
+            let mut read_aloud = 0;
+            for q in &lesson.questions {
+                match &q.payload {
+                    QuestionPayload::MultipleChoice { dialogue, .. } => {
+                        assert!(
+                            dialogue.as_ref().is_some_and(|d| d.len() >= 2),
+                            "{} 缺少气泡对话",
+                            q.id
+                        );
+                        dialogue_mc += 1;
+                    }
+                    QuestionPayload::ListeningChoice { .. } => {
+                        assert!(q.audio_only, "{} 听力题应 audio_only", q.id);
+                        listening += 1;
+                    }
+                    QuestionPayload::ReadAloud { target_text, .. } => {
+                        assert_eq!(q.speak_text.as_deref(), Some(target_text.as_str()));
+                        read_aloud += 1;
+                    }
+                    other => panic!("对话补全出现未预期题型: {:?}", other),
+                }
+            }
+            assert_eq!(dialogue_mc, 6);
+            assert_eq!(listening, 1);
+            assert_eq!(read_aloud, 1);
+        }
+
+        let reading = load_lessons_from_json(include_str!(
+            "../../../assets/curriculum/english_path_read.json"
+        ))
+        .unwrap();
+        assert_eq!(reading.len(), 4);
+        assert_eq!(
+            reading.iter().map(|l| l.questions.len()).sum::<usize>(),
+            32
+        );
+        for lesson in &reading {
+            let mut with_passage = 0;
+            let mut read_aloud = 0;
+            for q in &lesson.questions {
+                match &q.payload {
+                    QuestionPayload::MultipleChoice {
+                        passage,
+                        options,
+                        correct_index,
+                        ..
+                    } => {
+                        assert!(
+                            passage
+                                .as_ref()
+                                .is_some_and(|p| p.split_whitespace().count() >= 30),
+                            "{} 缺少阅读短文",
+                            q.id
+                        );
+                        assert!(*correct_index < options.len());
+                        with_passage += 1;
+                    }
+                    QuestionPayload::ReadAloud { target_text, .. } => {
+                        assert_eq!(q.speak_text.as_deref(), Some(target_text.as_str()));
+                        read_aloud += 1;
+                    }
+                    other => panic!("阅读关出现未预期题型: {:?}", other),
+                }
+                let len = q.explanation.trim().chars().count();
+                assert!(
+                    (40..=120).contains(&len),
+                    "{} 讲解长度 {} 应在 40–120",
+                    q.id,
+                    len
+                );
+            }
+            assert_eq!(with_passage, 6);
+            assert_eq!(read_aloud, 2);
         }
     }
 
