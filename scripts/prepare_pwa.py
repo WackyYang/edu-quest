@@ -42,7 +42,7 @@ if ("serviceWorker" in navigator) {
 </script>
 """
 
-SKIP_DIRS = {"audio", "hanzi"}
+SKIP_DIRS = {"audio", "hanzi", "curriculum"}
 SKIP_FILES = {"index.html", "404.html", "service-worker.js", "precache-manifest.json"}
 
 

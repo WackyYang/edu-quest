@@ -1,8 +1,9 @@
 mod audio;
+mod curriculum;
 
 use dioxus::prelude::*;
 use edu_quest_core::{
-    compose_pinyin_with_medial, load_lessons_from_json, speech_score, Answer,
+    compose_pinyin_with_medial, speech_score, Answer,
     DailyChallengeOutcome, Lesson, LessonSession, MathVisual, Question, QuestionPayload,
     Subject, UserProgress,
 };
@@ -30,7 +31,6 @@ struct Bank {
     id: &'static str,
     label: &'static str,
     emoji: &'static str,
-    json: &'static str,
 }
 
 const BANKS: &[Bank] = &[
@@ -38,73 +38,61 @@ const BANKS: &[Bank] = &[
         id: "g1_s1",
         label: "一年级上册",
         emoji: "🌱",
-        json: include_str!("../../../assets/curriculum/g1_s1.json"),
     },
     Bank {
         id: "g1_s2",
         label: "一年级下册",
         emoji: "🌿",
-        json: include_str!("../../../assets/curriculum/g1_s2.json"),
     },
     Bank {
         id: "g2_s1",
         label: "二年级上册",
         emoji: "🌻",
-        json: include_str!("../../../assets/curriculum/g2_s1.json"),
     },
     Bank {
         id: "g2_s2",
         label: "二年级下册",
         emoji: "🌳",
-        json: include_str!("../../../assets/curriculum/g2_s2.json"),
     },
     Bank {
         id: "g3_s1",
         label: "三年级上册",
         emoji: "🍁",
-        json: include_str!("../../../assets/curriculum/g3_s1.json"),
     },
     Bank {
         id: "g3_s2",
         label: "三年级下册",
         emoji: "🌾",
-        json: include_str!("../../../assets/curriculum/g3_s2.json"),
     },
     Bank {
         id: "g4_s1",
         label: "四年级上册",
         emoji: "🍂",
-        json: include_str!("../../../assets/curriculum/g4_s1.json"),
     },
     Bank {
         id: "g4_s2",
         label: "四年级下册",
         emoji: "🌼",
-        json: include_str!("../../../assets/curriculum/g4_s2.json"),
     },
     Bank {
         id: "g5_s1",
         label: "五年级上册",
         emoji: "🌲",
-        json: include_str!("../../../assets/curriculum/g5_s1.json"),
     },
     Bank {
         id: "g5_s2",
         label: "五年级下册",
         emoji: "⛰️",
-        json: include_str!("../../../assets/curriculum/g5_s2.json"),
     },
     Bank {
         id: "g6_s1",
         label: "六年级上册",
         emoji: "🚀",
-        json: include_str!("../../../assets/curriculum/g6_s1.json"),
     },
     Bank {
         id: "g6_s2",
         label: "六年级下册",
         emoji: "🎓",
-        json: include_str!("../../../assets/curriculum/g6_s2.json"),
     },
 ];
 
@@ -113,50 +101,6 @@ fn load_bank_index() -> usize {
         .ok()
         .and_then(|id| BANKS.iter().position(|b| b.id == id))
         .unwrap_or(0)
-}
-
-/// 英语城堡新学习路径（P2 CVC 拼读 + P4 高频词），不进入选册模式题库。
-const ENGLISH_PATH_JSON: &str = include_str!("../../../assets/curriculum/english_path.json");
-/// 拼读进阶（P3 二合辅音/元音/魔法 e）。
-const ENGLISH_PATH_P3_JSON: &str = include_str!("../../../assets/curriculum/english_path_p3.json");
-/// 分级绘本 Level A / Level B / Level C（story_read 读者 + 读后理解题）。
-const ENGLISH_PATH_STORY_JSON: &str =
-    include_str!("../../../assets/curriculum/english_path_story.json");
-/// 对话补全（气泡对话选回应）与读短文回答问题。
-const ENGLISH_PATH_TALK_JSON: &str =
-    include_str!("../../../assets/curriculum/english_path_talk.json");
-const ENGLISH_PATH_READ_JSON: &str =
-    include_str!("../../../assets/curriculum/english_path_read.json");
-/// 数学王国新课标学习路径新增关卡（与 12 册重写后的数学关按 path_order 合并）。
-const MATH_PATH_JSON: &str = include_str!("../../../assets/curriculum/math_path.json");
-/// 拼音岛 S5 注音阅读新增关卡（全注音短文 + 部分注音 + 整句跟读），排在拼音岛末尾。
-const PINYIN_S5_JSON: &str = include_str!("../../../assets/curriculum/pinyin_s5.json");
-
-fn load_all_lessons() -> Vec<Lesson> {
-    let mut lessons: Vec<Lesson> = BANKS
-        .iter()
-        .flat_map(|b| load_lessons_from_json(b.json).expect("内置题库 JSON 必须合法"))
-        .collect();
-    lessons.extend(
-        load_lessons_from_json(ENGLISH_PATH_JSON).expect("英语学习路径题库 JSON 必须合法"),
-    );
-    lessons.extend(
-        load_lessons_from_json(ENGLISH_PATH_P3_JSON).expect("英语拼读进阶题库 JSON 必须合法"),
-    );
-    lessons.extend(
-        load_lessons_from_json(ENGLISH_PATH_STORY_JSON).expect("英语分级绘本题库 JSON 必须合法"),
-    );
-    lessons.extend(
-        load_lessons_from_json(ENGLISH_PATH_TALK_JSON).expect("英语对话补全题库 JSON 必须合法"),
-    );
-    lessons.extend(
-        load_lessons_from_json(ENGLISH_PATH_READ_JSON).expect("英语阅读题库 JSON 必须合法"),
-    );
-    lessons.extend(load_lessons_from_json(MATH_PATH_JSON).expect("数学学习路径题库 JSON 必须合法"));
-    lessons.extend(
-        load_lessons_from_json(PINYIN_S5_JSON).expect("拼音 S5 注音阅读题库 JSON 必须合法"),
-    );
-    lessons
 }
 
 /// 进入题目时的自动播放：audio_only 题播放题目音频本身，其他题朗读题干。
@@ -463,14 +407,60 @@ fn current_day(today: &Signal<String>) -> String {
 }
 
 fn main() {
-    dioxus::launch(App);
+    dioxus::launch(Root);
 }
 
 #[component]
-fn App() -> Element {
+fn Root() -> Element {
+    let mut courses = use_signal(|| Option::<Vec<Lesson>>::None);
+    let mut load_error = use_signal(|| Option::<String>::None);
+
+    use_future(move || async move {
+        match curriculum::load_all_lessons().await {
+            Ok(lessons) => courses.set(Some(lessons)),
+            Err(err) => load_error.set(Some(err)),
+        }
+    });
+
+    if let Some(lessons) = courses.read().clone() {
+        return rsx! { App { courses: lessons } };
+    }
+
+    rsx! {
+        style { dangerous_inner_html: CUSTOM_CSS }
+        div { class: "eq-app min-h-screen bg-[#f7f9fc] text-[#3c3c3c] font-sans flex items-center justify-center px-4",
+            div { class: "w-full max-w-md rounded-3xl bg-white border-2 border-slate-200 p-8 text-center space-y-4",
+                div { class: "text-5xl", "📚" }
+                if let Some(err) = load_error.read().clone() {
+                    h1 { class: "text-xl font-extrabold text-rose-600", "题库加载失败" }
+                    p { class: "text-sm font-bold text-slate-500 break-all", "{err}" }
+                    button {
+                        class: "w-full py-3 rounded-2xl bg-sky-500 text-white font-extrabold",
+                        onclick: move |_| {
+                            load_error.set(None);
+                            spawn(async move {
+                                match curriculum::load_all_lessons().await {
+                                    Ok(lessons) => courses.set(Some(lessons)),
+                                    Err(err) => load_error.set(Some(err)),
+                                }
+                            });
+                        },
+                        "重试加载"
+                    }
+                } else {
+                    h1 { class: "text-xl font-extrabold text-slate-700", "正在加载题库…" }
+                    p { class: "text-sm font-bold text-slate-500", "第一次打开需要下载四科闯关内容，稍等片刻就好。" }
+                }
+            }
+        }
+    }
+}
+
+#[component]
+fn App(courses: Vec<Lesson>) -> Element {
     let initial_bank = load_bank_index();
     let mut bank_index = use_signal(move || initial_bank);
-    let all_courses_signal = use_signal(load_all_lessons);
+    let all_courses_signal = use_signal(|| courses.clone());
     let mut progress = use_signal(|| load_progress(BANKS[initial_bank].id));
     let mut filter = use_signal(|| Option::<Subject>::None);
     let mut view = use_signal(|| View::Map);
