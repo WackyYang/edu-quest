@@ -200,8 +200,8 @@
               "audio_key": "audio/chinese_reading_02_q1_l3.mp3"
             },
             {
-              "hanzi": "小公鸡想想，和小鸭子一起玩水，真开心。",
-              "pinyin": "xiǎo gōng jī xiǎng xiang hé xiǎo yā zi yì qǐ wán shuǐ zhēn kāi xīn",
+              "hanzi": "小公鸡想了想，和小鸭子一起玩水，真开心。",
+              "pinyin": "xiǎo gōng jī xiǎng le xiǎng hé xiǎo yā zi yì qǐ wán shuǐ zhēn kāi xīn",
               "audio_key": "audio/chinese_reading_02_q1_l4.mp3"
             }
           ],
@@ -234,7 +234,7 @@
         "payload": {
           "kind": "multiple_choice",
           "prompt": "最后，小公鸡和小鸭子一起做什么，觉得很开心？",
-          "passage": "小公鸡在草地上找朋友。\n它看见小鸭子，说：“我们一起唱歌吧。”\n小鸭子说：“我不会唱歌，我会游泳。”\n小公鸡想想，和小鸭子一起玩水，真开心。",
+          "passage": "小公鸡在草地上找朋友。\n它看见小鸭子，说：“我们一起唱歌吧。”\n小鸭子说：“我不会唱歌，我会游泳。”\n小公鸡想了想，和小鸭子一起玩水，真开心。",
           "options": [
             "唱歌",
             "游泳",
@@ -243,7 +243,7 @@
           ],
           "correct_index": 2
         },
-        "explanation": "短文最后一句说“小公鸡想想，和小鸭子一起玩水，真开心”，所以它们一起玩水。故事的结尾往往告诉我们事情最后怎么样了。",
+        "explanation": "短文最后一句说“小公鸡想了想，和小鸭子一起玩水，真开心”，所以它们一起玩水。故事的结尾往往告诉我们事情最后怎么样了。",
         "mistake_hint": "看最后一句“一起……”后面的词。",
         "audio_key": "audio/chinese_reading_02_q2.mp3",
         "prompt_audio_key": "audio/prompt/chinese_reading_02_q2.mp3"
