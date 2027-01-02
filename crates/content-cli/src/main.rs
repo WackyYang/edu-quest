@@ -768,6 +768,77 @@ impl Validator {
                         .push(format!("注音短文题 `{}` 的读后问题存在空选项", q.id));
                 }
             }
+            QuestionPayload::PassageReading {
+                title,
+                audio_key,
+                lines,
+                question,
+                ..
+            } => {
+                if title.trim().is_empty() {
+                    self.errors
+                        .push(format!("短文阅读题 `{}` 缺少 title", q.id));
+                }
+                if let Some(key) = audio_key.as_deref() {
+                    self.check_extra_audio_key(&q.id, key, audio_dir, missing_audio);
+                }
+                if lines.is_empty() {
+                    self.errors
+                        .push(format!("短文阅读题 `{}` 至少需要一句短文", q.id));
+                }
+                for (li, line) in lines.iter().enumerate() {
+                    if line.hanzi.trim().is_empty() {
+                        self.errors.push(format!(
+                            "短文阅读题 `{}` 的第 {} 句缺少汉字",
+                            q.id,
+                            li + 1
+                        ));
+                    }
+                    let pinyin = line.pinyin.trim();
+                    if !pinyin.is_empty() {
+                        let tokens: Vec<&str> = pinyin.split_whitespace().collect();
+                        let hanzi_count = line
+                            .hanzi
+                            .chars()
+                            .filter(|c| is_cjk_char(*c))
+                            .count();
+                        if tokens.len() != hanzi_count {
+                            self.errors.push(format!(
+                                "短文阅读题 `{}` 第 {} 句的拼音音节数（{}）与汉字字数（{}）不一致",
+                                q.id,
+                                li + 1,
+                                tokens.len(),
+                                hanzi_count
+                            ));
+                        }
+                    }
+                    if let Some(key) = line.audio_key.as_deref() {
+                        self.check_extra_audio_key(&q.id, key, audio_dir, missing_audio);
+                    }
+                }
+                if question.prompt.trim().is_empty() {
+                    self.errors
+                        .push(format!("短文阅读题 `{}` 缺少读后问题题干", q.id));
+                }
+                if question.options.len() < 2 {
+                    self.errors.push(format!(
+                        "短文阅读题 `{}` 的读后问题至少需要 2 个选项",
+                        q.id
+                    ));
+                }
+                if question.correct_index >= question.options.len() {
+                    self.errors
+                        .push(format!("短文阅读题 `{}` 的读后问题答案越界", q.id));
+                }
+                if has_duplicates(&question.options) {
+                    self.errors
+                        .push(format!("短文阅读题 `{}` 的读后问题选项有重复", q.id));
+                }
+                if question.options.iter().any(|o| o.trim().is_empty()) {
+                    self.errors
+                        .push(format!("短文阅读题 `{}` 的读后问题存在空选项", q.id));
+                }
+            }
             QuestionPayload::WordBuild {
                 audio_word,
                 tiles,
@@ -902,6 +973,10 @@ fn validate_option_icons(
     }
 }
 
+fn is_cjk_char(ch: char) -> bool {
+    matches!(ch, '\u{4e00}'..='\u{9fff}' | '\u{3400}'..='\u{4dbf}')
+}
+
 fn has_duplicates<T: Eq + std::hash::Hash + Clone>(items: &[T]) -> bool {
     let mut seen = HashSet::new();
     items.iter().any(|item| !seen.insert(item.clone()))
@@ -978,6 +1053,7 @@ fn answer_texts(q: &edu_quest_core::Question) -> Vec<String> {
         }
         QuestionPayload::ReadAloud { target_text, .. } => vec![target_text.clone()],
         QuestionPayload::PinyinReading { question, .. }
+        | QuestionPayload::PassageReading { question, .. }
         | QuestionPayload::StoryRead { question, .. } => {
             let mut texts = question.options.clone();
             if let Some(answer) = question.options.get(question.correct_index) {

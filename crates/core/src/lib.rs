@@ -3,8 +3,8 @@ pub mod schema;
 
 pub use engine::{speech_score, Answer, LessonSession, LessonSummary, QueuedQuestion, UserProgress};
 pub use schema::{
-    compose_pinyin, compose_pinyin_with_medial, Lesson, MathVisual, PassageLine, Question, QuestionPayload, ReadingPassage,
-    ReadingQuestion, StoryPage, Subject,
+    compose_pinyin, compose_pinyin_with_medial, Lesson, MathVisual, PassageLine, Question, QuestionPayload, ReadingLine,
+    ReadingPassage, ReadingQuestion, StoryPage, Subject,
 };
 
 /// 从 JSON 字符串解析课程列表
@@ -193,6 +193,143 @@ mod tests {
         assert_eq!(partial_passages, 2, "2 篇部分注音短文");
         assert_eq!(reading_questions, 8, "每篇 1 道阅读题");
         assert_eq!(read_aloud, 8, "每关 2 道整句跟读");
+    }
+
+    #[test]
+    fn chinese_reading_lessons_cover_three_bands_with_passages_and_questions() {
+        let raw = include_str!("../../../assets/curriculum/chinese_reading.json");
+        let lessons = load_lessons_from_json(raw).unwrap();
+        assert_eq!(lessons.len(), 8);
+        let mut total_questions = 0;
+        let mut low = 0;
+        let mut mid = 0;
+        let mut high = 0;
+        for lesson in &lessons {
+            assert_eq!(lesson.subject, Subject::Chinese);
+            assert!(lesson.id.starts_with("chinese_reading_"));
+            assert_eq!(lesson.questions.len(), 4, "{} 应有 4 道题", lesson.id);
+            total_questions += lesson.questions.len();
+            let mut passage_readings = 0;
+            for (qi, q) in lesson.questions.iter().enumerate() {
+                assert_eq!(q.node_id, lesson.id);
+                let audio_key = q.audio_key.as_deref().unwrap_or("");
+                assert!(
+                    audio_key.starts_with("audio/") && audio_key.ends_with(".mp3"),
+                    "{} 缺少音频",
+                    q.id
+                );
+                let prompt_key = q.prompt_audio_key.as_deref().unwrap_or("");
+                assert!(
+                    prompt_key.starts_with("audio/prompt/") && prompt_key.ends_with(".mp3"),
+                    "{} 缺少题干音频",
+                    q.id
+                );
+                let len = q.explanation.trim().chars().count();
+                assert!((40..=120).contains(&len), "{} 讲解长度 {}", q.id, len);
+                match &q.payload {
+                    QuestionPayload::PassageReading {
+                        title,
+                        audio_key,
+                        lines,
+                        question,
+                        ..
+                    } => {
+                        passage_readings += 1;
+                        assert_eq!(qi, 0, "每篇短文的第 1 题应为 passage_reading");
+                        assert!(!title.trim().is_empty());
+                        assert!(audio_key
+                            .as_deref()
+                            .is_some_and(|k| k.starts_with("audio/")));
+                        assert!(question.options.len() >= 2);
+                        assert!(question.correct_index < question.options.len());
+                        let count = lines.len();
+                        if lesson.grade <= 2 {
+                            assert!((2..=4).contains(&count), "{} 句数 {}", q.id, count);
+                            low += 1;
+                        } else if lesson.grade <= 4 {
+                            assert!((5..=8).contains(&count), "{} 句数 {}", q.id, count);
+                            mid += 1;
+                        } else {
+                            assert!((9..=12).contains(&count), "{} 句数 {}", q.id, count);
+                            high += 1;
+                        }
+                        for line in lines {
+                            assert!(!line.hanzi.trim().is_empty());
+                            let line_key = line.audio_key.as_deref().unwrap_or("");
+                            assert!(
+                                line_key.starts_with("audio/") && line_key.ends_with(".mp3"),
+                                "{} 句子缺少音频：{}",
+                                q.id,
+                                line.hanzi
+                            );
+                            let tokens: Vec<&str> = line.pinyin.split_whitespace().collect();
+                            if lesson.grade >= 5 {
+                                assert!(tokens.is_empty(), "高年级短文不注音：{}", line.hanzi);
+                            } else {
+                                let hanzi_count = line
+                                    .hanzi
+                                    .chars()
+                                    .filter(|c| ('\u{4e00}'..='\u{9fff}').contains(c))
+                                    .count();
+                                assert_eq!(
+                                    tokens.len(),
+                                    hanzi_count,
+                                    "拼音与汉字对齐：{}",
+                                    line.hanzi
+                                );
+                                if lesson.grade <= 2 {
+                                    assert!(
+                                        !tokens.iter().any(|t| *t == "-"),
+                                        "低年级全文注音：{}",
+                                        line.hanzi
+                                    );
+                                } else {
+                                    assert!(
+                                        tokens.iter().any(|t| *t != "-"),
+                                        "中年级至少标出生字：{}",
+                                        line.hanzi
+                                    );
+                                }
+                            }
+                        }
+                    }
+                    QuestionPayload::MultipleChoice {
+                        options,
+                        correct_index,
+                        passage,
+                        ..
+                    } => {
+                        assert!(
+                            passage.as_deref().is_some_and(|p| !p.trim().is_empty()),
+                            "{} 缺少短文",
+                            q.id
+                        );
+                        assert!(options.len() >= 2);
+                        assert!(*correct_index < options.len());
+                    }
+                    other => panic!("短文阅读出现未预期题型: {:?}", other),
+                }
+            }
+            let expected_passages = if lesson.grade <= 2 { 2 } else { 1 };
+            assert_eq!(passage_readings, expected_passages, "{} 短文篇数", lesson.id);
+        }
+        assert_eq!(total_questions, 32);
+        assert_eq!(low, 6);
+        assert_eq!(mid, 2);
+        assert_eq!(high, 3);
+
+        // 短文读后选择题作答检查
+        let first = &lessons[0].questions[0];
+        let target = match &first.payload {
+            QuestionPayload::PassageReading { question, .. } => question.correct_index,
+            other => panic!("首题应为 passage_reading: {:?}", other),
+        };
+        let mut session = LessonSession::new(lessons[0].clone());
+        assert_eq!(session.check_answer(&Answer::Choice(target)), Some(true));
+        assert_eq!(
+            session.check_answer(&Answer::Choice((target + 1) % 4)),
+            Some(false)
+        );
     }
 
     #[test]
