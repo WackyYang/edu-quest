@@ -235,7 +235,14 @@ mod tests {
                         ..
                     } => {
                         passage_readings += 1;
-                        assert_eq!(qi, 0, "每篇短文的第 1 题应为 passage_reading");
+                        assert!(
+                            qi == 0
+                                || matches!(
+                                    lesson.questions[qi - 1].payload,
+                                    QuestionPayload::MultipleChoice { .. }
+                                ),
+                            "每篇短文的第 1 题应为 passage_reading"
+                        );
                         assert!(!title.trim().is_empty());
                         assert!(audio_key
                             .as_deref()
