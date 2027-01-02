@@ -156,6 +156,7 @@ impl LessonSession {
             ) => idx == correct_index,
             (
                 QuestionPayload::PinyinReading { question, .. }
+                | QuestionPayload::PassageReading { question, .. }
                 | QuestionPayload::StoryRead { question, .. },
                 Answer::Choice(idx),
             ) => idx == &question.correct_index,

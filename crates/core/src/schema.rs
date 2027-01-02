@@ -75,6 +75,18 @@ pub struct ReadingPassage {
     pub lines: Vec<PassageLine>,
 }
 
+/// 短文阅读理解的一句：汉字 + 可选拼音（空串表示这句不注音）+ 逐句音频 + 是否段首。
+#[derive(Debug, Clone, PartialEq, Eq, Serialize, Deserialize)]
+pub struct ReadingLine {
+    pub hanzi: String,
+    #[serde(default)]
+    pub pinyin: String,
+    #[serde(default)]
+    pub audio_key: Option<String>,
+    #[serde(default)]
+    pub paragraph_break: bool,
+}
+
 /// 分级绘本的一页：一句英文 + 配图 emoji + 这一句的朗读音频。
 #[derive(Debug, Clone, PartialEq, Eq, Serialize, Deserialize)]
 pub struct StoryPage {
@@ -194,6 +206,16 @@ pub enum QuestionPayload {
         passages: Vec<ReadingPassage>,
         question: ReadingQuestion,
     },
+    /// 短文阅读理解：中文短文逐句显示（可带全文拼音或生字注音，可逐句朗读与听整篇），
+    /// 读完后作答 question。
+    PassageReading {
+        prompt: String,
+        title: String,
+        #[serde(default)]
+        audio_key: Option<String>,
+        lines: Vec<ReadingLine>,
+        question: ReadingQuestion,
+    },
     /// 描红题：照着笔顺描写 trace_char 对应的汉字，描红得分达到 min_score 即过关。
     TraceWrite {
         prompt: String,
@@ -246,6 +268,7 @@ impl QuestionPayload {
             | QuestionPayload::ReadAloud { prompt, .. }
             | QuestionPayload::StoryRead { prompt, .. }
             | QuestionPayload::PinyinReading { prompt, .. }
+            | QuestionPayload::PassageReading { prompt, .. }
             | QuestionPayload::TraceWrite { prompt, .. }
             | QuestionPayload::NumberLine { prompt, .. }
             | QuestionPayload::MakeTen { prompt, .. }

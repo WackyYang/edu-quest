@@ -77,6 +77,9 @@ pub const ENGLISH_PATH_PREFIX: &str = "english_path_";
 /// 数学王国新课标学习路径新增关卡的 ID 前缀，源文件 math_path.json。
 pub const MATH_PATH_PREFIX: &str = "math_path_";
 
+/// 语文现代文短文阅读理解新增关卡的 ID 前缀，源文件 chinese_reading.json。
+pub const CHINESE_READING_PREFIX: &str = "chinese_reading_";
+
 /// 英语学习路径的关卡顺序：P1 字母启蒙 → P2 CVC → P3 拼读进阶 → P4 高频词
 /// → Level A 绘本（story 01–04）→ Level B（story 05–08）→ Level C（story 09–12）
 /// → 对话补全（talk）→ 读短文回答问题（read）。同阶段按关卡编号排序。
@@ -117,8 +120,11 @@ fn base_lessons(all: &[Lesson], subject: Subject) -> Vec<Lesson> {
     let mut out: Vec<Lesson> = all
         .iter()
         .filter(|lesson| {
-            lesson.subject == subject
-                && !(subject == Subject::English && lesson.id.starts_with(ENGLISH_PATH_PREFIX))
+            let is_aux = (subject == Subject::English
+                && lesson.id.starts_with(ENGLISH_PATH_PREFIX))
+                || (subject == Subject::Chinese
+                    && lesson.id.starts_with(CHINESE_READING_PREFIX));
+            lesson.subject == subject && !is_aux
         })
         .cloned()
         .collect();
@@ -140,6 +146,7 @@ fn base_lessons(all: &[Lesson], subject: Subject) -> Vec<Lesson> {
 /// 动态生成一张世界地图的全部关卡：
 /// - 英语城堡：新学习路径（P1 字母启蒙 → P2 → P3 → P4 → 绘本 Level A/B/C → 对话补全 → 读短文）在前，12 册英语关 24 关在后；
 /// - 汉字森林：学段一 240 关（16 个认字单元 + 8 个写字单元）在前，12 册语文关 24 关居中，
+///   现代文短文阅读 8 关排在语文 24 关之后，
 ///   学段二 170 关（9 个认字单元 + 8 个写字单元）、学段三 140 关（5 个认字单元 + 9 个写字单元）依次接在后面；
 /// - 数学王国：12 册数学关 24 关（重写为课标内容）与 math_path.json 新增 16 关按 path_order 组成 40 关新路径；
 /// - 拼音岛：12 册拼音关卡全部列入。
@@ -161,7 +168,17 @@ pub fn world_lessons_with(
             path
         }
         Subject::Chinese => {
-            // 学段一在前；12 册语文关居中；学段二、学段三依次接在后面，保持已有语文关与段号/Boss id 不变。
+            // 学段一在前；12 册语文关居中；现代文短文阅读接在语文 24 关之后；
+            // 学段二、学段三依次接在后面，已有学段关与语文关的关卡 id 不变。
+            let mut reading: Vec<Lesson> = all
+                .iter()
+                .filter(|lesson| {
+                    lesson.subject == Subject::Chinese
+                        && lesson.id.starts_with(CHINESE_READING_PREFIX)
+                })
+                .cloned()
+                .collect();
+            reading.sort_by(|a, b| a.id.cmp(&b.id));
             let mut out: Vec<Lesson> = hanzi_lessons
                 .iter()
                 .filter(|lesson| {
@@ -170,6 +187,7 @@ pub fn world_lessons_with(
                 .cloned()
                 .collect();
             out.extend(old);
+            out.extend(reading);
             out.extend(
                 hanzi_lessons
                     .iter()
@@ -827,6 +845,34 @@ mod tests {
         // 12 册语文关仍在原来的段位置上（第 2-5 段），段号不漂移。
         assert_eq!(segment_of(12), 1);
         assert_eq!(segment_of(35), 4);
+    }
+
+    #[test]
+    fn chinese_world_puts_reading_after_bank_lessons_and_before_stage2() {
+        const READING: &str = include_str!("../../../assets/curriculum/chinese_reading.json");
+        let reading = load_lessons_from_json(READING).unwrap();
+        assert_eq!(reading.len(), 8);
+        let mut all = synthetic_world(Subject::Chinese, 24);
+        all.extend(reading);
+        let base = all[0].clone();
+        let hanzi: Vec<Lesson> = (0..12)
+            .map(|i| {
+                let mut lesson = base.clone();
+                lesson.id = format!("hanzi_s2_u1_l{}", i + 1);
+                lesson
+            })
+            .collect();
+        let world = world_lessons_with(&all, Subject::Chinese, &hanzi);
+        assert_eq!(world.len(), 24 + 8 + 12);
+        assert!(!world[..24]
+            .iter()
+            .any(|l| l.id.starts_with(CHINESE_READING_PREFIX)));
+        assert_eq!(world[24].id, "chinese_reading_01");
+        assert_eq!(world[31].id, "chinese_reading_08");
+        assert_eq!(world[32].id, "hanzi_s2_u1_l1");
+        // 12 册语文关仍在原来的段位置上（第 1-3 段），段号不漂移。
+        assert_eq!(segment_of(0), 0);
+        assert_eq!(segment_of(23), 2);
     }
 
     #[test]

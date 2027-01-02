@@ -1,0 +1,1328 @@
+[
+  {
+    "id": "chinese_reading_01",
+    "subject": "chinese",
+    "grade": 1,
+    "semester": 1,
+    "title": "短文阅读 1 · 小雨点和小白兔",
+    "subtitle": "一年级 · 2 篇小短文 · 每篇 2 道理解题 · 全文注音",
+    "xp": 30,
+    "questions": [
+      {
+        "id": "chinese_reading_01_q1",
+        "node_id": "chinese_reading_01",
+        "speak_text": "花儿",
+        "speak_lang": "zh-CN",
+        "phonetic": "细节题：到儿歌里找一找",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "payload": {
+          "kind": "passage_reading",
+          "prompt": "读一读短文《小雨点》，再回答下面的问题。",
+          "title": "小雨点",
+          "lines": [
+            {
+              "hanzi": "小雨点，沙沙沙。",
+              "pinyin": "xiǎo yǔ diǎn shā shā shā",
+              "audio_key": "audio/chinese_reading_01_q1_l1.mp3"
+            },
+            {
+              "hanzi": "落在地里，种子发芽。",
+              "pinyin": "luò zài dì li zhǒng zi fā yá",
+              "audio_key": "audio/chinese_reading_01_q1_l2.mp3"
+            },
+            {
+              "hanzi": "落在花园，花儿说话。",
+              "pinyin": "luò zài huā yuán huā er shuō huà",
+              "audio_key": "audio/chinese_reading_01_q1_l3.mp3"
+            },
+            {
+              "hanzi": "小雨点，沙沙沙，大家快长大。",
+              "pinyin": "xiǎo yǔ diǎn shā shā shā dà jiā kuài zhǎng dà",
+              "audio_key": "audio/chinese_reading_01_q1_l4.mp3"
+            }
+          ],
+          "question": {
+            "prompt": "儿歌里，小雨点落在花园里，谁说话了？",
+            "options": [
+              "种子",
+              "花儿",
+              "小鸟",
+              "小树"
+            ],
+            "correct_index": 1
+          },
+          "audio_key": "audio/chinese_reading_01_q1_all.mp3"
+        },
+        "explanation": "儿歌第三句说“落在花园，花儿说话”，所以小雨点落在花园里，说话的是花儿。读儿歌时，每一句都在告诉我们一个画面，找到“花园”那一句就有答案了。",
+        "mistake_hint": "找一找“花园”后面的词，是谁在说话呀？",
+        "audio_key": "audio/chinese_reading_01_q1.mp3",
+        "prompt_audio_key": "audio/prompt/chinese_reading_01_q1.mp3"
+      },
+      {
+        "id": "chinese_reading_01_q2",
+        "node_id": "chinese_reading_01",
+        "speak_text": "种子",
+        "speak_lang": "zh-CN",
+        "phonetic": "细节题：找“地里”那一句",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "小雨点落在地里，什么发芽了？",
+          "passage": "小雨点，沙沙沙。\n落在地里，种子发芽。\n落在花园，花儿说话。\n小雨点，沙沙沙，大家快长大。",
+          "options": [
+            "种子",
+            "花儿",
+            "小树",
+            "小草"
+          ],
+          "correct_index": 0
+        },
+        "explanation": "儿歌第二句说“落在地里，种子发芽”，所以落在地里以后，发芽的是种子。读儿歌要一句一句问自己：谁？在哪里？做什么？",
+        "mistake_hint": "再读第二句，看看是谁在发芽。",
+        "audio_key": "audio/chinese_reading_01_q2.mp3",
+        "prompt_audio_key": "audio/prompt/chinese_reading_01_q2.mp3"
+      },
+      {
+        "id": "chinese_reading_01_q3",
+        "node_id": "chinese_reading_01",
+        "speak_text": "大萝卜",
+        "speak_lang": "zh-CN",
+        "phonetic": "细节题：第一句里有答案",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "payload": {
+          "kind": "passage_reading",
+          "prompt": "读一读短文《小白兔拔萝卜》，再回答下面的问题。",
+          "title": "小白兔拔萝卜",
+          "lines": [
+            {
+              "hanzi": "小白兔在菜园里种了一个大萝卜。",
+              "pinyin": "xiǎo bái tù zài cài yuán lǐ zhòng le yí ge dà luó bo",
+              "audio_key": "audio/chinese_reading_01_q3_l1.mp3"
+            },
+            {
+              "hanzi": "秋天到了，萝卜长得又大又红。",
+              "pinyin": "qiū tiān dào le luó bo zhǎng de yòu dà yòu hóng",
+              "audio_key": "audio/chinese_reading_01_q3_l2.mp3"
+            },
+            {
+              "hanzi": "小白兔和小伙伴一起，把萝卜拔回了家。",
+              "pinyin": "xiǎo bái tù hé xiǎo huǒ bàn yì qǐ bǎ luó bo bá huí le jiā",
+              "audio_key": "audio/chinese_reading_01_q3_l3.mp3"
+            }
+          ],
+          "question": {
+            "prompt": "小白兔在菜园里种了什么？",
+            "options": [
+              "大白菜",
+              "大萝卜",
+              "大南瓜",
+              "小土豆"
+            ],
+            "correct_index": 1
+          },
+          "audio_key": "audio/chinese_reading_01_q3_all.mp3"
+        },
+        "explanation": "短文第一句说“小白兔在菜园里种了一个大萝卜”，所以它种的是大萝卜。读短文时先看清第一句告诉了我们谁在什么地方做什么。",
+        "mistake_hint": "看第一句“种了一个大……”后面的字。",
+        "audio_key": "audio/chinese_reading_01_q3.mp3",
+        "prompt_audio_key": "audio/prompt/chinese_reading_01_q3.mp3"
+      },
+      {
+        "id": "chinese_reading_01_q4",
+        "node_id": "chinese_reading_01",
+        "speak_text": "秋天",
+        "speak_lang": "zh-CN",
+        "phonetic": "细节题：找表示季节的词",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "萝卜长到又大又红，是在什么季节？",
+          "passage": "小白兔在菜园里种了一个大萝卜。\n秋天到了，萝卜长得又大又红。\n小白兔和小伙伴一起，把萝卜拔回了家。",
+          "options": [
+            "春天",
+            "夏天",
+            "秋天",
+            "冬天"
+          ],
+          "correct_index": 2
+        },
+        "explanation": "短文第二句写“秋天到了，萝卜长得又大又红”，所以是秋天。短文里出现季节的词语要圈出来，答案常常就藏在它前后。",
+        "mistake_hint": "在第二句里找一找表示季节的词语。",
+        "audio_key": "audio/chinese_reading_01_q4.mp3",
+        "prompt_audio_key": "audio/prompt/chinese_reading_01_q4.mp3"
+      }
+    ]
+  },
+  {
+    "id": "chinese_reading_02",
+    "subject": "chinese",
+    "grade": 1,
+    "semester": 2,
+    "title": "短文阅读 2 · 找朋友和月亮船",
+    "subtitle": "一年级 · 2 篇小短文 · 每篇 2 道理解题 · 全文注音",
+    "xp": 30,
+    "questions": [
+      {
+        "id": "chinese_reading_02_q1",
+        "node_id": "chinese_reading_02",
+        "speak_text": "唱歌",
+        "speak_lang": "zh-CN",
+        "phonetic": "细节题：听小公鸡说的话",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "payload": {
+          "kind": "passage_reading",
+          "prompt": "读一读短文《小公鸡找朋友》，再回答下面的问题。",
+          "title": "小公鸡找朋友",
+          "lines": [
+            {
+              "hanzi": "小公鸡在草地上找朋友。",
+              "pinyin": "xiǎo gōng jī zài cǎo dì shàng zhǎo péng you",
+              "audio_key": "audio/chinese_reading_02_q1_l1.mp3"
+            },
+            {
+              "hanzi": "它看见小鸭子，说：“我们一起唱歌吧。”",
+              "pinyin": "tā kàn jiàn xiǎo yā zi shuō wǒ men yì qǐ chàng gē ba",
+              "audio_key": "audio/chinese_reading_02_q1_l2.mp3"
+            },
+            {
+              "hanzi": "小鸭子说：“我不会唱歌，我会游泳。”",
+              "pinyin": "xiǎo yā zi shuō wǒ bú huì chàng gē wǒ huì yóu yǒng",
+              "audio_key": "audio/chinese_reading_02_q1_l3.mp3"
+            },
+            {
+              "hanzi": "小公鸡想想，和小鸭子一起玩水，真开心。",
+              "pinyin": "xiǎo gōng jī xiǎng xiang hé xiǎo yā zi yì qǐ wán shuǐ zhēn kāi xīn",
+              "audio_key": "audio/chinese_reading_02_q1_l4.mp3"
+            }
+          ],
+          "question": {
+            "prompt": "小公鸡想和小鸭子一起做什么？",
+            "options": [
+              "游泳",
+              "唱歌",
+              "跑步",
+              "画画"
+            ],
+            "correct_index": 1
+          },
+          "audio_key": "audio/chinese_reading_02_q1_all.mp3"
+        },
+        "explanation": "短文第二句写小公鸡说“我们一起唱歌吧”，所以它想和小鸭子一起唱歌。读对话的时候，要注意是谁在说话，说了什么。",
+        "mistake_hint": "读一读小公鸡说的那句话。",
+        "audio_key": "audio/chinese_reading_02_q1.mp3",
+        "prompt_audio_key": "audio/prompt/chinese_reading_02_q1.mp3"
+      },
+      {
+        "id": "chinese_reading_02_q2",
+        "node_id": "chinese_reading_02",
+        "speak_text": "玩水",
+        "speak_lang": "zh-CN",
+        "phonetic": "细节题：看最后一句",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "最后，小公鸡和小鸭子一起做什么，觉得很开心？",
+          "passage": "小公鸡在草地上找朋友。\n它看见小鸭子，说：“我们一起唱歌吧。”\n小鸭子说：“我不会唱歌，我会游泳。”\n小公鸡想想，和小鸭子一起玩水，真开心。",
+          "options": [
+            "唱歌",
+            "游泳",
+            "玩水",
+            "跳绳"
+          ],
+          "correct_index": 2
+        },
+        "explanation": "短文最后一句说“小公鸡想想，和小鸭子一起玩水，真开心”，所以它们一起玩水。故事的结尾往往告诉我们事情最后怎么样了。",
+        "mistake_hint": "看最后一句“一起……”后面的词。",
+        "audio_key": "audio/chinese_reading_02_q2.mp3",
+        "prompt_audio_key": "audio/prompt/chinese_reading_02_q2.mp3"
+      },
+      {
+        "id": "chinese_reading_02_q3",
+        "node_id": "chinese_reading_02",
+        "speak_text": "小船",
+        "speak_lang": "zh-CN",
+        "phonetic": "细节题：第一句打比方",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "payload": {
+          "kind": "passage_reading",
+          "prompt": "读一读短文《月亮船》，再回答下面的问题。",
+          "title": "月亮船",
+          "lines": [
+            {
+              "hanzi": "弯弯的月亮像小船。",
+              "pinyin": "wān wān de yuè liang xiàng xiǎo chuán",
+              "audio_key": "audio/chinese_reading_02_q3_l1.mp3"
+            },
+            {
+              "hanzi": "小船停在银河边。",
+              "pinyin": "xiǎo chuán tíng zài yín hé biān",
+              "audio_key": "audio/chinese_reading_02_q3_l2.mp3"
+            },
+            {
+              "hanzi": "我坐上小船划呀划。",
+              "pinyin": "wǒ zuò shàng xiǎo chuán huá ya huá",
+              "audio_key": "audio/chinese_reading_02_q3_l3.mp3"
+            },
+            {
+              "hanzi": "划到星星家里去做客。",
+              "pinyin": "huá dào xīng xing jiā lǐ qù zuò kè",
+              "audio_key": "audio/chinese_reading_02_q3_l4.mp3"
+            }
+          ],
+          "question": {
+            "prompt": "儿歌里，弯弯的月亮像什么？",
+            "options": [
+              "小伞",
+              "小船",
+              "小桥",
+              "小鱼"
+            ],
+            "correct_index": 1
+          },
+          "audio_key": "audio/chinese_reading_02_q3_all.mp3"
+        },
+        "explanation": "儿歌第一句说“弯弯的月亮像小船”，把弯弯的月亮比作了小船。读儿歌时想一想：这句话把什么比作了什么，就更容易记住啦。",
+        "mistake_hint": "读第一句，找“像”后面的词。",
+        "audio_key": "audio/chinese_reading_02_q3.mp3",
+        "prompt_audio_key": "audio/prompt/chinese_reading_02_q3.mp3"
+      },
+      {
+        "id": "chinese_reading_02_q4",
+        "node_id": "chinese_reading_02",
+        "speak_text": "星星家里",
+        "speak_lang": "zh-CN",
+        "phonetic": "细节题：看最后一句",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "“我”坐上小船，划到哪里去做客？",
+          "passage": "弯弯的月亮像小船。\n小船停在银河边。\n我坐上小船划呀划。\n划到星星家里去做客。",
+          "options": [
+            "星星家里",
+            "月亮家里",
+            "太阳家里",
+            "白云家里"
+          ],
+          "correct_index": 0
+        },
+        "explanation": "儿歌最后一句是“划到星星家里去做客”，所以“我”划到星星家里去做客。读儿歌时，我们可以一边读一边在脑海里画出画面。",
+        "mistake_hint": "读最后一句，看“划到”后面是什么。",
+        "audio_key": "audio/chinese_reading_02_q4.mp3",
+        "prompt_audio_key": "audio/prompt/chinese_reading_02_q4.mp3"
+      }
+    ]
+  },
+  {
+    "id": "chinese_reading_03",
+    "subject": "chinese",
+    "grade": 2,
+    "semester": 1,
+    "title": "短文阅读 3 · 小蚂蚁和一把伞",
+    "subtitle": "二年级 · 2 篇小短文 · 每篇 2 道理解题 · 全文注音",
+    "xp": 30,
+    "questions": [
+      {
+        "id": "chinese_reading_03_q1",
+        "node_id": "chinese_reading_03",
+        "speak_text": "回去叫来小伙伴",
+        "speak_lang": "zh-CN",
+        "phonetic": "细节题：看第二句",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "payload": {
+          "kind": "passage_reading",
+          "prompt": "读一读短文《小蚂蚁搬米粒》，再回答下面的问题。",
+          "title": "小蚂蚁搬米粒",
+          "lines": [
+            {
+              "hanzi": "一只小蚂蚁在草丛里发现了一粒大米。",
+              "pinyin": "yì zhī xiǎo mǎ yǐ zài cǎo cóng lǐ fā xiàn le yí lì dà mǐ",
+              "audio_key": "audio/chinese_reading_03_q1_l1.mp3"
+            },
+            {
+              "hanzi": "它自己搬不动，就回去叫来了小伙伴。",
+              "pinyin": "tā zì jǐ bān bú dòng jiù huí qù jiào lái le xiǎo huǒ bàn",
+              "audio_key": "audio/chinese_reading_03_q1_l2.mp3"
+            },
+            {
+              "hanzi": "大家排着队，一起把米粒抬回了家。",
+              "pinyin": "dà jiā pái zhe duì yì qǐ bǎ mǐ lì tái huí le jiā",
+              "audio_key": "audio/chinese_reading_03_q1_l3.mp3"
+            },
+            {
+              "hanzi": "小蚂蚁们明白了一个道理：团结起来力量大。",
+              "pinyin": "xiǎo mǎ yǐ men míng bai le yí gè dào lǐ tuán jié qǐ lái lì liang dà",
+              "audio_key": "audio/chinese_reading_03_q1_l4.mp3"
+            }
+          ],
+          "question": {
+            "prompt": "小蚂蚁一个人搬不动米粒，它做了什么？",
+            "options": [
+              "自己继续搬",
+              "回去叫来小伙伴",
+              "把米粒吃掉了",
+              "哭着走开了"
+            ],
+            "correct_index": 1
+          },
+          "audio_key": "audio/chinese_reading_03_q1_all.mp3"
+        },
+        "explanation": "短文第二句说小蚂蚁“自己搬不动，就回去叫来了小伙伴”，所以它回去叫来了小伙伴一起帮忙。遇到困难时，请朋友来帮忙是个好办法。",
+        "mistake_hint": "读第二句，看“就”后面的内容。",
+        "audio_key": "audio/chinese_reading_03_q1.mp3",
+        "prompt_audio_key": "audio/prompt/chinese_reading_03_q1.mp3"
+      },
+      {
+        "id": "chinese_reading_03_q2",
+        "node_id": "chinese_reading_03",
+        "speak_text": "团结起来力量大",
+        "speak_lang": "zh-CN",
+        "phonetic": "主旨题：看最后一句",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "这个小故事告诉我们什么道理？",
+          "passage": "一只小蚂蚁在草丛里发现了一粒大米。\n它自己搬不动，就回去叫来了小伙伴。\n大家排着队，一起把米粒抬回了家。\n小蚂蚁们明白了一个道理：团结起来力量大。",
+          "options": [
+            "米粒特别好吃",
+            "小朋友要早点回家",
+            "团结起来力量大",
+            "小蚂蚁跑得快"
+          ],
+          "correct_index": 2
+        },
+        "explanation": "短文最后一句写“小蚂蚁们明白了一个道理：团结起来力量大”，这就是故事要告诉我们的道理。故事结尾常常会直接写出道理。",
+        "mistake_hint": "最后一句里有一个“道理”，读一读它说了什么。",
+        "audio_key": "audio/chinese_reading_03_q2.mp3",
+        "prompt_audio_key": "audio/prompt/chinese_reading_03_q2.mp3"
+      },
+      {
+        "id": "chinese_reading_03_q3",
+        "node_id": "chinese_reading_03",
+        "speak_text": "明明",
+        "speak_lang": "zh-CN",
+        "phonetic": "细节题：看第二句",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "payload": {
+          "kind": "passage_reading",
+          "prompt": "读一读短文《借伞》，再回答下面的问题。",
+          "title": "借伞",
+          "lines": [
+            {
+              "hanzi": "放学了，天上突然下起了大雨。",
+              "pinyin": "fàng xué le tiān shàng tū rán xià qǐ le dà yǔ",
+              "audio_key": "audio/chinese_reading_03_q3_l1.mp3"
+            },
+            {
+              "hanzi": "明明没有带伞，站在门口发愁。",
+              "pinyin": "míng ming méi yǒu dài sǎn zhàn zài mén kǒu fā chóu",
+              "audio_key": "audio/chinese_reading_03_q3_l2.mp3"
+            },
+            {
+              "hanzi": "红红走过来，把伞往明明那边斜了斜。",
+              "pinyin": "hóng hong zǒu guò lái bǎ sǎn wǎng míng ming nà biān xié le xié",
+              "audio_key": "audio/chinese_reading_03_q3_l3.mp3"
+            },
+            {
+              "hanzi": "两个人的肩膀都湿了一点，可是心里暖暖的。",
+              "pinyin": "liǎng gè rén de jiān bǎng dōu shī le yì diǎn kě shì xīn lǐ nuǎn nuǎn de",
+              "audio_key": "audio/chinese_reading_03_q3_l4.mp3"
+            }
+          ],
+          "question": {
+            "prompt": "下雨了，谁没有带伞？",
+            "options": [
+              "红红",
+              "明明",
+              "老师",
+              "小明"
+            ],
+            "correct_index": 1
+          },
+          "audio_key": "audio/chinese_reading_03_q3_all.mp3"
+        },
+        "explanation": "短文第二句写“明明没有带伞，站在门口发愁”，所以没有带伞的是明明。读短文时圈出每个人的名字，看他们各自做了什么。",
+        "mistake_hint": "在第二句里找一找“没有带伞”的是谁。",
+        "audio_key": "audio/chinese_reading_03_q3.mp3",
+        "prompt_audio_key": "audio/prompt/chinese_reading_03_q3.mp3"
+      },
+      {
+        "id": "chinese_reading_03_q4",
+        "node_id": "chinese_reading_03",
+        "speak_text": "因为红红关心着明明",
+        "speak_lang": "zh-CN",
+        "phonetic": "推断题：想一想红红为什么这样做",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "红红把伞往明明那边斜，肩膀都湿了，为什么心里还暖暖的？",
+          "passage": "放学了，天上突然下起了大雨。\n明明没有带伞，站在门口发愁。\n红红走过来，把伞往明明那边斜了斜。\n两个人的肩膀都湿了一点，可是心里暖暖的。",
+          "options": [
+            "因为雨停了一会儿",
+            "因为红红关心着明明",
+            "因为他们跑得很快",
+            "因为伞很大"
+          ],
+          "correct_index": 1
+        },
+        "explanation": "红红把伞斜向明明，自己的肩膀也淋湿了，这说明她愿意照顾朋友。被人关心、关心别人，心里都会觉得暖暖的。",
+        "mistake_hint": "想想红红为什么把伞往明明那边斜。",
+        "audio_key": "audio/chinese_reading_03_q4.mp3",
+        "prompt_audio_key": "audio/prompt/chinese_reading_03_q4.mp3"
+      }
+    ]
+  },
+  {
+    "id": "chinese_reading_04",
+    "subject": "chinese",
+    "grade": 3,
+    "semester": 1,
+    "title": "短文阅读 4 · 会飞的蒲公英",
+    "subtitle": "三年级 · 8 句短文 · 4 道理解题 · 生字注音",
+    "xp": 35,
+    "questions": [
+      {
+        "id": "chinese_reading_04_q1",
+        "node_id": "chinese_reading_04",
+        "speak_text": "一阵风",
+        "speak_lang": "zh-CN",
+        "phonetic": "细节题：找“飞向远方”那一句",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "payload": {
+          "kind": "passage_reading",
+          "prompt": "读一读短文《会飞的蒲公英》，再回答下面的问题。",
+          "title": "会飞的蒲公英",
+          "lines": [
+            {
+              "hanzi": "春天来了，田野里开满了金黄的蒲公英。",
+              "pinyin": "- - - - tián yě - - - - - - - pú gōng yīng",
+              "audio_key": "audio/chinese_reading_04_q1_l1.mp3"
+            },
+            {
+              "hanzi": "蒲公英的花谢了，结出了小小的白绒球。",
+              "pinyin": "pú gōng yīng - - - - - - - - - - - róng qiú",
+              "audio_key": "audio/chinese_reading_04_q1_l2.mp3"
+            },
+            {
+              "hanzi": "一阵风吹过，绒球上的种子像一把把小降落伞，飞向远方。",
+              "pinyin": "- - - - - róng qiú - - - - - - - - - jiàng luò sǎn - - - -",
+              "audio_key": "audio/chinese_reading_04_q1_l3.mp3"
+            },
+            {
+              "hanzi": "小明跟着一颗种子跑呀跑，一直跑到小河边。",
+              "pinyin": "- - - - - - - - - - - - - - - - - -",
+              "audio_key": "audio/chinese_reading_04_q1_l4.mp3"
+            },
+            {
+              "hanzi": "种子轻轻地落在湿润的泥土里。",
+              "pinyin": "- - - - - - - shī rùn - - - -",
+              "audio_key": "audio/chinese_reading_04_q1_l5.mp3"
+            },
+            {
+              "hanzi": "小明蹲下来，小声说：“你要快快长大呀！”",
+              "pinyin": "- - - - - - - - - - - - - - -",
+              "audio_key": "audio/chinese_reading_04_q1_l6.mp3"
+            },
+            {
+              "hanzi": "第二年春天，小河边又开出了一片金黄。",
+              "pinyin": "- - - - - - - - - - - - - - - -",
+              "audio_key": "audio/chinese_reading_04_q1_l7.mp3"
+            },
+            {
+              "hanzi": "小明笑了，因为他知道，那是他的种子开的。",
+              "pinyin": "- - - - - - - - - - - - - - - - -",
+              "audio_key": "audio/chinese_reading_04_q1_l8.mp3"
+            }
+          ],
+          "question": {
+            "prompt": "蒲公英的种子是靠什么飞向远方的？",
+            "options": [
+              "小明的帮助",
+              "一阵风",
+              "小河的水",
+              "蝴蝶的翅膀"
+            ],
+            "correct_index": 1
+          },
+          "audio_key": "audio/chinese_reading_04_q1_all.mp3"
+        },
+        "explanation": "短文第三句说“一阵风吹过，绒球上的种子像一把把小降落伞，飞向远方”，所以种子是靠风飞走的。找答案时，先找到关键词所在的句子。",
+        "mistake_hint": "第三句开头写了什么吹过？",
+        "audio_key": "audio/chinese_reading_04_q1.mp3",
+        "prompt_audio_key": "audio/prompt/chinese_reading_04_q1.mp3"
+      },
+      {
+        "id": "chinese_reading_04_q2",
+        "node_id": "chinese_reading_04",
+        "speak_text": "小小的白绒球",
+        "speak_lang": "zh-CN",
+        "phonetic": "细节题：按顺序读第二句",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "蒲公英的花谢了以后，结出了什么？",
+          "passage": "春天来了，田野里开满了金黄的蒲公英。\n蒲公英的花谢了，结出了小小的白绒球。\n一阵风吹过，绒球上的种子像一把把小降落伞，飞向远方。\n小明跟着一颗种子跑呀跑，一直跑到小河边。\n种子轻轻地落在湿润的泥土里。\n小明蹲下来，小声说：“你要快快长大呀！”\n第二年春天，小河边又开出了一片金黄。\n小明笑了，因为他知道，那是他的种子开的。",
+          "options": [
+            "金黄的叶子",
+            "小小的白绒球",
+            "甜甜的果子",
+            "绿色的小草"
+          ],
+          "correct_index": 1
+        },
+        "explanation": "短文第二句写“蒲公英的花谢了，结出了小小的白绒球”，所以花谢以后结出的是白绒球。读短文时按先后顺序想，事情就清楚了。",
+        "mistake_hint": "读第二句，看“结出了”后面的词语。",
+        "audio_key": "audio/chinese_reading_04_q2.mp3",
+        "prompt_audio_key": "audio/prompt/chinese_reading_04_q2.mp3"
+      },
+      {
+        "id": "chinese_reading_04_q3",
+        "node_id": "chinese_reading_04",
+        "speak_text": "有点湿",
+        "speak_lang": "zh-CN",
+        "phonetic": "词义题：联系上下文猜一猜",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "短文中“湿润”的意思最接近哪一个？",
+          "passage": "春天来了，田野里开满了金黄的蒲公英。\n蒲公英的花谢了，结出了小小的白绒球。\n一阵风吹过，绒球上的种子像一把把小降落伞，飞向远方。\n小明跟着一颗种子跑呀跑，一直跑到小河边。\n种子轻轻地落在湿润的泥土里。\n小明蹲下来，小声说：“你要快快长大呀！”\n第二年春天，小河边又开出了一片金黄。\n小明笑了，因为他知道，那是他的种子开的。",
+          "options": [
+            "又干又硬",
+            "有点湿",
+            "非常冷",
+            "特别亮"
+          ],
+          "correct_index": 1
+        },
+        "explanation": "“湿润”的“湿”就是有水分的，湿润的泥土就是说泥土有点湿，种子落在这样的土里才容易发芽。遇到不认识的新词，可以联系上下文猜意思。",
+        "mistake_hint": "“湿”和“干”意思相反，想想湿润的泥土是什么样。",
+        "audio_key": "audio/chinese_reading_04_q3.mp3",
+        "prompt_audio_key": "audio/prompt/chinese_reading_04_q3.mp3"
+      },
+      {
+        "id": "chinese_reading_04_q4",
+        "node_id": "chinese_reading_04",
+        "speak_text": "因为他知道那片金黄是自己追过的种子开的花",
+        "speak_lang": "zh-CN",
+        "phonetic": "推断题：联系最后两句想一想",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "第二年春天，小明为什么笑了？",
+          "passage": "春天来了，田野里开满了金黄的蒲公英。\n蒲公英的花谢了，结出了小小的白绒球。\n一阵风吹过，绒球上的种子像一把把小降落伞，飞向远方。\n小明跟着一颗种子跑呀跑，一直跑到小河边。\n种子轻轻地落在湿润的泥土里。\n小明蹲下来，小声说：“你要快快长大呀！”\n第二年春天，小河边又开出了一片金黄。\n小明笑了，因为他知道，那是他的种子开的。",
+          "options": [
+            "因为他捡到了降落伞",
+            "因为他知道那片金黄是自己追过的种子开的花",
+            "因为小河的水变清了",
+            "因为他不用上学了"
+          ],
+          "correct_index": 1
+        },
+        "explanation": "短文最后一句说“那是他的种子开的”，小明看到自己追过的种子开了花，心里高兴极了。读懂人物为什么笑，要联系前面的故事。",
+        "mistake_hint": "读最后一句，看“因为”后面写了什么。",
+        "audio_key": "audio/chinese_reading_04_q4.mp3",
+        "prompt_audio_key": "audio/prompt/chinese_reading_04_q4.mp3"
+      }
+    ]
+  },
+  {
+    "id": "chinese_reading_05",
+    "subject": "chinese",
+    "grade": 4,
+    "semester": 1,
+    "title": "短文阅读 5 · 小蜜蜂的舞蹈",
+    "subtitle": "四年级 · 7 句短文 · 4 道理解题 · 生字注音",
+    "xp": 35,
+    "questions": [
+      {
+        "id": "chinese_reading_05_q1",
+        "node_id": "chinese_reading_05",
+        "speak_text": "跳不同的舞蹈",
+        "speak_lang": "zh-CN",
+        "phonetic": "细节题：找关键词“告诉”",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "payload": {
+          "kind": "passage_reading",
+          "prompt": "读一读短文《小蜜蜂的舞蹈》，再回答下面的问题。",
+          "title": "小蜜蜂的舞蹈",
+          "lines": [
+            {
+              "hanzi": "蜜蜂是不会说话的，可是它们有自己的一套“语言”。",
+              "pinyin": "mì fēng - - - - - - - - - - - - - - - - - -",
+              "audio_key": "audio/chinese_reading_05_q1_l1.mp3"
+            },
+            {
+              "hanzi": "一只蜜蜂在外面找到了许多花蜜，回到蜂巢后就会跳起舞来。",
+              "pinyin": "- - mì fēng - - - - - - - - huā mì - - fēng cháo - - - - - - -",
+              "audio_key": "audio/chinese_reading_05_q1_l2.mp3"
+            },
+            {
+              "hanzi": "如果花蜜在离家很近的地方，它就跳圆圈舞。",
+              "pinyin": "- - huā mì - - - - - - - - - - - yuán quān wǔ",
+              "audio_key": "audio/chinese_reading_05_q1_l3.mp3"
+            },
+            {
+              "hanzi": "如果花蜜在很远的地方，它就跳“8”字舞。",
+              "pinyin": "- - huā mì - - - - - - - - - - -",
+              "audio_key": "audio/chinese_reading_05_q1_l4.mp3"
+            },
+            {
+              "hanzi": "舞蹈的方向告诉伙伴们花园在哪一边。",
+              "pinyin": "wǔ dǎo - - - - - huǒ bàn - - - - - - -",
+              "audio_key": "audio/chinese_reading_05_q1_l5.mp3"
+            },
+            {
+              "hanzi": "伙伴们看了舞蹈，就知道该往哪里飞。",
+              "pinyin": "huǒ bàn - - - wǔ dǎo - - - - - - - -",
+              "audio_key": "audio/chinese_reading_05_q1_l6.mp3"
+            },
+            {
+              "hanzi": "你看，小蜜蜂是不是很聪明呢？",
+              "pinyin": "- - - mì fēng - - - - - - -",
+              "audio_key": "audio/chinese_reading_05_q1_l7.mp3"
+            }
+          ],
+          "question": {
+            "prompt": "蜜蜂用什么方法告诉伙伴花蜜在哪里？",
+            "options": [
+              "大声喊叫",
+              "跳不同的舞蹈",
+              "用翅膀写字",
+              "拍打树叶"
+            ],
+            "correct_index": 1
+          },
+          "audio_key": "audio/chinese_reading_05_q1_all.mp3"
+        },
+        "explanation": "短文第二句说蜜蜂回到蜂巢后就会跳起舞来，后面还介绍了不同舞蹈的意思，所以蜜蜂是用跳舞来告诉伙伴花蜜的位置。",
+        "mistake_hint": "读第一、二句，蜜蜂回到蜂巢后会做什么？",
+        "audio_key": "audio/chinese_reading_05_q1.mp3",
+        "prompt_audio_key": "audio/prompt/chinese_reading_05_q1.mp3"
+      },
+      {
+        "id": "chinese_reading_05_q2",
+        "node_id": "chinese_reading_05",
+        "speak_text": "圆圈舞",
+        "speak_lang": "zh-CN",
+        "phonetic": "细节题：注意“很近”这个条件",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "花蜜离家很近的时候，蜜蜂跳什么舞？",
+          "passage": "蜜蜂是不会说话的，可是它们有自己的一套“语言”。\n一只蜜蜂在外面找到了许多花蜜，回到蜂巢后就会跳起舞来。\n如果花蜜在离家很近的地方，它就跳圆圈舞。\n如果花蜜在很远的地方，它就跳“8”字舞。\n舞蹈的方向告诉伙伴们花园在哪一边。\n伙伴们看了舞蹈，就知道该往哪里飞。\n你看，小蜜蜂是不是很聪明呢？",
+          "options": [
+            "圆圈舞",
+            "“8”字舞",
+            "摆手舞",
+            "芭蕾舞"
+          ],
+          "correct_index": 0
+        },
+        "explanation": "短文第三句说“如果花蜜在离家很近的地方，它就跳圆圈舞”，所以花蜜很近时跳的是圆圈舞。读到“如果”这样的条件句，要特别留心。",
+        "mistake_hint": "找到写“很近”的那一句，看后面写的是什么舞。",
+        "audio_key": "audio/chinese_reading_05_q2.mp3",
+        "prompt_audio_key": "audio/prompt/chinese_reading_05_q2.mp3"
+      },
+      {
+        "id": "chinese_reading_05_q3",
+        "node_id": "chinese_reading_05",
+        "speak_text": "蜜蜂住的家",
+        "speak_lang": "zh-CN",
+        "phonetic": "词义题：联系蜜蜂的生活想一想",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "第二句中的“蜂巢”指的是什么？",
+          "passage": "蜜蜂是不会说话的，可是它们有自己的一套“语言”。\n一只蜜蜂在外面找到了许多花蜜，回到蜂巢后就会跳起舞来。\n如果花蜜在离家很近的地方，它就跳圆圈舞。\n如果花蜜在很远的地方，它就跳“8”字舞。\n舞蹈的方向告诉伙伴们花园在哪一边。\n伙伴们看了舞蹈，就知道该往哪里飞。\n你看，小蜜蜂是不是很聪明呢？",
+          "options": [
+            "蜜蜂采的花蜜",
+            "蜜蜂住的家",
+            "蜜蜂的翅膀",
+            "花园里的花朵"
+          ],
+          "correct_index": 1
+        },
+        "explanation": "蜜蜂采完花蜜要飞回“蜂巢”，后面又说“离家很近”，可见蜂巢就是蜜蜂住的家。读说明文时，联系上下文能帮我们理解词语。",
+        "mistake_hint": "蜜蜂要“回家”，它的家在哪里呢？",
+        "audio_key": "audio/chinese_reading_05_q3.mp3",
+        "prompt_audio_key": "audio/prompt/chinese_reading_05_q3.mp3"
+      },
+      {
+        "id": "chinese_reading_05_q4",
+        "node_id": "chinese_reading_05",
+        "speak_text": "花蜜在很远的地方",
+        "speak_lang": "zh-CN",
+        "phonetic": "推断题：用短文里的话来推理",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "如果一只蜜蜂跳起了“8”字舞，最可能说明什么？",
+          "passage": "蜜蜂是不会说话的，可是它们有自己的一套“语言”。\n一只蜜蜂在外面找到了许多花蜜，回到蜂巢后就会跳起舞来。\n如果花蜜在离家很近的地方，它就跳圆圈舞。\n如果花蜜在很远的地方，它就跳“8”字舞。\n舞蹈的方向告诉伙伴们花园在哪一边。\n伙伴们看了舞蹈，就知道该往哪里飞。\n你看，小蜜蜂是不是很聪明呢？",
+          "options": [
+            "花蜜就在门口",
+            "花蜜在很远的地方",
+            "它想和伙伴一起唱歌",
+            "外面正在下雨"
+          ],
+          "correct_index": 1
+        },
+        "explanation": "短文第四句说“如果花蜜在很远的地方，它就跳‘8’字舞”，所以跳“8”字舞最可能说明花蜜在很远的地方。用文中的条件去推一推就能找到答案。",
+        "mistake_hint": "读第四句，看“8”字舞对应的是哪种情况。",
+        "audio_key": "audio/chinese_reading_05_q4.mp3",
+        "prompt_audio_key": "audio/prompt/chinese_reading_05_q4.mp3"
+      }
+    ]
+  },
+  {
+    "id": "chinese_reading_06",
+    "subject": "chinese",
+    "grade": 5,
+    "semester": 1,
+    "title": "短文阅读 6 · 村口的老槐树",
+    "subtitle": "五年级 · 10 句散文 · 4 道理解题 · 细节/词义/推断/主旨",
+    "xp": 40,
+    "questions": [
+      {
+        "id": "chinese_reading_06_q1",
+        "node_id": "chinese_reading_06",
+        "speak_text": "聊天、下棋",
+        "speak_lang": "zh-CN",
+        "phonetic": "细节题：找“中午”那一句",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "payload": {
+          "kind": "passage_reading",
+          "prompt": "读一读短文《村口的老槐树》，再回答下面的问题。",
+          "title": "村口的老槐树",
+          "lines": [
+            {
+              "hanzi": "村口有一棵老槐树，听爷爷说，它已经在那里站了一百多年。",
+              "pinyin": "",
+              "audio_key": "audio/chinese_reading_06_q1_l1.mp3"
+            },
+            {
+              "hanzi": "夏天一到，老槐树就撑开一把巨大的绿伞，把火辣辣的太阳挡在外面。",
+              "pinyin": "",
+              "audio_key": "audio/chinese_reading_06_q1_l2.mp3"
+            },
+            {
+              "hanzi": "中午，大人们搬来小板凳，在树荫下聊天、下棋。",
+              "pinyin": "",
+              "audio_key": "audio/chinese_reading_06_q1_l3.mp3"
+            },
+            {
+              "hanzi": "孩子们围着大树跑呀跳呀，笑声惊飞了树上的麻雀。",
+              "pinyin": "",
+              "audio_key": "audio/chinese_reading_06_q1_l4.mp3"
+            },
+            {
+              "hanzi": "傍晚，奶奶会端出一锅绿豆汤，放在树下，一人盛一碗。",
+              "pinyin": "",
+              "audio_key": "audio/chinese_reading_06_q1_l5.mp3"
+            },
+            {
+              "hanzi": "秋风起时，槐花早已落尽，叶子一片片飘下来，像一只只金色的蝴蝶。",
+              "pinyin": "",
+              "audio_key": "audio/chinese_reading_06_q1_l6.mp3"
+            },
+            {
+              "hanzi": "我和小伙伴比赛捡落叶，谁捡得多，谁就能多喝一碗奶奶的绿豆汤。",
+              "pinyin": "",
+              "audio_key": "audio/chinese_reading_06_q1_l7.mp3"
+            },
+            {
+              "hanzi": "后来，村里修了新马路，许多老房子都拆了。",
+              "pinyin": "",
+              "audio_key": "audio/chinese_reading_06_q1_l8.mp3"
+            },
+            {
+              "hanzi": "可是没有人舍得动那棵老槐树，大家把它围在一个小小的花园里。",
+              "pinyin": "",
+              "audio_key": "audio/chinese_reading_06_q1_l9.mp3"
+            },
+            {
+              "hanzi": "每次回到村子，我都要先去抱一抱老槐树，就像抱着一位老朋友。",
+              "pinyin": "",
+              "audio_key": "audio/chinese_reading_06_q1_l10.mp3"
+            }
+          ],
+          "question": {
+            "prompt": "中午，大人们在老槐树下做什么？",
+            "options": [
+              "种地、浇水",
+              "聊天、下棋",
+              "看书、写字",
+              "唱歌、跳舞"
+            ],
+            "correct_index": 1
+          },
+          "audio_key": "audio/chinese_reading_06_q1_all.mp3"
+        },
+        "explanation": "短文第三句写“中午，大人们搬来小板凳，在树荫下聊天、下棋”，所以大人们在老槐树下聊天、下棋。读长短文时，可以按时间顺序把句子理一理。",
+        "mistake_hint": "第三句写了“中午”，后面跟着两个动作是做什么呢？",
+        "audio_key": "audio/chinese_reading_06_q1.mp3",
+        "prompt_audio_key": "audio/prompt/chinese_reading_06_q1.mp3"
+      },
+      {
+        "id": "chinese_reading_06_q2",
+        "node_id": "chinese_reading_06",
+        "speak_text": "老槐树茂密的枝叶",
+        "speak_lang": "zh-CN",
+        "phonetic": "词义题：想一想这把伞长在哪里",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "第二句里“撑开一把巨大的绿伞”中的“绿伞”指的是什么？",
+          "passage": "村口有一棵老槐树，听爷爷说，它已经在那里站了一百多年。\n夏天一到，老槐树就撑开一把巨大的绿伞，把火辣辣的太阳挡在外面。\n中午，大人们搬来小板凳，在树荫下聊天、下棋。\n孩子们围着大树跑呀跳呀，笑声惊飞了树上的麻雀。\n傍晚，奶奶会端出一锅绿豆汤，放在树下，一人盛一碗。\n秋风起时，槐花早已落尽，叶子一片片飘下来，像一只只金色的蝴蝶。\n我和小伙伴比赛捡落叶，谁捡得多，谁就能多喝一碗奶奶的绿豆汤。\n后来，村里修了新马路，许多老房子都拆了。\n可是没有人舍得动那棵老槐树，大家把它围在一个小小的花园里。\n每次回到村子，我都要先去抱一抱老槐树，就像抱着一位老朋友。",
+          "options": [
+            "奶奶买的绿色雨伞",
+            "老槐树茂密的枝叶",
+            "村庄旁边的小山",
+            "孩子们玩的帐篷"
+          ],
+          "correct_index": 1
+        },
+        "explanation": "“绿伞”不是真的雨伞，而是把老槐树茂密的枝叶比作了大伞，因为它能挡住太阳。读文章时遇到打比方的词，要想想它其实说的是什么。",
+        "mistake_hint": "老槐树怎么会撑开“绿伞”？它最上面是什么颜色？",
+        "audio_key": "audio/chinese_reading_06_q2.mp3",
+        "prompt_audio_key": "audio/prompt/chinese_reading_06_q2.mp3"
+      },
+      {
+        "id": "chinese_reading_06_q3",
+        "node_id": "chinese_reading_06",
+        "speak_text": "因为大家都舍不得这棵老槐树",
+        "speak_lang": "zh-CN",
+        "phonetic": "推断题：联系最后几段体会大家的心情",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "村里修新马路、拆老房子的时候，为什么没有人动老槐树？",
+          "passage": "村口有一棵老槐树，听爷爷说，它已经在那里站了一百多年。\n夏天一到，老槐树就撑开一把巨大的绿伞，把火辣辣的太阳挡在外面。\n中午，大人们搬来小板凳，在树荫下聊天、下棋。\n孩子们围着大树跑呀跳呀，笑声惊飞了树上的麻雀。\n傍晚，奶奶会端出一锅绿豆汤，放在树下，一人盛一碗。\n秋风起时，槐花早已落尽，叶子一片片飘下来，像一只只金色的蝴蝶。\n我和小伙伴比赛捡落叶，谁捡得多，谁就能多喝一碗奶奶的绿豆汤。\n后来，村里修了新马路，许多老房子都拆了。\n可是没有人舍得动那棵老槐树，大家把它围在一个小小的花园里。\n每次回到村子，我都要先去抱一抱老槐树，就像抱着一位老朋友。",
+          "options": [
+            "因为老槐树太老了不值钱",
+            "因为大家都舍不得这棵老槐树",
+            "因为马路绕不到那里",
+            "因为老槐树挡不住太阳"
+          ],
+          "correct_index": 1
+        },
+        "explanation": "短文第九句说“没有人舍得动那棵老槐树”，大家还把它围在花园里，说明乡亲们都很喜欢它、舍不得它。读懂人物的做法，就能体会他们的感情。",
+        "mistake_hint": "找“舍不得”这个词，它写出了大家怎样的心情？",
+        "audio_key": "audio/chinese_reading_06_q3.mp3",
+        "prompt_audio_key": "audio/prompt/chinese_reading_06_q3.mp3"
+      },
+      {
+        "id": "chinese_reading_06_q4",
+        "node_id": "chinese_reading_06",
+        "speak_text": "对老槐树的喜爱和对家乡的怀念",
+        "speak_lang": "zh-CN",
+        "phonetic": "主旨题：想想整篇文章在写什么",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "这篇短文主要表达了作者怎样的感情？",
+          "passage": "村口有一棵老槐树，听爷爷说，它已经在那里站了一百多年。\n夏天一到，老槐树就撑开一把巨大的绿伞，把火辣辣的太阳挡在外面。\n中午，大人们搬来小板凳，在树荫下聊天、下棋。\n孩子们围着大树跑呀跳呀，笑声惊飞了树上的麻雀。\n傍晚，奶奶会端出一锅绿豆汤，放在树下，一人盛一碗。\n秋风起时，槐花早已落尽，叶子一片片飘下来，像一只只金色的蝴蝶。\n我和小伙伴比赛捡落叶，谁捡得多，谁就能多喝一碗奶奶的绿豆汤。\n后来，村里修了新马路，许多老房子都拆了。\n可是没有人舍得动那棵老槐树，大家把它围在一个小小的花园里。\n每次回到村子，我都要先去抱一抱老槐树，就像抱着一位老朋友。",
+          "options": [
+            "对老槐树的喜爱和对家乡的怀念",
+            "对拆掉的房子的抱怨",
+            "对小村庄新马路的赞美",
+            "对奶奶做的绿豆汤的骄傲"
+          ],
+          "correct_index": 0
+        },
+        "explanation": "短文写了老槐树给人们带来的快乐，也写了乡亲们保护它、“我”回乡总要抱一抱它，表达了作者对老槐树和家乡的喜爱与怀念。",
+        "mistake_hint": "想想这篇文章从头到尾写的是哪一棵树、哪一个村庄。",
+        "audio_key": "audio/chinese_reading_06_q4.mp3",
+        "prompt_audio_key": "audio/prompt/chinese_reading_06_q4.mp3"
+      }
+    ]
+  },
+  {
+    "id": "chinese_reading_07",
+    "subject": "chinese",
+    "grade": 5,
+    "semester": 2,
+    "title": "短文阅读 7 · 一张没交的试卷",
+    "subtitle": "五年级 · 10 句记叙文 · 4 道理解题 · 细节/词义/推断/主旨",
+    "xp": 40,
+    "questions": [
+      {
+        "id": "chinese_reading_07_q1",
+        "node_id": "chinese_reading_07",
+        "speak_text": "一张数学试卷",
+        "speak_lang": "zh-CN",
+        "phonetic": "细节题：看第一、二句",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "payload": {
+          "kind": "passage_reading",
+          "prompt": "读一读短文《一张没交的试卷》，再回答下面的问题。",
+          "title": "一张没交的试卷",
+          "lines": [
+            {
+              "hanzi": "放学后，李明在教室的地上捡到一张卷子。",
+              "pinyin": "",
+              "audio_key": "audio/chinese_reading_07_q1_l1.mp3"
+            },
+            {
+              "hanzi": "他展开一看，是同桌王丽的数学试卷，上面写着一个红红的“58”。",
+              "pinyin": "",
+              "audio_key": "audio/chinese_reading_07_q1_l2.mp3"
+            },
+            {
+              "hanzi": "李明犹豫了一下：如果把卷子悄悄放回去，谁也不会知道。",
+              "pinyin": "",
+              "audio_key": "audio/chinese_reading_07_q1_l3.mp3"
+            },
+            {
+              "hanzi": "可是一想到王丽找不到试卷时着急的样子，他还是拿起了电话。",
+              "pinyin": "",
+              "audio_key": "audio/chinese_reading_07_q1_l4.mp3"
+            },
+            {
+              "hanzi": "电话那头，王丽的声音有点发颤。",
+              "pinyin": "",
+              "audio_key": "audio/chinese_reading_07_q1_l5.mp3"
+            },
+            {
+              "hanzi": "第二天早读课，王丽小声地对李明说：“谢谢你，我昨晚把错题都弄懂了。”",
+              "pinyin": "",
+              "audio_key": "audio/chinese_reading_07_q1_l6.mp3"
+            },
+            {
+              "hanzi": "期末考试的卷子发下来，王丽的分数变成了“92”。",
+              "pinyin": "",
+              "audio_key": "audio/chinese_reading_07_q1_l7.mp3"
+            },
+            {
+              "hanzi": "她朝李明笑了笑，在纸条上写了一句话，悄悄递了过来。",
+              "pinyin": "",
+              "audio_key": "audio/chinese_reading_07_q1_l8.mp3"
+            },
+            {
+              "hanzi": "纸条上写着：“朋友，就是在你跌倒时，愿意扶你一把的人。”",
+              "pinyin": "",
+              "audio_key": "audio/chinese_reading_07_q1_l9.mp3"
+            },
+            {
+              "hanzi": "李明把这张纸条夹进了自己的课本里，一直舍不得扔掉。",
+              "pinyin": "",
+              "audio_key": "audio/chinese_reading_07_q1_l10.mp3"
+            }
+          ],
+          "question": {
+            "prompt": "放学后，李明在教室的地上捡到了什么？",
+            "options": [
+              "一张纸条",
+              "一张数学试卷",
+              "一枚硬币",
+              "一本课本"
+            ],
+            "correct_index": 1
+          },
+          "audio_key": "audio/chinese_reading_07_q1_all.mp3"
+        },
+        "explanation": "短文第一句说李明捡到一张卷子，第二句补充说那是同桌王丽的数学试卷，所以李明捡到的是一张数学试卷。读文章时要连着一句一句看。",
+        "mistake_hint": "第二句里写着“是同桌王丽的……”后面是什么？",
+        "audio_key": "audio/chinese_reading_07_q1.mp3",
+        "prompt_audio_key": "audio/prompt/chinese_reading_07_q1.mp3"
+      },
+      {
+        "id": "chinese_reading_07_q2",
+        "node_id": "chinese_reading_07",
+        "speak_text": "她很伤心又着急",
+        "speak_lang": "zh-CN",
+        "phonetic": "词义/推断题：联系王丽的心情",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "第五句说“王丽的声音有点发颤”，这最能说明她当时怎样？",
+          "passage": "放学后，李明在教室的地上捡到一张卷子。\n他展开一看，是同桌王丽的数学试卷，上面写着一个红红的“58”。\n李明犹豫了一下：如果把卷子悄悄放回去，谁也不会知道。\n可是一想到王丽找不到试卷时着急的样子，他还是拿起了电话。\n电话那头，王丽的声音有点发颤。\n第二天早读课，王丽小声地对李明说：“谢谢你，我昨晚把错题都弄懂了。”\n期末考试的卷子发下来，王丽的分数变成了“92”。\n她朝李明笑了笑，在纸条上写了一句话，悄悄递了过来。\n纸条上写着：“朋友，就是在你跌倒时，愿意扶你一把的人。”\n李明把这张纸条夹进了自己的课本里，一直舍不得扔掉。",
+          "options": [
+            "她非常高兴",
+            "她很伤心又着急",
+            "她正在唱歌",
+            "她觉得很热"
+          ],
+          "correct_index": 1
+        },
+        "explanation": "王丽丢了写着“58”的试卷，本来就着急，接到李明的电话时声音发颤，说明她心里又着急又难过。理解人物的心情，要结合发生的事。",
+        "mistake_hint": "想想王丽丢了试卷时的样子，她的声音会是什么样？",
+        "audio_key": "audio/chinese_reading_07_q2.mp3",
+        "prompt_audio_key": "audio/prompt/chinese_reading_07_q2.mp3"
+      },
+      {
+        "id": "chinese_reading_07_q3",
+        "node_id": "chinese_reading_07",
+        "speak_text": "她把错题都弄懂了",
+        "speak_lang": "zh-CN",
+        "phonetic": "推断题：联系第六、七句",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "王丽期末考试能考到 92 分，最主要的原因是什么？",
+          "passage": "放学后，李明在教室的地上捡到一张卷子。\n他展开一看，是同桌王丽的数学试卷，上面写着一个红红的“58”。\n李明犹豫了一下：如果把卷子悄悄放回去，谁也不会知道。\n可是一想到王丽找不到试卷时着急的样子，他还是拿起了电话。\n电话那头，王丽的声音有点发颤。\n第二天早读课，王丽小声地对李明说：“谢谢你，我昨晚把错题都弄懂了。”\n期末考试的卷子发下来，王丽的分数变成了“92”。\n她朝李明笑了笑，在纸条上写了一句话，悄悄递了过来。\n纸条上写着：“朋友，就是在你跌倒时，愿意扶你一把的人。”\n李明把这张纸条夹进了自己的课本里，一直舍不得扔掉。",
+          "options": [
+            "老师把题目改简单了",
+            "李明帮她讲了所有题目",
+            "她把错题都弄懂了",
+            "她换了新的同桌"
+          ],
+          "correct_index": 2
+        },
+        "explanation": "短文第六句王丽说“我昨晚把错题都弄懂了”，后来她的分数变成了“92”，说明进步来自弄懂错题、认真复习。答案要从文中找依据。",
+        "mistake_hint": "王丽对李明说的那句话里，藏着分数进步的原因。",
+        "audio_key": "audio/chinese_reading_07_q3.mp3",
+        "prompt_audio_key": "audio/prompt/chinese_reading_07_q3.mp3"
+      },
+      {
+        "id": "chinese_reading_07_q4",
+        "node_id": "chinese_reading_07",
+        "speak_text": "真正的朋友会在你遇到困难时帮助你",
+        "speak_lang": "zh-CN",
+        "phonetic": "主旨题：理解这句话的意思",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "纸条上那句话主要想告诉我们什么？",
+          "passage": "放学后，李明在教室的地上捡到一张卷子。\n他展开一看，是同桌王丽的数学试卷，上面写着一个红红的“58”。\n李明犹豫了一下：如果把卷子悄悄放回去，谁也不会知道。\n可是一想到王丽找不到试卷时着急的样子，他还是拿起了电话。\n电话那头，王丽的声音有点发颤。\n第二天早读课，王丽小声地对李明说：“谢谢你，我昨晚把错题都弄懂了。”\n期末考试的卷子发下来，王丽的分数变成了“92”。\n她朝李明笑了笑，在纸条上写了一句话，悄悄递了过来。\n纸条上写着：“朋友，就是在你跌倒时，愿意扶你一把的人。”\n李明把这张纸条夹进了自己的课本里，一直舍不得扔掉。",
+          "options": [
+            "朋友之间要互相送礼物",
+            "真正的朋友会在你遇到困难时帮助你",
+            "考试一定要考到九十分",
+            "捡到东西要马上交给老师"
+          ],
+          "correct_index": 1
+        },
+        "explanation": "纸条把朋友比作“跌倒时愿意扶你一把的人”。王丽考试没考好时，李明主动打电话告诉她，所以这句话是说真正的朋友会在困难时帮助你。",
+        "mistake_hint": "“跌倒时扶你一把”在生活里指的是什么？",
+        "audio_key": "audio/chinese_reading_07_q4.mp3",
+        "prompt_audio_key": "audio/prompt/chinese_reading_07_q4.mp3"
+      }
+    ]
+  },
+  {
+    "id": "chinese_reading_08",
+    "subject": "chinese",
+    "grade": 6,
+    "semester": 1,
+    "title": "短文阅读 8 · 水滴的旅行",
+    "subtitle": "六年级 · 10 句科普短文 · 4 道理解题 · 细节/词义/顺序/主旨",
+    "xp": 40,
+    "questions": [
+      {
+        "id": "chinese_reading_08_q1",
+        "node_id": "chinese_reading_08",
+        "speak_text": "被太阳晒得变轻，升上天空和小伙伴抱在一起",
+        "speak_lang": "zh-CN",
+        "phonetic": "细节题：看第二、三句",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "payload": {
+          "kind": "passage_reading",
+          "prompt": "读一读短文《水滴的旅行》，再回答下面的问题。",
+          "title": "水滴的旅行",
+          "lines": [
+            {
+              "hanzi": "我是一滴小水滴，住在大海妈妈的怀抱里。",
+              "pinyin": "",
+              "audio_key": "audio/chinese_reading_08_q1_l1.mp3"
+            },
+            {
+              "hanzi": "一天，太阳公公把海水晒得暖洋洋的，我的身体变轻了，慢慢升上了天空。",
+              "pinyin": "",
+              "audio_key": "audio/chinese_reading_08_q1_l2.mp3"
+            },
+            {
+              "hanzi": "我和许多小伙伴抱在一起，变成了一朵白云。",
+              "pinyin": "",
+              "audio_key": "audio/chinese_reading_08_q1_l3.mp3"
+            },
+            {
+              "hanzi": "风一吹，我们飘过高山，飘过田野。",
+              "pinyin": "",
+              "audio_key": "audio/chinese_reading_08_q1_l4.mp3"
+            },
+            {
+              "hanzi": "天气越来越冷，我们挤得紧紧的，变成了小雨滴，从云里落了下来。",
+              "pinyin": "",
+              "audio_key": "audio/chinese_reading_08_q1_l5.mp3"
+            },
+            {
+              "hanzi": "我落在一片叶子上，又顺着叶尖滑进一条小溪。",
+              "pinyin": "",
+              "audio_key": "audio/chinese_reading_08_q1_l6.mp3"
+            },
+            {
+              "hanzi": "小溪带着我，唱着歌儿跑向了河流。",
+              "pinyin": "",
+              "audio_key": "audio/chinese_reading_08_q1_l7.mp3"
+            },
+            {
+              "hanzi": "河流又把我送回了大海妈妈的怀抱。",
+              "pinyin": "",
+              "audio_key": "audio/chinese_reading_08_q1_l8.mp3"
+            },
+            {
+              "hanzi": "过了好多天，太阳又把我晒得暖洋洋的，我开始了新的旅行。",
+              "pinyin": "",
+              "audio_key": "audio/chinese_reading_08_q1_l9.mp3"
+            },
+            {
+              "hanzi": "这就是我的旅行，你猜到我是谁了吗？",
+              "pinyin": "",
+              "audio_key": "audio/chinese_reading_08_q1_l10.mp3"
+            }
+          ],
+          "question": {
+            "prompt": "小水滴是怎么变成白云的？",
+            "options": [
+              "被风吹到了天上",
+              "被太阳晒得变轻，升上天空和小伙伴抱在一起",
+              "被海浪冲上了天空",
+              "跟着小鸟飞上了天空"
+            ],
+            "correct_index": 1
+          },
+          "audio_key": "audio/chinese_reading_08_q1_all.mp3"
+        },
+        "explanation": "短文第二、三句说小水滴被太阳晒得身体变轻，慢慢升上天空，和小伙伴抱在一起变成了白云。按顺序把过程找出来，答案就清楚了。",
+        "mistake_hint": "第二句写了什么让它“变轻”？第三句又怎么变成了白云？",
+        "audio_key": "audio/chinese_reading_08_q1.mp3",
+        "prompt_audio_key": "audio/prompt/chinese_reading_08_q1.mp3"
+      },
+      {
+        "id": "chinese_reading_08_q2",
+        "node_id": "chinese_reading_08",
+        "speak_text": "靠得很近、聚在一起",
+        "speak_lang": "zh-CN",
+        "phonetic": "词义题：联系下文“变成了小雨滴”",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "第五句“我们挤得紧紧的”中的“挤”说明小雨滴怎样？",
+          "passage": "我是一滴小水滴，住在大海妈妈的怀抱里。\n一天，太阳公公把海水晒得暖洋洋的，我的身体变轻了，慢慢升上了天空。\n我和许多小伙伴抱在一起，变成了一朵白云。\n风一吹，我们飘过高山，飘过田野。\n天气越来越冷，我们挤得紧紧的，变成了小雨滴，从云里落了下来。\n我落在一片叶子上，又顺着叶尖滑进一条小溪。\n小溪带着我，唱着歌儿跑向了河流。\n河流又把我送回了大海妈妈的怀抱。\n过了好多天，太阳又把我晒得暖洋洋的，我开始了新的旅行。\n这就是我的旅行，你猜到我是谁了吗？",
+          "options": [
+            "被风吹散了",
+            "靠得很近、聚在一起",
+            "飞得越来越高",
+            "变得特别大"
+          ],
+          "correct_index": 1
+        },
+        "explanation": "天气变冷，水汽聚到一起才会变成小雨滴，“挤得紧紧的”就是靠得很近、聚在一起的意思。理解词语可以结合前后文的意思来猜。",
+        "mistake_hint": "很多小伙伴“挤”在一起，就是靠得近还是离得远？",
+        "audio_key": "audio/chinese_reading_08_q2.mp3",
+        "prompt_audio_key": "audio/prompt/chinese_reading_08_q2.mp3"
+      },
+      {
+        "id": "chinese_reading_08_q3",
+        "node_id": "chinese_reading_08",
+        "speak_text": "大海→天空→小溪→河流→大海",
+        "speak_lang": "zh-CN",
+        "phonetic": "顺序题：按短文顺序找出地点",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "小水滴的旅行先后经过了哪些地方？",
+          "passage": "我是一滴小水滴，住在大海妈妈的怀抱里。\n一天，太阳公公把海水晒得暖洋洋的，我的身体变轻了，慢慢升上了天空。\n我和许多小伙伴抱在一起，变成了一朵白云。\n风一吹，我们飘过高山，飘过田野。\n天气越来越冷，我们挤得紧紧的，变成了小雨滴，从云里落了下来。\n我落在一片叶子上，又顺着叶尖滑进一条小溪。\n小溪带着我，唱着歌儿跑向了河流。\n河流又把我送回了大海妈妈的怀抱。\n过了好多天，太阳又把我晒得暖洋洋的，我开始了新的旅行。\n这就是我的旅行，你猜到我是谁了吗？",
+          "options": [
+            "大海→天空→小溪→河流→大海",
+            "天空→大海→河流→小溪→大海",
+            "小溪→大海→天空→河流→大海",
+            "大海→小溪→天空→河流→大海"
+          ],
+          "correct_index": 0
+        },
+        "explanation": "短文先写小水滴从大海升上天空变成白云，再写它落进小溪、流进河流，最后又回到大海。抓住“先、再、最后”的顺序，就能排出路线。",
+        "mistake_hint": "从第一句开始，把出现的地点按先后顺序圈出来。",
+        "audio_key": "audio/chinese_reading_08_q3.mp3",
+        "prompt_audio_key": "audio/prompt/chinese_reading_08_q3.mp3"
+      },
+      {
+        "id": "chinese_reading_08_q4",
+        "node_id": "chinese_reading_08",
+        "speak_text": "水在自然界中不断变化、循环旅行",
+        "speak_lang": "zh-CN",
+        "phonetic": "主旨题：想一想整篇短文在介绍什么",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "这篇短文主要讲了什么？",
+          "passage": "我是一滴小水滴，住在大海妈妈的怀抱里。\n一天，太阳公公把海水晒得暖洋洋的，我的身体变轻了，慢慢升上了天空。\n我和许多小伙伴抱在一起，变成了一朵白云。\n风一吹，我们飘过高山，飘过田野。\n天气越来越冷，我们挤得紧紧的，变成了小雨滴，从云里落了下来。\n我落在一片叶子上，又顺着叶尖滑进一条小溪。\n小溪带着我，唱着歌儿跑向了河流。\n河流又把我送回了大海妈妈的怀抱。\n过了好多天，太阳又把我晒得暖洋洋的，我开始了新的旅行。\n这就是我的旅行，你猜到我是谁了吗？",
+          "options": [
+            "小水滴在大海里睡觉",
+            "水在自然界中不断变化、循环旅行",
+            "小雨滴怎样帮农民伯伯浇水",
+            "白云是怎样被风吹走的"
+          ],
+          "correct_index": 1
+        },
+        "explanation": "短文以小水滴的口吻，写了它从大海升上天空变成白云，又变成雨落回地面的过程，主要讲的是水在自然界中不断变化、循环旅行。",
+        "mistake_hint": "整篇短文讲的是小水滴去了哪些地方、变了哪些样子？",
+        "audio_key": "audio/chinese_reading_08_q4.mp3",
+        "prompt_audio_key": "audio/prompt/chinese_reading_08_q4.mp3"
+      }
+    ]
+  }
+]

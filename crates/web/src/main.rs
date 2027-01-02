@@ -929,7 +929,7 @@ fn App() -> Element {
                                                 };
                                                 let content_note = match world_subject {
                                                     Subject::English => "拼读 · 高频词 + 12 册英语",
-                                                    Subject::Chinese => "汉字森林 学段一 240 关 + 语文 24 关 + 学段二 170 关 + 学段三 140 关",
+                                                    Subject::Chinese => "汉字森林 学段一 240 关 + 语文 24 关 + 阅读 8 关 + 学段二 170 关 + 学段三 140 关",
                                                     Subject::Math => "课标新路径 5 段 · 40 关 · 400 题",
                                                     _ => "12 册全部题目",
                                                 };
@@ -1556,7 +1556,8 @@ fn App() -> Element {
                             QuestionPayload::ShapeChoice { .. } => selected_choice.read().is_some(),
                             QuestionPayload::ReadAloud { .. } => speech_transcript.read().is_some(),
                             QuestionPayload::PinyinReading { .. }
-                            | QuestionPayload::StoryRead { .. } => selected_choice.read().is_some(),
+                            | QuestionPayload::StoryRead { .. }
+                            | QuestionPayload::PassageReading { .. } => selected_choice.read().is_some(),
                             QuestionPayload::TraceWrite { .. } => trace_score.read().is_some(),
                         };
 
@@ -2017,6 +2018,30 @@ fn App() -> Element {
                                                 },
                                             }
                                         },
+                                        QuestionPayload::PassageReading { title, audio_key, lines, question, .. } => {
+                                            let reading_text = lines
+                                                .iter()
+                                                .map(|line| line.hanzi.as_str())
+                                                .collect::<Vec<_>>()
+                                                .join("");
+                                            rsx! {
+                                                reading::PassageReadingView {
+                                                    key: "{q.id}",
+                                                    title: title.clone(),
+                                                    reading_audio_key: audio_key.clone(),
+                                                    reading_text,
+                                                    lines: lines.clone(),
+                                                    question: question.clone(),
+                                                    selected: *selected_choice.read(),
+                                                    answered: feedback.read().is_some(),
+                                                    on_select: move |idx: usize| {
+                                                        if feedback.read().is_none() {
+                                                            selected_choice.set(Some(idx));
+                                                        }
+                                                    },
+                                                }
+                                            }
+                                        },
                                         QuestionPayload::WordBuild { tiles, answer, picture_emoji, audio_word, .. } => {
                                             let chosen = word_build.read().clone();
                                             let fb_now = feedback.read().clone();
@@ -2396,7 +2421,8 @@ fn App() -> Element {
                                                     QuestionPayload::MultipleChoice { .. }
                                                     | QuestionPayload::ListeningChoice { .. }
                                                     | QuestionPayload::PinyinReading { .. }
-                                                    | QuestionPayload::StoryRead { .. } => {
+                                                    | QuestionPayload::StoryRead { .. }
+                                                    | QuestionPayload::PassageReading { .. } => {
                                                         Answer::Choice(selected_choice.read().unwrap_or(0))
                                                     }
                                                     QuestionPayload::ReadAloud { .. } => Answer::ReadAloud {
