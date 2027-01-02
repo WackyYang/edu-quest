@@ -61,6 +61,7 @@ pub fn reset_all_progress() {
     let _ = LocalStorage::delete(mastery::MASTERY_KEY);
     let _ = LocalStorage::delete(mistakes::MISTAKES_KEY);
     let _ = LocalStorage::delete(crate::hanzi::HANZI_KEY);
+    let _ = LocalStorage::delete(crate::daily_challenge::CHALLENGE_KEY);
 
     let mut stats = LearningStats::load();
     stats.reset_progress_keep_goal();

@@ -1,6 +1,11 @@
+pub mod challenge;
 pub mod engine;
 pub mod schema;
 
+pub use challenge::{
+    challenge_stars, DailyChallengeOutcome, DailyChallengeRecord, CHALLENGE_QUESTIONS,
+    THREE_STAR_ACCURACY, TWO_STAR_ACCURACY,
+};
 pub use engine::{speech_score, Answer, LessonSession, LessonSummary, QueuedQuestion, UserProgress};
 pub use schema::{
     compose_pinyin, compose_pinyin_with_medial, Lesson, MathVisual, PassageLine, Question, QuestionPayload, ReadingPassage,
@@ -37,6 +42,46 @@ mod tests {
         session.advance(false);
         assert_eq!(session.remaining(), lessons[0].questions.len());
         assert_ne!(session.current().unwrap().question.id, first_id);
+    }
+
+    #[test]
+    fn first_try_correct_counts_only_first_attempt_per_question() {
+        let raw = include_str!("../../../assets/curriculum/g1_s1.json");
+        let lessons = load_lessons_from_json(raw).unwrap();
+        let lesson = lessons
+            .iter()
+            .find(|l| {
+                l.questions
+                    .iter()
+                    .any(|q| matches!(q.payload, QuestionPayload::MultipleChoice { .. }))
+            })
+            .expect("题库应包含选择题")
+            .clone();
+        let questions: Vec<Question> = lesson
+            .questions
+            .iter()
+            .filter(|q| matches!(q.payload, QuestionPayload::MultipleChoice { .. }))
+            .cloned()
+            .collect();
+        let total = questions.len();
+        let answer_index = match &questions[0].payload {
+            QuestionPayload::MultipleChoice { correct_index, .. } => *correct_index,
+            _ => unreachable!(),
+        };
+        let mut session = LessonSession::new(Lesson {
+            questions,
+            ..lesson
+        });
+        assert_eq!(session.first_try_correct(), 0);
+        assert_eq!(session.check_answer(&Answer::Choice(answer_index)), Some(true));
+        assert_eq!(session.first_try_correct(), 1);
+        // 同一题再检查一次不会重复计数。
+        assert_eq!(session.check_answer(&Answer::Choice(answer_index)), Some(true));
+        assert_eq!(session.first_try_correct(), 1);
+        assert_eq!(
+            session.summary().first_try_accuracy,
+            (100 / total) as u8
+        );
     }
 
     #[test]
