@@ -39,6 +39,7 @@ jobs:
           PUB=target/dx/edu-quest-web/release/web/public
           cp -r assets/audio "$PUB/audio"
           cp -r assets/hanzi "$PUB/hanzi"
+          cp -r assets/curriculum "$PUB/curriculum"
           cp -r crates/web/pwa/. "$PUB/"
           sed -i "s/__CACHE_VERSION__/${GITHUB_SHA}/g" "$PUB/service-worker.js"
           python3 scripts/prepare_pwa.py "$PUB"
@@ -46,6 +47,7 @@ jobs:
           find "$PUB" -name '*.wasm' -exec ls -lh {} \;
           echo "static audio files: $(find "$PUB/audio" -type f | wc -l)"
           echo "static hanzi files: $(find "$PUB/hanzi" -type f | wc -l)"
+          echo "static curriculum files: $(find "$PUB/curriculum" -type f -name '*.json' | wc -l)"
           echo "pwa files: manifest=$(test -f "$PUB/manifest.webmanifest" && echo yes) sw=$(test -f "$PUB/service-worker.js" && echo yes) icons=$(find "$PUB/icons" -name '*.png' | wc -l)"
 
       - name: Upload Pages artifact

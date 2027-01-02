@@ -117,7 +117,7 @@ async function staleWhileRevalidate(request, cacheName) {
   return res || Response.error();
 }
 
-// 音频/汉字字表：首次按需下载并缓存；后续离线也能播放（不发 Range，缓存完整响应）。
+// 音频/汉字字表/题库 JSON：首次按需下载并缓存；后续离线也能播放（不发 Range，缓存完整响应）。
 async function cacheableMedia(request, url) {
   const cached = await matchRuntime(request);
   if (cached) return cached;
@@ -172,8 +172,12 @@ self.addEventListener("fetch", (event) => {
     return;
   }
 
-  // 音频和汉字字表：按需缓存，离线可回放。
-  if (url.pathname.includes("/audio/") || url.pathname.includes("/hanzi/")) {
+  // 音频、汉字字表和题库 JSON：按需缓存，离线可回放。
+  if (
+    url.pathname.includes("/audio/") ||
+    url.pathname.includes("/hanzi/") ||
+    url.pathname.includes("/curriculum/")
+  ) {
     event.respondWith(cacheableMedia(request, url));
     return;
   }
