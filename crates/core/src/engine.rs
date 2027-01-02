@@ -141,6 +141,11 @@ impl LessonSession {
         self.queue.is_empty()
     }
 
+    /// 首次作答就答对的题目数（与 `summary().first_try_accuracy` 同一口径）。
+    pub fn first_try_correct(&self) -> usize {
+        self.first_try_correct
+    }
+
     pub fn check_answer(&mut self, answer: &Answer) -> Option<bool> {
         let current = self.queue.front()?;
         let is_correct = match (&current.question.payload, answer) {

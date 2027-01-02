@@ -2,11 +2,13 @@ mod audio;
 
 use dioxus::prelude::*;
 use edu_quest_core::{
-    compose_pinyin_with_medial, load_lessons_from_json, speech_score, Answer, Lesson,
-    LessonSession, MathVisual, Question, QuestionPayload, Subject, UserProgress,
+    compose_pinyin_with_medial, load_lessons_from_json, speech_score, Answer,
+    DailyChallengeOutcome, Lesson, LessonSession, MathVisual, Question, QuestionPayload,
+    Subject, UserProgress,
 };
 use gloo_storage::{LocalStorage, Storage};
 
+mod daily_challenge;
 mod game;
 mod hanzi;
 mod mastery;
@@ -398,6 +400,7 @@ enum View {
     Map,
     Lesson,
     Summary,
+    ChallengeSummary,
     Book,
     Quest,
     Report,
@@ -501,6 +504,9 @@ fn App() -> Element {
     let mut hanzi_error = use_signal(|| Option::<String>::None);
     let mut reset_target = use_signal(|| Option::<ResetTarget>::None);
     let mut toast = use_signal(|| Option::<String>::None);
+    let mut challenge_store = use_signal(daily_challenge::load_record);
+    let mut challenge_run = use_signal(|| Option::<String>::None);
+    let mut challenge_result = use_signal(|| Option::<DailyChallengeOutcome>::None);
     let mut chinese_world_cache = use_signal(|| quest::world_lessons_with(&initial_courses, Subject::Chinese, &[]));
 
     use_future(move || async move {
@@ -554,6 +560,7 @@ fn App() -> Element {
 
     let mut start_lesson = move |lesson: Lesson| {
         quest_run.set(None);
+        challenge_run.set(None);
         let lesson = if mistakes::is_review_lesson(&lesson) {
             lesson
         } else {
@@ -684,6 +691,26 @@ fn App() -> Element {
             }
         });
     };
+    // 开始今天的每日挑战：从四科题库随机抽最多 10 题混合成一场；完成后当天不能再开。
+    let mut start_challenge = move |_: ()| {
+        let day = current_day(&today);
+        if challenge_store.read().completed_on(&day) {
+            show_toast("今天的每日挑战已经完成啦，明天再来刷新连续天数！".to_string());
+            return;
+        }
+        let mut catalog = all_courses_signal.read().clone();
+        catalog.extend(hanzi_lessons.read().iter().cloned());
+        let Some(lesson) =
+            daily_challenge::build_challenge_lesson(&catalog, &day, quest::rand_below)
+        else {
+            show_toast("题库暂时没有题目，稍后再来试试吧".to_string());
+            return;
+        };
+        challenge_result.set(None);
+        let mut start = start_lesson;
+        start(lesson);
+        challenge_run.set(Some(day));
+    };
     let mut apply_lesson_reset =
         move |subject: Subject, node_id: &str, question_ids: &[String], hanzi_chars: &[String]| {
             reset::reset_lesson(subject, node_id, question_ids, hanzi_chars);
@@ -702,6 +729,9 @@ fn App() -> Element {
         progress.set(load_progress(cur_bank_id));
         star_store.set(game::StarStore::load(cur_bank_id));
         stats.set(motivation::LearningStats::load());
+        challenge_store.set(daily_challenge::load_record());
+        challenge_run.set(None);
+        challenge_result.set(None);
         quest_run.set(None);
         session.set(None);
         reset_inputs();
@@ -720,6 +750,15 @@ fn App() -> Element {
     let mistake_count = mistake_book.read().entries.len();
     let stats_snapshot = stats.read().clone();
     let day_key = current_day(&today);
+    let challenge_available = all_courses
+        .iter()
+        .map(|l| l.questions.len())
+        .sum::<usize>()
+        + hanzi_lessons
+            .read()
+            .iter()
+            .map(|l| l.questions.len())
+            .sum::<usize>();
     let header_streak = stats_snapshot.current_streak(&day_key);
     let header_xp = stats_snapshot.total_xp();
     rsx! {
@@ -778,7 +817,7 @@ fn App() -> Element {
                         ),
                         ResetTarget::AllFirst => (
                             "确定要重置全部进度吗？".to_string(),
-                            "将清空所有闯关进度、星级、掌握度、错题本、汉字认字/写字记录和学习统计（XP、打卡、成就）；每日目标等设置会保留。".to_string(),
+                            "将清空所有闯关进度、星级、掌握度、错题本、汉字认字/写字记录、每日挑战记录，以及学习统计（XP、打卡、成就）；每日目标等设置会保留。".to_string(),
                             "取消".to_string(),
                             "继续".to_string(),
                         ),
@@ -844,6 +883,12 @@ fn App() -> Element {
                                     div { class: "rounded-3xl border-2 border-amber-200 bg-gradient-to-r from-amber-50 via-white to-sky-50 p-6 space-y-1.5",
                                         h1 { class: "text-2xl font-extrabold text-slate-800", "🗺️ 选择世界，开始闯关" }
                                         p { class: "text-sm font-bold text-slate-500 leading-relaxed", "语文数学英语拼音全部题库都已放进四张世界地图：正确率 ≥80% 通关解锁下一关，每 8 关挑战一位 👑 Boss；击败本段 Boss，下一段才会出现在地图上。" }
+                                    }
+                                    daily_challenge::DailyChallengeCard {
+                                        today: day_key.clone(),
+                                        record: challenge_store.read().clone(),
+                                        available: challenge_available,
+                                        on_start: move |_| start_challenge(()),
                                     }
                                     div { class: "grid grid-cols-1 sm:grid-cols-2 gap-4",
                                         for world in quest::WORLDS.iter() {
@@ -1456,6 +1501,7 @@ fn App() -> Element {
                         let q = queued.question.clone();
                         let q_subject = all_courses
                             .iter()
+                            .chain(hanzi_lessons.read().iter())
                             .find_map(|l| {
                                 l.questions
                                     .iter()
@@ -1527,6 +1573,7 @@ fn App() -> Element {
                                                 quest_world.set(Some(qr.subject));
                                                 view.set(View::Quest);
                                             } else {
+                                                challenge_run.set(None);
                                                 view.set(View::Map);
                                             }
                                         },
@@ -1547,8 +1594,14 @@ fn App() -> Element {
                                 // 题目卡
                                 div { class: "bg-white rounded-3xl border-2 border-slate-200 p-4 sm:p-6 space-y-4",
                                     div { class: "flex items-center justify-between gap-2",
-                                        span { class: "text-xs font-extrabold px-3 py-1 rounded-xl bg-sky-50 text-[#0284c7]",
-                                            "{sess.lesson.subject.icon()} {sess.lesson.subject.display_name()} · {sess.lesson.title}"
+                                        if challenge_run.read().is_some() {
+                                            span { class: "text-xs font-extrabold px-3 py-1 rounded-xl bg-orange-50 text-orange-500",
+                                                "⚡ 每日挑战 · 四科混合"
+                                            }
+                                        } else {
+                                            span { class: "text-xs font-extrabold px-3 py-1 rounded-xl bg-sky-50 text-[#0284c7]",
+                                                "{sess.lesson.subject.icon()} {sess.lesson.subject.display_name()} · {sess.lesson.title}"
+                                            }
                                         }
                                         if queued.is_retry {
                                             span { class: "text-xs font-extrabold px-2.5 py-1 rounded-xl bg-amber-100 text-amber-700", "错题再练一次" }
@@ -2240,6 +2293,7 @@ fn App() -> Element {
                                                         .is_some_and(|s| mistakes::is_review_lesson(&s.lesson));
                                                     let mut stars_now = None;
                                                     let quest_now = *quest_run.read();
+                                                    let challenge_now = challenge_run.read().clone();
                                                     if let Some(sum) = summary_opt {
                                                         let st = game::stars_for_accuracy(sum.first_try_accuracy);
                                                         stars_now = Some(st);
@@ -2272,6 +2326,27 @@ fn App() -> Element {
                                                             if let Some(a) = newly.last() {
                                                                 new_badge.set(Some(a.title().to_string()));
                                                             }
+                                                        } else if let Some(challenge_day) = challenge_now.clone() {
+                                                            // 每日挑战只记挑战成绩与连续天数，
+                                                            // 不写世界地图/关卡进度与星级（不影响主线解锁）。
+                                                            let (total, correct) = session
+                                                                .read()
+                                                                .as_ref()
+                                                                .map(|s| {
+                                                                    (
+                                                                        s.lesson.questions.len() as u32,
+                                                                        s.first_try_correct() as u32,
+                                                                    )
+                                                                })
+                                                                .unwrap_or((0, 0));
+                                                            let outcome = {
+                                                                let mut record = challenge_store.write();
+                                                                let outcome =
+                                                                    record.record(&challenge_day, total, correct);
+                                                                daily_challenge::save_record(&record);
+                                                                outcome
+                                                            };
+                                                            challenge_result.set(Some(outcome));
                                                         } else if !review_lesson {
                                                             if let Some(s) = session.read().as_ref() {
                                                                 let mut store = star_store.write();
@@ -2292,7 +2367,11 @@ fn App() -> Element {
                                                     }
                                                     last_stars.set(stars_now);
                                                     run_finished_at.set(game::now_ms());
-                                                    view.set(View::Summary);
+                                                    view.set(if challenge_now.is_some() {
+                                                        View::ChallengeSummary
+                                                    } else {
+                                                        View::Summary
+                                                    });
                                                 } else if let Some(nq) = next_question {
                                                     play_question_audio(&nq);
                                                     if let Some(s) = session.read().as_ref() {
@@ -2413,7 +2492,7 @@ fn App() -> Element {
                                                         .write()
                                                         .record(&mastery_lesson_id, &q.id, ok);
                                                     mastery_store.read().save();
-                                                    let practice = if ok {
+                                                    let practice = if ok || challenge_run.read().is_some() {
                                                         None
                                                     } else {
                                                         let fallback_lesson =
@@ -2542,6 +2621,109 @@ fn App() -> Element {
                                     view.set(View::Map);
                                 },
                             }
+                        }
+                    }
+
+                    View::ChallengeSummary => {
+                        let outcome = challenge_result.read().clone();
+                        let earned_xp = *run_xp.read();
+                        let elapsed = game::format_duration(*run_finished_at.read() - *run_started_at.read());
+                        let wrong_ids = run_wrong_ids.read().clone();
+                        let wrong_count = wrong_ids.len();
+                        match outcome {
+                            Some(out) => {
+                                let retry_tag = format!("challenge_wrong_{}", out.day);
+                                rsx! {
+                                div { class: "max-w-md mx-auto text-center bg-white rounded-3xl border-2 border-slate-200 p-7 space-y-5",
+                                    div { class: "text-5xl", "⚡" }
+                                    h2 { class: "text-2xl font-extrabold text-slate-800", "每日挑战完成！" }
+                                    div { class: "flex items-center justify-center gap-2 text-5xl leading-none",
+                                        for i in 1..=3u8 {
+                                            span {
+                                                key: "challenge-star-{i}",
+                                                class: if i <= out.stars { "eq-pop text-amber-400" } else { "text-slate-200" },
+                                                style: "animation-delay: {(i - 1) * 120}ms",
+                                                if i <= out.stars { "★" } else { "☆" }
+                                            }
+                                        }
+                                    }
+                                    div { class: "text-sm font-extrabold text-amber-500", "{out.stars} 星评价 · 答对 {out.correct}/{out.total} 题 · 正确率 {out.accuracy}%" }
+                                    div { class: "eq-pop rounded-2xl bg-orange-50 border-2 border-orange-200 px-4 py-3 text-xs font-extrabold text-orange-600",
+                                        "🔥 连续挑战 {out.streak} 天 · 最长连续 {out.longest_streak} 天"
+                                    }
+                                    div { class: "grid grid-cols-2 gap-2.5",
+                                        div {
+                                            class: "p-3 rounded-2xl bg-amber-50 flex flex-col items-center gap-0.5",
+                                            span { class: "text-[11px] font-bold text-amber-500", "本场获得" }
+                                            span { class: "text-lg font-extrabold text-amber-600", "+{earned_xp} XP" }
+                                        }
+                                        div {
+                                            class: "p-3 rounded-2xl bg-emerald-50 flex flex-col items-center gap-0.5",
+                                            span { class: "text-[11px] font-bold text-[#58cc02]", "正确率" }
+                                            span { class: "text-lg font-extrabold text-[#46a302]", "{out.accuracy}%" }
+                                        }
+                                        div {
+                                            class: "p-3 rounded-2xl bg-sky-50 flex flex-col items-center gap-0.5",
+                                            span { class: "text-[11px] font-bold text-[#1cb0f6]", "用时" }
+                                            span { class: "text-lg font-extrabold text-[#0284c7]", "{elapsed}" }
+                                        }
+                                        div {
+                                            class: "p-3 rounded-2xl bg-rose-50 flex flex-col items-center gap-0.5",
+                                            span { class: "text-[11px] font-bold text-rose-400", "错题数" }
+                                            span { class: "text-lg font-extrabold text-rose-500", "{wrong_count}" }
+                                        }
+                                    }
+                                    div { class: "text-xs font-bold text-slate-400", "挑战的答题已计入 XP、错题本和掌握度；不占用世界地图的解锁进度。" }
+                                    div { class: "flex flex-col gap-3",
+                                        if !wrong_ids.is_empty() {
+                                            {
+                                                let ids = wrong_ids.clone();
+                                                let tag = retry_tag.clone();
+                                                rsx! {
+                                                    button {
+                                                        class: "w-full py-3.5 rounded-2xl bg-[#1cb0f6] text-white font-extrabold border-b-4 border-sky-600",
+                                                        onclick: move |_| {
+                                                            start_review_lesson(
+                                                                ids.clone(),
+                                                                tag.clone(),
+                                                                "挑战错题再练".to_string(),
+                                                                "把挑战里答错的题再练一遍，答对后会按遗忘曲线安排下次复习".to_string(),
+                                                            );
+                                                        },
+                                                        "复习挑战错题（{wrong_count}）"
+                                                    }
+                                                }
+                                            }
+                                        }
+                                        button {
+                                            class: "w-full py-3.5 rounded-2xl bg-[#58cc02] text-white font-extrabold border-b-4 border-[#46a302]",
+                                            onclick: move |_| {
+                                                audio::stop();
+                                                challenge_run.set(None);
+                                                challenge_result.set(None);
+                                                view.set(View::Map);
+                                            },
+                                            "返回首页"
+                                        }
+                                    }
+                                }
+                                }
+                            }
+                            None => rsx! {
+                                div { class: "max-w-md mx-auto text-center bg-white rounded-3xl border-2 border-slate-200 p-7 space-y-4",
+                                    div { class: "text-5xl", "⚡" }
+                                    h2 { class: "text-2xl font-extrabold text-slate-800", "挑战成绩还没记录上" }
+                                    button {
+                                        class: "w-full py-3 rounded-2xl bg-slate-100 text-slate-700 font-extrabold",
+                                        onclick: move |_| {
+                                            audio::stop();
+                                            challenge_run.set(None);
+                                            view.set(View::Map);
+                                        },
+                                        "返回首页"
+                                    }
+                                }
+                            },
                         }
                     }
 
