@@ -66,4 +66,5 @@ jobs:
           bytes=$(find "$PUB" -name '*.wasm' -exec stat -c%s {} \; | awk '{sum+=$1} END {print sum}')
           echo "total wasm bytes: $bytes"
           echo "static audio files: $(find "$PUB/audio" -type f | wc -l)"
-          test "$bytes" -lt 5242880
+          # 题库 JSON 已移出 Wasm（静态资源按需加载），预算收紧到 2.5MB。
+          test "$bytes" -lt 2621440
