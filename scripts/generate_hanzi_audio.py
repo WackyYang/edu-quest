@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
-"""为汉字森林学段一（1600 字）+ 学段二新增认识字（900 字）生成单字读音 MP3（assets/audio/hanzi/）。
+"""为汉字森林学段一（1600 字）+ 学段二新增认识字（900 字）+ 学段三新增认识字（500 字）生成单字读音 MP3（assets/audio/hanzi/）。
 
-已存在的音频会跳过，可重复运行；学段二的 800 个写字字来自学段一字表，音频已覆盖。
+已存在的音频会跳过，可重复运行；学段二被选中的 799 个写字字、学段三被选中的 101 个写字字都来自认识字表，音频已覆盖。
 
 用法：
     python3 scripts/generate_hanzi_audio.py
@@ -11,7 +11,7 @@ import json
 import os
 import sys
 
-STAGE_FILES = ["assets/hanzi/stage1.json", "assets/hanzi/stage2.json"]
+STAGE_FILES = ["assets/hanzi/stage1.json", "assets/hanzi/stage2.json", "assets/hanzi/stage3.json"]
 OUT_DIR = "assets/audio/hanzi"
 VOICE = "zh-CN-XiaoxiaoNeural"
 MAX_CONCURRENCY = 4

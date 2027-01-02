@@ -873,7 +873,7 @@ fn App() -> Element {
                                                 };
                                                 let content_note = match world_subject {
                                                     Subject::English => "拼读 · 高频词 + 12 册英语",
-                                                    Subject::Chinese => "汉字森林 学段一 240 关 + 语文 24 关 + 学段二 170 关",
+                                                    Subject::Chinese => "汉字森林 学段一 240 关 + 语文 24 关 + 学段二 170 关 + 学段三 140 关",
                                                     Subject::Math => "课标新路径 5 段 · 40 关 · 400 题",
                                                     _ => "12 册全部题目",
                                                 };
@@ -1025,10 +1025,26 @@ fn App() -> Element {
                             quest::active_segment(*quest_segment.read(), default_segment, revealed);
                         let (rec1, writ1) = hanzi_store.read().counts(1);
                         let (rec2, writ2) = hanzi_store.read().counts(2);
-                        let rec_stage2 =
-                            rec1 >= hanzi::STAGE1_RECOGNITION_CHARS;
+                        let (rec3, writ3) = hanzi_store.read().counts(3);
+                        let rec_stage2 = rec1 >= hanzi::STAGE1_RECOGNITION_CHARS;
+                        let rec_stage3 = rec2
+                            >= hanzi::STAGE1_RECOGNITION_CHARS + hanzi::STAGE2_RECOGNITION_CHARS;
                         let writ_stage2 = writ1 >= hanzi::STAGE1_WRITING_CHARS;
-                        let (recognized, rec_pct, rec_label, rec_goal, rec_note) = if rec_stage2 {
+                        let writ_stage3 = writ2
+                            >= hanzi::STAGE1_WRITING_CHARS + hanzi::STAGE2_WRITING_CHARS;
+                        let (recognized, rec_pct, rec_label, rec_goal, rec_note) = if rec_stage3 {
+                            let done = rec3.saturating_sub(
+                                hanzi::STAGE1_RECOGNITION_CHARS + hanzi::STAGE2_RECOGNITION_CHARS,
+                            );
+                            (
+                                rec3,
+                                ((done as u32 * 100) / hanzi::STAGE3_RECOGNITION_CHARS as u32)
+                                    .min(100),
+                                "第三学段",
+                                3000usize,
+                                "前两学段已达标（2500 字）· 第三学段目标 3000 字（新增 500 字）",
+                            )
+                        } else if rec_stage2 {
                             let done = rec2.saturating_sub(hanzi::STAGE1_RECOGNITION_CHARS);
                             (
                                 rec2,
@@ -1046,7 +1062,17 @@ fn App() -> Element {
                                 "第一学段（1–2 年级）：认识 1600 字 · 会写 800 字",
                             )
                         };
-                        let (written, writ_pct, writ_label, writ_goal) = if writ_stage2 {
+                        let (written, writ_pct, writ_label, writ_goal) = if writ_stage3 {
+                            let done = writ3.saturating_sub(
+                                hanzi::STAGE1_WRITING_CHARS + hanzi::STAGE2_WRITING_CHARS,
+                            );
+                            (
+                                writ3,
+                                ((done as u32 * 100) / hanzi::STAGE3_WRITING_CHARS as u32).min(100),
+                                "第三学段",
+                                2500usize,
+                            )
+                        } else if writ_stage2 {
                             let done = writ2.saturating_sub(hanzi::STAGE1_WRITING_CHARS);
                             (
                                 writ2,
@@ -1062,13 +1088,13 @@ fn App() -> Element {
                                 800usize,
                             )
                         };
-                        let rec_done_note = if rec_stage2 && rec2 >= 2500 {
-                            "已达标：认识 2500 字"
+                        let rec_done_note = if rec_stage3 && rec3 >= 3000 {
+                            "三学段已达标：认识 3000 字"
                         } else {
                             rec_note
                         };
-                        let writ_done_note = if writ_stage2 && writ2 >= 1600 {
-                            "已达标：会写 1600 字"
+                        let writ_done_note = if writ_stage3 && writ3 >= 2500 {
+                            "三学段已达标：会写 2500 字"
                         } else {
                             ""
                         };
@@ -1166,7 +1192,7 @@ fn App() -> Element {
                                             }
                                         }
                                     } else if hanzi_lessons.read().is_empty() {
-                                        div { class: "rounded-2xl bg-white border-2 border-slate-200 p-4 text-sm font-extrabold text-slate-500", "正在加载汉字森林字表（第一学段 1600 字 + 第二学段 900 字），暂时先显示 12 册语文关卡…" }
+                                        div { class: "rounded-2xl bg-white border-2 border-slate-200 p-4 text-sm font-extrabold text-slate-500", "正在加载汉字森林字表（第一学段 1600 字 + 第二学段 900 字 + 第三学段 500 字），暂时先显示 12 册语文关卡…" }
                                     }
                                 }
                                 if all_clear {

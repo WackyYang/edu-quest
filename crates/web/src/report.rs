@@ -5,7 +5,7 @@ use edu_quest_core::{Lesson, Subject};
 
 use crate::hanzi::{
     HanziStore, STAGE1_RECOGNITION_CHARS, STAGE1_WRITING_CHARS, STAGE2_RECOGNITION_CHARS,
-    STAGE2_WRITING_CHARS,
+    STAGE2_WRITING_CHARS, STAGE3_RECOGNITION_CHARS, STAGE3_WRITING_CHARS,
 };
 use crate::mastery::MasteryStore;
 use crate::mistakes::{self, MistakeBook};
@@ -243,13 +243,19 @@ pub fn build_report(
 
     let (rec1, wri1) = hanzi.counts(1);
     let (rec2, wri2) = hanzi.counts(2);
+    let (rec3, wri3) = hanzi.counts(3);
     let stage2_started = rec2 > rec1 || wri2 > wri1;
-    let recognized_target = if stage2_started {
+    let stage3_started = rec3 > rec2 || wri3 > wri2;
+    let recognized_target = if stage3_started {
+        STAGE1_RECOGNITION_CHARS + STAGE2_RECOGNITION_CHARS + STAGE3_RECOGNITION_CHARS
+    } else if stage2_started {
         STAGE1_RECOGNITION_CHARS + STAGE2_RECOGNITION_CHARS
     } else {
         STAGE1_RECOGNITION_CHARS
     };
-    let written_target = if stage2_started {
+    let written_target = if stage3_started {
+        STAGE1_WRITING_CHARS + STAGE2_WRITING_CHARS + STAGE3_WRITING_CHARS
+    } else if stage2_started {
         STAGE1_WRITING_CHARS + STAGE2_WRITING_CHARS
     } else {
         STAGE1_WRITING_CHARS
@@ -318,9 +324,9 @@ pub fn build_report(
         week_xp,
         stats.current_streak(&today_str),
         &subjects,
-        rec2,
+        rec3,
         recognized_target,
-        wri2,
+        wri3,
         written_target,
         &new_recognized,
         &new_written,
@@ -340,8 +346,8 @@ pub fn build_report(
         subjects,
         mastered_total,
         catalog_total,
-        recognized_total: rec2,
-        written_total: wri2,
+        recognized_total: rec3,
+        written_total: wri3,
         recognized_target,
         written_target,
         new_recognized,

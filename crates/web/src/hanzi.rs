@@ -19,6 +19,11 @@ pub const STAGE2_RECOGNITION_CHARS: usize = 900;
 pub const STAGE2_WRITING_CHARS: usize = 800;
 pub const STAGE2_RECOGNITION_UNITS: usize = 9;
 pub const STAGE2_WRITING_UNITS: usize = 8;
+/// 第三学段：新增 5 个认字单元（500 字）+ 9 个写字单元（900 字），累计认 3000 / 写 2500。
+pub const STAGE3_RECOGNITION_CHARS: usize = 500;
+pub const STAGE3_WRITING_CHARS: usize = 900;
+pub const STAGE3_RECOGNITION_UNITS: usize = 5;
+pub const STAGE3_WRITING_UNITS: usize = 9;
 pub const LEVELS_PER_UNIT: usize = 10;
 pub const CHARS_PER_LEVEL: usize = 10;
 
@@ -79,6 +84,28 @@ pub const STAGE2_WRITING_UNIT_THEMES: [(&str, &str); STAGE2_WRITING_UNITS] = [
     ("综合巩固书写", "把前面写过的字再练一遍，越写越漂亮"),
 ];
 
+/// 第三学段 5 个认字单元的主题（stage3.json 的 500 字，每 100 字一个单元）。
+pub const STAGE3_RECOGNITION_UNIT_THEMES: [(&str, &str); STAGE3_RECOGNITION_UNITS] = [
+    ("字表二高频字（一）", "贷、姻、沈、肖，认识常用字表里的高频字"),
+    ("字表二高频字（二）", "窜、饵、骚、蹦，继续认读生活中的常用字"),
+    ("字表二高频字（三）", "胧、辫、丫、甸，认识描写和表达时会用到的字"),
+    ("字表二高频字（四）", "溯、踱、沦、锄，认读阅读中遇到的进阶字"),
+    ("字表二综合巩固", "酱、颓、渺、揽，把字表二高频字综合复习一遍"),
+];
+
+/// 第三学段 9 个写字单元的主题（stage2.json + stage3.json 中 stage_w = 3 的 900 字）。
+pub const STAGE3_WRITING_UNIT_THEMES: [(&str, &str); STAGE3_WRITING_UNITS] = [
+    ("补写常用字（一）", "稻、纲、役、勃，把已经认识的常用字写端正"),
+    ("补写常用字（二）", "颇、债、肺、逼，练习笔画较多的常用字"),
+    ("补写常用字（三）", "筹、幽、渗、蛇，写好阅读中常见的字"),
+    ("补写常用字（四）", "脾、哼、柜、兔，把认识和会写的字连起来"),
+    ("补写常用字（五）", "蔡、扔、硝、裕，练习左右结构的字"),
+    ("补写常用字（六）", "瞬、砍、敦、浆，把笔画写清楚写端正"),
+    ("补写常用字（七）", "艇、罩、裸、岳，写好结构复杂的字"),
+    ("补写常用字（八）", "蕴、骄、煌、瞎，继续巩固常用字书写"),
+    ("补写常用字（九）", "姻、沈、肖、祭，把学段三的新字写一写"),
+];
+
 #[derive(Debug, Clone, Default, Serialize, Deserialize)]
 pub struct HanziEntry {
     pub c: String,
@@ -115,14 +142,17 @@ pub async fn load_stage(stage: u8) -> Result<Vec<HanziEntry>, String> {
         .map_err(|err| format!("字表解析失败：{err}"))
 }
 
-/// 加载学段一 + 学段二字表，并生成两段全部汉字关（240 + 170 关）与按字查 stage 用的合并字表。
+/// 加载学段一 + 学段二 + 学段三字表，并生成三段全部汉字关（240 + 170 + 140 关）与按字查 stage 用的合并字表。
 pub async fn load_world() -> Result<(Vec<HanziEntry>, Vec<Lesson>), String> {
     let stage1 = load_stage(1).await?;
     let stage2 = load_stage(2).await?;
+    let stage3 = load_stage(3).await?;
     let mut entries = stage1.clone();
     entries.extend(stage2.iter().cloned());
+    entries.extend(stage3.iter().cloned());
     let mut lessons = build_stage1_lessons(&stage1);
     lessons.extend(build_stage2_lessons(&stage1, &stage2));
+    lessons.extend(build_stage3_lessons(&stage2, &stage3));
     Ok((entries, lessons))
 }
 
@@ -525,6 +555,33 @@ pub fn build_stage2_lessons(stage1: &[HanziEntry], stage2: &[HanziEntry]) -> Vec
     lessons
 }
 
+/// 从 stage3.json（500 个新认识字）+ stage2.json / stage3.json 中 stage_w = 3 的 900 个会写字
+/// 现场生成第三学段的 5 个认字单元（50 关）+ 9 个写字单元（90 关）。
+pub fn build_stage3_lessons(stage2: &[HanziEntry], stage3: &[HanziEntry]) -> Vec<Lesson> {
+    let mut lessons = build_recognition_lessons(
+        stage3,
+        STAGE3_RECOGNITION_CHARS,
+        STAGE3_RECOGNITION_UNITS,
+        "hanzi_s3_u",
+        "学段三 · 认字单元",
+        &STAGE3_RECOGNITION_UNIT_THEMES,
+        5,
+    );
+    let mut write_pool = stage2.to_vec();
+    write_pool.extend(stage3.iter().cloned());
+    lessons.extend(build_writing_lessons(
+        &write_pool,
+        3,
+        STAGE3_WRITING_CHARS,
+        STAGE3_WRITING_UNITS,
+        "hanzi_s3_w",
+        "学段三 · 写字单元",
+        &STAGE3_WRITING_UNIT_THEMES,
+        5,
+    ));
+    lessons
+}
+
 #[allow(clippy::too_many_arguments)]
 fn build_recognition_lessons(
     pool: &[HanziEntry],
@@ -655,9 +712,14 @@ pub fn is_stage2_lesson(lesson_id: &str) -> bool {
     lesson_id.starts_with("hanzi_s2_")
 }
 
-/// 是否为动态生成的汉字关（学段一或学段二）。
+/// 是否为动态生成的学段三汉字关（认字/写字）。
+pub fn is_stage3_lesson(lesson_id: &str) -> bool {
+    lesson_id.starts_with("hanzi_s3_")
+}
+
+/// 是否为动态生成的汉字关（学段一、学段二或学段三）。
 pub fn is_hanzi_lesson(lesson_id: &str) -> bool {
-    is_stage1_lesson(lesson_id) || is_stage2_lesson(lesson_id)
+    is_stage1_lesson(lesson_id) || is_stage2_lesson(lesson_id) || is_stage3_lesson(lesson_id)
 }
 
 /// 某一关的字列表，用于关卡卡片展示「本关 10 字」。
@@ -812,6 +874,99 @@ mod tests {
         let lessons = build_stage1_lessons(&entries);
         let mut checked = 0;
         for lesson in &lessons {
+            for q in &lesson.questions {
+                if let QuestionPayload::MultipleChoice {
+                    options,
+                    correct_index,
+                    ..
+                }
+                | QuestionPayload::ListeningChoice {
+                    options,
+                    correct_index,
+                    ..
+                } = &q.payload
+                {
+                    let answer = &options[*correct_index];
+                    let answer_entry = entries.iter().find(|e| &e.c == answer).unwrap();
+                    for (i, option) in options.iter().enumerate() {
+                        if i == *correct_index {
+                            continue;
+                        }
+                        let entry = entries.iter().find(|e| &e.c == option).unwrap();
+                        assert!(
+                            !shares_reading(answer_entry, entry),
+                            "题目 {} 的选项 {} 与答案 {} 同音",
+                            q.id,
+                            option,
+                            answer
+                        );
+                    }
+                    checked += 1;
+                }
+            }
+        }
+        assert!(checked > 0);
+    }
+
+    fn stage3() -> Vec<HanziEntry> {
+        let raw = include_str!("../../../assets/hanzi/stage3.json");
+        serde_json::from_str(raw).unwrap()
+    }
+
+    #[test]
+    fn builds_stage3_full_lessons() {
+        let s2 = stage2();
+        let s3 = stage3();
+        assert_eq!(s3.len(), 500);
+        let lessons = build_stage3_lessons(&s2, &s3);
+        assert_eq!(lessons.len(), 140);
+        assert_eq!(lessons[0].id, "hanzi_s3_u1_l1");
+        assert_eq!(lessons[9].id, "hanzi_s3_u1_l10");
+        assert_eq!(lessons[10].id, "hanzi_s3_u2_l1");
+        assert_eq!(lessons[49].id, "hanzi_s3_u5_l10");
+        assert_eq!(lessons[50].id, "hanzi_s3_w1_l1");
+        assert_eq!(lessons[59].id, "hanzi_s3_w1_l10");
+        assert_eq!(lessons[139].id, "hanzi_s3_w9_l10");
+
+        let ids: std::collections::BTreeSet<_> = lessons.iter().map(|l| l.id.clone()).collect();
+        assert_eq!(ids.len(), 140);
+
+        let mut rec_chars = std::collections::BTreeSet::new();
+        let mut write_chars = std::collections::BTreeSet::new();
+        for lesson in &lessons {
+            if lesson.id.contains("_u") {
+                assert_eq!(lesson.questions.len(), 20);
+                rec_chars.extend(level_chars(lesson));
+            } else {
+                assert_eq!(lesson.questions.len(), 11);
+                write_chars.extend(level_chars(lesson));
+            }
+        }
+        assert_eq!(rec_chars.len(), 500);
+        assert_eq!(write_chars.len(), 900);
+        assert!(rec_chars.iter().all(|c| s3
+            .iter()
+            .any(|e| &e.c == c && e.stage_r == 3)));
+        assert!(write_chars.iter().all(|c| s2
+            .iter()
+            .chain(s3.iter())
+            .any(|e| &e.c == c && e.stage_w == 3)));
+    }
+
+    #[test]
+    fn stage3_options_never_share_target_reading() {
+        let s2 = stage2();
+        let s3 = stage3();
+        let lessons = build_stage3_lessons(&s2, &s3);
+        let mut combined: Vec<HanziEntry> = s2.clone();
+        combined.extend(s3.iter().cloned());
+        let mut checked = 0;
+        for lesson in &lessons {
+            let entries: &[HanziEntry] = if lesson.id.contains("_u") {
+                &s3
+            } else {
+                &combined
+            };
             for q in &lesson.questions {
                 if let QuestionPayload::MultipleChoice {
                     options,
