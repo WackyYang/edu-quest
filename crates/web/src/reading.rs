@@ -189,10 +189,15 @@ pub fn StoryReadView(
                             let page_audio = page.audio_key.clone();
                             let page_text = page.text.clone();
                             let page_emoji = page.emoji.clone().unwrap_or_default();
+                            let btn_cls = if page.paragraph_break {
+                                "w-full text-left px-3 py-3 mt-4 rounded-2xl border-2 border-slate-200 bg-white hover:border-[#1cb0f6] hover:bg-sky-50 transition flex items-center gap-3"
+                            } else {
+                                "w-full text-left px-3 py-3 rounded-2xl border-2 border-slate-200 bg-white hover:border-[#1cb0f6] hover:bg-sky-50 transition flex items-center gap-3"
+                            };
                             rsx! {
                                 button {
                                     key: "story-page-{pi}",
-                                    class: "w-full text-left px-3 py-3 rounded-2xl border-2 border-slate-200 bg-white hover:border-[#1cb0f6] hover:bg-sky-50 transition flex items-center gap-3",
+                                    class: "{btn_cls}",
                                     title: "点一下听这一句",
                                     onclick: move |_| {
                                         audio::play(page_audio.as_deref(), Some(page_text.as_str()), "en-US");

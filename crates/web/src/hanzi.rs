@@ -446,6 +446,8 @@ fn pinyin_question(
             option_icons: None,
             sight_word: None,
             flash_ms: None,
+            dialogue: None,
+            passage: None,
             options,
             correct_index,
         },

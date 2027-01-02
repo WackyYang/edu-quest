@@ -1,0 +1,806 @@
+[
+  {
+    "id": "english_path_read_01",
+    "subject": "english",
+    "grade": 1,
+    "semester": 1,
+    "title": "阅读 1 · My Day 我的一天",
+    "subtitle": "读短文回答问题 · 2 篇短文 · 6 道理解题 + 2 句跟读",
+    "xp": 35,
+    "questions": [
+      {
+        "id": "english_path_read_01_01",
+        "node_id": "english_path_read_01",
+        "speak_text": "What time does Tom get up?",
+        "speak_lang": "en-US",
+        "phonetic": "detail（细节题）",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "What time does Tom get up?",
+          "passage": "Tom gets up at seven every morning. He washes his face and eats bread and eggs for breakfast. Then he walks to school with his sister. Classes start at eight. At four o'clock he goes home and does his homework.",
+          "options": [
+            "At seven.",
+            "At eight.",
+            "At four."
+          ],
+          "correct_index": 0
+        },
+        "explanation": "短文第一句写着 “Tom gets up at seven every morning.”，Tom 每天早上七点起床，八点是上课时间，四点是回家时间。",
+        "mistake_hint": "小提示：在短文第一句里找 get up 的时间。",
+        "audio_key": "audio/english_path_read_01_01.mp3",
+        "prompt_audio_key": "audio/prompt/english_path_read_01_01.mp3"
+      },
+      {
+        "id": "english_path_read_01_02",
+        "node_id": "english_path_read_01",
+        "speak_text": "What does Tom do right after breakfast?",
+        "speak_lang": "en-US",
+        "phonetic": "order（顺序题）",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "What does Tom do right after breakfast?",
+          "passage": "Tom gets up at seven every morning. He washes his face and eats bread and eggs for breakfast. Then he walks to school with his sister. Classes start at eight. At four o'clock he goes home and does his homework.",
+          "options": [
+            "He walks to school.",
+            "He does his homework.",
+            "He goes to bed."
+          ],
+          "correct_index": 0
+        },
+        "explanation": "短文说 Tom 吃完早饭（breakfast）后，Then he walks to school with his sister.，所以接着是和姐姐走去学校。",
+        "mistake_hint": "小提示：找到写 breakfast 的那一句，再读后面一句。",
+        "audio_key": "audio/english_path_read_01_02.mp3",
+        "prompt_audio_key": "audio/prompt/english_path_read_01_02.mp3"
+      },
+      {
+        "id": "english_path_read_01_03",
+        "node_id": "english_path_read_01",
+        "speak_text": "What does “breakfast” mean?",
+        "speak_lang": "en-US",
+        "phonetic": "breakfast /ˈbrekfəst/（早餐）",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "What does “breakfast” mean?",
+          "passage": "Tom gets up at seven every morning. He washes his face and eats bread and eggs for breakfast. Then he walks to school with his sister. Classes start at eight. At four o'clock he goes home and does his homework.",
+          "options": [
+            "The first meal of the day",
+            "A kind of bread",
+            "A school bag"
+          ],
+          "correct_index": 0
+        },
+        "explanation": "短文里 Tom 早上先吃 bread and eggs，再叫它 breakfast，所以 breakfast 就是一天中的第一顿饭——早餐。",
+        "mistake_hint": "小提示：早上起床后吃的那顿饭叫什么？",
+        "audio_key": "audio/english_path_read_01_03.mp3",
+        "prompt_audio_key": "audio/prompt/english_path_read_01_03.mp3"
+      },
+      {
+        "id": "english_path_read_01_04",
+        "node_id": "english_path_read_01",
+        "speak_text": "What does Anna do on Saturday morning?",
+        "speak_lang": "en-US",
+        "phonetic": "detail（细节题）",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "What does Anna do on Saturday morning?",
+          "passage": "On Saturday, Anna helps her mother in the garden. They pull out weeds and water the flowers. At noon they make a big salad. In the afternoon Anna reads books under a tree. Her cat likes to sleep next to her.",
+          "options": [
+            "She helps her mother in the garden.",
+            "She reads books under a tree.",
+            "She makes a big salad at night."
+          ],
+          "correct_index": 0
+        },
+        "explanation": "短文开头写着 “On Saturday, Anna helps her mother in the garden.”，安娜周六上午在花园里帮妈妈干活，看书是下午的事。",
+        "mistake_hint": "小提示：看短文第一句，注意是上午还是下午。",
+        "audio_key": "audio/english_path_read_01_04.mp3",
+        "prompt_audio_key": "audio/prompt/english_path_read_01_04.mp3"
+      },
+      {
+        "id": "english_path_read_01_05",
+        "node_id": "english_path_read_01",
+        "speak_text": "What can we learn about Anna?",
+        "speak_lang": "en-US",
+        "phonetic": "inference（推断题）",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "What can we learn about Anna?",
+          "passage": "On Saturday, Anna helps her mother in the garden. They pull out weeds and water the flowers. At noon they make a big salad. In the afternoon Anna reads books under a tree. Her cat likes to sleep next to her.",
+          "options": [
+            "She likes reading and being outside.",
+            "She does not like her cat.",
+            "She never eats salad."
+          ],
+          "correct_index": 0
+        },
+        "explanation": "Anna 在花园里帮忙，下午又在树下看书，猫咪还睡在她旁边，可见她喜欢户外活动也喜欢看书，所以选第一项。",
+        "mistake_hint": "小提示：把 Anna 做的几件事连起来想一想。",
+        "audio_key": "audio/english_path_read_01_05.mp3",
+        "prompt_audio_key": "audio/prompt/english_path_read_01_05.mp3"
+      },
+      {
+        "id": "english_path_read_01_06",
+        "node_id": "english_path_read_01",
+        "speak_text": "What is a “salad”?",
+        "speak_lang": "en-US",
+        "phonetic": "salad /ˈsæləd/（沙拉）",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "What is a “salad”?",
+          "passage": "On Saturday, Anna helps her mother in the garden. They pull out weeds and water the flowers. At noon they make a big salad. In the afternoon Anna reads books under a tree. Her cat likes to sleep next to her.",
+          "options": [
+            "A cold dish made of vegetables or fruit",
+            "A kind of flower",
+            "A small garden"
+          ],
+          "correct_index": 0
+        },
+        "explanation": "短文里 Anna 和妈妈在花园摘菜，中午做了一大份 salad，所以 salad 是用蔬菜或水果做的凉拌菜。",
+        "mistake_hint": "小提示：想一想中午用蔬菜做出来的食物。",
+        "audio_key": "audio/english_path_read_01_06.mp3",
+        "prompt_audio_key": "audio/prompt/english_path_read_01_06.mp3"
+      },
+      {
+        "id": "english_path_read_01_07",
+        "node_id": "english_path_read_01",
+        "speak_text": "Tom gets up at seven every morning.",
+        "speak_lang": "en-US",
+        "phonetic": "跟读提示：Tom gets up at seven every morning.（Tom 每天早上七点起床。）",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "payload": {
+          "kind": "read_aloud",
+          "prompt": "大声跟读下面的句子，读清楚每个单词。",
+          "target_text": "Tom gets up at seven every morning.",
+          "min_score": 60
+        },
+        "explanation": "跟读 Tom gets up at seven every morning. 意思是“Tom 每天早上七点起床”。注意 seven 的 /v/ 音要把上牙轻轻碰下唇。",
+        "mistake_hint": "小提示：seven 的 /v/ 要咬唇发音。",
+        "audio_key": "audio/english_path_read_01_07.mp3",
+        "prompt_audio_key": "audio/prompt/english_path_read_01_07.mp3"
+      },
+      {
+        "id": "english_path_read_01_08",
+        "node_id": "english_path_read_01",
+        "speak_text": "In the afternoon Anna reads books under a tree.",
+        "speak_lang": "en-US",
+        "phonetic": "跟读提示：In the afternoon Anna reads books under a tree.（下午 Anna 在树下看书。）",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "payload": {
+          "kind": "read_aloud",
+          "prompt": "大声跟读下面的句子，读清楚每个单词。",
+          "target_text": "In the afternoon Anna reads books under a tree.",
+          "min_score": 60
+        },
+        "explanation": "跟读 In the afternoon Anna reads books under a tree. 意思是“下午 Anna 在树下看书”。注意 afternoon 的重音在 noon 上。",
+        "mistake_hint": "小提示：afternoon 的重音在后面的 noon。",
+        "audio_key": "audio/english_path_read_01_08.mp3",
+        "prompt_audio_key": "audio/prompt/english_path_read_01_08.mp3"
+      }
+    ]
+  },
+  {
+    "id": "english_path_read_02",
+    "subject": "english",
+    "grade": 1,
+    "semester": 1,
+    "title": "阅读 2 · Animals 动物",
+    "subtitle": "读短文回答问题 · 2 篇短文 · 6 道理解题 + 2 句跟读",
+    "xp": 35,
+    "questions": [
+      {
+        "id": "english_path_read_02_01",
+        "node_id": "english_path_read_02",
+        "speak_text": "Where do penguins live?",
+        "speak_lang": "en-US",
+        "phonetic": "detail（细节题）",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "Where do penguins live?",
+          "passage": "Penguins live in cold places near the sea. They cannot fly, but they are very good at swimming. A penguin uses its wings like flippers to move through the water. On land, it walks in a funny way.",
+          "options": [
+            "In cold places near the sea",
+            "In hot places near the desert",
+            "In trees in the forest"
+          ],
+          "correct_index": 0
+        },
+        "explanation": "短文第一句写着 “Penguins live in cold places near the sea.”，企鹅住在海边寒冷的地方，不在炎热的沙漠或森林里。",
+        "mistake_hint": "小提示：在短文第一句里找 live 后面的地方。",
+        "audio_key": "audio/english_path_read_02_01.mp3",
+        "prompt_audio_key": "audio/prompt/english_path_read_02_01.mp3"
+      },
+      {
+        "id": "english_path_read_02_02",
+        "node_id": "english_path_read_02",
+        "speak_text": "How does a penguin move through the water?",
+        "speak_lang": "en-US",
+        "phonetic": "detail（细节题）",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "How does a penguin move through the water?",
+          "passage": "Penguins live in cold places near the sea. They cannot fly, but they are very good at swimming. A penguin uses its wings like flippers to move through the water. On land, it walks in a funny way.",
+          "options": [
+            "It uses its wings like flippers.",
+            "It flies over the water.",
+            "It runs very fast."
+          ],
+          "correct_index": 0
+        },
+        "explanation": "短文说 “A penguin uses its wings like flippers to move through the water.”，企鹅把翅膀当鳍来划水，它其实不会飞。",
+        "mistake_hint": "小提示：找到写 move through the water 的那一句。",
+        "audio_key": "audio/english_path_read_02_02.mp3",
+        "prompt_audio_key": "audio/prompt/english_path_read_02_02.mp3"
+      },
+      {
+        "id": "english_path_read_02_03",
+        "node_id": "english_path_read_02",
+        "speak_text": "What are “flippers”?",
+        "speak_lang": "en-US",
+        "phonetic": "flipper /ˈflɪpər/（鳍状肢）",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "What are “flippers”?",
+          "passage": "Penguins live in cold places near the sea. They cannot fly, but they are very good at swimming. A penguin uses its wings like flippers to move through the water. On land, it walks in a funny way.",
+          "options": [
+            "Something that helps a penguin swim",
+            "Something that helps a bird fly",
+            "Something that penguins eat"
+          ],
+          "correct_index": 0
+        },
+        "explanation": "短文说企鹅用翅膀当 flippers 在水里游，可见 flippers 是帮助企鹅游泳的鳍状肢，不是用来飞或吃的东西。",
+        "mistake_hint": "小提示：联系前一句的 swimming 想一想。",
+        "audio_key": "audio/english_path_read_02_03.mp3",
+        "prompt_audio_key": "audio/prompt/english_path_read_02_03.mp3"
+      },
+      {
+        "id": "english_path_read_02_04",
+        "node_id": "english_path_read_02",
+        "speak_text": "Where do bees live?",
+        "speak_lang": "en-US",
+        "phonetic": "detail（细节题）",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "Where do bees live?",
+          "passage": "Bees are small but very busy. They fly from flower to flower to find food. They live together in a hive. Bees help plants make new seeds. Without bees, we would have fewer apples and strawberries.",
+          "options": [
+            "In a hive",
+            "In a pond",
+            "In a tree hole"
+          ],
+          "correct_index": 0
+        },
+        "explanation": "短文写着 “They live together in a hive.”，蜜蜂一起住在蜂巢（hive）里，而不是池塘或树洞里。",
+        "mistake_hint": "小提示：找到写 They live together 的那一句。",
+        "audio_key": "audio/english_path_read_02_04.mp3",
+        "prompt_audio_key": "audio/prompt/english_path_read_02_04.mp3"
+      },
+      {
+        "id": "english_path_read_02_05",
+        "node_id": "english_path_read_02",
+        "speak_text": "Why are bees important?",
+        "speak_lang": "en-US",
+        "phonetic": "inference（推断题）",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "Why are bees important?",
+          "passage": "Bees are small but very busy. They fly from flower to flower to find food. They live together in a hive. Bees help plants make new seeds. Without bees, we would have fewer apples and strawberries.",
+          "options": [
+            "They help plants make new seeds.",
+            "They eat all the apples.",
+            "They make honey for penguins."
+          ],
+          "correct_index": 0
+        },
+        "explanation": "短文说 “Bees help plants make new seeds.”，没有蜜蜂苹果和草莓就会变少，所以蜜蜂的重要作用是帮植物结种子。",
+        "mistake_hint": "小提示：看看短文最后两句讲蜜蜂的什么作用。",
+        "audio_key": "audio/english_path_read_02_05.mp3",
+        "prompt_audio_key": "audio/prompt/english_path_read_02_05.mp3"
+      },
+      {
+        "id": "english_path_read_02_06",
+        "node_id": "english_path_read_02",
+        "speak_text": "What is a “hive”?",
+        "speak_lang": "en-US",
+        "phonetic": "hive /haɪv/（蜂巢）",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "What is a “hive”?",
+          "passage": "Bees are small but very busy. They fly from flower to flower to find food. They live together in a hive. Bees help plants make new seeds. Without bees, we would have fewer apples and strawberries.",
+          "options": [
+            "The home of a group of bees",
+            "A kind of flower",
+            "A small fruit"
+          ],
+          "correct_index": 0
+        },
+        "explanation": "短文说蜜蜂一起住在 hive 里，所以 hive 是蜜蜂的家——蜂巢，不是花也不是水果。",
+        "mistake_hint": "小提示：蜜蜂住在哪里？",
+        "audio_key": "audio/english_path_read_02_06.mp3",
+        "prompt_audio_key": "audio/prompt/english_path_read_02_06.mp3"
+      },
+      {
+        "id": "english_path_read_02_07",
+        "node_id": "english_path_read_02",
+        "speak_text": "Penguins are very good at swimming.",
+        "speak_lang": "en-US",
+        "phonetic": "跟读提示：Penguins are very good at swimming.（企鹅非常擅长游泳。）",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "payload": {
+          "kind": "read_aloud",
+          "prompt": "大声跟读下面的句子，读清楚每个单词。",
+          "target_text": "Penguins are very good at swimming.",
+          "min_score": 60
+        },
+        "explanation": "跟读 Penguins are very good at swimming. 意思是“企鹅非常擅长游泳”。注意 swimming 的 w 不发音，读作 /ˈswɪmɪŋ/。",
+        "mistake_hint": "小提示：swimming 里的 w 不发音。",
+        "audio_key": "audio/english_path_read_02_07.mp3",
+        "prompt_audio_key": "audio/prompt/english_path_read_02_07.mp3"
+      },
+      {
+        "id": "english_path_read_02_08",
+        "node_id": "english_path_read_02",
+        "speak_text": "Bees fly from flower to flower.",
+        "speak_lang": "en-US",
+        "phonetic": "跟读提示：Bees fly from flower to flower.（蜜蜂在花丛间飞来飞去。）",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "payload": {
+          "kind": "read_aloud",
+          "prompt": "大声跟读下面的句子，读清楚每个单词。",
+          "target_text": "Bees fly from flower to flower.",
+          "min_score": 60
+        },
+        "explanation": "跟读 Bees fly from flower to flower. 意思是“蜜蜂从一朵花飞到另一朵花”。注意 flower 的 ow 读 /aʊ/。",
+        "mistake_hint": "小提示：flower 里的 ow 发 /aʊ/。",
+        "audio_key": "audio/english_path_read_02_08.mp3",
+        "prompt_audio_key": "audio/prompt/english_path_read_02_08.mp3"
+      }
+    ]
+  },
+  {
+    "id": "english_path_read_03",
+    "subject": "english",
+    "grade": 1,
+    "semester": 1,
+    "title": "阅读 3 · The Four Seasons 四季",
+    "subtitle": "读短文回答问题 · 2 篇短文 · 6 道理解题 + 2 句跟读",
+    "xp": 35,
+    "questions": [
+      {
+        "id": "english_path_read_03_01",
+        "node_id": "english_path_read_03",
+        "speak_text": "What happens to the weather in spring?",
+        "speak_lang": "en-US",
+        "phonetic": "detail（细节题）",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "What happens to the weather in spring?",
+          "passage": "There are four seasons in a year. In spring, the weather gets warmer and flowers open. In summer, the days are long and hot. Many children swim and play at the beach.",
+          "options": [
+            "It gets warmer.",
+            "It gets colder.",
+            "It starts to snow."
+          ],
+          "correct_index": 0
+        },
+        "explanation": "短文写着 “In spring, the weather gets warmer and flowers open.”，春天天气变暖，而不是变冷或下雪。",
+        "mistake_hint": "小提示：找到写 spring 的那一句。",
+        "audio_key": "audio/english_path_read_03_01.mp3",
+        "prompt_audio_key": "audio/prompt/english_path_read_03_01.mp3"
+      },
+      {
+        "id": "english_path_read_03_02",
+        "node_id": "english_path_read_03",
+        "speak_text": "What may children do in summer?",
+        "speak_lang": "en-US",
+        "phonetic": "inference（推断题）",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "What may children do in summer?",
+          "passage": "There are four seasons in a year. In spring, the weather gets warmer and flowers open. In summer, the days are long and hot. Many children swim and play at the beach.",
+          "options": [
+            "Swim and play at the beach.",
+            "Build a snowman.",
+            "Pick apples in the garden."
+          ],
+          "correct_index": 0
+        },
+        "explanation": "短文说夏天又长又热，很多孩子去海边游泳玩耍；堆雪人是冬天的事，摘苹果是秋天的事。",
+        "mistake_hint": "小提示：看看写 summer 的句子里孩子去哪里玩。",
+        "audio_key": "audio/english_path_read_03_02.mp3",
+        "prompt_audio_key": "audio/prompt/english_path_read_03_02.mp3"
+      },
+      {
+        "id": "english_path_read_03_03",
+        "node_id": "english_path_read_03",
+        "speak_text": "What does “season” mean?",
+        "speak_lang": "en-US",
+        "phonetic": "season /ˈsiːzn/（季节）",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "What does “season” mean?",
+          "passage": "There are four seasons in a year. In spring, the weather gets warmer and flowers open. In summer, the days are long and hot. Many children swim and play at the beach.",
+          "options": [
+            "One of the four parts of a year",
+            "A kind of weather",
+            "A day of the week"
+          ],
+          "correct_index": 0
+        },
+        "explanation": "短文开头写着 “There are four seasons in a year.”，后面分别介绍春、夏、秋、冬，所以 season 是一年四季中的一个季节。",
+        "mistake_hint": "小提示：一年里有几个 season？",
+        "audio_key": "audio/english_path_read_03_03.mp3",
+        "prompt_audio_key": "audio/prompt/english_path_read_03_03.mp3"
+      },
+      {
+        "id": "english_path_read_03_04",
+        "node_id": "english_path_read_03",
+        "speak_text": "What colors do leaves turn in autumn?",
+        "speak_lang": "en-US",
+        "phonetic": "detail（细节题）",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "What colors do leaves turn in autumn?",
+          "passage": "In autumn, the leaves turn yellow and red. Farmers pick apples and pumpkins. In winter, it is cold and sometimes it snows. Children wear warm coats and hats. They make snowmen and have snowball fights.",
+          "options": [
+            "Yellow and red",
+            "Blue and green",
+            "Black and white"
+          ],
+          "correct_index": 0
+        },
+        "explanation": "短文第一句写着 “In autumn, the leaves turn yellow and red.”，秋天的树叶会变成黄色和红色。",
+        "mistake_hint": "小提示：找到写 leaves turn 的那一句。",
+        "audio_key": "audio/english_path_read_03_04.mp3",
+        "prompt_audio_key": "audio/prompt/english_path_read_03_04.mp3"
+      },
+      {
+        "id": "english_path_read_03_05",
+        "node_id": "english_path_read_03",
+        "speak_text": "Which season comes right after summer?",
+        "speak_lang": "en-US",
+        "phonetic": "order（顺序题）",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "Which season comes right after summer?",
+          "passage": "In autumn, the leaves turn yellow and red. Farmers pick apples and pumpkins. In winter, it is cold and sometimes it snows. Children wear warm coats and hats. They make snowmen and have snowball fights.",
+          "options": [
+            "Autumn",
+            "Spring",
+            "Winter"
+          ],
+          "correct_index": 0
+        },
+        "explanation": "短文先讲 spring 和 summer，接着讲 autumn，再讲 winter，所以夏天之后紧跟着的是秋天（autumn）。",
+        "mistake_hint": "小提示：按短文的顺序找 summer 后面写的是哪个季节。",
+        "audio_key": "audio/english_path_read_03_05.mp3",
+        "prompt_audio_key": "audio/prompt/english_path_read_03_05.mp3"
+      },
+      {
+        "id": "english_path_read_03_06",
+        "node_id": "english_path_read_03",
+        "speak_text": "What are “pumpkins”?",
+        "speak_lang": "en-US",
+        "phonetic": "pumpkin /ˈpʌmpkɪn/（南瓜）",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "What are “pumpkins”?",
+          "passage": "In autumn, the leaves turn yellow and red. Farmers pick apples and pumpkins. In winter, it is cold and sometimes it snows. Children wear warm coats and hats. They make snowmen and have snowball fights.",
+          "options": [
+            "Large orange vegetables",
+            "Small red flowers",
+            "Warm winter coats"
+          ],
+          "correct_index": 0
+        },
+        "explanation": "短文里秋天农民摘 apples and pumpkins，pumpkin 是又大又圆的橙色蔬菜——南瓜，不是花也不是外套。",
+        "mistake_hint": "小提示：秋天农夫在果园里摘的水果和蔬菜。",
+        "audio_key": "audio/english_path_read_03_06.mp3",
+        "prompt_audio_key": "audio/prompt/english_path_read_03_06.mp3"
+      },
+      {
+        "id": "english_path_read_03_07",
+        "node_id": "english_path_read_03",
+        "speak_text": "In spring, the weather gets warmer.",
+        "speak_lang": "en-US",
+        "phonetic": "跟读提示：In spring, the weather gets warmer.（春天天气变暖。）",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "payload": {
+          "kind": "read_aloud",
+          "prompt": "大声跟读下面的句子，读清楚每个单词。",
+          "target_text": "In spring, the weather gets warmer.",
+          "min_score": 60
+        },
+        "explanation": "跟读 In spring, the weather gets warmer. 意思是“春天，天气变暖了”。注意 weather 的 th 要轻轻咬舌。",
+        "mistake_hint": "小提示：weather 里的 th 要轻轻咬舌。",
+        "audio_key": "audio/english_path_read_03_07.mp3",
+        "prompt_audio_key": "audio/prompt/english_path_read_03_07.mp3"
+      },
+      {
+        "id": "english_path_read_03_08",
+        "node_id": "english_path_read_03",
+        "speak_text": "In winter, it is cold and sometimes it snows.",
+        "speak_lang": "en-US",
+        "phonetic": "跟读提示：In winter, it is cold and sometimes it snows.（冬天很冷，有时还会下雪。）",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "payload": {
+          "kind": "read_aloud",
+          "prompt": "大声跟读下面的句子，读清楚每个单词。",
+          "target_text": "In winter, it is cold and sometimes it snows.",
+          "min_score": 60
+        },
+        "explanation": "跟读 In winter, it is cold and sometimes it snows. 意思是“冬天很冷，有时会下雪”。注意 snows 的 ow 读 /oʊ/。",
+        "mistake_hint": "小提示：snows 里的 ow 发 /oʊ/。",
+        "audio_key": "audio/english_path_read_03_08.mp3",
+        "prompt_audio_key": "audio/prompt/english_path_read_03_08.mp3"
+      }
+    ]
+  },
+  {
+    "id": "english_path_read_04",
+    "subject": "english",
+    "grade": 1,
+    "semester": 1,
+    "title": "阅读 4 · Helpers in Our Town 小镇上的帮手",
+    "subtitle": "读短文回答问题 · 2 篇短文 · 6 道理解题 + 2 句跟读",
+    "xp": 35,
+    "questions": [
+      {
+        "id": "english_path_read_04_01",
+        "node_id": "english_path_read_04",
+        "speak_text": "What do firefighters wear to keep safe?",
+        "speak_lang": "en-US",
+        "phonetic": "detail（细节题）",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "What do firefighters wear to keep safe?",
+          "passage": "Firefighters are brave helpers in our town. They wear thick helmets and heavy coats to keep safe. When a fire starts, they drive a big red truck and put out the fire with water. They also teach children how to be safe at home.",
+          "options": [
+            "Thick helmets and heavy coats",
+            "Big red trucks",
+            "Shorts and sandals"
+          ],
+          "correct_index": 0
+        },
+        "explanation": "短文写着 “They wear thick helmets and heavy coats to keep safe.”，消防员戴厚头盔、穿厚外套来保护自己。",
+        "mistake_hint": "小提示：找到写 wear 的那一句。",
+        "audio_key": "audio/english_path_read_04_01.mp3",
+        "prompt_audio_key": "audio/prompt/english_path_read_04_01.mp3"
+      },
+      {
+        "id": "english_path_read_04_02",
+        "node_id": "english_path_read_04",
+        "speak_text": "Why do firefighters visit schools?",
+        "speak_lang": "en-US",
+        "phonetic": "inference（推断题）",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "Why do firefighters visit schools?",
+          "passage": "Firefighters are brave helpers in our town. They wear thick helmets and heavy coats to keep safe. When a fire starts, they drive a big red truck and put out the fire with water. They also teach children how to be safe at home.",
+          "options": [
+            "To teach children about fire safety.",
+            "To sell fire trucks.",
+            "To eat lunch with teachers."
+          ],
+          "correct_index": 0
+        },
+        "explanation": "短文最后说消防员还会教孩子在家如何注意安全，所以他们去学校是为了讲消防安全知识。",
+        "mistake_hint": "小提示：看短文最后一句教孩子什么。",
+        "audio_key": "audio/english_path_read_04_02.mp3",
+        "prompt_audio_key": "audio/prompt/english_path_read_04_02.mp3"
+      },
+      {
+        "id": "english_path_read_04_03",
+        "node_id": "english_path_read_04",
+        "speak_text": "What does “brave” mean?",
+        "speak_lang": "en-US",
+        "phonetic": "brave /breɪv/（勇敢的）",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "What does “brave” mean?",
+          "passage": "Firefighters are brave helpers in our town. They wear thick helmets and heavy coats to keep safe. When a fire starts, they drive a big red truck and put out the fire with water. They also teach children how to be safe at home.",
+          "options": [
+            "Not afraid when something is dangerous",
+            "Very tired after work",
+            "Very hungry at noon"
+          ],
+          "correct_index": 0
+        },
+        "explanation": "消防员冲进火场救人，他们不怕危险，所以 brave 的意思是“勇敢的、不害怕的”。",
+        "mistake_hint": "小提示：想想消防员面对大火时的样子。",
+        "audio_key": "audio/english_path_read_04_03.mp3",
+        "prompt_audio_key": "audio/prompt/english_path_read_04_03.mp3"
+      },
+      {
+        "id": "english_path_read_04_04",
+        "node_id": "english_path_read_04",
+        "speak_text": "Where do doctors and nurses work?",
+        "speak_lang": "en-US",
+        "phonetic": "detail（细节题）",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "Where do doctors and nurses work?",
+          "passage": "Doctors and nurses work in the hospital. They help sick people feel better. They listen to patients and give them medicine. Some doctors even help babies be born. We should thank them for their hard work.",
+          "options": [
+            "In the hospital",
+            "In a fire station",
+            "In a garden"
+          ],
+          "correct_index": 0
+        },
+        "explanation": "短文第一句写着 “Doctors and nurses work in the hospital.”，医生和护士在医院工作，不是在消防站或花园。",
+        "mistake_hint": "小提示：找到写 doctors and nurses work 的那一句。",
+        "audio_key": "audio/english_path_read_04_04.mp3",
+        "prompt_audio_key": "audio/prompt/english_path_read_04_04.mp3"
+      },
+      {
+        "id": "english_path_read_04_05",
+        "node_id": "english_path_read_04",
+        "speak_text": "What might a doctor do for a sick child?",
+        "speak_lang": "en-US",
+        "phonetic": "inference（推断题）",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "What might a doctor do for a sick child?",
+          "passage": "Doctors and nurses work in the hospital. They help sick people feel better. They listen to patients and give them medicine. Some doctors even help babies be born. We should thank them for their hard work.",
+          "options": [
+            "Check how the child feels and give medicine.",
+            "Drive a red fire truck.",
+            "Sell bread and milk."
+          ],
+          "correct_index": 0
+        },
+        "explanation": "短文说医生会听病人说哪里不舒服，再给他们吃药，所以医生会检查病情并给药，而不是开消防车或卖东西。",
+        "mistake_hint": "小提示：短文里医生为病人做了什么？",
+        "audio_key": "audio/english_path_read_04_05.mp3",
+        "prompt_audio_key": "audio/prompt/english_path_read_04_05.mp3"
+      },
+      {
+        "id": "english_path_read_04_06",
+        "node_id": "english_path_read_04",
+        "speak_text": "Who are “patients”?",
+        "speak_lang": "en-US",
+        "phonetic": "patient /ˈpeɪʃnt/（病人）",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "payload": {
+          "kind": "multiple_choice",
+          "prompt": "Who are “patients”?",
+          "passage": "Doctors and nurses work in the hospital. They help sick people feel better. They listen to patients and give them medicine. Some doctors even help babies be born. We should thank them for their hard work.",
+          "options": [
+            "People who are ill and need care",
+            "People who are very healthy",
+            "People who sell medicine"
+          ],
+          "correct_index": 0
+        },
+        "explanation": "短文说医生听 patients 说病情、给他们药，所以 patients 就是生病了需要照顾的人。",
+        "mistake_hint": "小提示：什么样的人会去看医生？",
+        "audio_key": "audio/english_path_read_04_06.mp3",
+        "prompt_audio_key": "audio/prompt/english_path_read_04_06.mp3"
+      },
+      {
+        "id": "english_path_read_04_07",
+        "node_id": "english_path_read_04",
+        "speak_text": "Firefighters wear heavy coats to keep safe.",
+        "speak_lang": "en-US",
+        "phonetic": "跟读提示：Firefighters wear heavy coats to keep safe.（消防员穿厚外套保护自己。）",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "payload": {
+          "kind": "read_aloud",
+          "prompt": "大声跟读下面的句子，读清楚每个单词。",
+          "target_text": "Firefighters wear heavy coats to keep safe.",
+          "min_score": 60
+        },
+        "explanation": "跟读 Firefighters wear heavy coats to keep safe. 意思是“消防员穿厚外套来保护自己的安全”。注意 coats 的 /ts/ 尾音要读清楚。",
+        "mistake_hint": "小提示：coats 结尾的 /ts/ 不要吞掉。",
+        "audio_key": "audio/english_path_read_04_07.mp3",
+        "prompt_audio_key": "audio/prompt/english_path_read_04_07.mp3"
+      },
+      {
+        "id": "english_path_read_04_08",
+        "node_id": "english_path_read_04",
+        "speak_text": "Doctors and nurses help sick people.",
+        "speak_lang": "en-US",
+        "phonetic": "跟读提示：Doctors and nurses help sick people.（医生和护士帮助生病的人。）",
+        "audio_only": false,
+        "hint_after_answer": true,
+        "play_after_answer": true,
+        "payload": {
+          "kind": "read_aloud",
+          "prompt": "大声跟读下面的句子，读清楚每个单词。",
+          "target_text": "Doctors and nurses help sick people.",
+          "min_score": 60
+        },
+        "explanation": "跟读 Doctors and nurses help sick people. 意思是“医生和护士帮助生病的人”。注意 doctors 的 /kt/ 音要连在一起读。",
+        "mistake_hint": "小提示：doctors 中间的 /kt/ 连读。",
+        "audio_key": "audio/english_path_read_04_08.mp3",
+        "prompt_audio_key": "audio/prompt/english_path_read_04_08.mp3"
+      }
+    ]
+  }
+]
